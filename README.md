@@ -1,8 +1,32 @@
-﻿# ma-debate
+# ma-debate
+
+[![ci](https://github.com/USER/ma-debate/actions/workflows/ci.yml/badge.svg)](https://github.com/USER/ma-debate/actions/workflows/ci.yml)
+[![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![python](https://img.shields.io/badge/python-3.10%2B-blue.svg)](requirements.txt)
+
+> 徽章里的 `USER` 换成你的 GitHub 用户名。
 
 五个版本的多智能体推理系统。**结论是否定的**，但我把它测清楚了，还顺手做出了一套审计方法。
 
 ---
+
+## 三种结构，三种结果
+
+```mermaid
+flowchart LR
+    subgraph A["多判据 → 分工 + 代码汇总"]
+        A1["主控分解"] --> A2["四门独立判定<br/>每门 3 次自洽"] --> A3["代码求和"] --> A4["S = 3 ✓"]
+    end
+    subgraph B["长算术链 → 规则直编"]
+        B1["LLM 出结构化算式"] --> B2["代码 eval"] --> B3["V = 31 ✓"]
+    end
+    subgraph C["串行派生 → 草稿 + 分域校验"]
+        C1["草稿"] --> C2["各域专家只审自己那段"] --> C3["合并修正"] --> C4["35.41 → 5.11 ✓"]
+    end
+    subgraph D["全员解整题 + 投票"]
+        D1["每人解整题"] --> D2["多数投票"] --> D3["19 ✗ 正确答案 17"]
+    end
+```
 
 ## 结论先行
 
@@ -199,5 +223,6 @@ MIT。见 [LICENSE](LICENSE)。
   note   = {Undergraduate thesis, source code and experiment logs}
 }
 ```
+
 
 

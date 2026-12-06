@@ -1,0 +1,19 @@
+﻿cff-version: 1.2.0
+message: "如果这个仓库或其中的结论对你有用，可以这样引用。"
+title: "Boundary Conditions of Multi-Discipline Coverage in Multi-Agent Reasoning"
+abstract: >-
+  五个版本的多智能体推理系统的实现与实验记录。核心结论是等成本口径下多学科覆盖
+  无可测收益，并给出一套与智能体数量无关的承重环节审计方法。
+authors:
+  - family-names: "Your Family Name"
+    given-names: "Your Given Name"
+    affiliation: "Your University"
+version: 0.1.0
+date-released: 2025-01-01
+license: MIT
+type: software
+keywords:
+  - multi-agent debate
+  - llm reasoning
+  - evaluation methodology
+  - reproducibility

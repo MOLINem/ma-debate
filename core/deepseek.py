@@ -18,8 +18,10 @@ from typing import Optional
 
 try:
     import httpx
-except ImportError:
-    httpx = None
+except ImportError as _e:  # pragma: no cover
+    raise ImportError(
+        "core.deepseek 需要 httpx。安装：pip install httpx"
+        "（或 pip install -r requirements.txt）") from _e
 
 BASE = "https://api.deepseek.com"
 MODEL_FLASH = "deepseek-flash"
