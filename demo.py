@@ -3,9 +3,13 @@
 
 用法:
   python demo.py              # 离线：架构不变式自检（不需要 API、不需要 GPU）
-  python demo.py --gates4     # 在线：四判据题端到端（需 MA_KEY_DEEPSEEK）
+  python demo.py --gates4     # 在线：四判据题（判定层演示，需 MA_KEY_DEEPSEEK）
 
-设计要点: 判定与算术分离——模型只输判定，算术由代码执行。
+定位说明:
+  本 demo 演示的是流水线的【判定层】——四门各自独立判定（每门 3 次自洽），
+  汇总由代码执行。它**不是**完整流水线的复刻：主控分解、学科路由、依赖闭合
+  在 exp/eval/v9_conductor.py 里，需要额外下载嵌入模型才能跑。
+  完整实验的复现走 exp/repro.py tables（读归档结果，不调模型）。
 """
 from __future__ import annotations
 import re, sys, collections, os, pathlib
@@ -92,21 +96,21 @@ k_f=0.6000 W/(m·K)，恒热流 q''=8000 W/m²。按公式逐步算：
   Gz=(D_h/L)*Re*Pr
   Nu=3.66+0.0668*Gz/(1+0.04*Gz^(2/3))
   dT=q''*D_h/(k_f*Nu)
-判断 dT <= 60.0000 K 是否成立。只回答 true 或 false。"""),
+判断 dT <= 60.0000 K 是否成立。要求：必须先分步列出每一步的中间量（步1、步2…，各保留 6 位有效数字），再给判定。最后一行只写：答案：true  或  答案：false"""),
  ("G2", "分析化学", """配位滴定 M+Y。lgK=10.5000，lgα_M(L)=1.2000，lgα_Y(H)=0.8000，
 c_max=0.0500 mol/L。计算：
   lgK'=lgK-lgα_M-lgα_Y
   c_min=10^(6-lgK')
-判断 c_min <= c_max 是否成立。只回答 true 或 false。"""),
+判断 c_min <= c_max 是否成立。要求：必须先分步列出每一步的中间量（步1、步2…，各保留 6 位有效数字），再给判定。最后一行只写：答案：true  或  答案：false"""),
  ("G3", "数理统计", """单侧（右尾）t 检验。n=16，x̄=10.4000，s=1.2000，μ0=10.0000，α=0.05。
   df=n-1, t=(x̄-μ0)/(s/sqrt(n))
 已知 t_{0.95,15}=1.753。判断 t > 1.753 是否成立（须用 t 临界值，不得用 z）。
-只回答 true 或 false。"""),
+要求：必须先分步列出每一步的中间量（步1、步2…，各保留 6 位有效数字），再给判定。最后一行只写：答案：true  或  答案：false"""),
  ("G4", "生物制品稳定性", """Ea=100000 J/mol，R=8.314，k_ref=0.001200 /day @ T_ref=298.15 K，
 保留率=0.9000，t_total=730.00 day。
   k*=-ln(保留率)/t_total
   由 k* = k_ref*exp[-(Ea/R)*(1/T*-1/T_ref)] 反解 T*
-判断 T* >= 278.15 K 是否成立。只回答 true 或 false。"""),
+判断 T* >= 278.15 K 是否成立。要求：必须先分步列出每一步的中间量（步1、步2…，各保留 6 位有效数字），再给判定。最后一行只写：答案：true  或  答案：false"""),
 ]
 
 def to_bool(s):
@@ -131,15 +135,20 @@ def gates4() -> int:
     print("=" * 68)
     print("四判据题：四门各自独立判定，算术与汇总由代码执行")
     print("=" * 68)
+    VOTES = 3   # 门级自洽：每门 3 次独立采样取多数
     for gid, disc, q in GATES:
-        try:
-            txt, _, _ = cli.chat([{"role": "user", "content": f"你是{disc}专家。\n\n{q}"}],
-                                 max_tokens=800)
-        except Exception as e:
-            print(f"  {gid} 调用失败: {e}")
-            return 2
-        ans[gid] = to_bool(txt)
-        print(f"  {gid} [{disc}] -> {ans[gid]}")
+        vs = []
+        for _ in range(VOTES):
+            try:
+                txt, _, _ = cli.chat([{"role": "user", "content": f"你是{disc}专家。\n\n{q}"}],
+                                     max_tokens=900)
+            except Exception as e:
+                print(f"  {gid} 调用失败: {e}")
+                return 2
+            vs.append(to_bool(txt))
+        good = [v for v in vs if v is not None]
+        ans[gid] = (sum(good) * 2 > len(good)) if good else None
+        print(f"  {gid} [{disc}] 三次={vs} -> {ans[gid]}")
     cli.close()
     if any(v is None for v in ans.values()):
         print("  有判据未解析出布尔值，中止")

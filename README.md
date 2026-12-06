@@ -86,9 +86,21 @@ export MA_KEY_DEEPSEEK=sk-...     # Windows: set MA_KEY_DEEPSEEK=sk-...
 python exp/repro.py gates4
 ```
 
-预期输出 `S = 3`：四个判据里三个成立，t 检验那个不成立。
+预期输出：
 
-这门题的关键设计是**模型只输判定，算术和汇总全部由代码执行**——所以我上面 3/3 稳定，不是靠模型不犯错。
+```
+G1 [传热学]     三次=[True,  True,  True]  -> True
+G2 [分析化学]   三次=[True,  True,  True]  -> True
+G3 [数理统计]   三次=[False, False, False] -> False
+G4 [生物制品稳定性] 三次=[True, True, True] -> True
+S = sum(true) = 3
+```
+
+四个判据里三个成立，t 检验那个不成立。
+
+**这个 demo 只是流水线的判定层。** 它做了两件事：每门 3 次独立采样取多数，算术与汇总交给代码。它**没有**复刻主控分解、学科路由、依赖闭合——那部分在 `exp/eval/v9_conductor.py`，需要额外下载嵌入模型才能跑。
+
+说清楚为什么它稳：**不是模型不出错，是我先要求它分步列出中间量，再让它判**。第一版我把"分步"删了，四门里 G4 直接答 false（T* 实际是 283.28 K ≥ 278.15）。加上分步要求后才对。这条经验来自论文第 6 章。
 
 **下载外部数据**
 
@@ -187,4 +199,5 @@ MIT。见 [LICENSE](LICENSE)。
   note   = {Undergraduate thesis, source code and experiment logs}
 }
 ```
+
 
