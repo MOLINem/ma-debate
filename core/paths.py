@@ -1,4 +1,4 @@
-﻿# -*- coding: utf-8 -*-
+# -*- coding: utf-8 -*-
 """项目根路径解析。用 MA_ROOT 环境变量覆盖，否则按文件位置向上定位。"""
 import os
 import pathlib

@@ -1,4 +1,4 @@
-﻿from __future__ import annotations
+from __future__ import annotations
 """答错判定（口径三 v1.1.0）。
 
 v1.1.0 修正（证据 docs/CHANGELOG.md C-005）：

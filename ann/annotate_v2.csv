@@ -1,4 +1,4 @@
-﻿qid,source,answer_type,surface_domain_auto,question,gold,surface_domain_你判断,necessary_domains,is_hidden,confidence,note
+qid,source,answer_type,surface_domain_auto,question,gold,surface_domain_你判断,necessary_domains,is_hidden,confidence,note
 theoremqa:test:0,theoremqa,numeric,unlabeled,How many ways are there to divide a set of 8 elements into 5 non-empty ordered subsets?,11760,,,,,
 theoremqa:test:2,theoremqa,numeric,unlabeled,"Consider the following graph, with links costs listed, and assume we are using shortest-path (or lowest-cost) routing, and that routing has equilibrated to a constant set of routing tables. The routing algorithm uses poisoned reverse, advertising an infinite weight for the poisoned paths. What distance does C advertise to B?",5,,,,,
 theoremqa:test:3,theoremqa,numeric,unlabeled,Please solve the equation 2*x^3 + e^x = 10 using newton-raphson method.,1.42,,,,,

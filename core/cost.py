@@ -1,4 +1,4 @@
-﻿from __future__ import annotations
+from __future__ import annotations
 """成本记账（口径一）。本地模型按影子价格计入，绝不记 0。"""
 from dataclasses import dataclass
 from typing import Iterable, Sequence

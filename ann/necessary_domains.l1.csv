@@ -1,4 +1,4 @@
-﻿qid,source,surface_domain,necessary_domains,is_hidden,confidence,note,surface_l1,necessary_l1
+qid,source,surface_domain,necessary_domains,is_hidden,confidence,note,surface_l1,necessary_l1
 math500:calib:26,math500,counting_&_probability,math.CO;discrete_mathematics;high_school_mathematics,true,high,,统计学,数学
 math500:calib:27,math500,prealgebra,数学;小学数学,false,high,,数学,数学
 math500:calib:42,math500,algebra,high_school_mathematics,false,high,,数学,数学

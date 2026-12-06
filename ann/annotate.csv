@@ -1,4 +1,4 @@
-﻿qid,source,answer_type,surface_domain,question,gold,necessary_domains,is_hidden,confidence,note
+qid,source,answer_type,surface_domain,question,gold,necessary_domains,is_hidden,confidence,note
 math500:calib:26,math500,numeric,counting_&_probability,"In how many ways can $7$ people sit around a round table if no two of the $3$ people Pierre, Rosa, and Thomas can sit next to each other? (Seating arrangements which are rotations of each other are treated as the same.)",144,,,,
 math500:calib:27,math500,numeric,prealgebra,"A math club is having a bake sale as a fundraiser to raise money for an upcoming trip. They sell $54$ cookies at three for $\$1$, and $20$ cupcakes at $\$2$ each, and $35$ brownies at $\$1$ each. If it cost the math club $\$15$ to bake these items, what was their profit?",78,,,,
 math500:calib:42,math500,numeric,algebra,The solution to $-4 < 2(x - 1) < 8$ is expressed in the form $a < x < b$. Find the value of $a + b$.,4,,,,

@@ -1,4 +1,4 @@
-﻿# 实验结果记录（run-v2，独立执行，n=120）
+# 实验结果记录（run-v2，独立执行，n=120）
 
 > 执行者：agent（用户授权"不要问我，自己做决定"）
 > 模型：deepseek-flash（思考关闭）+ 本地 qwen3-vl:4b（第二簇）+ Kimi kimi-k3（第三簇 pilot）

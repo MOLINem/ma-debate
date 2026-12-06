@@ -1,4 +1,4 @@
-﻿import math
+import math
 print("="*88); print("REVISED PROBLEM - NUMERICAL VERIFICATION"); print("="*88)
 
 print("\n[GATE 1] 5 inspectors x 3 batches, each batch >=2 inspectors; can cover >=6 batches?")

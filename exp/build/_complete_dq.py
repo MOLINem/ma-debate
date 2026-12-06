@@ -1,4 +1,4 @@
-﻿import math
+import math
 print("="*82); print("补全题面：Φ0 = A + γ(N-N0)，V = floor(Φ0)"); print("="*82)
 # 题给常数
 N=10; N0=10; gamma=0.20

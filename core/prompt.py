@@ -1,4 +1,4 @@
-﻿from __future__ import annotations
+from __future__ import annotations
 """统一的题目渲染（C-028）。
 
 真实场景发现：C-Eval / MMLU-Pro 的选项存在 questions.jsonl 的 choices 字段，

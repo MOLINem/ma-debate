@@ -1,4 +1,4 @@
-﻿import numpy as np
+import numpy as np
 print("="*74); print("覆盖有效的判据：有效独立判断数"); print("="*74)
 # 设计效应：N 个相关成员的等效独立数
 def neff(n, phi):

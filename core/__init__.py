@@ -1,1 +1,1 @@
-﻿# ma-debate core
+# ma-debate core

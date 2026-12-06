@@ -1,4 +1,4 @@
-﻿from __future__ import annotations
+from __future__ import annotations
 """路由（F-1/F-2/F-4 已冻结）。学科级 top-K -> 动态 M -> 干扰项 (M,K] -> 缺口定向拉入。"""
 import math
 import re

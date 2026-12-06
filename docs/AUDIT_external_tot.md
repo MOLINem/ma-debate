@@ -1,4 +1,4 @@
-﻿# 承重环节审计 · 外部案例
+# 承重环节审计 · 外部案例
 
 **对象**：`princeton-nlp/tree-of-thought-llm`（ToT 官方实现，ICLR 2023）
 **审的对象**：`scripts/text/bfs.sh` 对应的文本生成链路

@@ -1,4 +1,4 @@
-﻿from __future__ import annotations
+from __future__ import annotations
 """判断器相关性（口径二 v1.0.1）：ICC(2,1) + 双成分不确定性 + DEFF + 边界膨胀。
 
 v1.0.1 修正（证据见 docs/CHANGELOG.md C-001）：

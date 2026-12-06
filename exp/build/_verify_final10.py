@@ -1,4 +1,4 @@
-﻿import math
+import math
 print("="*86); print("A. 核你给的数"); print("="*86)
 # 9 环：df=8 => n=9, t_cr=1.860, T=1.65
 n=9; tcr=1.860; z=1.645

@@ -1,4 +1,4 @@
-﻿import numpy as np
+import numpy as np
 R=8.314; T=298.15; Patm=1.013e5
 A=20.0e-4; V0=2.00e-3; k=500.0
 n0 = Patm*V0/(R*T)

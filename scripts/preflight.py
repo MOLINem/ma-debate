@@ -1,84 +1,85 @@
 # -*- coding: utf-8 -*-
-"""CI 预检：找出会在 Linux runner 上炸的东西。"""
-import pathlib, json, sys
+"""CI 预检：找出会在 Linux runner 上失败的问题。
 
-ROOT = pathlib.Path(".")
+检查项：
+  1. 文本文件带 UTF-8 BOM（TOML 解析器直接拒绝；.gitattributes 首行会失效）
+  2. shell 脚本用 CRLF（bash 报 $'\r': command not found）
+  3. pyproject.toml / requirements 能否被解析
+  4. 源码里引用了不存在的路径
+  5. 路径大小写不匹配（Linux 区分大小写）
+"""
+import pathlib, json, re, sys
+
+ROOT = pathlib.Path(__file__).resolve().parents[1]
 SKIP = (".git", "__pycache__", ".hf_cache", "models", ".secrets")
+BOM = b"\xef\xbb\xbf"
+MAXREAD = 3_000_000
+
+TEXT_EXT = {".toml", ".cff", ".yaml", ".yml", ".cfg", ".ini", ".json", ".jsonl",
+            ".md", ".txt", ".py", ".sh", ".ps1", ".csv"}
+TEXT_NAME = {".gitignore", ".gitattributes", "LICENSE", "requirements.txt"}
+
 problems = []
 
-def files(exts):
+def iter_files(exts=None, names=None):
     for p in ROOT.rglob("*"):
-        if not p.is_file():
+        if not p.is_file() or any(s in p.parts for s in SKIP):
             continue
-        if any(s in p.parts for s in SKIP):
+        if p.stat().st_size > MAXREAD:
             continue
-        if p.suffix.lower() in exts:
+        if exts and p.suffix.lower() in exts:
+            yield p
+        elif names and p.name in names:
             yield p
 
-# 1) BOM in JSON / JSONL（json.loads 用 utf-8 会炸）
-bom_json = []
-for p in files({".json", ".jsonl"}):
-    if p.stat().st_size > 2_000_000:
-        continue
-    b = p.read_bytes()[:3]
-    if b == b"\xef\xbb\xbf":
-        bom_json.append(str(p))
-if bom_json:
-    problems.append(f"JSON 带 BOM（{len(bom_json)} 个）: {bom_json[:5]}")
+# 1) BOM
+bom = [str(p.relative_to(ROOT)) for p in iter_files(TEXT_EXT, TEXT_NAME)
+       if p.read_bytes()[:3] == BOM]
+if bom:
+    problems.append(f"文本文件带 BOM（{len(bom)} 个，TOML/gitattributes 会失效）: {bom[:5]}")
 
-# 2) shell 脚本必须 LF（CRLF 会让 bash 报 $'\r'）
-crlf_sh = []
-for p in files({".sh"}):
-    if b"\r\n" in p.read_bytes():
-        crlf_sh.append(str(p))
-if crlf_sh:
-    problems.append(f"shell 脚本是 CRLF（{len(crlf_sh)} 个）: {crlf_sh}")
+# 2) sh 的 CRLF
+crlf = [str(p.relative_to(ROOT)) for p in iter_files({".sh"}) if b"\r\n" in p.read_bytes()]
+if crlf:
+    problems.append(f"shell 脚本是 CRLF（{len(crlf)} 个）: {crlf}")
 
-# 3) 关键数据文件的编码能否被 json 正常读
-for rel in ("data/needed_doors.jsonl", "data/needed_doors_new.jsonl"):
-    p = ROOT / rel
+# 3) pyproject.toml 可解析
+tpp = ROOT / "pyproject.toml"
+if tpp.exists():
     try:
-        with p.open(encoding="utf-8") as f:
-            json.loads(f.readline())
+        import tomllib
+        tomllib.loads(tpp.read_text(encoding="utf-8"))
+    except ModuleNotFoundError:
+        pass
     except Exception as e:
-        problems.append(f"{rel} 无法用 utf-8 读取: {type(e).__name__}: {e}")
+        problems.append(f"pyproject.toml 无法解析: {type(e).__name__}: {e}")
 
-# 4) 含非 ASCII 的 .py 是否声明了编码（Python3 默认 utf-8，只需确认可读）
-bad_py = []
-for p in files({".py"}):
-    try:
-        p.read_text(encoding="utf-8-sig")
-    except UnicodeDecodeError:
-        bad_py.append(str(p))
-if bad_py:
-    problems.append(f"非 UTF-8 的 py 文件: {bad_py[:5]}")
-
-# 5) 路径大小写（Linux 区分大小写）
-import re
+# 4) 悬空路径引用
 refs = set()
-for p in files({".py"}):
-    t = p.read_text(encoding="utf-8-sig", errors="ignore")
+for p in iter_files({".py"}):
+    t = p.read_text(encoding="utf-8", errors="ignore")
     for m in re.finditer(r'["\']((?:data|runs|docs|core|exp|tests|scripts)/[^"\']+)["\']', t):
         if "*" in m.group(1):
             continue
         refs.add(m.group(1))
-missing = [r for r in refs if not (ROOT / r).exists() and not r.endswith("/")]
+missing = sorted(r for r in refs if not (ROOT / r).exists())
 if missing:
-    problems.append(f"引用了不存在的路径（{len(missing)} 个）: {sorted(missing)[:6]}")
+    problems.append(f"引用了不存在的路径（{len(missing)} 个）: {missing[:6]}")
 
-# 6) 大小写不一致的文件引用
+# 5) 大小写不匹配
 lower_map = {}
 for p in ROOT.rglob("*"):
     if p.is_file() and not any(s in p.parts for s in SKIP):
-        lower_map.setdefault(str(p).lower(), str(p))
-ci = []
+        rel = p.relative_to(ROOT).as_posix()
+        lower_map.setdefault(rel.lower(), rel)
+case_bad = []
 for r in refs:
     if (ROOT / r).exists():
         continue
-    if str(ROOT / r).lower() in lower_map:
-        ci.append(r)
-if ci:
-    problems.append(f"大小写不匹配（Linux 会挂）: {ci[:5]}")
+    if pathlib.Path(r.lower()).as_posix() in lower_map:
+        case_bad.append(r)
+if case_bad:
+    problems.append(f"大小写不匹配（Linux 会挂）: {case_bad[:5]}")
 
 print("=" * 70)
 if not problems:

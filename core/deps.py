@@ -1,4 +1,4 @@
-﻿from __future__ import annotations
+from __future__ import annotations
 """跨学科依赖闭合（规格 §3.5）。
 
 机制：每个 agent 可声明「我的结论依赖某外部学科前提」。

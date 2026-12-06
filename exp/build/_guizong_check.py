@@ -1,4 +1,4 @@
-﻿import math
+import math
 P=1.0            # 报告精度
 THR=3*P          # R4 量级门限
 print("="*80); print("1. 锚定版端点漂移能否让 V 变"); print("="*80)

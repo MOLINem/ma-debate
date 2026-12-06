@@ -1,4 +1,4 @@
-﻿from __future__ import annotations
+from __future__ import annotations
 """模型适配层（占位符版）。无网络、无 key 即可跑通全链路。
 
 口径一约束：本地模型按影子价格计入成本，绝不记 0。

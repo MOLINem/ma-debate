@@ -1,4 +1,4 @@
-﻿"""核心 schema（冻结 v1.1.0）。
+"""核心 schema（冻结 v1.1.0）。
 
 v1.1.0 变更（证据 docs/CHANGELOG.md C-004）：
   - 新增 Position 强类型：补 concept_labels（覆盖表来源）与 depends_on（论证依赖声明）

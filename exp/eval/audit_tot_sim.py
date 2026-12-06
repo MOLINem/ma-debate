@@ -1,4 +1,4 @@
-﻿# -*- coding: utf-8 -*-
+# -*- coding: utf-8 -*-
 """按 tree-of-thought-llm 的 bfs.py::solve() 原样复刻循环结构，
    用 mock 模型验证「n_select_sample=1 时树是否分叉」。
    不调用任何 API。"""

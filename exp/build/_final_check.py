@@ -1,4 +1,4 @@
-﻿import math
+import math
 # ---------- 门 2：验证 ----------
 Dh=2e-4; L=8e-3; Re=800.0; Pr=6.13; kf=0.598; q=10.0
 Gz = Dh/L*Re*Pr

@@ -1,4 +1,4 @@
-﻿# -*- coding: utf-8 -*-
+# -*- coding: utf-8 -*-
 """下载复现所需的外部数据与模型。
 
   python scripts/download_data.py --list

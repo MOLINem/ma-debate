@@ -1,4 +1,4 @@
-﻿# 一键复现：离线部分（不需要 API、不需要 GPU）
+# 一键复现：离线部分（不需要 API、不需要 GPU）
 $ErrorActionPreference = "Stop"
 Set-Location (Join-Path $PSScriptRoot "..")
 $env:PYTHONIOENCODING = "utf-8"; $env:PYTHONUTF8 = "1"

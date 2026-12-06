@@ -1,4 +1,4 @@
-﻿from __future__ import annotations
+from __future__ import annotations
 """终止（F-3 冻结）：校准拟合的双 Beta 似然比 + 膨胀边界。禁止 logit(cs)。"""
 import math
 from dataclasses import dataclass

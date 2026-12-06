@@ -1,4 +1,4 @@
-﻿import math
+import math
 print("="*78); print("按你给的 plan 逐门执行"); print("="*78)
 
 # ---- G1 传热 ----

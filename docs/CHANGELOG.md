@@ -1,4 +1,4 @@
-﻿# CHANGELOG
+# CHANGELOG
 
 > 纪律：口径/优先级/schema 的任何改动必须在此登记，附证据文件名。
 > 未登记的改动视为 schema 破坏，对应 run 作废。

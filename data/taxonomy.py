@@ -1,4 +1,4 @@
-﻿from __future__ import annotations
+from __future__ import annotations
 """学科分类法（外部分类法种子，缺口检测的坐标系）。
 
 来源（全部在树内，不依赖网络，可版本化）：

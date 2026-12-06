@@ -1,4 +1,4 @@
-﻿from __future__ import annotations
+from __future__ import annotations
 """本地簇客户端（ollama）。
 
 C-012：上下文容量不可假设，按模型登记（仅 qwen3-vl:4b-instruct 支持 30720）。

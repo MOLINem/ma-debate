@@ -1,4 +1,4 @@
-﻿from __future__ import annotations
+from __future__ import annotations
 """讨论协议：同步屏障（全部独立立场后汇总）+ 超时降级 + 发言权配额（F-4）。"""
 import asyncio
 import hashlib

@@ -1,4 +1,4 @@
-﻿import math
+import math
 Ea=85000.0; k8=4.576e-3; T8=281.15; DAYS=14
 LIM=-math.log(0.90)
 kstar=LIM/DAYS

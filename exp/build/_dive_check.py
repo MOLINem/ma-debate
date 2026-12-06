@@ -1,4 +1,4 @@
-﻿rho=1025.0; g=9.81; Patm=1.013  # bar
+rho=1025.0; g=9.81; Patm=1.013  # bar
 dbar = rho*g/1e5
 print(f"海水压力梯度 = {dbar:.6f} bar/m")
 P30 = Patm + 30*dbar

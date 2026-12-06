@@ -1,4 +1,4 @@
-﻿# 日志 Schema（冻结 v1.0.0）
+# 日志 Schema（冻结 v1.0.0）
 
 > `schema_version = "1.0.0"`。**每一行 jsonl 都必须自带该字段。**
 > 写入即冻结：**append-only，禁止改写**。修正写 `*.fix{N}.jsonl`，由分析层按版本号合并。

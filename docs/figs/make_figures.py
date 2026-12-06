@@ -1,4 +1,4 @@
-﻿# -*- coding: utf-8 -*-
+# -*- coding: utf-8 -*-
 """生成 README 配图（数据全部来自 runs/ 归档，不调用模型）。"""
 import json, pathlib
 import matplotlib

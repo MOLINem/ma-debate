@@ -1,4 +1,4 @@
-﻿from __future__ import annotations
+from __future__ import annotations
 """答案抽取（口径三前置阶段，v1.0.0）。
 
 依据：真实模型输出是 LaTeX + Markdown + 多数字散文（见 runs/real-api-001）。

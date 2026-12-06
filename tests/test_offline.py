@@ -1,4 +1,4 @@
-﻿# -*- coding: utf-8 -*-
+# -*- coding: utf-8 -*-
 """离线测试。全部不调用模型、不需要 GPU。
 
     python -m pytest tests/ -q
