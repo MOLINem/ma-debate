@@ -2234,3 +2234,45 @@ run2  G1[True,True,True] G2[True,True,True] G3[False,False,False] G4[True,True,T
 ### 教训
 「简化演示」与「伪造结果」之间只差一步：如果我没测就直接写进 README，读者会以为完整流水线也只值 30 行。
 **demo 可以简化，但必须（a）实测过，（b）标明它简化了什么。**
+
+## C-077 — 上线首跑 CI 红 → 定位到 BOM → 修好后 3/3 全绿
+
+### 失败的诊断路径
+1. 首次推送（run #1）：`failure`，但 **preflight / demo / repro 三步全过**，只有 `Test suite` 挂
+2. 关键线索：该步骤 **0 秒就失败**（05:33:08 → 05:33:08）——不是断言失败，是命令启动即死
+3. 本地 `python tests/test_offline.py` **8/8 通过**，说明是 Linux 特有
+4. 推送诊断版 CI（打印版本 + standalone 逐项输出 + pytest -v）→ run #2 仍红
+5. 本地装上 pytest 精确复现：
+
+```
+ERROR: G:\ma-debate\pyproject.toml: Invalid statement (at line 1, column 1)
+exit=4
+```
+
+### 根因
+**`pyproject.toml` 带 UTF-8 BOM**（PowerShell `Set-Content -Encoding utf8` 加的）。
+TOML 解析器拒绝 BOM → pytest 连测试文件都没读到就退出。
+
+**同一批 BOM 还在 72 个文件里**，其中 `.gitattributes` 首行带 BOM 会**让 `* text=auto eol=lf` 这条规则失效**——比 pytest 更隐蔽。
+
+### 修复
+| 项 | 内容 |
+|---|---|
+| 去 BOM | **72 个文本文件**（保留原行尾） |
+| preflight 扩展 | BOM 检查从「只查 .json/.jsonl」改为**查所有文本文件** |
+| preflight 新增 | `pyproject.toml` 能否被 `tomllib` 解析 |
+| 修 preflight bug | 大小写检查里 `str(p).relative_to()` 误用 → `p.relative_to()` |
+| 断言加固 | 外部审计测试改为**纯 ASCII 断言**，避免 locale 差异 |
+
+### 结果（run #3）
+| Python | 结果 |
+|---|---|
+| 3.10 | **9/9 步全过** |
+| 3.11 | **9/9 步全过** |
+| 3.12 | **9/9 步全过** |
+
+**CI 徽章现在应该是绿的。**
+
+### 教训
+**「0 秒失败」是配置层错误的特征，不是逻辑错误。** 我第一反应去查测试断言，方向错了——应该先查「工具链能不能启动」。
+这条和 C-076 是同一类：**失败信息越短，越要往更底层找**。
