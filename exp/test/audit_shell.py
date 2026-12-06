@@ -41,7 +41,7 @@ except ValueError as e:
 print("\n=== D. 规格关键词在代码里的覆盖 ===")
 root = pathlib.Path(_ROOT_S)
 src = "\n".join(p.read_text(encoding="utf-8", errors="ignore") for p in root.glob("core/*.py"))
-src += (root/"exp/smoke_p0.py").read_text(encoding="utf-8", errors="ignore")
+src += (root/"exp/test/smoke_p0.py").read_text(encoding="utf-8", errors="ignore")
 kw = {
  "同步屏障(独立立场并发)": ["gather","asyncio","Semaphore","sync_barrier"],
  "超时降级": ["timeout","P90","P95","asyncio.wait_for"],

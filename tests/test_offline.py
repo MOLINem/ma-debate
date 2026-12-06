@@ -102,6 +102,14 @@ def test_no_secrets_committed():
     assert not bad, f"发现疑似密钥: {bad}"
 
 
+def test_preflight_clean():
+    """CI 预检：不得有会在 Linux runner 上失败的问题（BOM / CRLF sh / 坏路径）。"""
+    import subprocess
+    r = subprocess.run([sys.executable, str(ROOT / "scripts" / "preflight.py")],
+                       capture_output=True, text=True, encoding="utf-8")
+    assert r.returncode == 0, "预检失败:\n" + (r.stdout or "") + (r.stderr or "")
+
+
 if __name__ == "__main__":
     fails = 0
     for name, fn in sorted(globals().items()):

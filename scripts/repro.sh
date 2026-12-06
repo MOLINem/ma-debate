@@ -1,17 +1,21 @@
-﻿#!/usr/bin/env bash
+#!/usr/bin/env bash
 # 一键复现：离线部分（不需要 API、不需要 GPU）
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
-echo "=== 1/3 架构不变式自检 ==="
+echo "=== 1/4 CI 预检 ==="
+python scripts/preflight.py
+
+echo
+echo "=== 2/4 架构不变式自检 ==="
 python demo.py
 
 echo
-echo "=== 2/3 离线重建论文七张表 ==="
+echo "=== 3/4 离线重建论文七张表 ==="
 python exp/repro.py tables
 
 echo
-echo "=== 3/3 离线测试 ==="
+echo "=== 4/4 离线测试 ==="
 if python -c "import pytest" 2>/dev/null; then
   python -m pytest tests/ -q
 else
