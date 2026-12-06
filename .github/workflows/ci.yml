@@ -39,7 +39,15 @@ jobs:
         run: python exp/repro.py tables
 
       - name: Test suite
-        run: python -m pytest tests/ -q
+        shell: bash
+        run: |
+          echo "--- versions ---"
+          python -V
+          python -c "import pytest; print('pytest', pytest.__version__)"
+          echo "--- standalone runner (per-test output) ---"
+          python tests/test_offline.py
+          echo "--- pytest ---"
+          python -m pytest tests/ -v --tb=short
 
       - name: Syntax check all python files
         run: |
