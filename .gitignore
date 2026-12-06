@@ -31,3 +31,5 @@ Thumbs.db
 docs/thesis/
 *.docx
 *.pdf
+# ---- 论文手稿（不进公开仓库）----
+docs/PAPER_*.md
