@@ -52,7 +52,7 @@ n = 230，Δ = +2.6pt
 
 ## 为什么值得看
 
-**1. 69 条实验记录，含 5 次自我推翻**
+**1. 77 条实验记录，其中 16 条是对先前结论的修正**
 
 `docs/CHANGELOG.md` 里记着每一次发现自己错了。比如 C-043：15 项设计规格逐条核对代码，发现其中 **8 项从未进入执行路径**——包括"辩论轮数恒为 1"，也就是辩论根本没发生过。在修好它之前，所有关于辩论的结论都建立在一个错误前提上。
 
@@ -196,7 +196,7 @@ exp/test/           架构不变式自检
 exp/repro.py        统一复现入口（tables / selftest / gates4）
 data/               600 条 needed_doors 标注
 runs/               真实运行日志 + 归档结果（论文表格的数据源）
-docs/CHANGELOG.md   74 条实验记录（含 7 次自我推翻）
+docs/CHANGELOG.md   77 条实验记录（16 条修正先前结论）
 docs/figs/          配图与生成脚本
 tests/              离线测试 8 项
 scripts/            repro.sh / repro.ps1 / download_data.py

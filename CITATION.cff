@@ -13,8 +13,8 @@ authors:
   # 现在用 GitHub 用户名，保证不填假名也能被正确引用
   - name: "MOLINem"
     website: "https://github.com/MOLINem"
-version: 1.0.1
-date-released: 2025-01-01
+version: 1.0.3
+date-released: 2026-12-06
 license: MIT
 type: software
 keywords:
