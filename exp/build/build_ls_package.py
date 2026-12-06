@@ -127,7 +127,7 @@ $env:LABEL_STUDIO_LOCAL_FILES_SERVING_ENABLED="true"
 
 ## 导出
 
-Project → **Export** → 选 **JSON** → 存为 `G:\\ma-debate\\ann\\ls_export.json`
+Project → **Export** → 选 **JSON** → 存为 `<repo>/ann/ls_export.json`
 
 我会读取后：
 1. 把 14 个 `doms_*` 字段合并成 `necessary_domains`

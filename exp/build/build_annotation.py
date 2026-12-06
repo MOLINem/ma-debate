@@ -205,7 +205,7 @@ guide = """# necessary_domains 标注指南
 
 ## 完成后
 
-把 `annotate.done.csv` 放回 `G:\\ma-debate\\ann\\`，我会自动算 Cohen's κ 并接入：
+把 `annotate.done.csv` 放回 `<repo>/ann/`，我会自动算 Cohen's κ 并接入：
 - 门控 L2/L3 的训练标签
 - 缺口检测的精度评测
 - 隐藏维度专项集（E5）

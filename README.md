@@ -1,4 +1,4 @@
-# ma-debate
+﻿# ma-debate
 
 [![ci](https://github.com/USER/ma-debate/actions/workflows/ci.yml/badge.svg)](https://github.com/USER/ma-debate/actions/workflows/ci.yml)
 [![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
@@ -29,6 +29,9 @@ flowchart LR
 ```
 
 ## 结论先行
+
+![results overview](docs/figs/results_overview.png)
+
 
 | 结构 | 适用题型 | 实测 |
 |---|---|---|
@@ -223,6 +226,7 @@ MIT。见 [LICENSE](LICENSE)。
   note   = {Undergraduate thesis, source code and experiment logs}
 }
 ```
+
 
 
 

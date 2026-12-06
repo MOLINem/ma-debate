@@ -2,7 +2,7 @@
 """P0 验收测试 v1.1.0：schema / 判定器(含T2,T3) / 成本 / ICC / 边界膨胀。
 
   $env:PYTHONIOENCODING="utf-8"
-  & "D:\Anaconda\envs\torch310\python.exe" G:\ma-debate\exp\smoke_p0.py
+  python exp/test/smoke_p0.py
 """
 from __future__ import annotations
 import os as _os, pathlib as _pl
