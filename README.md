@@ -71,16 +71,33 @@ python demo.py
   结果: 10/10 通过
 ```
 
+**重建论文里的全部表格（离线，读仓库内的归档结果）**
+
+```bash
+python exp/repro.py tables
+```
+
+七张表（分层主实验、公平性衰减、消融、级联、SPRT、需求分布、门控）全部由 `runs/` 和 `data/` 里的归档文件重建，**不调用任何模型**。
+
 **在线（四判据题端到端）**
 
 ```bash
 export MA_KEY_DEEPSEEK=sk-...     # Windows: set MA_KEY_DEEPSEEK=sk-...
-python demo.py --gates4
+python exp/repro.py gates4
 ```
 
 预期输出 `S = 3`：四个判据里三个成立，t 检验那个不成立。
 
 这门题的关键设计是**模型只输判定，算术和汇总全部由代码执行**——所以我上面 3/3 稳定，不是靠模型不犯错。
+
+**下载外部数据**
+
+```bash
+python scripts/download_data.py --list
+python scripts/download_data.py --all          # 或 --only supergpqa bge-small-zh
+```
+
+默认走 hf-mirror。C-Eval 与 MATH-500 需自行获取，本仓库只提交了 600 条标注。
 
 ---
 
@@ -170,3 +187,4 @@ MIT。见 [LICENSE](LICENSE)。
   note   = {Undergraduate thesis, source code and experiment logs}
 }
 ```
+
