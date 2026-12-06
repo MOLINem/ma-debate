@@ -26,3 +26,8 @@ Thumbs.db
 
 # ---- documents build output (keep source .py, drop binaries if desired) ----
 *.pyc
+
+# ---- 论文（学位论文正文不进公开仓库）----
+docs/thesis/
+*.docx
+*.pdf

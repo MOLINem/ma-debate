@@ -197,8 +197,6 @@ exp/repro.py        统一复现入口（tables / selftest / gates4）
 data/               600 条 needed_doors 标注
 runs/               真实运行日志 + 归档结果（论文表格的数据源）
 docs/CHANGELOG.md   74 条实验记录（含 7 次自我推翻）
-docs/thesis/v2/     论文终稿（44 页，3 张插图，3 个附录）
-docs/thesis/archive/ 早期草稿（无插图，勿引用）
 docs/figs/          配图与生成脚本
 tests/              离线测试 8 项
 scripts/            repro.sh / repro.ps1 / download_data.py
