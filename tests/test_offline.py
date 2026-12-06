@@ -110,6 +110,16 @@ def test_preflight_clean():
     assert r.returncode == 0, "预检失败:\n" + (r.stdout or "") + (r.stderr or "")
 
 
+def test_external_audit_simulation():
+    """外部审计案例的 mock 复刻：n_select=1 时节点数恒为 1。"""
+    import subprocess
+    r = subprocess.run([sys.executable, str(ROOT / "exp" / "eval" / "audit_tot_sim.py")],
+                       capture_output=True, text=True, encoding="utf-8")
+    assert r.returncode == 0
+    assert "[1, 1, 1]" in r.stdout, "n_select=1 应无分叉"
+    assert "是否曾分叉（任一时刻 >1 个节点）: False" in r.stdout
+
+
 if __name__ == "__main__":
     fails = 0
     for name, fn in sorted(globals().items()):

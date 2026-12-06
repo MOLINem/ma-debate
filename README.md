@@ -194,6 +194,22 @@ demo.py             离线自检 + 四判据端到端
 
 ---
 
+## 方法在别人代码上的验证
+
+我不只在自己做过的题上用了这套审计。用它审了 **ToT 官方实现**的一个配置：
+
+`scripts/text/bfs.sh` 用的是 `--n_select_sample 1`。按 `bfs.py::solve()` 的循环，
+每步展开 5 个候选、5 票排序、只留 1 个 —— **节点数序列是 [1, 1, 1]，树从未分叉**。
+
+也就是说这个配置下，ToT 等价于「两步 best-of-5」，与 CoT 的差别在候选数和评分，不在搜索。
+
+这条可复现：`python exp/eval/audit_tot_sim.py`
+
+> 这是**配置后果**，不是方法错误。`n_select_sample>1` 就分叉了。
+> 完整审计（含两条其他发现与限制说明）见 [docs/AUDIT_external_tot.md](docs/AUDIT_external_tot.md)。
+
+---
+
 ## 局限
 
 - **统计功效不足**：需 611 题，实做 230 题。所有差异都应视为探索性证据。
@@ -230,6 +246,7 @@ MIT。见 [LICENSE](LICENSE)。
   note   = {Undergraduate thesis, source code and experiment logs}
 }
 ```
+
 
 
 
