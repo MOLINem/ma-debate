@@ -1,10 +1,8 @@
 ﻿# ma-debate
 
-[![ci](https://github.com/USER/ma-debate/actions/workflows/ci.yml/badge.svg)](https://github.com/USER/ma-debate/actions/workflows/ci.yml)
+[![ci](../../actions/workflows/ci.yml/badge.svg)](../../actions/workflows/ci.yml)
 [![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![python](https://img.shields.io/badge/python-3.10%2B-blue.svg)](requirements.txt)
-
-> 徽章里的 `USER` 换成你的 GitHub 用户名。
 
 五个版本的多智能体推理系统。**结论是否定的**，但我把它测清楚了，还顺手做出了一套审计方法。
 
