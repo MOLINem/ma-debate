@@ -177,15 +177,19 @@ N_eff(n, φ) = n / (1 + (n-1)φ)
 ## 仓库结构
 
 ```
-core/            18 个模块：路由、池、代价、判定、SPRT
-exp/run/         v7 / v8 / v9 / v10 / v9d 五个版本
-exp/eval/        分层实验、门控训练、级联分解
-exp/test/        架构不变式自检
-data/            600 条 needed_doors 标注（其余数据需自行下载）
-runs/            真实运行日志
-docs/CHANGELOG.md   69 条实验记录（含 5 次自我推翻）
-docs/thesis/     论文初稿
-demo.py          离线自检 + 四判据端到端
+core/               18 个模块：路由、池、代价、判定、SPRT、路径解析
+exp/run/            v7 / v8 / v9 / v10 / v9d 五个版本
+exp/eval/           分层实验、门控训练、级联分解
+exp/test/           架构不变式自检
+exp/repro.py        统一复现入口（tables / selftest / gates4）
+data/               600 条 needed_doors 标注
+runs/               真实运行日志 + 归档结果（论文表格的数据源）
+docs/CHANGELOG.md   72 条实验记录（含 5 次自我推翻）
+docs/thesis/        论文初稿（docx + pdf）
+docs/figs/          配图与生成脚本
+tests/              离线测试 6 项
+scripts/            repro.sh / repro.ps1 / download_data.py
+demo.py             离线自检 + 四判据端到端
 ```
 
 ---
