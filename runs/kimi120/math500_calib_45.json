@@ -1,0 +1,1 @@
+{"qid": "math500:calib:45", "gold": "2", "val": "2", "correct": true, "raw": "答案：2\n\n推理过程：  \n由已知 \\(\\sin A = 2\\cos A\\)，两边同时除以 \\(\\cos A\\)（直角三角形中 \\(A\\) 为锐角，\\(\\cos A \\neq 0\\)），得  \n\\[\n\\frac{\\sin A}{\\cos A}=2\n\\]\n而 \\(\\tan A=\\frac{\\sin A}{\\cos A}\\)，所以  \n\\[\n\\tan A=2\n\\]", "p_tok": 84, "c_tok": 96}

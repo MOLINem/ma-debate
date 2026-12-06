@@ -1,0 +1,1 @@
+{"qid": "math500:calib:55", "gold": "3", "val": "3", "correct": true, "raw": "答案：3\n\n推理过程：  \n已知 \\((x-1)\\cdot f(x)\\) 是一个四次多项式，而 \\(x-1\\) 的次数为 1。  \n多项式乘法中，次数相加，因此  \n\\[\n\\deg((x-1)f(x))=\\deg(x-1)+\\deg(f(x))=1+\\deg(f(x)).\n\\]\n左边乘积的次数为 4，所以  \n\\[\n1+\\deg(f(x))=4 \\quad\\Rightarrow\\quad \\deg(f(x))=3.\n\\]", "p_tok": 98, "c_tok": 119}

@@ -1,0 +1,1 @@
+{"qid": "theoremqa:test:41", "gold": "-0.023669", "pick": "-0.0237", "correct": true, "wtokens": 2445, "n": 3, "per_sample": ["-0.0237", "-0.0237", "-0.0237"]}

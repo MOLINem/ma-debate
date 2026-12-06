@@ -1,0 +1,28 @@
+﻿# ---- secrets ----
+.secrets/
+*.key
+.env
+
+# ---- large artifacts (download separately) ----
+.hf_cache/
+models/
+data/ext/
+data/hiddenpathqa/
+data/bank_index.json
+data/questions.jsonl
+data/raw/
+
+# ---- python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# ---- os / editor ----
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ---- documents build output (keep source .py, drop binaries if desired) ----
+*.pyc

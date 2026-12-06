@@ -1,0 +1,1 @@
+{"qid": "theoremqa:test:7", "gold": "-1.047", "pick": "-π/3", "correct": false, "wtokens": 5554, "n": 3, "per_sample": ["-π/3", "\\(-\\pi/3\\)。", "0"]}

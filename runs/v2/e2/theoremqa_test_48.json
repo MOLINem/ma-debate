@@ -1,0 +1,1 @@
+{"qid": "theoremqa:test:48", "gold": "0.28125", "pick": "\\(\\frac{9", "correct": false, "wtokens": 8927, "n": 3, "per_sample": ["\\(\\frac{9", "9/16", "\\(\\frac{9}{16}\\)"]}

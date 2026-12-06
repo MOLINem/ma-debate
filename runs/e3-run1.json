@@ -1,0 +1,419 @@
+{
+  "rows": [
+    {
+      "qid": "math500:test/number_theory/572.json",
+      "gold": "9",
+      "M": 3,
+      "cold": true,
+      "selected": [
+        "math",
+        "physics",
+        "cs"
+      ],
+      "pick": "9",
+      "correct": true,
+      "timed_out": 0,
+      "n_eff": 3,
+      "n_eff_degraded": true,
+      "coverage_hit": 0.0
+    },
+    {
+      "qid": "math500:test/prealgebra/1622.json",
+      "gold": "42",
+      "M": 3,
+      "cold": true,
+      "selected": [
+        "math",
+        "physics",
+        "cs"
+      ],
+      "pick": "42",
+      "correct": true,
+      "timed_out": 0,
+      "n_eff": 2,
+      "n_eff_degraded": true,
+      "coverage_hit": 0.0
+    },
+    {
+      "qid": "math500:test/number_theory/515.json",
+      "gold": "27",
+      "M": 3,
+      "cold": true,
+      "selected": [
+        "math",
+        "physics",
+        "cs"
+      ],
+      "pick": "27",
+      "correct": true,
+      "timed_out": 0,
+      "n_eff": 2,
+      "n_eff_degraded": true,
+      "coverage_hit": 0.0
+    },
+    {
+      "qid": "math500:test/prealgebra/1139.json",
+      "gold": "4",
+      "M": 3,
+      "cold": true,
+      "selected": [
+        "math",
+        "physics",
+        "cs"
+      ],
+      "pick": "11",
+      "correct": false,
+      "timed_out": 0,
+      "n_eff": 3,
+      "n_eff_degraded": true,
+      "coverage_hit": 0.0
+    },
+    {
+      "qid": "math500:test/number_theory/1032.json",
+      "gold": "2220",
+      "M": 3,
+      "cold": true,
+      "selected": [
+        "math",
+        "physics",
+        "cs"
+      ],
+      "pick": "2220",
+      "correct": true,
+      "timed_out": 0,
+      "n_eff": 3,
+      "n_eff_degraded": true,
+      "coverage_hit": 0.0
+    },
+    {
+      "qid": "math500:test/number_theory/737.json",
+      "gold": "284",
+      "M": 3,
+      "cold": true,
+      "selected": [
+        "math",
+        "physics",
+        "cs"
+      ],
+      "pick": "284",
+      "correct": true,
+      "timed_out": 0,
+      "n_eff": 2,
+      "n_eff_degraded": true,
+      "coverage_hit": 0.0
+    },
+    {
+      "qid": "math500:test/geometry/248.json",
+      "gold": "5",
+      "M": 3,
+      "cold": true,
+      "selected": [
+        "math",
+        "physics",
+        "cs"
+      ],
+      "pick": "5",
+      "correct": true,
+      "timed_out": 0,
+      "n_eff": 3,
+      "n_eff_degraded": true,
+      "coverage_hit": 0.0
+    },
+    {
+      "qid": "math500:test/intermediate_algebra/134.json",
+      "gold": "-50",
+      "M": 3,
+      "cold": true,
+      "selected": [
+        "cs",
+        "math",
+        "physics"
+      ],
+      "pick": "-50",
+      "correct": true,
+      "timed_out": 0,
+      "n_eff": 3,
+      "n_eff_degraded": true,
+      "coverage_hit": 0.0
+    },
+    {
+      "qid": "math500:test/geometry/434.json",
+      "gold": "28",
+      "M": 3,
+      "cold": true,
+      "selected": [
+        "math",
+        "physics",
+        "cs"
+      ],
+      "pick": "28",
+      "correct": true,
+      "timed_out": 0,
+      "n_eff": 3,
+      "n_eff_degraded": true,
+      "coverage_hit": 0.0
+    },
+    {
+      "qid": "math500:test/intermediate_algebra/1000.json",
+      "gold": "3",
+      "M": 3,
+      "cold": true,
+      "selected": [
+        "math",
+        "physics",
+        "cs"
+      ],
+      "pick": "3",
+      "correct": true,
+      "timed_out": 0,
+      "n_eff": 1,
+      "n_eff_degraded": true,
+      "coverage_hit": 0.0
+    },
+    {
+      "qid": "math500:test/intermediate_algebra/607.json",
+      "gold": "13535",
+      "M": 3,
+      "cold": true,
+      "selected": [
+        "math",
+        "physics",
+        "cs"
+      ],
+      "pick": "13535",
+      "correct": true,
+      "timed_out": 0,
+      "n_eff": 3,
+      "n_eff_degraded": true,
+      "coverage_hit": 0.0
+    },
+    {
+      "qid": "math500:test/algebra/1837.json",
+      "gold": "5",
+      "M": 3,
+      "cold": true,
+      "selected": [
+        "math",
+        "physics",
+        "cs"
+      ],
+      "pick": "5",
+      "correct": true,
+      "timed_out": 0,
+      "n_eff": 3,
+      "n_eff_degraded": true,
+      "coverage_hit": 0.0
+    },
+    {
+      "qid": "thmqa:0",
+      "gold": "11760",
+      "M": 3,
+      "cold": true,
+      "selected": [
+        "logic",
+        "math",
+        "physics"
+      ],
+      "pick": "126000",
+      "correct": false,
+      "timed_out": 0,
+      "n_eff": 2,
+      "n_eff_degraded": true,
+      "coverage_hit": 0.0
+    },
+    {
+      "qid": "thmqa:1",
+      "gold": "1.0",
+      "M": 3,
+      "cold": true,
+      "selected": [
+        "math",
+        "physics",
+        "cs"
+      ],
+      "pick": "1",
+      "correct": true,
+      "timed_out": 0,
+      "n_eff": 3,
+      "n_eff_degraded": true,
+      "coverage_hit": 0.0
+    },
+    {
+      "qid": "thmqa:2",
+      "gold": "5",
+      "M": 3,
+      "cold": true,
+      "selected": [
+        "cs",
+        "econ",
+        "logic"
+      ],
+      "pick": "∞",
+      "correct": null,
+      "timed_out": 0,
+      "n_eff": 2,
+      "n_eff_degraded": true,
+      "coverage_hit": 0.0
+    },
+    {
+      "qid": "thmqa:3",
+      "gold": "1.42",
+      "M": 3,
+      "cold": true,
+      "selected": [
+        "math",
+        "physics",
+        "cs"
+      ],
+      "pick": "x\\approx1.1183255916",
+      "correct": false,
+      "timed_out": 0,
+      "n_eff": 1,
+      "n_eff_degraded": true,
+      "coverage_hit": 0.0
+    },
+    {
+      "qid": "thmqa:4",
+      "gold": "4200",
+      "M": 3,
+      "cold": true,
+      "selected": [
+        "logic",
+        "math",
+        "physics"
+      ],
+      "pick": "8400",
+      "correct": false,
+      "timed_out": 0,
+      "n_eff": 3,
+      "n_eff_degraded": true,
+      "coverage_hit": 0.0
+    },
+    {
+      "qid": "thmqa:5",
+      "gold": "-1.047",
+      "M": 3,
+      "cold": true,
+      "selected": [
+        "cs",
+        "math",
+        "physics"
+      ],
+      "pick": "0",
+      "correct": false,
+      "timed_out": 0,
+      "n_eff": 2,
+      "n_eff_degraded": true,
+      "coverage_hit": 0.0
+    },
+    {
+      "qid": "thmqa:6",
+      "gold": "0.955",
+      "M": 3,
+      "cold": true,
+      "selected": [
+        "math",
+        "physics",
+        "cs"
+      ],
+      "pick": "1.00 ft³",
+      "correct": null,
+      "timed_out": 0,
+      "n_eff": 1,
+      "n_eff_degraded": true,
+      "coverage_hit": 0.0
+    },
+    {
+      "qid": "thmqa:7",
+      "gold": "0",
+      "M": 3,
+      "cold": true,
+      "selected": [
+        "math",
+        "physics",
+        "cs"
+      ],
+      "pick": "x=0",
+      "correct": true,
+      "timed_out": 0,
+      "n_eff": 1,
+      "n_eff_degraded": true,
+      "coverage_hit": 0.0
+    },
+    {
+      "qid": "thmqa:8",
+      "gold": "1.12",
+      "M": 3,
+      "cold": true,
+      "selected": [
+        "math",
+        "physics",
+        "cs"
+      ],
+      "pick": "1.12",
+      "correct": true,
+      "timed_out": 0,
+      "n_eff": 3,
+      "n_eff_degraded": true,
+      "coverage_hit": 0.0
+    },
+    {
+      "qid": "thmqa:9",
+      "gold": "50000",
+      "M": 3,
+      "cold": true,
+      "selected": [
+        "math",
+        "physics",
+        "cs"
+      ],
+      "pick": "47300",
+      "correct": false,
+      "timed_out": 0,
+      "n_eff": 1,
+      "n_eff_degraded": true,
+      "coverage_hit": 0.0
+    },
+    {
+      "qid": "thmqa:10",
+      "gold": "1",
+      "M": 3,
+      "cold": true,
+      "selected": [
+        "math",
+        "physics",
+        "cs"
+      ],
+      "pick": "1",
+      "correct": true,
+      "timed_out": 0,
+      "n_eff": 2,
+      "n_eff_degraded": true,
+      "coverage_hit": 0.0
+    },
+    {
+      "qid": "thmqa:11",
+      "gold": "1.3733",
+      "M": 3,
+      "cold": true,
+      "selected": [
+        "math",
+        "physics",
+        "cs"
+      ],
+      "pick": "也可写为",
+      "correct": null,
+      "timed_out": 0,
+      "n_eff": 1,
+      "n_eff_degraded": true,
+      "coverage_hit": 0.0
+    }
+  ],
+  "stat": {
+    "calls": 72,
+    "ptok": 6722,
+    "ctok": 42917,
+    "cost": 0.012957840000000005,
+    "trunc": 10
+  }
+}

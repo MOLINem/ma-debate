@@ -1,0 +1,248 @@
+<View>
+  <Style>.q{font-size:16px;line-height:1.7}.meta{color:#888;font-size:12px}.gold{color:#0a7;font-weight:600}.door{margin-top:12px;font-weight:600;color:#345}</Style>
+  <View style="padding:16px">
+    <Text name="meta" value="$idx / $source / 表面学科: $surface_domain" className="meta"/>
+    <Text name="question" value="$question" className="q"/>
+    <Text name="gold_disp" value="标准答案：$gold" className="gold"/>
+  </View>
+  <Header value="勾选「答对本题真正需要」的学科（可多选、可跨门类）"/>
+  <View>
+    <Header value="哲学" className="door"/>
+    <Choices name="doms_0" toName="question" choice="multiple" showInline="true">
+      <Choice value="world_religions"/>
+    </Choices>
+  </View>
+  <View>
+    <Header value="经济学" className="door"/>
+    <Choices name="doms_1" toName="question" choice="multiple" showInline="true">
+      <Choice value="理论经济学"/>
+      <Choice value="应用经济学"/>
+      <Choice value="economy"/>
+      <Choice value="tax_accountant"/>
+    </Choices>
+  </View>
+  <View>
+    <Header value="法学" className="door"/>
+    <Choices name="doms_2" toName="question" choice="multiple" showInline="true">
+      <Choice value="法学理论"/>
+      <Choice value="社会学"/>
+      <Choice value="政治学"/>
+      <Choice value="law"/>
+      <Choice value="legal_professional"/>
+      <Choice value="marxism"/>
+    </Choices>
+  </View>
+  <View>
+    <Header value="教育学" className="door"/>
+    <Choices name="doms_3" toName="question" choice="multiple" showInline="true">
+      <Choice value="教育学原理"/>
+      <Choice value="心理学教育"/>
+      <Choice value="education"/>
+      <Choice value="sports_science"/>
+    </Choices>
+  </View>
+  <View>
+    <Header value="文学" className="door"/>
+    <Choices name="doms_4" toName="question" choice="multiple" showInline="true">
+      <Choice value="中国语言文学"/>
+      <Choice value="外国语言文学"/>
+      <Choice value="新闻传播学"/>
+      <Choice value="chinese_language_and_literature"/>
+    </Choices>
+  </View>
+  <View>
+    <Header value="历史学" className="door"/>
+    <Choices name="doms_5" toName="question" choice="multiple" showInline="true">
+      <Choice value="中国史"/>
+      <Choice value="世界史"/>
+      <Choice value="考古学"/>
+      <Choice value="modern_chinese_history"/>
+    </Choices>
+  </View>
+  <View>
+    <Header value="理学" className="door"/>
+    <Choices name="doms_6" toName="question" choice="multiple" showInline="true">
+      <Choice value="数学"/>
+      <Choice value="物理学"/>
+      <Choice value="化学"/>
+      <Choice value="天文学"/>
+      <Choice value="地理学"/>
+      <Choice value="大气科学"/>
+      <Choice value="海洋科学"/>
+      <Choice value="地球物理学"/>
+      <Choice value="地质学"/>
+      <Choice value="生物学"/>
+      <Choice value="系统科学"/>
+      <Choice value="科学技术史"/>
+      <Choice value="生态学"/>
+      <Choice value="统计学"/>
+      <Choice value="心理学"/>
+      <Choice value="math.AG"/>
+      <Choice value="math.AP"/>
+      <Choice value="math.CO"/>
+      <Choice value="math.PR"/>
+      <Choice value="math.ST"/>
+      <Choice value="stat.ML"/>
+      <Choice value="stat.ME"/>
+      <Choice value="physics.class-ph"/>
+      <Choice value="quant-ph"/>
+      <Choice value="hep-th"/>
+      <Choice value="astro-ph"/>
+      <Choice value="q-bio.PE"/>
+      <Choice value="advanced_mathematics"/>
+      <Choice value="college_physics"/>
+      <Choice value="college_chemistry"/>
+      <Choice value="college_biology"/>
+      <Choice value="discrete_mathematics"/>
+      <Choice value="probability_and_statistics"/>
+      <Choice value="linear_algebra"/>
+      <Choice value="high_school_mathematics"/>
+      <Choice value="high_school_physics"/>
+      <Choice value="high_school_chemistry"/>
+      <Choice value="high_school_biology"/>
+      <Choice value="psychology"/>
+    </Choices>
+  </View>
+  <View>
+    <Header value="工学" className="door"/>
+    <Choices name="doms_7" toName="question" choice="multiple" showInline="true">
+      <Choice value="计算机科学与技术"/>
+      <Choice value="软件工程"/>
+      <Choice value="信息与通信工程"/>
+      <Choice value="电子科学与技术"/>
+      <Choice value="控制科学与工程"/>
+      <Choice value="机械工程"/>
+      <Choice value="材料科学与工程"/>
+      <Choice value="动力工程及工程热物理"/>
+      <Choice value="电气工程"/>
+      <Choice value="土木工程"/>
+      <Choice value="化学工程与技术"/>
+      <Choice value="航空宇航科学与技术"/>
+      <Choice value="船舶与海洋工程"/>
+      <Choice value="核科学与技术"/>
+      <Choice value="环境科学与工程"/>
+      <Choice value="生物医学工程"/>
+      <Choice value="光学工程"/>
+      <Choice value="仪器科学与技术"/>
+      <Choice value="冶金工程"/>
+      <Choice value="cs.AI"/>
+      <Choice value="cs.LG"/>
+      <Choice value="cs.CV"/>
+      <Choice value="cs.CR"/>
+      <Choice value="cs.DB"/>
+      <Choice value="cs.DS"/>
+      <Choice value="cs.SE"/>
+      <Choice value="cs.NI"/>
+      <Choice value="eess.SP"/>
+      <Choice value="computer_network"/>
+      <Choice value="operating_system"/>
+      <Choice value="computer_architecture"/>
+      <Choice value="data_structure"/>
+      <Choice value="college_programming"/>
+      <Choice value="urban_and_rural_planner"/>
+      <Choice value="environmental_impact_assessment"/>
+      <Choice value="fire_engineering"/>
+      <Choice value="metrology_engineer"/>
+      <Choice value="trustworthy_ai"/>
+      <Choice value="advanced_ai"/>
+    </Choices>
+  </View>
+  <View>
+    <Header value="农学" className="door"/>
+    <Choices name="doms_8" toName="question" choice="multiple" showInline="true">
+      <Choice value="作物学"/>
+      <Choice value="林学"/>
+      <Choice value="畜牧学"/>
+      <Choice value="agronomy"/>
+      <Choice value="plant_protection"/>
+      <Choice value="veterinary_medicine"/>
+    </Choices>
+  </View>
+  <View>
+    <Header value="医学" className="door"/>
+    <Choices name="doms_9" toName="question" choice="multiple" showInline="true">
+      <Choice value="基础医学"/>
+      <Choice value="临床医学"/>
+      <Choice value="公共卫生与预防医学"/>
+      <Choice value="药学"/>
+      <Choice value="中医学"/>
+      <Choice value="clinical_medicine"/>
+      <Choice value="basic_medicine"/>
+      <Choice value="anatomy"/>
+      <Choice value="pharmacology"/>
+    </Choices>
+  </View>
+  <View>
+    <Header value="管理学" className="door"/>
+    <Choices name="doms_11" toName="question" choice="multiple" showInline="true">
+      <Choice value="管理科学与工程"/>
+      <Choice value="工商管理"/>
+      <Choice value="公共管理"/>
+      <Choice value="图书情报与档案管理"/>
+      <Choice value="civil_servant"/>
+      <Choice value="business_administration"/>
+      <Choice value="marketing"/>
+      <Choice value="accountant"/>
+      <Choice value="management"/>
+      <Choice value="professional_tour_guide"/>
+    </Choices>
+  </View>
+  <View>
+    <Header value="艺术学" className="door"/>
+    <Choices name="doms_12" toName="question" choice="multiple" showInline="true">
+      <Choice value="音乐与舞蹈学"/>
+      <Choice value="设计学"/>
+      <Choice value="art_studies"/>
+    </Choices>
+  </View>
+  <View>
+    <Header value="交叉学科" className="door"/>
+    <Choices name="doms_13" toName="question" choice="multiple" showInline="true">
+      <Choice value="生物信息学"/>
+      <Choice value="计算语言学"/>
+      <Choice value="计量经济学"/>
+      <Choice value="经济物理学"/>
+      <Choice value="信息论"/>
+      <Choice value="统计力学"/>
+      <Choice value="控制论"/>
+      <Choice value="运筹学"/>
+      <Choice value="科学计算"/>
+      <Choice value="认知科学"/>
+      <Choice value="环境经济学"/>
+      <Choice value="金融数学"/>
+      <Choice value="数理逻辑"/>
+      <Choice value="博弈论"/>
+      <Choice value="网络科学"/>
+      <Choice value="复杂系统"/>
+      <Choice value="cs.CL"/>
+      <Choice value="cs.IT"/>
+      <Choice value="math.LO"/>
+      <Choice value="math.NA"/>
+      <Choice value="math.OC"/>
+      <Choice value="physics.comp-ph"/>
+      <Choice value="cond-mat.stat-mech"/>
+      <Choice value="q-bio.BM"/>
+      <Choice value="q-bio.GN"/>
+      <Choice value="q-bio.NC"/>
+      <Choice value="econ.EM"/>
+      <Choice value="econ.TH"/>
+      <Choice value="eess.SY"/>
+      <Choice value="nlin.CD"/>
+      <Choice value="q-fin.MF"/>
+      <Choice value="logic"/>
+      <Choice value="logistics"/>
+    </Choices>
+  </View>
+  <View style="margin-top:16px">
+    <TextArea name="extra" toName="question" placeholder="其它学科（分号分隔，可填分类法里没有的）" rows="1" maxSubmissions="1"/>
+  </View>
+  <Header value="置信度"/>
+  <Choices name="confidence" toName="question" choice="single" showInline="true">
+    <Choice value="high"/>
+    <Choice value="mid"/>
+    <Choice value="low"/>
+  </Choices>
+  <View style="margin-top:12px">
+    <TextArea name="note" toName="question" placeholder="备注（疑点、不确定的原因）" rows="2" maxSubmissions="1"/>
+  </View>
+</View>

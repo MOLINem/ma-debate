@@ -1,0 +1,1 @@
+{"qid": "theoremqa:test:37", "gold": "132", "val": "132", "correct": true, "raw": "答案：132\n\n推理过程：\n6 对括号平衡排列数等于 Catalan 数 \\(C_6\\)。\n\n\\[\nC_n=\\frac{1}{n+1}\\binom{2n}{n}\n\\]\n\n代入 \\(n=6\\)：\n\n\\[\nC_6=\\frac{1}{7}\\binom{12}{6}\n=\\frac{924}{7}\n=132\n\\]\n\n因此共有 **132** 种排列方式。", "p_tok": 67, "c_tok": 100}

@@ -1,0 +1,1 @@
+{"qid": "theoremqa:test:84", "gold": "0.034", "pick": "\\(\\frac{1}{2}\\ln 2-\\frac{5}{16}\\)", "correct": null, "wtokens": 6081, "n": 3, "per_sample": ["\\(\\frac{1}{2}\\ln 2-\\frac{5}{16}\\)", "\\(\\frac{1}{2}\\ln 2-\\frac{5}{16}\\)", "\\(\\frac{1}{2}\\ln 2-\\frac{5}{16}\\)"]}

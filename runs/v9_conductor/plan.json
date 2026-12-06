@@ -1,0 +1,34 @@
+{
+ "gates": [
+  {
+   "id": "G1",
+   "discipline": "物理学",
+   "question": "圆管内径 D_h = 0.020 m，加热段长 L = 1.20 m，工质 Re = 1500，Pr = 5.0000，导热系数 k_f = 0.6000 W/(m·K)，管壁恒热流 q'' = 8000 W/m²（层流、恒热流边界）。按下列三式逐步计算壁面过余温度 ΔT_w（单位 K）：Gz = (D_h / L) · Re · Pr；Nu_bar = 3.66 + 0.0668·Gz / (1 + 0.04·Gz^(2/3))；ΔT_w = q''·D_h / (k_f·Nu_bar)。门槛判定：ΔT_w ≤ 60.0000 K 记通过。不得使用 Nu = 4.36 或 1.86·Gz^(1/3) 等其它关联式。请输出布尔值 true 表示通过，false 表示不通过。",
+   "answer_type": "bool",
+   "unit": ""
+  },
+  {
+   "id": "G2",
+   "discipline": "化学",
+   "question": "配位滴定 M + Y。已知 lg K = 10.5000，lg α_M(L) = 1.2000，lg α_Y(H) = 0.8000，允许浓度上限 c_max = 0.0500 mol/L。计算 lg K' = lg K − lg α_M(L) − lg α_Y(H)；c_min = 10^(6 − lg K')。门槛判定：c_min ≤ c_max 记通过。请输出布尔值 true 表示通过，false 表示不通过。",
+   "answer_type": "bool",
+   "unit": ""
+  },
+  {
+   "id": "G3",
+   "discipline": "统计学",
+   "question": "单侧（右尾）t 检验。n = 16，样本均值 x̄ = 10.4000，样本标准差 s = 1.2000，原假设 μ0 = 10.0000，显著性水平 α = 0.05。计算 df = n − 1；t = (x̄ − μ0) / (s / √n)。门槛判定：t > t_{0.95,df} 记通过（须用 t 临界值；n < 30 不得用 z 临界值）。附临界值：t_{0.95,15} = 1.753。请输出布尔值 true 表示通过，false 表示不通过。",
+   "answer_type": "bool",
+   "unit": ""
+  },
+  {
+   "id": "G4",
+   "discipline": "化学",
+   "question": "Ea = 100000 J/mol，R = 8.314 J/(mol·K)，k_ref = 0.001200 /day（基准温度 T_ref = 298.15 K），目标保留率 = 0.9000，总暴露时长 t_total = 730.00 day。计算 k* = −ln(保留率) / t_total；由 k* = k_ref · exp[ −(Ea/R)·(1/T* − 1/T_ref) ] 反解等效温度 T*（单位 K）。门槛判定：T* ≥ 278.15 K 记通过。请输出布尔值 true 表示通过，false 表示不通过。",
+   "answer_type": "bool",
+   "unit": ""
+  }
+ ],
+ "data_for_combine": "无",
+ "combine": "G1 = 门槛1的布尔结果（true=通过，false=不通过）；G2 = 门槛2的布尔结果；G3 = 门槛3的布尔结果；G4 = 门槛4的布尔结果。将每个 true 计为 1，false 计为 0，求和得到 S = G1 + G2 + G3 + G4（整数，范围 0–4）。"
+}

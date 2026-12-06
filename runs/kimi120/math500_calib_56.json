@@ -1,0 +1,1 @@
+{"qid": "math500:calib:56", "gold": "11", "val": "11", "correct": true, "raw": "答案：11\n\n推理过程：\n前 $N$ 个正奇数为 $1,3,5,\\dots,2N-1$，其和为\n\\[\n1+3+5+\\cdots+(2N-1)=N^2.\n\\]\n已知和为 $121$，所以\n\\[\nN^2=121 \\implies N=11.\n\\]", "p_tok": 73, "c_tok": 82}

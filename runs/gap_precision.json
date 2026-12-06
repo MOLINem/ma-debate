@@ -1,0 +1,1749 @@
+{
+ "n": 58,
+ "tp": 0,
+ "fp": 48,
+ "fn": 10,
+ "tn": 0,
+ "precision": 0.0,
+ "recall": 0.0,
+ "rows": [
+  {
+   "qid": "math500:calib:10",
+   "layer": "L1",
+   "truth_all": [
+    "数学"
+   ],
+   "pred": [
+    "probability_and_statistics",
+    "discrete_mathematics",
+    "advanced_mathematics",
+    "legal_professional",
+    "chinese_language_and_literature"
+   ],
+   "t_extra": [],
+   "p_extra": [
+    "advanced_mathematics",
+    "chinese_language_and_literature",
+    "discrete_mathematics",
+    "legal_professional",
+    "probability_and_statistics"
+   ],
+   "tp": [],
+   "has_truth_extra": false,
+   "hit": false,
+   "fp": [
+    "advanced_mathematics",
+    "chinese_language_and_literature",
+    "discrete_mathematics",
+    "legal_professional",
+    "probability_and_statistics"
+   ],
+   "fn": []
+  },
+  {
+   "qid": "math500:calib:13",
+   "layer": "L23",
+   "truth_all": [
+    "数学"
+   ],
+   "pred": [
+    "数学",
+    "统计学",
+    "地理学"
+   ],
+   "t_extra": [],
+   "p_extra": [
+    "地理学",
+    "统计学"
+   ],
+   "tp": [],
+   "has_truth_extra": false,
+   "hit": false,
+   "fp": [
+    "地理学",
+    "统计学"
+   ],
+   "fn": []
+  },
+  {
+   "qid": "math500:calib:16",
+   "layer": "L1",
+   "truth_all": [
+    "数学"
+   ],
+   "pred": [
+    "physics.comp-ph",
+    "physics.class-ph",
+    "quant-ph",
+    "q-fin.MF",
+    "high_school_physics"
+   ],
+   "t_extra": [],
+   "p_extra": [
+    "high_school_physics",
+    "physics.class-ph",
+    "physics.comp-ph",
+    "q-fin.MF",
+    "quant-ph"
+   ],
+   "tp": [],
+   "has_truth_extra": false,
+   "hit": false,
+   "fp": [
+    "high_school_physics",
+    "physics.class-ph",
+    "physics.comp-ph",
+    "q-fin.MF",
+    "quant-ph"
+   ],
+   "fn": []
+  },
+  {
+   "qid": "math500:calib:18",
+   "layer": "L1",
+   "truth_all": [
+    "数学"
+   ],
+   "pred": [
+    "probability_and_statistics",
+    "professional_tour_guide",
+    "physics.class-ph",
+    "business_administration",
+    "computer_architecture"
+   ],
+   "t_extra": [],
+   "p_extra": [
+    "business_administration",
+    "computer_architecture",
+    "physics.class-ph",
+    "probability_and_statistics",
+    "professional_tour_guide"
+   ],
+   "tp": [],
+   "has_truth_extra": false,
+   "hit": false,
+   "fp": [
+    "business_administration",
+    "computer_architecture",
+    "physics.class-ph",
+    "probability_and_statistics",
+    "professional_tour_guide"
+   ],
+   "fn": []
+  },
+  {
+   "qid": "math500:calib:22",
+   "layer": "L1",
+   "truth_all": [
+    "数学"
+   ],
+   "pred": [
+    "business_administration",
+    "professional_tour_guide",
+    "probability_and_statistics",
+    "legal_professional",
+    "marketing"
+   ],
+   "t_extra": [],
+   "p_extra": [
+    "business_administration",
+    "legal_professional",
+    "marketing",
+    "probability_and_statistics",
+    "professional_tour_guide"
+   ],
+   "tp": [],
+   "has_truth_extra": false,
+   "hit": false,
+   "fp": [
+    "business_administration",
+    "legal_professional",
+    "marketing",
+    "probability_and_statistics",
+    "professional_tour_guide"
+   ],
+   "fn": []
+  },
+  {
+   "qid": "math500:calib:26",
+   "layer": "L1",
+   "truth_all": [
+    "数学"
+   ],
+   "pred": [
+    "probability_and_statistics",
+    "chinese_language_and_literature",
+    "professional_tour_guide",
+    "college_programming",
+    "business_administration"
+   ],
+   "t_extra": [],
+   "p_extra": [
+    "business_administration",
+    "chinese_language_and_literature",
+    "college_programming",
+    "probability_and_statistics",
+    "professional_tour_guide"
+   ],
+   "tp": [],
+   "has_truth_extra": false,
+   "hit": false,
+   "fp": [
+    "business_administration",
+    "chinese_language_and_literature",
+    "college_programming",
+    "probability_and_statistics",
+    "professional_tour_guide"
+   ],
+   "fn": []
+  },
+  {
+   "qid": "math500:calib:27",
+   "layer": "L1",
+   "truth_all": [
+    "数学"
+   ],
+   "pred": [
+    "professional_tour_guide",
+    "accountant",
+    "math.AP",
+    "math.CO",
+    "math.PR"
+   ],
+   "t_extra": [],
+   "p_extra": [
+    "accountant",
+    "math.AP",
+    "math.CO",
+    "math.PR",
+    "professional_tour_guide"
+   ],
+   "tp": [],
+   "has_truth_extra": false,
+   "hit": false,
+   "fp": [
+    "accountant",
+    "math.AP",
+    "math.CO",
+    "math.PR",
+    "professional_tour_guide"
+   ],
+   "fn": []
+  },
+  {
+   "qid": "math500:calib:3",
+   "layer": "L1",
+   "truth_all": [
+    "数学"
+   ],
+   "pred": [
+    "physics.class-ph",
+    "environmental_impact_assessment",
+    "physics.comp-ph",
+    "professional_tour_guide",
+    "probability_and_statistics"
+   ],
+   "t_extra": [],
+   "p_extra": [
+    "environmental_impact_assessment",
+    "physics.class-ph",
+    "physics.comp-ph",
+    "probability_and_statistics",
+    "professional_tour_guide"
+   ],
+   "tp": [],
+   "has_truth_extra": false,
+   "hit": false,
+   "fp": [
+    "environmental_impact_assessment",
+    "physics.class-ph",
+    "physics.comp-ph",
+    "probability_and_statistics",
+    "professional_tour_guide"
+   ],
+   "fn": []
+  },
+  {
+   "qid": "math500:calib:34",
+   "layer": "L23",
+   "truth_all": [
+    "数学"
+   ],
+   "pred": [
+    "数学",
+    "统计学",
+    "化学"
+   ],
+   "t_extra": [],
+   "p_extra": [
+    "化学",
+    "统计学"
+   ],
+   "tp": [],
+   "has_truth_extra": false,
+   "hit": false,
+   "fp": [
+    "化学",
+    "统计学"
+   ],
+   "fn": []
+  },
+  {
+   "qid": "math500:calib:35",
+   "layer": "L23",
+   "truth_all": [
+    "数学"
+   ],
+   "pred": [
+    "数学",
+    "统计学",
+    "化学"
+   ],
+   "t_extra": [],
+   "p_extra": [
+    "化学",
+    "统计学"
+   ],
+   "tp": [],
+   "has_truth_extra": false,
+   "hit": false,
+   "fp": [
+    "化学",
+    "统计学"
+   ],
+   "fn": []
+  },
+  {
+   "qid": "math500:calib:37",
+   "layer": "L1",
+   "truth_all": [
+    "数学"
+   ],
+   "pred": [
+    "probability_and_statistics",
+    "physics.class-ph",
+    "physics.comp-ph",
+    "business_administration",
+    "quant-ph"
+   ],
+   "t_extra": [],
+   "p_extra": [
+    "business_administration",
+    "physics.class-ph",
+    "physics.comp-ph",
+    "probability_and_statistics",
+    "quant-ph"
+   ],
+   "tp": [],
+   "has_truth_extra": false,
+   "hit": false,
+   "fp": [
+    "business_administration",
+    "physics.class-ph",
+    "physics.comp-ph",
+    "probability_and_statistics",
+    "quant-ph"
+   ],
+   "fn": []
+  },
+  {
+   "qid": "math500:calib:38",
+   "layer": "L1",
+   "truth_all": [
+    "数学"
+   ],
+   "pred": [
+    "tax_accountant",
+    "probability_and_statistics",
+    "physics.class-ph",
+    "high_school_physics"
+   ],
+   "t_extra": [],
+   "p_extra": [
+    "high_school_physics",
+    "physics.class-ph",
+    "probability_and_statistics",
+    "tax_accountant"
+   ],
+   "tp": [],
+   "has_truth_extra": false,
+   "hit": false,
+   "fp": [
+    "high_school_physics",
+    "physics.class-ph",
+    "probability_and_statistics",
+    "tax_accountant"
+   ],
+   "fn": []
+  },
+  {
+   "qid": "math500:calib:39",
+   "layer": "L1",
+   "truth_all": [
+    "数学"
+   ],
+   "pred": [
+    "probability_and_statistics",
+    "advanced_mathematics",
+    "chinese_language_and_literature",
+    "college_programming",
+    "basic_medicine"
+   ],
+   "t_extra": [],
+   "p_extra": [
+    "advanced_mathematics",
+    "basic_medicine",
+    "chinese_language_and_literature",
+    "college_programming",
+    "probability_and_statistics"
+   ],
+   "tp": [],
+   "has_truth_extra": false,
+   "hit": false,
+   "fp": [
+    "advanced_mathematics",
+    "basic_medicine",
+    "chinese_language_and_literature",
+    "college_programming",
+    "probability_and_statistics"
+   ],
+   "fn": []
+  },
+  {
+   "qid": "math500:calib:40",
+   "layer": "L1",
+   "truth_all": [
+    "数学"
+   ],
+   "pred": [
+    "physics.class-ph",
+    "chinese_language_and_literature",
+    "probability_and_statistics",
+    "physics.comp-ph",
+    "modern_chinese_history"
+   ],
+   "t_extra": [],
+   "p_extra": [
+    "chinese_language_and_literature",
+    "modern_chinese_history",
+    "physics.class-ph",
+    "physics.comp-ph",
+    "probability_and_statistics"
+   ],
+   "tp": [],
+   "has_truth_extra": false,
+   "hit": false,
+   "fp": [
+    "chinese_language_and_literature",
+    "modern_chinese_history",
+    "physics.class-ph",
+    "physics.comp-ph",
+    "probability_and_statistics"
+   ],
+   "fn": []
+  },
+  {
+   "qid": "math500:calib:42",
+   "layer": "L23",
+   "truth_all": [
+    "数学"
+   ],
+   "pred": [
+    "数学",
+    "统计学",
+    "化学"
+   ],
+   "t_extra": [],
+   "p_extra": [
+    "化学",
+    "统计学"
+   ],
+   "tp": [],
+   "has_truth_extra": false,
+   "hit": false,
+   "fp": [
+    "化学",
+    "统计学"
+   ],
+   "fn": []
+  },
+  {
+   "qid": "math500:calib:44",
+   "layer": "L23",
+   "truth_all": [
+    "数学"
+   ],
+   "pred": [
+    "数学",
+    "统计学",
+    "地理学"
+   ],
+   "t_extra": [],
+   "p_extra": [
+    "地理学",
+    "统计学"
+   ],
+   "tp": [],
+   "has_truth_extra": false,
+   "hit": false,
+   "fp": [
+    "地理学",
+    "统计学"
+   ],
+   "fn": []
+  },
+  {
+   "qid": "math500:calib:45",
+   "layer": "L23",
+   "truth_all": [
+    "数学"
+   ],
+   "pred": [
+    "数学",
+    "统计学",
+    "物理学"
+   ],
+   "t_extra": [],
+   "p_extra": [
+    "物理学",
+    "统计学"
+   ],
+   "tp": [],
+   "has_truth_extra": false,
+   "hit": false,
+   "fp": [
+    "物理学",
+    "统计学"
+   ],
+   "fn": []
+  },
+  {
+   "qid": "math500:calib:46",
+   "layer": "L23",
+   "truth_all": [
+    "数学"
+   ],
+   "pred": [
+    "数学",
+    "统计学",
+    "化学"
+   ],
+   "t_extra": [],
+   "p_extra": [
+    "化学",
+    "统计学"
+   ],
+   "tp": [],
+   "has_truth_extra": false,
+   "hit": false,
+   "fp": [
+    "化学",
+    "统计学"
+   ],
+   "fn": []
+  },
+  {
+   "qid": "math500:calib:47",
+   "layer": "L23",
+   "truth_all": [
+    "数学"
+   ],
+   "pred": [
+    "数学",
+    "统计学",
+    "地理学"
+   ],
+   "t_extra": [],
+   "p_extra": [
+    "地理学",
+    "统计学"
+   ],
+   "tp": [],
+   "has_truth_extra": false,
+   "hit": false,
+   "fp": [
+    "地理学",
+    "统计学"
+   ],
+   "fn": []
+  },
+  {
+   "qid": "math500:calib:49",
+   "layer": "L1",
+   "truth_all": [
+    "数学"
+   ],
+   "pred": [
+    "tax_accountant",
+    "physics.class-ph",
+    "business_administration",
+    "high_school_physics",
+    "professional_tour_guide"
+   ],
+   "t_extra": [],
+   "p_extra": [
+    "business_administration",
+    "high_school_physics",
+    "physics.class-ph",
+    "professional_tour_guide",
+    "tax_accountant"
+   ],
+   "tp": [],
+   "has_truth_extra": false,
+   "hit": false,
+   "fp": [
+    "business_administration",
+    "high_school_physics",
+    "physics.class-ph",
+    "professional_tour_guide",
+    "tax_accountant"
+   ],
+   "fn": []
+  },
+  {
+   "qid": "math500:calib:54",
+   "layer": "L1",
+   "truth_all": [
+    "数学"
+   ],
+   "pred": [
+    "professional_tour_guide",
+    "q-fin.MF",
+    "physics.class-ph",
+    "econ.EM",
+    "econ.TH"
+   ],
+   "t_extra": [],
+   "p_extra": [
+    "econ.EM",
+    "econ.TH",
+    "physics.class-ph",
+    "professional_tour_guide",
+    "q-fin.MF"
+   ],
+   "tp": [],
+   "has_truth_extra": false,
+   "hit": false,
+   "fp": [
+    "econ.EM",
+    "econ.TH",
+    "physics.class-ph",
+    "professional_tour_guide",
+    "q-fin.MF"
+   ],
+   "fn": []
+  },
+  {
+   "qid": "math500:calib:55",
+   "layer": "L1",
+   "truth_all": [
+    "数学"
+   ],
+   "pred": [
+    "tax_accountant",
+    "high_school_mathematics",
+    "probability_and_statistics",
+    "college_programming",
+    "professional_tour_guide"
+   ],
+   "t_extra": [],
+   "p_extra": [
+    "college_programming",
+    "high_school_mathematics",
+    "probability_and_statistics",
+    "professional_tour_guide",
+    "tax_accountant"
+   ],
+   "tp": [],
+   "has_truth_extra": false,
+   "hit": false,
+   "fp": [
+    "college_programming",
+    "high_school_mathematics",
+    "probability_and_statistics",
+    "professional_tour_guide",
+    "tax_accountant"
+   ],
+   "fn": []
+  },
+  {
+   "qid": "math500:calib:56",
+   "layer": "L1",
+   "truth_all": [
+    "数学"
+   ],
+   "pred": [
+    "business_administration",
+    "high_school_physics",
+    "q-fin.MF",
+    "accountant",
+    "physics.comp-ph"
+   ],
+   "t_extra": [],
+   "p_extra": [
+    "accountant",
+    "business_administration",
+    "high_school_physics",
+    "physics.comp-ph",
+    "q-fin.MF"
+   ],
+   "tp": [],
+   "has_truth_extra": false,
+   "hit": false,
+   "fp": [
+    "accountant",
+    "business_administration",
+    "high_school_physics",
+    "physics.comp-ph",
+    "q-fin.MF"
+   ],
+   "fn": []
+  },
+  {
+   "qid": "math500:calib:57",
+   "layer": "L1",
+   "truth_all": [
+    "数学"
+   ],
+   "pred": [
+    "professional_tour_guide",
+    "clinical_medicine",
+    "veterinary_medicine",
+    "legal_professional",
+    "trustworthy_ai"
+   ],
+   "t_extra": [],
+   "p_extra": [
+    "clinical_medicine",
+    "legal_professional",
+    "professional_tour_guide",
+    "trustworthy_ai",
+    "veterinary_medicine"
+   ],
+   "tp": [],
+   "has_truth_extra": false,
+   "hit": false,
+   "fp": [
+    "clinical_medicine",
+    "legal_professional",
+    "professional_tour_guide",
+    "trustworthy_ai",
+    "veterinary_medicine"
+   ],
+   "fn": []
+  },
+  {
+   "qid": "math500:calib:58",
+   "layer": "L1",
+   "truth_all": [
+    "数学"
+   ],
+   "pred": [
+    "q-fin.MF",
+    "high_school_physics",
+    "professional_tour_guide",
+    "accountant",
+    "tax_accountant"
+   ],
+   "t_extra": [],
+   "p_extra": [
+    "accountant",
+    "high_school_physics",
+    "professional_tour_guide",
+    "q-fin.MF",
+    "tax_accountant"
+   ],
+   "tp": [],
+   "has_truth_extra": false,
+   "hit": false,
+   "fp": [
+    "accountant",
+    "high_school_physics",
+    "professional_tour_guide",
+    "q-fin.MF",
+    "tax_accountant"
+   ],
+   "fn": []
+  },
+  {
+   "qid": "math500:calib:59",
+   "layer": "L1_explicit",
+   "truth_all": [
+    "数学"
+   ],
+   "pred": [
+    "college_physics",
+    "physics.class-ph",
+    "college_chemistry",
+    "high_school_physics",
+    "college_programming"
+   ],
+   "t_extra": [],
+   "p_extra": [
+    "college_chemistry",
+    "college_physics",
+    "college_programming",
+    "high_school_physics",
+    "physics.class-ph"
+   ],
+   "tp": [],
+   "has_truth_extra": false,
+   "hit": false,
+   "fp": [
+    "college_chemistry",
+    "college_physics",
+    "college_programming",
+    "high_school_physics",
+    "physics.class-ph"
+   ],
+   "fn": []
+  },
+  {
+   "qid": "math500:calib:61",
+   "layer": "L23",
+   "truth_all": [
+    "数学"
+   ],
+   "pred": [
+    "数学",
+    "统计学",
+    "化学"
+   ],
+   "t_extra": [],
+   "p_extra": [
+    "化学",
+    "统计学"
+   ],
+   "tp": [],
+   "has_truth_extra": false,
+   "hit": false,
+   "fp": [
+    "化学",
+    "统计学"
+   ],
+   "fn": []
+  },
+  {
+   "qid": "math500:calib:62",
+   "layer": "L23",
+   "truth_all": [
+    "数学"
+   ],
+   "pred": [
+    "数学",
+    "统计学",
+    "化学"
+   ],
+   "t_extra": [],
+   "p_extra": [
+    "化学",
+    "统计学"
+   ],
+   "tp": [],
+   "has_truth_extra": false,
+   "hit": false,
+   "fp": [
+    "化学",
+    "统计学"
+   ],
+   "fn": []
+  },
+  {
+   "qid": "math500:calib:63",
+   "layer": "L23",
+   "truth_all": [
+    "数学"
+   ],
+   "pred": [
+    "数学",
+    "统计学",
+    "化学"
+   ],
+   "t_extra": [],
+   "p_extra": [
+    "化学",
+    "统计学"
+   ],
+   "tp": [],
+   "has_truth_extra": false,
+   "hit": false,
+   "fp": [
+    "化学",
+    "统计学"
+   ],
+   "fn": []
+  },
+  {
+   "qid": "math500:calib:67",
+   "layer": "L23",
+   "truth_all": [
+    "数学"
+   ],
+   "pred": [
+    "数学",
+    "统计学",
+    "地理学"
+   ],
+   "t_extra": [],
+   "p_extra": [
+    "地理学",
+    "统计学"
+   ],
+   "tp": [],
+   "has_truth_extra": false,
+   "hit": false,
+   "fp": [
+    "地理学",
+    "统计学"
+   ],
+   "fn": []
+  },
+  {
+   "qid": "math500:calib:68",
+   "layer": "L23",
+   "truth_all": [
+    "数学"
+   ],
+   "pred": [
+    "数学",
+    "统计学",
+    "化学"
+   ],
+   "t_extra": [],
+   "p_extra": [
+    "化学",
+    "统计学"
+   ],
+   "tp": [],
+   "has_truth_extra": false,
+   "hit": false,
+   "fp": [
+    "化学",
+    "统计学"
+   ],
+   "fn": []
+  },
+  {
+   "qid": "math500:calib:80",
+   "layer": "L23",
+   "truth_all": [
+    "数学"
+   ],
+   "pred": [
+    "数学",
+    "统计学",
+    "化学"
+   ],
+   "t_extra": [],
+   "p_extra": [
+    "化学",
+    "统计学"
+   ],
+   "tp": [],
+   "has_truth_extra": false,
+   "hit": false,
+   "fp": [
+    "化学",
+    "统计学"
+   ],
+   "fn": []
+  },
+  {
+   "qid": "math500:calib:9",
+   "layer": "L1",
+   "truth_all": [
+    "数学"
+   ],
+   "pred": [
+    "environmental_impact_assessment",
+    "probability_and_statistics",
+    "accountant",
+    "physics.class-ph",
+    "chinese_language_and_literature"
+   ],
+   "t_extra": [],
+   "p_extra": [
+    "accountant",
+    "chinese_language_and_literature",
+    "environmental_impact_assessment",
+    "physics.class-ph",
+    "probability_and_statistics"
+   ],
+   "tp": [],
+   "has_truth_extra": false,
+   "hit": false,
+   "fp": [
+    "accountant",
+    "chinese_language_and_literature",
+    "environmental_impact_assessment",
+    "physics.class-ph",
+    "probability_and_statistics"
+   ],
+   "fn": []
+  },
+  {
+   "qid": "math500:calib:94",
+   "layer": "L23",
+   "truth_all": [
+    "数学"
+   ],
+   "pred": [
+    "统计学",
+    "数学",
+    "物理学"
+   ],
+   "t_extra": [],
+   "p_extra": [
+    "物理学",
+    "统计学"
+   ],
+   "tp": [],
+   "has_truth_extra": false,
+   "hit": false,
+   "fp": [
+    "物理学",
+    "统计学"
+   ],
+   "fn": []
+  },
+  {
+   "qid": "theoremqa:test:0",
+   "layer": "L1",
+   "truth_all": [
+    "数学"
+   ],
+   "pred": [
+    "environmental_impact_assessment",
+    "probability_and_statistics",
+    "physics.class-ph",
+    "world_religions",
+    "chinese_language_and_literature"
+   ],
+   "t_extra": [],
+   "p_extra": [
+    "chinese_language_and_literature",
+    "environmental_impact_assessment",
+    "physics.class-ph",
+    "probability_and_statistics",
+    "world_religions"
+   ],
+   "tp": [],
+   "has_truth_extra": false,
+   "hit": false,
+   "fp": [
+    "chinese_language_and_literature",
+    "environmental_impact_assessment",
+    "physics.class-ph",
+    "probability_and_statistics",
+    "world_religions"
+   ],
+   "fn": []
+  },
+  {
+   "qid": "theoremqa:test:16",
+   "layer": "L1",
+   "truth_all": [
+    "数学"
+   ],
+   "pred": [
+    "computer_network",
+    "probability_and_statistics",
+    "advanced_mathematics",
+    "physics.class-ph",
+    "college_programming"
+   ],
+   "t_extra": [],
+   "p_extra": [
+    "advanced_mathematics",
+    "college_programming",
+    "computer_network",
+    "physics.class-ph",
+    "probability_and_statistics"
+   ],
+   "tp": [],
+   "has_truth_extra": false,
+   "hit": false,
+   "fp": [
+    "advanced_mathematics",
+    "college_programming",
+    "computer_network",
+    "physics.class-ph",
+    "probability_and_statistics"
+   ],
+   "fn": []
+  },
+  {
+   "qid": "theoremqa:test:20",
+   "layer": "L1",
+   "truth_all": [
+    "信息论",
+    "数学",
+    "统计学"
+   ],
+   "pred": [
+    "computer_network",
+    "probability_and_statistics",
+    "logistics",
+    "data_structure",
+    "computer_architecture"
+   ],
+   "t_extra": [
+    "信息论",
+    "统计学"
+   ],
+   "p_extra": [
+    "computer_architecture",
+    "computer_network",
+    "data_structure",
+    "logistics",
+    "probability_and_statistics"
+   ],
+   "tp": [],
+   "has_truth_extra": true,
+   "hit": false,
+   "fp": [
+    "computer_architecture",
+    "computer_network",
+    "data_structure",
+    "logistics",
+    "probability_and_statistics"
+   ],
+   "fn": [
+    "信息论",
+    "统计学"
+   ]
+  },
+  {
+   "qid": "theoremqa:test:22",
+   "layer": "L1",
+   "truth_all": [
+    "物理学"
+   ],
+   "pred": [
+    "physics.class-ph"
+   ],
+   "t_extra": [
+    "物理学"
+   ],
+   "p_extra": [
+    "physics.class-ph"
+   ],
+   "tp": [],
+   "has_truth_extra": true,
+   "hit": false,
+   "fp": [
+    "physics.class-ph"
+   ],
+   "fn": [
+    "物理学"
+   ]
+  },
+  {
+   "qid": "theoremqa:test:26",
+   "layer": "L1",
+   "truth_all": [
+    "金融数学"
+   ],
+   "pred": [
+    "accountant",
+    "college_chemistry",
+    "college_programming",
+    "business_administration",
+    "college_physics"
+   ],
+   "t_extra": [
+    "金融数学"
+   ],
+   "p_extra": [
+    "accountant",
+    "business_administration",
+    "college_chemistry",
+    "college_physics",
+    "college_programming"
+   ],
+   "tp": [],
+   "has_truth_extra": true,
+   "hit": false,
+   "fp": [
+    "accountant",
+    "business_administration",
+    "college_chemistry",
+    "college_physics",
+    "college_programming"
+   ],
+   "fn": [
+    "金融数学"
+   ]
+  },
+  {
+   "qid": "theoremqa:test:3",
+   "layer": "L1",
+   "truth_all": [
+    "数学",
+    "科学计算"
+   ],
+   "pred": [
+    "physics.class-ph",
+    "high_school_mathematics",
+    "quant-ph",
+    "high_school_physics",
+    "college_programming"
+   ],
+   "t_extra": [
+    "科学计算"
+   ],
+   "p_extra": [
+    "college_programming",
+    "high_school_mathematics",
+    "high_school_physics",
+    "physics.class-ph",
+    "quant-ph"
+   ],
+   "tp": [],
+   "has_truth_extra": true,
+   "hit": false,
+   "fp": [
+    "college_programming",
+    "high_school_mathematics",
+    "high_school_physics",
+    "physics.class-ph",
+    "quant-ph"
+   ],
+   "fn": [
+    "科学计算"
+   ]
+  },
+  {
+   "qid": "theoremqa:test:30",
+   "layer": "L1",
+   "truth_all": [
+    "数学"
+   ],
+   "pred": [
+    "physics.class-ph",
+    "chinese_language_and_literature",
+    "pharmacology",
+    "physics.comp-ph",
+    "quant-ph"
+   ],
+   "t_extra": [],
+   "p_extra": [
+    "chinese_language_and_literature",
+    "pharmacology",
+    "physics.class-ph",
+    "physics.comp-ph",
+    "quant-ph"
+   ],
+   "tp": [],
+   "has_truth_extra": false,
+   "hit": false,
+   "fp": [
+    "chinese_language_and_literature",
+    "pharmacology",
+    "physics.class-ph",
+    "physics.comp-ph",
+    "quant-ph"
+   ],
+   "fn": []
+  },
+  {
+   "qid": "theoremqa:test:34",
+   "layer": "L23",
+   "truth_all": [
+    "数学"
+   ],
+   "pred": [
+    "数学",
+    "统计学",
+    "化学"
+   ],
+   "t_extra": [],
+   "p_extra": [
+    "化学",
+    "统计学"
+   ],
+   "tp": [],
+   "has_truth_extra": false,
+   "hit": false,
+   "fp": [
+    "化学",
+    "统计学"
+   ],
+   "fn": []
+  },
+  {
+   "qid": "theoremqa:test:39",
+   "layer": "L1",
+   "truth_all": [
+    "数学"
+   ],
+   "pred": [
+    "professional_tour_guide",
+    "chinese_language_and_literature"
+   ],
+   "t_extra": [],
+   "p_extra": [
+    "chinese_language_and_literature",
+    "professional_tour_guide"
+   ],
+   "tp": [],
+   "has_truth_extra": false,
+   "hit": false,
+   "fp": [
+    "chinese_language_and_literature",
+    "professional_tour_guide"
+   ],
+   "fn": []
+  },
+  {
+   "qid": "theoremqa:test:4",
+   "layer": "L1",
+   "truth_all": [
+    "数学"
+   ],
+   "pred": [
+    "environmental_impact_assessment",
+    "probability_and_statistics",
+    "world_religions",
+    "professional_tour_guide",
+    "chinese_language_and_literature"
+   ],
+   "t_extra": [],
+   "p_extra": [
+    "chinese_language_and_literature",
+    "environmental_impact_assessment",
+    "probability_and_statistics",
+    "professional_tour_guide",
+    "world_religions"
+   ],
+   "tp": [],
+   "has_truth_extra": false,
+   "hit": false,
+   "fp": [
+    "chinese_language_and_literature",
+    "environmental_impact_assessment",
+    "probability_and_statistics",
+    "professional_tour_guide",
+    "world_religions"
+   ],
+   "fn": []
+  },
+  {
+   "qid": "theoremqa:test:41",
+   "layer": "L23",
+   "truth_all": [
+    "金融数学"
+   ],
+   "pred": [
+    "公共管理",
+    "工商管理"
+   ],
+   "t_extra": [
+    "金融数学"
+   ],
+   "p_extra": [
+    "公共管理",
+    "工商管理"
+   ],
+   "tp": [],
+   "has_truth_extra": true,
+   "hit": false,
+   "fp": [
+    "公共管理",
+    "工商管理"
+   ],
+   "fn": [
+    "金融数学"
+   ]
+  },
+  {
+   "qid": "theoremqa:test:43",
+   "layer": "L23",
+   "truth_all": [
+    "数学"
+   ],
+   "pred": [
+    "数学",
+    "统计学",
+    "化学"
+   ],
+   "t_extra": [],
+   "p_extra": [
+    "化学",
+    "统计学"
+   ],
+   "tp": [],
+   "has_truth_extra": false,
+   "hit": false,
+   "fp": [
+    "化学",
+    "统计学"
+   ],
+   "fn": []
+  },
+  {
+   "qid": "theoremqa:test:45",
+   "layer": "L23",
+   "truth_all": [
+    "数学"
+   ],
+   "pred": [
+    "数学",
+    "统计学",
+    "化学"
+   ],
+   "t_extra": [],
+   "p_extra": [
+    "化学",
+    "统计学"
+   ],
+   "tp": [],
+   "has_truth_extra": false,
+   "hit": false,
+   "fp": [
+    "化学",
+    "统计学"
+   ],
+   "fn": []
+  },
+  {
+   "qid": "theoremqa:test:52",
+   "layer": "L23",
+   "truth_all": [
+    "理论经济学"
+   ],
+   "pred": [
+    "数学",
+    "统计学",
+    "化学"
+   ],
+   "t_extra": [
+    "理论经济学"
+   ],
+   "p_extra": [
+    "化学",
+    "统计学"
+   ],
+   "tp": [],
+   "has_truth_extra": true,
+   "hit": false,
+   "fp": [
+    "化学",
+    "统计学"
+   ],
+   "fn": [
+    "理论经济学"
+   ]
+  },
+  {
+   "qid": "theoremqa:test:63",
+   "layer": "L1",
+   "truth_all": [
+    "数学"
+   ],
+   "pred": [
+    "professional_tour_guide"
+   ],
+   "t_extra": [],
+   "p_extra": [
+    "professional_tour_guide"
+   ],
+   "tp": [],
+   "has_truth_extra": false,
+   "hit": false,
+   "fp": [
+    "professional_tour_guide"
+   ],
+   "fn": []
+  },
+  {
+   "qid": "theoremqa:test:69",
+   "layer": "L23",
+   "truth_all": [
+    "数学",
+    "金融数学"
+   ],
+   "pred": [
+    "统计学",
+    "数学",
+    "化学"
+   ],
+   "t_extra": [
+    "金融数学"
+   ],
+   "p_extra": [
+    "化学",
+    "统计学"
+   ],
+   "tp": [],
+   "has_truth_extra": true,
+   "hit": false,
+   "fp": [
+    "化学",
+    "统计学"
+   ],
+   "fn": [
+    "金融数学"
+   ]
+  },
+  {
+   "qid": "theoremqa:test:7",
+   "layer": "L1",
+   "truth_all": [
+    "数学"
+   ],
+   "pred": [
+    "probability_and_statistics",
+    "quant-ph",
+    "physics.class-ph",
+    "high_school_physics",
+    "q-fin.MF"
+   ],
+   "t_extra": [],
+   "p_extra": [
+    "high_school_physics",
+    "physics.class-ph",
+    "probability_and_statistics",
+    "q-fin.MF",
+    "quant-ph"
+   ],
+   "tp": [],
+   "has_truth_extra": false,
+   "hit": false,
+   "fp": [
+    "high_school_physics",
+    "physics.class-ph",
+    "probability_and_statistics",
+    "q-fin.MF",
+    "quant-ph"
+   ],
+   "fn": []
+  },
+  {
+   "qid": "theoremqa:test:70",
+   "layer": "L23",
+   "truth_all": [
+    "数学"
+   ],
+   "pred": [
+    "数学",
+    "统计学",
+    "化学"
+   ],
+   "t_extra": [],
+   "p_extra": [
+    "化学",
+    "统计学"
+   ],
+   "tp": [],
+   "has_truth_extra": false,
+   "hit": false,
+   "fp": [
+    "化学",
+    "统计学"
+   ],
+   "fn": []
+  },
+  {
+   "qid": "theoremqa:test:75",
+   "layer": "L1",
+   "truth_all": [
+    "数学"
+   ],
+   "pred": [
+    "business_administration",
+    "high_school_mathematics",
+    "probability_and_statistics",
+    "economy"
+   ],
+   "t_extra": [],
+   "p_extra": [
+    "business_administration",
+    "economy",
+    "high_school_mathematics",
+    "probability_and_statistics"
+   ],
+   "tp": [],
+   "has_truth_extra": false,
+   "hit": false,
+   "fp": [
+    "business_administration",
+    "economy",
+    "high_school_mathematics",
+    "probability_and_statistics"
+   ],
+   "fn": []
+  },
+  {
+   "qid": "theoremqa:test:76",
+   "layer": "L23",
+   "truth_all": [
+    "数学",
+    "科学计算"
+   ],
+   "pred": [
+    "数学",
+    "统计学",
+    "物理学"
+   ],
+   "t_extra": [
+    "科学计算"
+   ],
+   "p_extra": [
+    "物理学",
+    "统计学"
+   ],
+   "tp": [],
+   "has_truth_extra": true,
+   "hit": false,
+   "fp": [
+    "物理学",
+    "统计学"
+   ],
+   "fn": [
+    "科学计算"
+   ]
+  },
+  {
+   "qid": "theoremqa:test:78",
+   "layer": "L1",
+   "truth_all": [
+    "数学",
+    "统计学"
+   ],
+   "pred": [
+    "probability_and_statistics",
+    "professional_tour_guide",
+    "environmental_impact_assessment",
+    "plant_protection",
+    "business_administration"
+   ],
+   "t_extra": [
+    "统计学"
+   ],
+   "p_extra": [
+    "business_administration",
+    "environmental_impact_assessment",
+    "plant_protection",
+    "probability_and_statistics",
+    "professional_tour_guide"
+   ],
+   "tp": [],
+   "has_truth_extra": true,
+   "hit": false,
+   "fp": [
+    "business_administration",
+    "environmental_impact_assessment",
+    "plant_protection",
+    "probability_and_statistics",
+    "professional_tour_guide"
+   ],
+   "fn": [
+    "统计学"
+   ]
+  },
+  {
+   "qid": "theoremqa:test:79",
+   "layer": "L1",
+   "truth_all": [
+    "数学"
+   ],
+   "pred": [
+    "accountant",
+    "probability_and_statistics",
+    "physics.class-ph",
+    "physics.comp-ph",
+    "pharmacology"
+   ],
+   "t_extra": [],
+   "p_extra": [
+    "accountant",
+    "pharmacology",
+    "physics.class-ph",
+    "physics.comp-ph",
+    "probability_and_statistics"
+   ],
+   "tp": [],
+   "has_truth_extra": false,
+   "hit": false,
+   "fp": [
+    "accountant",
+    "pharmacology",
+    "physics.class-ph",
+    "physics.comp-ph",
+    "probability_and_statistics"
+   ],
+   "fn": []
+  },
+  {
+   "qid": "theoremqa:test:87",
+   "layer": "L1",
+   "truth_all": [
+    "数学"
+   ],
+   "pred": [
+    "physics.class-ph",
+    "physics.comp-ph",
+    "quant-ph",
+    "chinese_language_and_literature",
+    "pharmacology"
+   ],
+   "t_extra": [],
+   "p_extra": [
+    "chinese_language_and_literature",
+    "pharmacology",
+    "physics.class-ph",
+    "physics.comp-ph",
+    "quant-ph"
+   ],
+   "tp": [],
+   "has_truth_extra": false,
+   "hit": false,
+   "fp": [
+    "chinese_language_and_literature",
+    "pharmacology",
+    "physics.class-ph",
+    "physics.comp-ph",
+    "quant-ph"
+   ],
+   "fn": []
+  },
+  {
+   "qid": "theoremqa:test:89",
+   "layer": "L1",
+   "truth_all": [
+    "金融数学"
+   ],
+   "pred": [
+    "economy",
+    "environmental_impact_assessment",
+    "probability_and_statistics",
+    "physics.comp-ph",
+    "legal_professional"
+   ],
+   "t_extra": [
+    "金融数学"
+   ],
+   "p_extra": [
+    "economy",
+    "environmental_impact_assessment",
+    "legal_professional",
+    "physics.comp-ph",
+    "probability_and_statistics"
+   ],
+   "tp": [],
+   "has_truth_extra": true,
+   "hit": false,
+   "fp": [
+    "economy",
+    "environmental_impact_assessment",
+    "legal_professional",
+    "physics.comp-ph",
+    "probability_and_statistics"
+   ],
+   "fn": [
+    "金融数学"
+   ]
+  }
+ ]
+}

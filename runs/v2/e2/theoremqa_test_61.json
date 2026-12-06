@@ -1,0 +1,1 @@
+{"qid": "theoremqa:test:61", "gold": "5.667", "pick": "\\(\\frac{17}{3}\\)", "correct": null, "wtokens": 2099, "n": 3, "per_sample": ["\\(\\frac{17}{3}\\)", "\\(\\frac{17}{3}\\)", "\\(\\frac{17}{3}\\)"]}

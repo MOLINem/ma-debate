@@ -1,0 +1,10 @@
+{
+  "n": 23,
+  "kimi_acc": 0.8181818181818182,
+  "used_tokens": 6963,
+  "tokens": {
+    "prompt_tokens": 2522,
+    "completion_tokens": 4441,
+    "reasoning_tokens": 0
+  }
+}

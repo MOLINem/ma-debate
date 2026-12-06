@@ -1,0 +1,1 @@
+{"qid": "math500:calib:94", "gold": "80", "pick": "\\(90^\\circ\\)", "correct": false, "wtokens": 7609, "n": 3, "per_sample": ["\\(90^\\circ\\)", "\\(90^\\circ\\)", "130^\\circ"]}

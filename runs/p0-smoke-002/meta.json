@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.1.0",
+  "run_id": "p0-smoke-002",
+  "created_at": "2026-12-04T10:25:05Z",
+  "system": {
+    "name": "p0_smoke_v110",
+    "params": {
+      "K": 6,
+      "M_window_n": 30,
+      "G_max": 2,
+      "round_cap": 3
+    }
+  },
+  "models": {
+    "PLACEHOLDER_PRIMARY": {
+      "vendor": "placeholder",
+      "model_family": "primary",
+      "params_b": 70,
+      "cluster_id": "placeholder:primary",
+      "is_local": false,
+      "alpha_usd_per_mtok": 0.55,
+      "beta_usd_per_mtok": 2.19,
+      "alpha_is_shadow": false,
+      "beta_is_shadow": false
+    },
+    "PLACEHOLDER_SECOND": {
+      "vendor": "placeholder2",
+      "model_family": "second",
+      "params_b": 32,
+      "cluster_id": "placeholder2:second",
+      "is_local": false,
+      "alpha_usd_per_mtok": 0.14,
+      "beta_usd_per_mtok": 0.28,
+      "alpha_is_shadow": false,
+      "beta_is_shadow": false
+    },
+    "PLACEHOLDER_THIRD": {
+      "vendor": "placeholder3",
+      "model_family": "third",
+      "params_b": 13,
+      "cluster_id": "placeholder3:third",
+      "is_local": false,
+      "alpha_usd_per_mtok": 0.07,
+      "beta_usd_per_mtok": 0.14,
+      "alpha_is_shadow": false,
+      "beta_is_shadow": false
+    },
+    "PLACEHOLDER_LOCAL7B": {
+      "vendor": "local",
+      "model_family": "qwen7b",
+      "params_b": 7,
+      "cluster_id": "local:qwen7b",
+      "is_local": true,
+      "alpha_usd_per_mtok": 0.07,
+      "beta_usd_per_mtok": 0.14,
+      "alpha_is_shadow": true,
+      "beta_is_shadow": true
+    }
+  },
+  "cost_model_version": "cm-2026-01",
+  "verdict_version": "1.1.0",
+  "corr_version": "1.0.1",
+  "dataset": {
+    "source": "syn",
+    "n": 5,
+    "qids_sha256": "727773bcb625ca8202c872629fc39d9326faa12dfadae0fd7d6ec018469c6571"
+  },
+  "rng_seed": 20260501,
+  "code_sha": "no-git/p0",
+  "notes": "placeholder backend",
+  "equal_cost": null
+}

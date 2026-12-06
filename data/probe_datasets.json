@@ -1,0 +1,48 @@
+{
+  "theoremqa": {
+    "splits": [
+      "test"
+    ],
+    "split": "test",
+    "n": 800,
+    "cols": [
+      "Question",
+      "Answer",
+      "Answer_type",
+      "Picture"
+    ]
+  },
+  "math500": {
+    "splits": [
+      "test"
+    ],
+    "split": "test",
+    "n": 500,
+    "cols": [
+      "problem",
+      "solution",
+      "answer",
+      "subject",
+      "level",
+      "unique_id"
+    ]
+  },
+  "mmlupro": {
+    "splits": [
+      "test",
+      "validation"
+    ],
+    "split": "test",
+    "n": 12032,
+    "cols": [
+      "question_id",
+      "question",
+      "options",
+      "answer",
+      "answer_index",
+      "cot_content",
+      "category",
+      "src"
+    ]
+  }
+}

@@ -1,0 +1,1 @@
+{"qid": "theoremqa:test:38", "gold": "4e-05", "pick": "约 \\(3.4\\times 10^{-5}\\)", "correct": null, "wtokens": 4219, "n": 3, "per_sample": ["约 \\(3.4\\times 10^{-5}\\)", "约 3.3×10⁻⁵", "约 \\(3.0\\times 10^{-5}\\)"]}

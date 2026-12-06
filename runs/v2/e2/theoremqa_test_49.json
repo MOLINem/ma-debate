@@ -1,0 +1,1 @@
+{"qid": "theoremqa:test:49", "gold": "0.4", "pick": "\\mu_s = 0.46,\\quad \\mu_k = 0.40", "correct": null, "wtokens": 1477, "n": 3, "per_sample": ["\\mu_s = 0.46,\\quad \\mu_k = 0.40", "\\mu_s = 0.46,\\quad \\mu_k = 0.40", "\\mu_s = 0.46,\\quad \\mu_k = 0.40"]}

@@ -1,0 +1,15 @@
+{"schema_version":"1.1.0","run_id":"p0-smoke-002","qid":"syn:test:0","round":0,"agent_id":"a0","subject":"math","claim":"乘法结合律","closed_by":null,"depth":1,"ts":"2026-12-04T10:25:05Z"}
+{"schema_version":"1.1.0","run_id":"p0-smoke-002","qid":"syn:test:0","round":0,"agent_id":"a1","subject":"math","claim":"乘法结合律","closed_by":null,"depth":1,"ts":"2026-12-04T10:25:05Z"}
+{"schema_version":"1.1.0","run_id":"p0-smoke-002","qid":"syn:test:0","round":0,"agent_id":"a2","subject":"math","claim":"乘法结合律","closed_by":null,"depth":1,"ts":"2026-12-04T10:25:05Z"}
+{"schema_version":"1.1.0","run_id":"p0-smoke-002","qid":"syn:test:1","round":0,"agent_id":"a0","subject":"math","claim":"乘法结合律","closed_by":null,"depth":1,"ts":"2026-12-04T10:25:05Z"}
+{"schema_version":"1.1.0","run_id":"p0-smoke-002","qid":"syn:test:1","round":0,"agent_id":"a1","subject":"math","claim":"乘法结合律","closed_by":null,"depth":1,"ts":"2026-12-04T10:25:05Z"}
+{"schema_version":"1.1.0","run_id":"p0-smoke-002","qid":"syn:test:1","round":0,"agent_id":"a2","subject":"math","claim":"乘法结合律","closed_by":null,"depth":1,"ts":"2026-12-04T10:25:05Z"}
+{"schema_version":"1.1.0","run_id":"p0-smoke-002","qid":"syn:test:2","round":0,"agent_id":"a0","subject":"math","claim":"乘法结合律","closed_by":null,"depth":1,"ts":"2026-12-04T10:25:05Z"}
+{"schema_version":"1.1.0","run_id":"p0-smoke-002","qid":"syn:test:2","round":0,"agent_id":"a1","subject":"math","claim":"乘法结合律","closed_by":null,"depth":1,"ts":"2026-12-04T10:25:05Z"}
+{"schema_version":"1.1.0","run_id":"p0-smoke-002","qid":"syn:test:2","round":0,"agent_id":"a2","subject":"math","claim":"乘法结合律","closed_by":null,"depth":1,"ts":"2026-12-04T10:25:05Z"}
+{"schema_version":"1.1.0","run_id":"p0-smoke-002","qid":"syn:test:3","round":0,"agent_id":"a0","subject":"math","claim":"乘法结合律","closed_by":null,"depth":1,"ts":"2026-12-04T10:25:05Z"}
+{"schema_version":"1.1.0","run_id":"p0-smoke-002","qid":"syn:test:3","round":0,"agent_id":"a1","subject":"math","claim":"乘法结合律","closed_by":null,"depth":1,"ts":"2026-12-04T10:25:05Z"}
+{"schema_version":"1.1.0","run_id":"p0-smoke-002","qid":"syn:test:3","round":0,"agent_id":"a2","subject":"math","claim":"乘法结合律","closed_by":null,"depth":1,"ts":"2026-12-04T10:25:05Z"}
+{"schema_version":"1.1.0","run_id":"p0-smoke-002","qid":"syn:test:4","round":0,"agent_id":"a0","subject":"math","claim":"乘法结合律","closed_by":null,"depth":1,"ts":"2026-12-04T10:25:05Z"}
+{"schema_version":"1.1.0","run_id":"p0-smoke-002","qid":"syn:test:4","round":0,"agent_id":"a1","subject":"math","claim":"乘法结合律","closed_by":null,"depth":1,"ts":"2026-12-04T10:25:05Z"}
+{"schema_version":"1.1.0","run_id":"p0-smoke-002","qid":"syn:test:4","round":0,"agent_id":"a2","subject":"math","claim":"乘法结合律","closed_by":null,"depth":1,"ts":"2026-12-04T10:25:05Z"}

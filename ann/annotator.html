@@ -1,0 +1,118 @@
+<!doctype html><html lang="zh"><head><meta charset="utf-8">
+<title>necessary_domains 标注</title>
+<style>
+body{font:14px/1.7 system-ui,"Microsoft YaHei";margin:0;background:#f6f7f9}
+header{position:sticky;top:0;background:#fff;border-bottom:1px solid #ddd;padding:10px 16px;z-index:9}
+.card{background:#fff;margin:16px;padding:16px 20px;border-radius:8px;box-shadow:0 1px 3px #0001;max-width:1100px}
+.q{font-size:15px;white-space:pre-wrap;margin:10px 0;background:#fafbfc;padding:10px;border-radius:6px}
+.gold{color:#0a7;font-weight:600}
+.door{margin:10px 0 2px;font-weight:600;color:#345;border-left:3px solid #0a7;padding-left:8px}
+label.chk{display:inline-block;margin:2px 12px 2px 0;white-space:nowrap}
+.tip{color:#888;font-size:12px}
+input[type=text],textarea{width:100%;box-sizing:border-box;font:inherit}
+button{padding:6px 14px;margin-right:8px;cursor:pointer;font:inherit}
+.pill{display:inline-block;background:#eef;border-radius:10px;padding:1px 8px;margin:2px}
+kbd{background:#eee;border-radius:3px;padding:0 4px}
+</style></head><body>
+<header>
+<b>necessary_domains 标注</b>
+<span class="tip">　问自己：<b>答对这道题真正需要哪些学科？</b>（不是"看起来像哪个学科"）</span><br>
+<input type="file" id="f" accept=".csv">
+<button id="prev">← 上一题</button><button id="next">下一题 →</button>
+<span id="pos"></span>
+<button id="exp" style="float:right;background:#0a7;color:#fff;border:0">导出 CSV</button>
+</header>
+<div id="app"></div>
+<script>
+const TAX={"哲学": ["world_religions"], "经济学": ["理论经济学", "应用经济学"], "法学": ["法学理论", "社会学", "政治学", "law", "legal_professional"], "教育学": ["教育学原理", "心理学教育", "sports_science"], "文学": ["中国语言文学", "外国语言文学", "新闻传播学"], "历史学": ["中国史", "世界史", "考古学"], "理学": ["数学", "物理学", "化学", "天文学", "地理学", "大气科学", "海洋科学", "地球物理学", "地质学", "生物学", "系统科学", "科学技术史", "生态学", "统计学", "心理学"], "工学": ["计算机科学与技术", "软件工程", "信息与通信工程", "电子科学与技术", "控制科学与工程", "机械工程", "材料科学与工程", "动力工程及工程热物理", "电气工程", "土木工程", "化学工程与技术", "航空宇航科学与技术", "船舶与海洋工程", "核科学与技术", "环境科学与工程", "生物医学工程", "光学工程", "仪器科学与技术", "冶金工程"], "农学": ["作物学", "林学", "畜牧学", "agronomy", "plant_protection"], "医学": ["基础医学", "临床医学", "公共卫生与预防医学", "药学", "中医学"], "军事学": [], "管理学": ["管理科学与工程", "工商管理", "公共管理", "图书情报与档案管理", "professional_tour_guide"], "艺术学": ["音乐与舞蹈学", "设计学", "art_studies"], "交叉学科": ["生物信息学", "计算语言学", "计量经济学", "经济物理学", "信息论", "统计力学", "控制论", "运筹学", "科学计算", "认知科学", "环境经济学", "金融数学", "数理逻辑", "博弈论", "网络科学", "复杂系统"], "计算机科学与技术": ["cs.AI", "cs.LG", "cs.CV", "cs.CR", "cs.DB", "cs.DS", "operating_system", "computer_architecture", "data_structure"], "计算语言学": ["cs.CL"], "软件工程": ["cs.SE", "college_programming"], "信息论": ["cs.IT"], "信息与通信工程": ["cs.NI", "eess.SP", "computer_network"], "数学": ["math.AG", "math.AP", "math.CO", "math.PR", "advanced_mathematics", "discrete_mathematics", "linear_algebra", "high_school_mathematics"], "数理逻辑": ["math.LO", "logic"], "科学计算": ["math.NA", "physics.comp-ph"], "运筹学": ["math.OC", "logistics"], "统计学": ["math.ST", "stat.ML", "stat.ME", "probability_and_statistics"], "物理学": ["physics.class-ph", "quant-ph", "hep-th", "college_physics", "high_school_physics"], "统计力学": ["cond-mat.stat-mech"], "天文学": ["astro-ph"], "生物信息学": ["q-bio.BM", "q-bio.GN"], "认知科学": ["q-bio.NC"], "生态学": ["q-bio.PE"], "计量经济学": ["econ.EM"], "博弈论": ["econ.TH"], "控制论": ["eess.SY"], "复杂系统": ["nlin.CD"], "金融数学": ["q-fin.MF"], "化学": ["college_chemistry", "high_school_chemistry"], "生物学": ["college_biology", "high_school_biology"], "临床医学": ["clinical_medicine"], "基础医学": ["basic_medicine", "anatomy"], "药学": ["pharmacology"], "公共管理": ["civil_servant"], "工商管理": ["business_administration", "marketing", "accountant"], "应用经济学": ["economy", "tax_accountant"], "教育学原理": ["education"], "心理学": ["psychology"], "管理科学与工程": ["management"], "政治学": ["marxism"], "中国史": ["modern_chinese_history"], "中国语言文学": ["chinese_language_and_literature"], "土木工程": ["urban_and_rural_planner", "fire_engineering"], "环境科学与工程": ["environmental_impact_assessment"], "仪器科学与技术": ["metrology_engineer"], "畜牧学": ["veterinary_medicine"], "cs.AI": ["trustworthy_ai", "advanced_ai"]};
+let rows=[], i=0, state={};
+const $=s=>document.querySelector(s);
+
+function parseCSV(t){
+  if(t.charCodeAt(0)===0xFEFF) t=t.slice(1);
+  const rows=[]; let row=[], cur='', q=false;
+  for(let k=0;k<t.length;k++){
+    const ch=t[k];
+    if(q){
+      if(ch==='"'){ if(t[k+1]==='"'){cur+='"';k++;} else q=false; }
+      else cur+=ch;
+    } else {
+      if(ch==='"') q=true;
+      else if(ch===','){ row.push(cur); cur=''; }
+      else if(ch==='\n'){ row.push(cur); cur=''; rows.push(row); row=[]; }
+      else if(ch==='\r'){ }
+      else cur+=ch;
+    }
+  }
+  if(cur!==''||row.length){ row.push(cur); rows.push(row); }
+  const h=rows.shift().map(s=>s.trim());
+  return rows.filter(r=>r.join('').trim()).map(r=>{const o={};h.forEach((k,j)=>o[k]=r[j]||'');return o;});
+}
+
+function esc(s){return String(s==null?'':s).replace(/[&<>]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[m]));}
+function render(){
+  const r=rows[i];
+  if(!r){ $('#app').innerHTML='<div class="card">先选择 annotate.csv</div>'; return; }
+  const st = state[r.qid] || (state[r.qid]={doms:[],conf:'mid',note:'',extra:''});
+  let h='<div class="card"><div class="tip">'+esc(r.qid)+' · '+esc(r.source)+' · 表面学科: <b>'+esc(r.surface_domain)+'</b></div>';
+  h+='<div class="q">'+esc(r.question)+'</div>';
+  h+='<div>标准答案：<span class="gold">'+esc(r.gold)+'</span></div>';
+  h+='<div class="tip" style="margin-top:12px">勾选「真正需要」的学科（可多选、可跨门类）：</div>';
+  for(const door in TAX){
+    h+='<div class="door">'+door+'</div><div>';
+    for(const leaf of TAX[door]){
+      const on = st.doms.includes(leaf)?' checked':'';
+      h+='<label class="chk"><input type="checkbox" data-l="'+esc(leaf)+'"'+on+'>'+esc(leaf)+'</label>';
+    }
+    h+='</div>';
+  }
+  h+='<div class="door">其它（手填，分号分隔，可填分类法里没有的）</div><input type="text" id="extra" value="'+esc(st.extra)+'">';
+  h+='<div class="door">置信度</div>';
+  for(const v of ['high','mid','low']){
+    h+='<label class="chk"><input type="radio" name="conf" value="'+v+'"'+(st.conf===v?' checked':'')+'>'+v+'</label>';
+  }
+  h+='<div class="door">备注</div><textarea id="note" rows="2">'+esc(st.note)+'</textarea>';
+  h+='<div style="margin-top:12px">已选：'+(st.doms.map(d=>'<span class="pill">'+esc(d)+'</span>').join('')||'<span class="tip">无</span>')+'</div></div>';
+  $('#app').innerHTML=h;
+  document.querySelectorAll('input[data-l]').forEach(cb=>cb.onchange=e=>{
+    const l=e.target.dataset.l, a=state[r.qid];
+    if(e.target.checked){ if(!a.doms.includes(l)) a.doms.push(l); } else { a.doms=a.doms.filter(x=>x!==l); }
+    save(); render();
+  });
+  document.querySelectorAll('input[name=conf]').forEach(rb=>rb.onchange=e=>{state[r.qid].conf=e.target.value;save();});
+  $('#extra').onchange=e=>{state[r.qid].extra=e.target.value;save();};
+  $('#note').onchange=e=>{state[r.qid].note=e.target.value;save();};
+  $('#pos').textContent=' '+esc(r.qid)+'　'+(i+1)+' / '+rows.length+'　已标 '+Object.keys(state).length;
+}
+function save(){ try{ localStorage.setItem('ann_state', JSON.stringify(state)); }catch(e){} }
+function load(){ try{ const s=localStorage.getItem('ann_state'); if(s) state=JSON.parse(s); }catch(e){ state={}; } }
+$('#f').onchange=e=>{
+  const fr=new FileReader();
+  fr.onload=()=>{ rows=parseCSV(fr.result); load(); i=0; render(); if(!rows.length) alert('CSV 解析为空，检查文件'); };
+  fr.readAsText(e.target.files[0],'utf-8');
+};
+$('#next').onclick=()=>{ if(i<rows.length-1){ i++; render(); } };
+$('#prev').onclick=()=>{ if(i>0){ i--; render(); } };
+document.addEventListener('keydown',e=>{
+  if(e.key==='ArrowRight'){ $('#next').click(); }
+  if(e.key==='ArrowLeft'){ $('#prev').click(); }
+});
+$('#exp').onclick=()=>{
+  save();
+  const H=['qid','source','answer_type','surface_domain','question','gold','necessary_domains','is_hidden','confidence','note'];
+  const q=s=>'"'+String(s==null?'':s).replace(/"/g,'""')+'"';
+  let out=H.join(',')+'\n';
+  rows.forEach(r=>{
+    const st=state[r.qid]||{doms:[],conf:'',note:'',extra:''};
+    const doms=[...st.doms];
+    if(st.extra) st.extra.split(/[;；]/).forEach(x=>{x=x.trim(); if(x) doms.push(x);});
+    const surf=String(r.surface_domain||'').replace(/\s+/g,'_');
+    const hid = doms.length ? (doms.some(d=>d!==surf)?'true':'false') : '';
+    out+=[q(r.qid),q(r.source),q(r.answer_type),q(r.surface_domain),q(r.question),q(r.gold),
+          q(doms.join(';')),q(hid),q(st.conf),q(st.note)].join(',')+'\n';
+  });
+  const b=new Blob([out],{type:'text/csv;charset=utf-8'});
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(b); a.download='annotate.done.csv'; a.click();
+};
+</script></body></html>

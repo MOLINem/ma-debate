@@ -1,0 +1,319 @@
+{
+  "1": {
+    "per_q": {
+      "math500:test/number_theory/572.json": {
+        "judgeable": true,
+        "correct": true,
+        "truncated_rounds": 0,
+        "n_positions": 1
+      },
+      "math500:test/prealgebra/1622.json": {
+        "judgeable": true,
+        "correct": true,
+        "truncated_rounds": 0,
+        "n_positions": 1
+      },
+      "math500:test/number_theory/515.json": {
+        "judgeable": true,
+        "correct": true,
+        "truncated_rounds": 0,
+        "n_positions": 1
+      },
+      "math500:test/prealgebra/1139.json": {
+        "judgeable": true,
+        "correct": false,
+        "truncated_rounds": 1,
+        "n_positions": 1
+      },
+      "math500:test/number_theory/1032.json": {
+        "judgeable": true,
+        "correct": true,
+        "truncated_rounds": 0,
+        "n_positions": 1
+      },
+      "math500:test/number_theory/737.json": {
+        "judgeable": true,
+        "correct": true,
+        "truncated_rounds": 0,
+        "n_positions": 1
+      },
+      "math500:test/geometry/248.json": {
+        "judgeable": true,
+        "correct": true,
+        "truncated_rounds": 0,
+        "n_positions": 1
+      },
+      "math500:test/intermediate_algebra/134.json": {
+        "judgeable": true,
+        "correct": true,
+        "truncated_rounds": 0,
+        "n_positions": 1
+      },
+      "math500:test/geometry/434.json": {
+        "judgeable": true,
+        "correct": true,
+        "truncated_rounds": 1,
+        "n_positions": 1
+      },
+      "math500:test/intermediate_algebra/1000.json": {
+        "judgeable": true,
+        "correct": null,
+        "truncated_rounds": 1,
+        "n_positions": 1
+      },
+      "math500:test/intermediate_algebra/607.json": {
+        "judgeable": true,
+        "correct": true,
+        "truncated_rounds": 0,
+        "n_positions": 1
+      },
+      "math500:test/algebra/1837.json": {
+        "judgeable": true,
+        "correct": false,
+        "truncated_rounds": 1,
+        "n_positions": 1
+      },
+      "thmqa:0": {
+        "judgeable": true,
+        "correct": false,
+        "truncated_rounds": 0,
+        "n_positions": 1
+      },
+      "thmqa:1": {
+        "judgeable": true,
+        "correct": true,
+        "truncated_rounds": 0,
+        "n_positions": 1
+      },
+      "thmqa:2": {
+        "judgeable": true,
+        "correct": null,
+        "truncated_rounds": 0,
+        "n_positions": 1
+      },
+      "thmqa:3": {
+        "judgeable": true,
+        "correct": false,
+        "truncated_rounds": 0,
+        "n_positions": 1
+      },
+      "thmqa:4": {
+        "judgeable": true,
+        "correct": false,
+        "truncated_rounds": 0,
+        "n_positions": 1
+      },
+      "thmqa:5": {
+        "judgeable": true,
+        "correct": false,
+        "truncated_rounds": 0,
+        "n_positions": 1
+      },
+      "thmqa:6": {
+        "judgeable": true,
+        "correct": null,
+        "truncated_rounds": 0,
+        "n_positions": 1
+      },
+      "thmqa:7": {
+        "judgeable": true,
+        "correct": true,
+        "truncated_rounds": 0,
+        "n_positions": 1
+      },
+      "thmqa:8": {
+        "judgeable": true,
+        "correct": true,
+        "truncated_rounds": 0,
+        "n_positions": 1
+      },
+      "thmqa:9": {
+        "judgeable": true,
+        "correct": false,
+        "truncated_rounds": 1,
+        "n_positions": 1
+      },
+      "thmqa:10": {
+        "judgeable": true,
+        "correct": true,
+        "truncated_rounds": 0,
+        "n_positions": 1
+      },
+      "thmqa:11": {
+        "judgeable": true,
+        "correct": null,
+        "truncated_rounds": 0,
+        "n_positions": 1
+      }
+    },
+    "stat": {
+      "calls": 24,
+      "ptok": 1846,
+      "ctok": 16599,
+      "cost": 0.00490616,
+      "trunc": 5,
+      "noans": 0
+    }
+  },
+  "3": {
+    "per_q": {
+      "math500:test/number_theory/572.json": {
+        "judgeable": true,
+        "correct": true,
+        "truncated_rounds": 0,
+        "n_positions": 3
+      },
+      "math500:test/prealgebra/1622.json": {
+        "judgeable": true,
+        "correct": true,
+        "truncated_rounds": 0,
+        "n_positions": 3
+      },
+      "math500:test/number_theory/515.json": {
+        "judgeable": true,
+        "correct": true,
+        "truncated_rounds": 0,
+        "n_positions": 3
+      },
+      "math500:test/prealgebra/1139.json": {
+        "judgeable": true,
+        "correct": false,
+        "truncated_rounds": 3,
+        "n_positions": 3
+      },
+      "math500:test/number_theory/1032.json": {
+        "judgeable": true,
+        "correct": true,
+        "truncated_rounds": 0,
+        "n_positions": 3
+      },
+      "math500:test/number_theory/737.json": {
+        "judgeable": true,
+        "correct": true,
+        "truncated_rounds": 0,
+        "n_positions": 3
+      },
+      "math500:test/geometry/248.json": {
+        "judgeable": true,
+        "correct": true,
+        "truncated_rounds": 0,
+        "n_positions": 3
+      },
+      "math500:test/intermediate_algebra/134.json": {
+        "judgeable": true,
+        "correct": true,
+        "truncated_rounds": 0,
+        "n_positions": 3
+      },
+      "math500:test/geometry/434.json": {
+        "judgeable": true,
+        "correct": true,
+        "truncated_rounds": 2,
+        "n_positions": 3
+      },
+      "math500:test/intermediate_algebra/1000.json": {
+        "judgeable": true,
+        "correct": false,
+        "truncated_rounds": 3,
+        "n_positions": 3
+      },
+      "math500:test/intermediate_algebra/607.json": {
+        "judgeable": true,
+        "correct": true,
+        "truncated_rounds": 0,
+        "n_positions": 3
+      },
+      "math500:test/algebra/1837.json": {
+        "judgeable": true,
+        "correct": true,
+        "truncated_rounds": 2,
+        "n_positions": 3
+      },
+      "thmqa:0": {
+        "judgeable": true,
+        "correct": null,
+        "truncated_rounds": 2,
+        "n_positions": 3
+      },
+      "thmqa:1": {
+        "judgeable": true,
+        "correct": true,
+        "truncated_rounds": 1,
+        "n_positions": 3
+      },
+      "thmqa:2": {
+        "judgeable": true,
+        "correct": null,
+        "truncated_rounds": 0,
+        "n_positions": 3
+      },
+      "thmqa:3": {
+        "judgeable": true,
+        "correct": false,
+        "truncated_rounds": 0,
+        "n_positions": 3
+      },
+      "thmqa:4": {
+        "judgeable": true,
+        "correct": false,
+        "truncated_rounds": 0,
+        "n_positions": 3
+      },
+      "thmqa:5": {
+        "judgeable": true,
+        "correct": false,
+        "truncated_rounds": 1,
+        "n_positions": 3
+      },
+      "thmqa:6": {
+        "judgeable": true,
+        "correct": null,
+        "truncated_rounds": 0,
+        "n_positions": 3
+      },
+      "thmqa:7": {
+        "judgeable": true,
+        "correct": true,
+        "truncated_rounds": 0,
+        "n_positions": 3
+      },
+      "thmqa:8": {
+        "judgeable": true,
+        "correct": true,
+        "truncated_rounds": 0,
+        "n_positions": 3
+      },
+      "thmqa:9": {
+        "judgeable": true,
+        "correct": false,
+        "truncated_rounds": 3,
+        "n_positions": 3
+      },
+      "thmqa:10": {
+        "judgeable": true,
+        "correct": true,
+        "truncated_rounds": 0,
+        "n_positions": 3
+      },
+      "thmqa:11": {
+        "judgeable": true,
+        "correct": null,
+        "truncated_rounds": 0,
+        "n_positions": 3
+      }
+    },
+    "stat": {
+      "calls": 72,
+      "ptok": 5538,
+      "ctok": 51090,
+      "cost": 0.01508052,
+      "trunc": 17,
+      "noans": 0
+    }
+  },
+  "paired": {
+    "n": 24,
+    "ok1": 13,
+    "ok3": 14
+  }
+}
