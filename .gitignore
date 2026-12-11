@@ -9,7 +9,8 @@ models/
 data/ext/
 data/hiddenpathqa/
 data/bank_index.json
-data/questions.jsonl
+# data/questions.jsonl 已入库（判定输入，1.57MB）：不入库时 rejudge 归档在干净 clone 上
+# 无法复现——它不是缓存，是判定口径的一部分。
 data/raw/
 
 # ---- python ----
