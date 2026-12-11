@@ -1,5 +1,5 @@
 from __future__ import annotations
-"""答错判定（口径三 v1.1.0）。
+"""答错判定（口径三 v1.2.0）。
 
 v1.1.0 修正（证据 docs/CHANGELOG.md C-005）：
   - 分数 a/b 与 \frac{a}{b} 被截断成第一个整数 -> 改为整体解析
@@ -7,13 +7,27 @@ v1.1.0 修正（证据 docs/CHANGELOG.md C-005）：
   - 多个数字时静默取第一个 -> 改为 ambiguous -> None
   - 选项提取在单词内部抠字母（"Because" -> B）-> 改为边界匹配
   - 弱匹配一律 None，不判错（延续 None != False 原则）
+
+v1.2.0 修正（证据 docs/CHANGELOG.md C-082，归宗后）：
+  - norm() 不剥 LaTeX 定界符 -> \\(\\frac{3}{2}\\) 与 \\frac{3}{2} 被当作不同答案；
+    现由 strip_latex() 统一先剥 \\( \\) \\[ \\] $ 与 \\text{}/\\mathrm{}/\\mathbf{}
+  - judge_symbolic 解析失败时返回 False -> 违反本模块自己的 None != False 原则；
+    现返回 (None, "symbolic_parse_fail")
+  - extract_choice 的括号分支正则无捕获组却读 group(1) -> 对 "(B)"、"答案是(C)"
+    这类真实输出直接抛 IndexError；现已补捕获组
+  - majority_vote 的 tie_prefer 不校验是否属于最高票集合 -> 1 票可击败 2 票；
+    现只允许在同一最高票集合内打破平票
+  - 新增 kind_of()：由 gold 的形状推断题型，供 core.judge 做题型感知判定
 """
 import re
 import unicodedata
+from fractions import Fraction
 from typing import Callable, Optional
 
-RTOL = 1e-3
-ATOL = 1e-3
+# C-089（judge 3.4.0）：容差的唯一定义在 core/numeric.py，用有理数表示。
+from . import numeric as NU                                    # noqa: E402
+RTOL = NU.RTOL          # 相对容差 1/1000，作用在 max(|pred|,|gold|) 上（对称）
+ATOL = NU.ATOL          # 绝对容差 0：零附近不再有"绝对 1e-3"的后门
 
 _MINUS = {"\u2212": "-", "\u2013": "-", "\u2014": "-", "\u2010": "-", "\u2011": "-",
           "\uff0d": "-"}
@@ -22,14 +36,96 @@ _PREFIXES = ["the answer is", "answer:", "final answer:", "答案是", "答案�
 _EXPLICIT = r"(?:答案|選項|选项|answer\s*is|answer\s*:|选|選)\s*[:：]?\s*"
 
 
+_DELIM = (r"\(", r"\)", r"\[", r"\]", "$")
+_TEXT_WRAP = re.compile(r"\\(?:text|mathrm|mathbf|mathit)\{([^{}]*)\}")
+_SYM_HINT = re.compile(
+    r"\\(?:frac|dfrac|tfrac|sqrt|text|mathrm|mathbf|begin|end|cup|cap|infty|pi|cdot|times)"
+    r"|\^|_\{|\\circ|∪|∩|∞|π|√|∠|△")
+
+
+def strip_latex(s: str) -> str:
+    """剥掉「包裹用」的 LaTeX 记号，不改变数学语义。
+
+    只做四件事：去掉行内/行间定界符、展开 \\text{}/\\mathrm{}/\\mathbf{}、
+    把 \\dfrac/\\tfrac 统一成 \\frac、去掉角度与温度单位标记。
+    不做任何数值化简——化简归 canon_number 与 sympy 管。
+    """
+    t = str(s)
+    for d in _DELIM:
+        t = t.replace(d, "")
+    t = _TEXT_WRAP.sub(r"\1", t)
+    t = t.replace(r"\dfrac", r"\frac").replace(r"\tfrac", r"\frac")
+    # 36^\circ ≡ 36°，但 f\circ g 是函数复合，不能把 \circ 吃掉。
+    # 只在"去掉标记后整串就是个数值"时才剥。
+    _flat = re.sub(r"\s+", "", t)
+    _cut = (_flat.replace(r"^\circ", "").replace(r"\circ", "")
+                 .replace("°", "").replace("℃", ""))
+    if re.fullmatch(r"[-+]?\d+(?:[.,]\d+)?", _cut):
+        t = _cut
+    return t.strip()
+
+
 def norm(s: str) -> str:
     if s is None:
         return ""
-    s = unicodedata.normalize("NFKC", str(s)).strip().lower()
+    s = strip_latex(unicodedata.normalize("NFKC", str(s))).strip().lower()
     for k, v in _MINUS.items():
         s = s.replace(k, v)
     s = re.sub(r"\s+", "", s)
     return s.rstrip(".。，,;；")
+
+
+def norm_exact(s) -> str:
+    """判等价用：不折叠大小写，保留字母之间的空白。
+
+    C-083：`norm()` 会无条件 lower() + 删全部空白 + 删 \\circ，于是
+      judge("X", "x")            -> True   （混淆大小写变量）
+      judge("xy", "x y")         -> True   （混淆单符号与乘积）
+      judge(r"f\\circ g", "fg")  -> True   （混淆复合与乘积）
+    这些都违反"只判等价"。宽松版 norm() 继续供多数票/展示用。
+    """
+    if s is None:
+        return ""
+    t = strip_latex(unicodedata.normalize("NFKC", str(s))).strip()
+    for k, v in _MINUS.items():
+        t = t.replace(k, v)
+    # 只折叠运算符/标点周围的空白，保留字母之间的空白
+    t = re.sub(r"\s*([=+\-*/^<>()\[\]{}|,])\s*", r"\1", t)
+    t = re.sub(r"\s+", " ", t).strip()
+    return t.rstrip(".。，,;；")
+
+
+def kind_of(gold: str, n_choices: Optional[int] = None,
+            answer_type: Optional[str] = None) -> str:
+    """由 gold 的形状推断题型，供 core.judge 使用。
+
+    顺序：choice -> numeric -> symbolic -> text。
+    判据刻意保守：只要 gold 里出现数学记号就归 symbolic，
+    绝不把符号表达式送进数值分支（否则 \\sqrt{5} 会等于 5）。
+    """
+    if answer_type in ("choice", "numeric", "symbolic", "text"):
+        return answer_type
+    if gold is None:
+        return "text"
+    g = strip_latex(unicodedata.normalize("NFKC", str(gold))).strip()
+    if not g:
+        return "text"
+    letters = "ABCDEFGHIJ"[: (n_choices or 10)]
+    bare = re.sub(r"[\s\.。，,;；:：()\[\]]", "", g).upper()
+    if n_choices and len(bare) == 1 and bare in letters:
+        # C-083：只有调用方明确给了选项数，才把单字母当选项；
+        # 否则 gold="x" 会被当成选项，judge("X", "x") 就因大小写不敏感而判 True。
+        return "choice"
+    # 含字母或等号的答案按符号处理：2k / p-q / x=5 / (a+5)(b+2) 都是表达式
+    if re.search(r"[A-Za-z]", g) or "=" in g:
+        return "symbolic"
+    if _SYM_HINT.search(g):
+        return "symbolic"
+    if re.fullmatch(r"[-+]?\d+(?:[.,]\d+)?%?", g):
+        return "numeric"
+    if re.fullmatch(r"[-+]?\d+(?:\.\d+)?\s*/\s*[-+]?\d+(?:\.\d+)?", g):
+        return "numeric"
+    return "text"
 
 
 def strip_prefix(s: str) -> str:
@@ -48,44 +144,44 @@ def strip_prefix(s: str) -> str:
     return t2
 
 
-def canon_number(s: str) -> tuple[Optional[float], bool, str]:
-    """返回 (值, 是否带百分号, 原因)。不做单位换算，只如实记录。"""
-    t = strip_prefix(s)
-    is_pct = ("%" in t) or ("％" in t)
-    t = t.replace("%", "").replace("％", "")
-    t = re.sub(r"\\(?:d)?frac\s*\{([^{}]+)\}\s*\{([^{}]+)\}",
-               lambda m: f"({m.group(1)})/({m.group(2)})", t)
-    t = re.sub(r"(?<=\d),(?=\d{3}(?!\d))", "", t)
-    t = t.strip().strip("$").strip()
-    m = re.fullmatch(r"\(?\s*([-+]?\d+(?:\.\d+)?)\s*\)?\s*/\s*\(?\s*([-+]?\d+(?:\.\d+)?)\s*\)?",
-                     t.replace(" ", ""))
-    if m:
-        num, den = float(m.group(1)), float(m.group(2))
-        if abs(den) < 1e-12:
-            return None, is_pct, "div_zero"
-        return num / den, is_pct, "fraction"
-    nums = re.findall(r"[-+]?\d*\.?\d+(?:[eE][-+]?\d+)?", t)
-    if len(nums) == 0:
-        return None, is_pct, "no_number"
-    if len(nums) > 1:
-        return None, is_pct, "ambiguous_number"
-    try:
-        return float(nums[0]), is_pct, "single"
-    except ValueError:
-        return None, is_pct, "parse_fail"
+def canon_number(s: str):
+    """兼容包装：返回 (值, 是否带百分号, 原因)。
+
+    C-089：真正的解析在 core/numeric.py（整串匹配、精确有理数、不经过 float）。
+    这里只把 NumericLiteral 摊平成旧的三元组，供还没迁移的调用方使用。
+    新代码请直接用 numeric.parse_literal / numeric.key_of / judge_numeric。
+    """
+    lit, why = NU.parse_literal(s)
+    if lit is None:
+        return None, ("%" in str(s or "")), why
+    v = lit.value
+    val = v.numerator if v.denominator == 1 else v
+    return val, lit.has_percent, why
 
 
 def judge_numeric(pred: str, gold: str) -> tuple[Optional[bool], str]:
-    p, pp, rp = canon_number(pred)
-    g, gp, rg = canon_number(gold)
-    if p is None or g is None:
-        return None, rp if p is None else rg
-    unit = "unit_mismatch" if pp != gp else ""
-    if abs(g) < 1e-12:
-        ok = abs(p) <= ATOL
-    else:
-        ok = (abs(p - g) / max(1.0, abs(g))) <= RTOL
-    reason = "exact" if ok else "tol"
+    """两个数值字面量是否等价。
+
+    C-089：整串解析 + **对称**容差。旧实现的三个毛病一起修掉：
+      * `findall` 从任意串抓数字 -> `\sqrt{5}` 与 `5` 同值（H3）；
+      * 分母钉在 gold 上 -> 999.5/1000.5 正向对、反向错（H2 不对称）；
+      * |gold|<1 时退化成绝对 1e-3 -> `0` 与 `0.000544` 判等（H2 零值）。
+    inf/nan 不再可能进入这里：科学计数法走精确有理数，超限直接返回 None（H1）。
+    """
+    # C-090：div_zero / number_out_of_range / empty 是**结论性**失败，不能再退回
+    # 散文解析，否则 5000 位整数会被报成 ambiguous（原因码误导），
+    # 超限输入应该一路回答"不可判，因为超范围"。
+    _HARD = ("div_zero", "number_out_of_range", "empty")
+    a, ra = NU.parse_literal(pred)
+    b, rb = NU.parse_literal(gold)
+    if a is None and ra not in _HARD:
+        a, ra = NU.parse_prose(pred)          # "3 apples" -> 3（含记号则拒绝）
+    if b is None and rb not in _HARD:
+        b, rb = NU.parse_prose(gold)
+    if a is None or b is None:
+        return None, (ra if a is None else rb)
+    ok, reason = NU.compare(a, b)
+    unit = "unit_mismatch" if a.has_percent != b.has_percent else ""
     return ok, (f"{reason}|{unit}" if unit else reason)
 
 
@@ -100,10 +196,10 @@ def extract_choice(s: str, n_choices: Optional[int] = None) -> Optional[str]:
     m = re.search(_EXPLICIT + cls, t, flags=re.IGNORECASE)
     if m:
         return m.group(1).upper() if m.lastindex else m.group(0)[-1].upper()
-    m = re.search(r"[\(\[]\s*" + cls + r"\s*[\)\]]", t)
+    m = re.search(r"[\(\[]\s*(" + cls + r")\s*[\)\]]", t)
     if m:
         return m.group(1).upper()
-    m = re.search(r"(?<![A-Za-z0-9])" + cls + r"(?![A-Za-z0-9])", t.upper())
+    m = re.search(r"(?<![A-Za-z0-9])(" + cls + r")(?![A-Za-z0-9])", t.upper())
     if not m:
         return None
     cands = re.findall(r"(?<![A-Za-z0-9])" + cls + r"(?![A-Za-z0-9])", t.upper())
@@ -123,16 +219,153 @@ def judge_choice(pred: str, gold: str, n_choices: Optional[int] = None) -> tuple
     return ok, "exact" if ok else "choice_mismatch"
 
 
+_SET_HINT = re.compile(r"∪|\\cup|\\cap|∩")
+_INTERVAL = re.compile(r"^[\(\[]\s*[-+]?(?:\\[A-Za-z]+|[\w.∞]+)\s*,\s*[-+]?(?:\\[A-Za-z]+|[\w.∞]+)\s*[\)\]]$")
+
+
+_PLAIN_NUM = re.compile(r"^[-+]?\d+(?:[.,]\d+)?%?$")
+_PLAIN_FRAC = re.compile(r"^[-+]?\d+(?:\.\d+)?\s*/\s*[-+]?\d+(?:\.\d+)?$")
+
+
+def has_math_notation(s) -> bool:
+    """pred 里是否含数学记号（\\frac、^、√、∪…）。
+
+    用于判定器决定"这句话该走数值 tier 还是符号 tier"：
+    散文里出现一个数字可以按数值比；出现 \\sqrt{5} 就不能把 5 当答案。
+    """
+    if s is None:
+        return False
+    return bool(_SYM_HINT.search(strip_latex(strip_prefix(str(s)))))
+
+
+def is_plain_number(s) -> bool:
+    """pred 是不是一个"纯数值字面量"。
+
+    数值 tier 之前必须先过这一关。否则 gold=5、pred=\\sqrt{5} 会走进
+    canon_number 的 findall，把根号里的 5 当答案，判成"对"。
+    """
+    if s is None:
+        return False
+    # C-089：与 judge_numeric 共用 core/numeric.py 的解析器，不再维护第二份正则。
+    return NU.parse_literal(strip_prefix(s))[0] is not None
+
+
+def canon_set(s: str) -> Optional[str]:
+    """区间的并/交的规范形式：去空白、\\cup 统一成 ∪、按分量排序。
+
+    只对"看起来像集合"的答案生效；排序是合法的，因为并集与交集满足交换律。
+    返回 None 表示不像集合，交给后面的 tier。
+    """
+    t = strip_latex(unicodedata.normalize("NFKC", str(s or "")))
+    for k, v in _MINUS.items():
+        t = t.replace(k, v)
+    t = re.sub(r"\s+", "", t)
+    t = t.replace(r"\cup", "∪").replace(r"\cap", "∩").replace(r"\infty", "∞")
+    parts = [p for p in re.split(r"([∪∩])", t) if p]
+    if not _SET_HINT.search(t) and not any(_INTERVAL.match(p) for p in parts):
+        return None
+    parts = [pp.strip("()（）") if pp in "∪∩" else pp for pp in parts]
+    ops = [pp for pp in parts if pp in ("∪", "∩")]
+    atoms = [pp for pp in parts if pp not in ("∪", "∩")]
+    if not atoms or len(set(ops)) > 1:
+        return None
+    atoms = sorted(atoms)
+    if not ops:
+        return atoms[0]
+    return ops[0].join(atoms)
+
+
+def _split_letter_run(m):
+    """把 xy 拆成 x*y，但不拆 sqrt / pi / log 这类已知名。"""
+    w = m.group(0)
+    if w in _FUNCS or w in _ATOMS:
+        return w
+    keep = {}
+    out = w
+    for name in sorted(_FUNCS, key=len, reverse=True):
+        if name in out:
+            mark = "\x00" * len(name)
+            out = out.replace(name, mark)
+            keep[mark] = name
+    out = "*".join(out)
+    for mark, name in keep.items():
+        out = out.replace("*".join("\x00" for _ in mark), name)
+    return out
+
+
+_FRAC = re.compile(r"\\frac\s*\{([^{}]*)\}\s*\{([^{}]*)\}")
+_FUNCS = {"sqrt", "log", "ln", "sin", "cos", "tan", "cot", "sec", "csc",
+          "exp", "abs", "Abs", "sinh", "cosh", "tanh", "pi"}
+# C-084：sympy 的原子名不能被"字母间隐式乘法"拆开。
+# 原来 \infty -> oo 之后会被拆成 o*o，于是 judge("\infty", "o\cdot o") 判等。
+_ATOMS = {"oo", "nan", "zoo", "E", "I"}
+_SQRT = re.compile(r"\\sqrt\s*\{([^{}]*)\}")
+_SQRT1 = re.compile(r"\\sqrt\s*(\d+(?:\.\d+)?)")
+
+
+_ASSIGN = re.compile(r"^\s*[A-Za-z]\s*=\s*")
+# C-084：to_sympy 会无条件剥掉"单字母="前缀，于是 x=5 与 y=5 都变成 5 而判等。
+# 变量名是答案的一部分，两侧都带前缀且字母不同就不可判。
+_ASSIGN_FULL = re.compile(r"^\s*([A-Za-z])\s*=\s*(.+)$")
+
+
+def to_sympy(s: str) -> str:
+    """把常见 LaTeX 转成 sympy 可解析的表达式。只做语法翻译，不做数值化简。
+
+    C-083：`x=5` 这类单变量赋值式 sympy 解析不了，会被判成"不可判"；
+    对"求解 x"的题，`x=5` 与 `5` 是同一个答案，剥掉左侧单字母再比。
+    """
+    t = strip_latex(strip_prefix(s))
+    t = _ASSIGN.sub("", t)
+    prev = None
+    while prev != t:                      # 处理嵌套 \frac{a}{\frac{b}{c}}
+        prev = t
+        t = _FRAC.sub(lambda m: f"(({m.group(1)})/({m.group(2)}))", t)
+    t = _SQRT.sub(lambda m: f"sqrt({m.group(1)})", t)
+    t = _SQRT1.sub(lambda m: f"sqrt({m.group(1)})", t)
+    for a, b in ((r"\left", ""), (r"\right", ""), (r"\cdot", "*"), (r"\times", "*"),
+                 (r"\div", "/"), (r"\pi", "pi"), (r"\infty", "oo"),
+                 (r"\ln", "log"), (r"\log", "log")):
+        t = t.replace(a, b)
+    # 隐式乘法：6sqrt(2) -> 6*sqrt(2)，x(y+1) -> x*(y+1)；函数名不被拆
+    t = re.sub(r"(?<=[0-9])(?![eE][-+]?\d)(?=[A-Za-z(])", "*", t)
+    t = re.sub(r"[A-Za-z]{2,}", _split_letter_run, t)
+    t = re.sub(r"([A-Za-z]+)\(",
+               lambda m: m.group(0) if m.group(1) in _FUNCS else m.group(1) + "*(", t)
+    t = re.sub(r"(?<=\))(?=[0-9A-Za-z(])", "*", t)
+    return t.strip()
+
+
 def judge_symbolic(pred: str, gold: str) -> tuple[Optional[bool], str]:
+    """符号判定：字符串等价 -> True；sympy 等价 -> True；解析失败 -> None。
+
+    v1.2.0：先看字符串等价。旧实现把这一步放在 except 兜底里，
+    等价时返回 True、不等价时返回 False —— 后者把"解析不了"写成"答错"。
+    """
+    if norm_exact(pred) == norm_exact(gold):
+        return True, "normalized_equal"
+    # 两侧都是 "单字母=" 赋值式时，变量名必须一致（x=5 与 y=5 不是同一个答案）
+    _pm = _ASSIGN_FULL.match(norm_exact(pred))
+    _gm = _ASSIGN_FULL.match(norm_exact(gold))
+    if _pm and _gm and _pm.group(1) != _gm.group(1):
+        return None, "symbolic_var_mismatch"
+    # 2516_8 是"2516 的八进制"记法，而 Python/sympy 会把它读成下划线分隔整数 25168，
+    # 于是 judge("2516","2516_8") 判成"不等"。进制记法不做猜测（C-084）。
+    if re.search(r"\d_\d", norm_exact(pred)) or re.search(r"\d_\d", norm_exact(gold)):
+        return None, "symbolic_base_notation"
     try:
         import sympy as sp
-        a = sp.sympify(strip_prefix(pred))
-        b = sp.sympify(strip_prefix(gold))
-        ok = bool(sp.simplify(a - b) == 0)
-        return ok, "sympy" if ok else "symbolic_diff"
+        a = sp.sympify(to_sympy(pred))
+        b = sp.sympify(to_sympy(gold))
+        if a is None or b is None:
+            return None, "symbolic_parse_fail"
+        # 两个裸符号相比不是数学判断："ABCD" 与 "B" 不同，不等于"表达式不等"。
+        # 看不懂就报不可判，别把"看不懂"写成"答错"（C-083）。
+        if isinstance(a, sp.Symbol) or isinstance(b, sp.Symbol):
+            return (True, "sympy_bare_symbol") if a == b else (None, "sympy_bare_symbol")
+        return bool(sp.simplify(a - b) == 0), "sympy"
     except Exception:
-        ok = norm(pred) == norm(gold)
-        return ok, "normalized_fallback" if ok else "symbolic_mismatch"
+        return None, "symbolic_parse_fail"
 
 
 def judge_code(pred: str, runner: Optional[Callable[[str], bool]]) -> tuple[Optional[bool], str]:
@@ -206,6 +439,18 @@ def judge_from_text(answer_type, text, gold, n_choices=None,
     return c, r, tier, strat
 
 
+def _frac_from_float(x: float) -> Fraction:
+    """按十进制字面量把 float 还原成有理数：0.5 -> 1/2，0.6 -> 3/5。
+
+    用二进制展开（Fraction(x)）会把 0.1 变成 3602879701896397/36028797018963968，
+    与用户写的 1/10 对不上；按 str(x) 还原才符合"同一个答案的不同写法"这个意图。
+    """
+    try:
+        return Fraction(str(x))
+    except (ValueError, OverflowError):
+        return Fraction(x)
+
+
 def normalize_answer(text, answer_type: str = "numeric") -> str:
     """投票用的规范化键（C-024）。
 
@@ -217,26 +462,116 @@ def normalize_answer(text, answer_type: str = "numeric") -> str:
     if answer_type == "choice":
         c = extract_choice(text)
         return c or norm(text)
-    v, is_pct, why = canon_number(text)
-    if v is None:
+    # C-089（judge 3.4.0）：键只能由 core/numeric.py 的**严格整串**解析生成。
+    # 旧实现对任意串用 findall 抓数字，于是 `\sqrt{5}` 与 `5` 得到同一个键 n:I5，
+    # 判定器判它们不等、投票却并成一票（H3）。用"格式相似"冒充"语义等价"，
+    # 在投票层就是把错的答案算成对。
+    #
+    # 键按**值**构造、不做任何量化：整数（含 5.0）-> n:I，其它 -> n:Q分子/分母。
+    # 值相近与否不在键层判断——容差不是等价关系，只能由完全连接归并处理。
+    lit, _why = NU.parse_literal(text)
+    if lit is None:
         return "t:" + norm(text)
-    if is_pct:
-        return "p:%.6g" % v
-    return "n:%.6g" % v
+    return NU.key_of(lit)
+
+
+def answers_equivalent(a, b, answer_type: str = "numeric"):
+    """**无方向**的答案等价——投票用的就是这一个入口（judge 有 pred/gold 角色，不合适）。
+
+    C-089（H5）：上一版并桶直接调 judge_numeric，而打分走 judge（可能进 sympy tier），
+    两层口径不一致：judge('(\\frac{2}{2})','1') 判 True，judge_numeric 却返回
+    ambiguous，于是判定器说相等的两个答案分在两个票桶里。
+
+    顺序：
+      1. 规范化键相同 -> True（同形同值）。
+      2. 两边都能严格数值解析 -> numeric.compare（对称容差）。
+      3. 否则走符号等价（sympy）；解析失败 -> None，调用方不得并桶。
+    """
+    if a is None or b is None:
+        return None, "none_arg"
+    ka, kb = normalize_answer(a, answer_type), normalize_answer(b, answer_type)
+    if ka and ka == kb:
+        return True, "key_equal"
+    la, ra = NU.parse_literal(a)
+    lb, rb = NU.parse_literal(b)
+    if la is None:
+        la, ra = NU.parse_prose(a)
+    if lb is None:
+        lb, rb = NU.parse_prose(b)
+    if la is not None and lb is not None:
+        ok, why = NU.compare(la, lb)
+        return ok, why
+    ok, why = judge_symbolic(a, b)
+    if ok is not None:
+        return ok, why
+    return None, (ra if la is None else rb)
 
 
 def majority_vote(values, answer_type: str = "numeric", tie_prefer=None):
-    """先规范化再投票；返回 (代表值, 规范化键, 票数分布)。"""
+    """先规范化再投票；返回 (代表值, 规范化键, 票数分布)。
+
+    v1.2.0：tie_prefer 只在「最高票集合」内生效。旧实现只要 tk 出现在票箱里
+    就采信，于是一个 1 票的答案可以击败两个 2 票的答案。
+    平票且 tie_prefer 不在最高票集合内时，代表值按 （票数降序, 键字典序） 取，
+    因此**与输入顺序无关**（C-089 更正：旧文档写"取先出现者"，实现一直是字典序）。
+    """
     from collections import Counter
     pairs = [(v, normalize_answer(v, answer_type)) for v in values if v is not None]
     if not pairs:
         return None, None, {}
     cnt = Counter(k for _, k in pairs)
-    top = cnt.most_common()
-    key = top[0][0]
-    if len(top) > 1 and top[0][1] == top[1][1] and tie_prefer is not None:
+    merged_of = {}          # 原始键 -> 归并后的票桶键
+    groups = []             # 票桶；非数值题型不并桶，但下面 tie_prefer 要读它
+    if answer_type == "numeric" and len(cnt) > 1:
+        # 只需处理数值型：choice/text 的键相等等价于同形，没有容差这一层。
+        # C-086：字符串键只能对齐"同值不同写法"（1/2 与 0.5）。判定器的等价关系
+        # 还含一层相对容差（1.2345678 与 1.2345679 判等），键做不到。
+        #
+        # C-087：上一版按"代表值"逐个归并，而相对容差**不是传递关系**：
+        # 1.0000≈1.0009、1.0009≈1.0018，但 1.0000≉1.0018，链式合并会把
+        # 判定器明确判不等的两端算成一票。现在改成**完全连接**：
+        # 一个桶只有与组内**每一个**成员都判等才并入，于是
+        # "judge 说不等 -> 一定不同票"成立（"说等 -> 同票"在传递闭包冲突时
+        # 无法同时成立，此时优先保证不误并）。
+        rep_raw = {}
+        for raw, k in pairs:
+            rep_raw.setdefault(k, raw)
+        for k in sorted(cnt, key=lambda k: (-cnt[k], k)):
+            raw = rep_raw.get(k, k)
+            # C-089（H5）：用无方向的 answers_equivalent，和"打分"同一套关系。
+            hit = next((g for g in groups
+                        if all(answers_equivalent(raw, m, answer_type)[0] is True
+                               for m in g["items"])), None)
+            if hit is None:
+                groups.append({"key": k, "n": cnt[k], "items": [raw]})
+                merged_of[k] = k
+            else:
+                hit["items"].append(raw)
+                hit["n"] += cnt[k]
+                merged_of[k] = hit["key"]
+        cnt = Counter({g["key"]: g["n"] for g in groups})
+    top_n = max(cnt.values())
+    tied = [k for k, c in cnt.items() if c == top_n]
+    key = tied[0]
+    if len(tied) > 1 and tie_prefer is not None:
         tk = normalize_answer(tie_prefer, answer_type)
-        if tk in cnt:
+        # C-088：容差归并后一个票桶可能含多个原始键，而 tied 只保留代表键。
+        # 原来直接拿 tk 去比，只要首选答案被并进别的桶就认不出来，偏好静默失效
+        # （["1.0000","1.0009","2.0000","2.0009"] + tie_prefer="2.0009" 会选 1.0000）。
+        tk = merged_of.get(tk, tk)
+        if tk in tied:
             key = tk
+        else:
+            # C-089：首选值可能换了等价写法、且不在原始键集合里（例如写成
+            # "2.00090" 而桶的代表是 "2.0009"）。按等价关系找桶，而不是只比键。
+            # C-090：非数值题型没有票桶（groups 为空），回退到 键 -> 原始串。
+            rep_of = ({g["key"]: g["items"][0] for g in groups}
+                      if groups else {k: raw for raw, k in pairs})
+            cand = [k for k in tied
+                    if answers_equivalent(tie_prefer, rep_of.get(k, k), answer_type)[0] is True]
+            # 非传递容差下可能同时等价于多个并列桶：按 (票数降序, 键字典序) 取第一个，
+            # 保证结果与输入顺序无关。
+            if cand:
+                key = sorted(cand, key=lambda k: (-cnt[k], k))[0]
     rep = next(v for v, k in pairs if k == key)
     return rep, key, dict(cnt)
