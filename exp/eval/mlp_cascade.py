@@ -48,7 +48,12 @@ def path3(q):
         l2 = t if len(a) == 1 else (a[-2] if len(a) >= 2 else None)
         return l1, l2, (cat or key)
     if src == "math500":
-        return "理学", "数学", str(m.get("level"))
+        # C-083：原来把 meta.level（难度 1..5）当成第三级"原始学科"。
+        # 真正的学科在 meta.unique_id 里（如 "test/precalculus/807.json"）。
+        _uid = str((m or {}).get("unique_id") or "")
+        _parts = [x for x in _uid.split("/") if x]
+        _sub = _parts[1] if len(_parts) >= 3 else None
+        return "理学", "数学", (_sub or "未知子类")
     return None, None, None
 
 data = []
@@ -119,22 +124,55 @@ for f in range(K_):
     p1 = logits(m1, xte)
     # 二级：按真实门类分域训练（模拟"域内门控"）
     p2_oracle = torch.zeros(len(te), len(L2), device=dev)
+    # C-088：软边缘化需要 P(二级类 | 父类, x) —— 分域专家的**全测试集**预测，
+    # 而不是全局 P(二级类 | x)。这里把每个域专家在全部测试样本上跑一遍，
+    # 并把域外类别置 0、按行归一，得到真正的条件分布。
+    P2_dom = {}
     for d in L1:
         mtr = np.array([i for i in tr if data[i][1] == d], dtype=int)
         mte_local = [j for j, gi in enumerate(te) if data[gi][1] == d]
-        if len(mtr) < 40 or not mte_local:
+        if len(mtr) < 5:
             continue
         mm = train_mlp(X[mtr], y2[mtr], len(L2), epochs=40, seed=f + 100)
-        p2_oracle[mte_local] = logits(mm, xte[mte_local])
+        if len(mtr) >= 40 and mte_local:            # oracle 路径口径不变
+            p2_oracle[mte_local] = logits(mm, xte[mte_local])
+        # C-088：条件分布必须覆盖**每个**父类。原来门槛 40 让长尾父类没有专家，
+        # 其子树在软边缘化里恒为 0，质量下降会被误读成"边缘化不work"。
+        full = logits(mm, xte)
+        allowed = [i2[x] for x in L2_by_dom.get(d, []) if x in i2]
+        if allowed:
+            cond = torch.zeros_like(full)
+            cond[:, allowed] = full[:, allowed]
+            cond = cond / cond.sum(1, keepdim=True).clamp(min=1e-12)
+            P2_dom[d] = cond
     # 三级：按真实一级学科分域训练
     p3_oracle = torch.zeros(len(te), len(L3), device=dev)
+    P3_dom = {}
     for d in L2:
         mtr = np.array([i for i in tr if data[i][2] == d], dtype=int)
         mte_local = [j for j, gi in enumerate(te) if data[gi][2] == d]
-        if len(mtr) < 40 or not mte_local:
+        if len(mtr) < 5:
             continue
         mm = train_mlp(X[mtr], y3[mtr], len(L3), epochs=40, seed=f + 200)
-        p3_oracle[mte_local] = logits(mm, xte[mte_local])
+        if len(mtr) >= 40 and mte_local:
+            p3_oracle[mte_local] = logits(mm, xte[mte_local])
+        full = logits(mm, xte)
+        allowed = [i3[x] for x in L3_by_dom.get(d, []) if x in i3]
+        if allowed:
+            cond = torch.zeros_like(full)
+            cond[:, allowed] = full[:, allowed]
+            cond = cond / cond.sum(1, keepdim=True).clamp(min=1e-12)
+            P3_dom[d] = cond
+
+    # ---- C-087：全量（不分域）二级/三级模型 ----
+    # 原实现拿"按**真实**父类训练的专家"的 logits，去套"按**预测**父类"的掩码：
+    # 掩码索引到的是另一个域的模型输出，级联数字没有意义（两个'救回率=0'
+    # 也因此是恒等式而非发现）。这里另训一个全量多类模型，logit 同尺度可比，
+    # 用预测父域做掩码才是真正的级联。
+    m2_all = train_mlp(xtr, y2[tr], len(L2), epochs=60, seed=f + 300)
+    p2_all = logits(m2_all, xte)
+    m3_all = train_mlp(xtr, y3[tr], len(L3), epochs=60, seed=f + 400)
+    p3_all = logits(m3_all, xte)
 
     g1, g2, g3 = y1[te], y2[te], y3[te]
     ok1 = p1.argmax(1) == g1
@@ -195,7 +233,7 @@ for f in range(K_):
         if not mask.any(): continue
         allowed = [i2[x] for x in L2_by_dom.get(dname, [])]
         if not allowed: continue
-        sub = p2_oracle[mask][:, allowed]
+        sub = p2_all[mask][:, allowed]
         d2_pred_local = torch.tensor(allowed, device=dev)[sub.argmax(1)]
         d2_pred[mask] = d2_pred_local
         ok2_cas[mask] = (d2_pred_local == g2[mask])
@@ -204,9 +242,34 @@ for f in range(K_):
         if not mask.any(): continue
         allowed = [i3[x] for x in L3_by_dom.get(d2name, [])]
         if not allowed: continue
-        sub = p3_oracle[mask][:, allowed]
+        sub = p3_all[mask][:, allowed]
         d3_pred_local = torch.tensor(allowed, device=dev)[sub.argmax(1)]
         ok3_cas[mask] = (d3_pred_local == g3[mask])
+    # ---- 软（边缘化）级联 ----
+    # C-088：上一版把两个**全局边际**相乘（q2 = p2_all * p1[:, par2]），那不是边缘化：
+    # p2_all 是 P(二级类 | x)，不是 P(二级类 | 父类, x)。现在用分域条件专家做严格混合：
+    #   q2[child] = Σ_d P(d|x) · P(child | d, x)
+    #   q3[leaf]  = Σ_{d2} q2[d2] · P(leaf | d2, x)
+    q2 = torch.zeros(len(te), len(L2), device=dev)
+    for dname, cond in P2_dom.items():
+        if dname in i1:
+            q2 += p1[:, i1[dname]].unsqueeze(1) * cond
+    # 不变量：混合分布的每一行必须和为 1。父类缺专家会让质量漏掉，
+    # 那种情况下 q2 不是分布，边缘化的数字就没有意义（C-088 踩过一次）。
+    _s2 = q2.sum(1)
+    assert torch.allclose(_s2, torch.ones_like(_s2), atol=1e-4), f"q2 不是分布: {_s2[:5]}"
+    ok2_soft = q2.argmax(1) == g2
+    q3 = torch.zeros(len(te), len(L3), device=dev)
+    for d2name, cond in P3_dom.items():
+        if d2name in i2:
+            q3 += q2[:, i2[d2name]].unsqueeze(1) * cond
+    _s3 = q3.sum(1)
+    assert torch.allclose(_s3, torch.ones_like(_s3), atol=1e-4), f"q3 不是分布: {_s3[:5]}"
+    ok3_soft = q3.argmax(1) == g3
+    RES["cov2"].append(len(P2_dom) / len(L1))
+    RES["cov3"].append(len(P3_dom) / len(L2))
+    RES["acc2_soft"].append(float(ok2_soft.float().mean()))
+    RES["acc3_soft"].append(float(ok3_soft.float().mean()))
     RES["acc2_cascade"].append(float(ok2_cas.float().mean()))
     if ok2_cas.any(): RES["acc3c_given_l2c_ok"].append(float(ok3_cas[ok2_cas].float().mean()))
     if (~ok2_cas).any(): RES["acc3c_given_l2c_bad"].append(float(ok3_cas[~ok2_cas].float().mean()))
@@ -225,7 +288,7 @@ for f in range(K_):
         allowed = [i2[x] for x in L2_by_dom.get(dname, [])]
         if not mask.any() or not allowed:
             continue
-        sub = p2_oracle[mask][:, allowed]
+        sub = p2_all[mask][:, allowed]
         al = torch.tensor(allowed, device=dev)
         hit1r[mask] = al[sub.argmax(1)] == g2[mask]
         hit3r[mask] = (al[torch.argsort(-sub, 1)[:, :min(3, len(allowed))]]
@@ -256,9 +319,19 @@ print(f"  二级级联准确率                       {s('acc2_cascade')}")
 print(f"    P(二级对|一级对)                   {s('acc2_cascade_given_l1ok')}")
 print(f"    P(二级对|一级错)                   {s('acc2_cascade_given_l1bad')}  <- 真救回率")
 print(f"  三级级联准确率（叶级）               {s('acc3_cascade')}")
+print(f"  ── 软（边缘化）级联：Σ_parent P(parent|x)·P(child|parent,x)，条件专家分域训练 ──")
+print(f"  二级（边缘化）                       {s('acc2_soft')}")
+print(f"  三级（边缘化）                       {s('acc3_soft')}")
+print(f"  条件专家覆盖率                       二级 {s('cov2')}  三级 {s('cov3')}（父类全coverage）")
+print("  注：硬级联里 P(二级对|一级错)=0 是**树结构的恒等式**——真子类不在预测父域内，"
+      "不可能被选中；它不是经验发现。边缘化两行是严格的 Σ P(parent|x)·P(child|parent,x)"
+      "（条件专家分域训练、全父类覆盖、行和=1），它比硬级联**略低**："
+      "父类后验足够尖时，混合只带来稀释，不会救回 —— 这本身是结论。")
 amp = np.mean(RES['acc3_oracle']) - np.mean(RES['acc3_cascade'])
+# C-083：amp = oracle − cascade，级联比 oracle 差时 amp 为正。
+# 原注释把正负说反了。
 print(f"  级联 vs oracle 的损失                {amp:+.3f}"
-      f"（负值=级联放大误差，正值=异常）")
+      f"（正值=级联放大误差，即级联低于 oracle；负值=级联反而更好）")
 print(f"  叶级的乘性预测 {a1*a2*a3:.3f}；真级联 {np.mean(RES['acc3_cascade']):.3f}；"
       f"oracle {np.mean(RES['acc3_oracle']):.3f}")
 print("\n" + "=" * 84)

@@ -45,3 +45,63 @@ jobs:
       - name: Preflight (what would break on a Linux runner)
         run: python scripts/preflight.py
 
+      - name: Judge single-source gate (口径三 only lives in core/)
+        run: |
+          python - <<'PY'
+          import pathlib, re, sys
+          root = pathlib.Path(".")
+          allow = {pathlib.Path("core/verdict.py"), pathlib.Path("core/extract.py"), pathlib.Path("core/power.py"),
+                   pathlib.Path("core/stop.py"), pathlib.Path("core/tiebreak.py")}
+          bad = []
+          for p in root.rglob("*.py"):
+              if any(s in p.parts for s in (".git", "__pycache__", ".hf_cache", "models")):
+                  continue
+              if p in allow:
+                  continue
+              t = p.read_text(encoding="utf-8", errors="ignore")
+              if re.search(r"^def (norm|norm_exact|extract_choice|extract_answer|find_boxed|exp_hit|exp_all|need_n|need_discordant|clip_llr)\(", t, re.M):
+                  bad.append(str(p))
+          print("判定逻辑的私有副本:", bad or "无")
+          sys.exit(1 if bad else 0)
+          PY
+
+      - name: Test suite
+        shell: bash
+        run: |
+          echo "--- versions ---"
+          python -V
+          python -c "import pytest; print('pytest', pytest.__version__)"
+          echo "--- standalone runner (per-test output) ---"
+          python tests/test_offline.py
+          echo "--- pytest ---"
+          python -m pytest tests/ -v --tb=short
+
+      - name: Syntax check all python files
+        run: |
+          python - <<'PY'
+          import pathlib, py_compile, sys
+          root = pathlib.Path(".")
+          bad, n = [], 0
+          for p in root.rglob("*.py"):
+              if any(s in p.parts for s in (".git", "__pycache__", ".hf_cache", "models")):
+                  continue
+              n += 1
+              try:
+                  py_compile.compile(str(p), doraise=True, cfile=str(p) + ".pyc")
+                  pathlib.Path(str(p) + ".pyc").unlink(missing_ok=True)
+              except Exception as e:
+                  bad.append((str(p), str(e)[:120]))
+          print(f"checked {n} files, {len(bad)} broken")
+          for f, e in bad[:20]:
+              print(" ", f, e)
+          sys.exit(1 if bad else 0)
+          PY
+      - name: Judge unit tests (three-valued, no API)
+        run: python exp/test/test_verdict.py
+
+      - name: Architecture invariants (offline, no API)
+        run: python demo.py
+
+      - name: Rebuild paper tables from archived runs
+        run: python exp/repro.py tables
+

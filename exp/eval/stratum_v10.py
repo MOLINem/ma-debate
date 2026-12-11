@@ -7,7 +7,8 @@ def _R(s):
 """E3 = v10（草稿 -> 分域校验 -> 合并），在选择题上跑，与已存的 E2 结果配对"""
 import asyncio, json, re, sys, pathlib, collections
 sys.path.insert(0, _ROOT_S)
-from core import deepseek
+from core import deepseek, extract
+from core import judge as _J
 
 ROOT = pathlib.Path(_ROOT_S)
 OUT = ROOT/"runs"/"stratum"; OUT.mkdir(parents=True, exist_ok=True)
@@ -45,24 +46,64 @@ S1 = """你是解题起草者。给出完整推导，每步一行并标注学科
 
 格式：
 步k [学科] 内容
-答案：<字母>
+答案：{ans}
 
 规则：学科 ∈ {化学,物理,数学,生物,统计,经济,法规,语义}；每步只做一件事。"""
 S2 = """你是{domain}专家。只审标注为{domain}的步骤，不评价其他学科。
 三层检查：L1 算术 / L2 定义 / L3 完备性（是否遗漏本学科必须考虑的项）
 输出：步k: 正确  或  步k: 错误 → 步k 修正为：<必须与原式不同>
 只输出上述格式。"""
+def ans_hint(q):
+    """按题目实际题型给格式要求。
+
+    C-083：S1/S3 原来对所有题都写"答案：<字母>"，而 230 题里有 84 道填空/计算题，
+    fmt() 已经告诉模型"只给数值或最简表达式"，两处要求互相矛盾。
+    """
+    return "A~J 中的一个字母" if chs(q) else "数值或最简表达式"
+
+
+def s1(q):
+    return S1.replace("{ans}", ans_hint(q))
+
+
+def s3(q):
+    return S3.replace("{ans}", ans_hint(q))
+
+
 S3 = """下面是草稿与各域修正。按修正重算，给出最终答案。
 先输出一行：已应用修正：<步号或 无>
-最后一行只写：答案：<字母>"""
+最后一行只写：答案：{ans}"""
 
 cli=deepseek.DeepSeekClient(); sem=asyncio.Semaphore(6)
-def _c(p,mt): 
-    t,us,_=cli.chat([{"role":"user","content":p}],max_tokens=mt); return t
-async def call(p,mt):
+CALL_ERR = {}          # C-089：结构化记录失败原因，别把"没调到"记成"不会"
+CALL_N = {"ok": 0, "fail": 0, "attempts": 0}
+
+
+def _c(p, mt, attempts=2):
+    for k in range(1, attempts + 1):
+        try:
+            t, us, _ = cli.chat([{"role": "user", "content": p}], max_tokens=mt)
+            CALL_N["attempts"] += 1
+            if t is None:
+                CALL_ERR["empty_text"] = CALL_ERR.get("empty_text", 0) + 1
+                continue
+            CALL_N["ok"] += 1
+            return t
+        except Exception as e:
+            CALL_N["attempts"] += 1
+            CALL_ERR[type(e).__name__] = CALL_ERR.get(type(e).__name__, 0) + 1
+    CALL_N["fail"] += 1
+    return ""
+
+
+async def call(p, mt):
     async with sem:
-        try: return await asyncio.to_thread(_c,p,mt)
-        except Exception: return ""
+        try:
+            return await asyncio.to_thread(_c, p, mt)
+        except Exception as e:
+            CALL_ERR[type(e).__name__] = CALL_ERR.get(type(e).__name__, 0) + 1
+            CALL_N["fail"] += 1
+            return ""
 
 def steps_of(txt):
     out=[]
@@ -70,19 +111,22 @@ def steps_of(txt):
         m=re.match(r"\s*步\s*(\d+)\s*[\[【]\s*([^\]】]+?)\s*[\]】]\s*(.*)",line)
         if m: out.append({"id":int(m.group(1)),"domain":m.group(2).strip(),"text":m.group(3).strip()})
     return out
-def ans_of(txt):
-    if not txt: return None
-    m=re.findall(r"答案[:：]\s*([A-J])\b", txt.upper())
-    if m: return m[-1]
-    m2=re.findall(r"答案[:：]\s*(.+)", txt)
-    return m2[-1].strip()[:40] if m2 else None
+def ans_of(txt, has_choice=False, n_choices=4):
+    """答案抽取的唯一口径在 core/extract.py。
 
-def norm(s, has_choice):
-    if s is None: return None
-    s=str(s).strip()
-    if has_choice: return s.upper()[:1]
-    try: return f"{float(s.replace(',','')):.6g}"
-    except Exception: return re.sub(r"\s+","",s)
+    C-083：旧实现先用 `答案[:：]\\s*([A-J])\\b` 抓单字母（对 "答案：The answer is D"
+    静默返回 None），第二套正则又与 E2 那边不同；两臂的差异里混进了抽取器差异。
+    现在与 E2 共用 extract.extract_choice / extract_answer 两条路径。
+    """
+    if not txt:
+        return None
+    if has_choice:
+        v, _ = extract.extract_choice(txt, n_choices)
+        return v
+    seg, _ = extract.extract_answer(txt, "symbolic")
+    return (seg or "").strip()[:40] or None
+
+
 def mtok(s):
     z=re.sub(r"\s+","",s or "")
     segs=[x for x in re.findall(r"[A-Za-z0-9_.^*=/+\-()]{3,}",z) if (re.search(r"[=*/^]",x) or re.search(r"\d",x))]
@@ -91,9 +135,9 @@ def mtok(s):
     return sorted(tk)
 
 async def do(qid):
-    q=qs[qid]; gold=q["gold"]; body=fmt(q)
-    draft=await call("题目：\n"+body+"\n\n"+S1, 1600)
-    st=steps_of(draft); a0=ans_of(draft)
+    q=qs[qid]; gold=q["gold"]; body=fmt(q); hc=bool(chs(q)); nc=len(chs(q)) or 4
+    draft=await call("题目：\n"+body+"\n\n"+s1(q), 1600)
+    st=steps_of(draft); a0=ans_of(draft, hc, nc)
     if st:
         g=collections.defaultdict(list)
         for s in st: g[s["domain"]].append(s)
@@ -112,15 +156,15 @@ async def do(qid):
                     fixes[sid]=fix
         if fixes:
             inj="\n".join(f"步{k} 修正为：{v}" for k,v in fixes.items())
-            merged=await call(S3+"\n\n题目：\n"+body+"\n\n原草稿：\n"+draft+"\n\n修正：\n"+inj, 1600)
-            a1=ans_of(merged) or a0
+            merged=await call(s3(q)+"\n\n题目：\n"+body+"\n\n原草稿：\n"+draft+"\n\n修正：\n"+inj, 1600)
+            a1=ans_of(merged, hc, nc) or a0
         else:
             a1=a0
     else:
         a1=a0
-    hc = bool(chs(q))
     return {"qid":qid,"cross":bool(ann[qid]["cross"]),"gold":gold,"e10":a1,
-            "e10_ok":norm(a1,hc)==norm(gold,hc),"draft_ans":a0,
+            "e10_ok":_J.judge(a1, gold, n_choices=(nc if hc else None),
+                              answer_type=q.get("answer_type"))[0],"draft_ans":a0,
             "nfix":len(fixes) if st else 0,"nsteps":len(st)}
 
 async def main():

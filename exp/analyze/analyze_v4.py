@@ -108,9 +108,13 @@ pairs = [(e2[q]["correct"], det_w[q]) for q in det_w if q in e2 and e2[q]["corre
 nd = sum(1 for a, b in pairs if a != b)
 disc = nd / len(pairs)
 print(f"\n功效诊断：不一致率 {disc:.1%}，不一致对数 {nd}/{len(pairs)}")
-need_nd = 25  # 约 80% 功效下分辨 2:1 不一致比所需
-print(f"  要在 2:1 不一致比下达到 ~80% 功效，需约 {need_nd} 个不一致对")
-print(f"  按当前不一致率，需题量 ≈ {int(need_nd/max(disc,1e-6))}")
+# C-083：原来硬编码 need_nd=25，与 check_recall_power、README 的 611 三处互相矛盾。
+# 现统一走 core/power.py 的精确二项口径。
+from core.power import need_n as _need_n
+_d2, _n2 = _need_n(disc)
+_d1, _n1 = _need_n(disc, sided=1)
+print(f"  等尾双侧 80% 功效、α=0.05、真比例 2:1：需 {_d2} 个不一致对，按当前不一致率 ≈ {_n2:.0f} 题")
+print(f"  右尾单侧同条件：需 {_d1} 个不一致对 ≈ {_n1:.0f} 题")
 
 # ---- 成本 ----
 def wtok(rs): return sum(c["in_tokens"] + 2 * c["out_tokens"] for c in rs)

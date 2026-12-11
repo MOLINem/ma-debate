@@ -57,7 +57,9 @@ def selftest() -> int:
 答案：35.42 cm"""
 
     fails = []
+    counter = {"n": 0}
     def chk(name, cond):
+        counter["n"] += 1
         print(("  PASS  " if cond else "  FAIL  ") + name)
         if not cond:
             fails.append(name)
@@ -85,7 +87,7 @@ def selftest() -> int:
     chk("⑥ 越界步号被识别", bad_ids == [9])
     chk("⑦ 无修正不合并", parse_fixes("步5: 正确") == {})
     print("=" * 68)
-    print(f"  结果: {10 - len(fails)}/10 通过")
+    print(f"  结果: {counter['n'] - len(fails)}/{counter['n']} 通过")
     print("=" * 68)
     return 0 if not fails else 1
 

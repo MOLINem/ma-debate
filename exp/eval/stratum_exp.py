@@ -54,66 +54,85 @@ def ask_prompt(q, persona=None):
 cli = deepseek.DeepSeekClient()
 sem = asyncio.Semaphore(8)
 
-def _one(prompt, mt=1600):
-    t, us, _ = cli.chat([{"role": "user", "content": prompt}], max_tokens=mt, temperature=0.0)
-    return t, int(getattr(us, "completion_tokens", 0) or 0)
+def _one(prompt, mt=1600, attempts=2):
+    """C-089：调用失败要留下**结构化**证据，不能只是返回空串。
+
+    旧实现 `except Exception: return "", 0` 把"网络失败"和"模型答了但抽不出答案"
+    压成同一个空串，下游只能判 None —— 看起来像"模型不会"，实际是"没调到"。
+    现在返回 (text, tokens, ok, error_type, attempts)。
+    """
+    last = ""
+    for k in range(1, attempts + 1):
+        try:
+            t, us, _ = cli.chat([{"role": "user", "content": prompt}],
+                                max_tokens=mt, temperature=0.0)
+            tok = int(getattr(us, "completion_tokens", 0) or 0)
+            if t is None:
+                last = "empty_text"
+                continue
+            return t, tok, True, "", k
+        except Exception as e:
+            last = type(e).__name__
+    return "", 0, False, last, attempts
 
 async def one(prompt):
     async with sem:
         try:
             return await asyncio.to_thread(_one, prompt)
-        except Exception:
-            return "", 0
+        except Exception as e:              # to_thread 自身失败（线程池/取消）
+            return "", 0, False, type(e).__name__, 0
 
-def norm(s, has_choice):
-    if s is None: return None
-    s=str(s).strip()
-    if has_choice: return s.upper()[:1]
-    try: return f"{float(s.replace(',','')):.6g}"
-    except Exception: return re.sub(r"\s+","",s)
+from core import judge as _J
+
 
 def letter(txt, n, has_choice):
-    """统一抽取：优先取“答案：X”，其次按类型回退。"""
-    t = (txt or "").strip()
-    m0 = re.findall(r"答案[:：]\s*(.+)", t)
-    if m0:
-        cand = m0[-1].strip()
-        if has_choice:
-            mm = re.search(r"([A-J])\b", cand.upper())
-            if mm: return mm.group(1)
-        else:
-            mm = re.search(r"-?\d+(?:\.\d+)?(?:[eE][-+]?\d+)?", cand)
-            if mm: return mm.group(0)
+    """答案抽取的唯一口径在 core/extract.py，此处只做题型分派。
+
+    C-082：旧实现自带一套正则（答案行 -> re.search 首个数字 -> 全文最后一个数字），
+    与 E10 那边是两套不同的抽取器，两臂的差异里混进了抽取器差异。
+    """
     if has_choice:
-        m = re.findall(r"\b([A-J])\b", t.upper())
-        for x in m:
-            if "ABCDEFGHIJ".index(x) < n: return x
-        return None
-    m = re.findall(r"-?\d+(?:\.\d+)?(?:[eE][-+]?\d+)?", t)
-    return m[-1] if m else (t[:40] if t else None)
+        v, _ = extract.extract_choice(txt, n)
+        return v
+    seg, _ = extract.extract_answer(txt, "symbolic")
+    return (seg or "").strip()[:40] or None
+
 
 async def do_q(qid):
     q = qs[qid]; gold = q["gold"]
     ch = chs(q); hc = bool(ch); n = len(ch) if ch else 4
     # ---- E2：N=11 自洽 ----
     e2 = await asyncio.gather(*[one(ask_prompt(q)) for _ in range(N_E2)])
-    v2 = [letter(t, n, hc) for t, _ in e2]
+    v2 = [letter(t, n, hc) for t, *_ in e2]
     v2 = [x for x in v2 if x]
     a2 = collections.Counter(v2).most_common(1)[0][0] if v2 else None
-    tok2 = sum(c for _, c in e2)
+    tok2 = sum(r[1] for r in e2)
+    ok2 = sum(1 for r in e2 if r[2])
+    err2 = [r[3] for r in e2 if not r[2]]
     # ---- E3：M=3 学科 ----
     qv = project.embed([q["question"]])[0]
     pick = P.pick(qv, M=M_E3, K=30, diffused={}, n_dist=0)
     disc = pick["selected"]
     e3 = await asyncio.gather(*[one(ask_prompt(q, d)) for d in disc])
-    v3 = [letter(t, n, hc) for t, _ in e3]
+    v3 = [letter(t, n, hc) for t, *_ in e3]
     v3 = [x for x in v3 if x]
     a3 = collections.Counter(v3).most_common(1)[0][0] if v3 else None
-    tok3 = sum(c for _, c in e3)
+    tok3 = sum(r[1] for r in e3)
+    ok3 = sum(1 for r in e3 if r[2])
+    err3 = [r[3] for r in e3 if not r[2]]
+    # C-089：正确性只在"至少一次调用成功且抽出了答案"时才有意义；
+    # 全部调用失败 -> None（不可判），绝不当成答错记进分母。
+    ok2v = _J.judge(a2, gold, n_choices=(n if hc else None),
+                    answer_type=q.get("answer_type"))[0] if (ok2 and a2) else None
+    ok3v = _J.judge(a3, gold, n_choices=(n if hc else None),
+                    answer_type=q.get("answer_type"))[0] if (ok3 and a3) else None
     return {"qid": qid, "cross": bool(ann[qid]["cross"]), "has_choice": hc,
-            "e2": a2, "e2_ok": norm(a2,hc) == norm(gold,hc), "tok2": tok2, "n2": len(v2),
-            "e3": a3, "e3_ok": norm(a3,hc) == norm(gold,hc), "tok3": tok3, "n3": len(v3),
-            "disc": disc}
+            "e2": a2, "e2_ok": ok2v, "tok2": tok2, "n2": len(v2),
+            "e3": a3, "e3_ok": ok3v, "tok3": tok3, "n3": len(v3),
+            "disc": disc,
+            "api": {"e2_ok_calls": ok2, "e2_calls": len(e2), "e2_errors": err2,
+                    "e3_ok_calls": ok3, "e3_calls": len(e3), "e3_errors": err3,
+                    "attempts": [r[4] for r in (list(e2) + list(e3))]}}
 
 async def main():
     todo = [q for q in tgt if q not in DONE]

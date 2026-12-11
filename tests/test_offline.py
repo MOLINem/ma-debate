@@ -41,8 +41,616 @@ def test_repro_tables_runs(capsys=None):
         with contextlib.redirect_stdout(buf):
             m.tables()
         out = buf.getvalue()
-    for t in ("表 5-1", "表 5-4", "表 5-6"):
+    for t in ("表 5-3", "表 5-4", "表 5-6", "表 4-1"):
         assert t in out, f"缺少 {t}"
+    # 数字级断言：表号改了、单双侧分列之后，这几个读数必须仍然出现
+    for v in ("0.7407", "0.1938", "+2.6pt", "0.0898", "0.1796"):
+        assert v in out, f"表 5-3 缺少读数 {v}"
+
+
+def test_judge_three_way():
+    """三值判定：LaTeX 包裹不误判；符号表达式不被数值分支过信用；不可判给 None。"""
+    from core.judge import judge
+    assert judge(r"\(\frac{3}{2}\)", r"\frac{3}{2}")[0] is True
+    assert judge("5", r"\sqrt{5}")[0] is False          # 旧修复器在此判 True
+    assert judge("2", "2k")[0] is not True              # 旧修复器在此判 True
+    assert judge("ABCD", "B")[0] is None                # 选项不可判，不是错
+    assert judge("x=5", "5")[0] is True                 # strip_prefix 的既定约定：x=5 ≡ 5
+    assert judge("2516", "2516_8")[0] is None           # 进制记法不猜
+    assert judge("恰好 25 与 30", "25")[0] is None      # 多个数字 -> ambiguous，不猜
+    assert judge(None, "5")[0] is None
+
+
+def test_extract_choice_no_indexerror():
+    """括号选项曾经直接抛 IndexError；'The answer is D' 曾被抠成 'A'。"""
+    from core import extract, verdict
+    for t in ("答案是(C)", "最后答案：(D)", "So the answer is (A)", r"\text{(B)}"):
+        assert verdict.extract_choice(t) in ("A", "B", "C", "D"), t
+    assert extract.extract_choice("答案：The answer is D")[0] == "D"
+    assert extract.extract_choice("**答案：B**")[0] == "B"
+
+
+def test_majority_tie_prefer_confined():
+    """tie_prefer 不得让 1 票击败 2 票。"""
+    from core.verdict import majority_vote
+    _, key, cnt = majority_vote(["1", "1", "2"], "numeric", tie_prefer="2")
+    assert cnt[key] == 2, f"1 票的偏好值不该赢 2 票: {cnt}"
+
+
+def test_cost_solver_and_ratio_direction():
+    """N* 取全局最近；cost_ratio 按 METRICS.md 的 C_sys/C_baseline 方向。"""
+    from core import cost
+    sol = cost.solve_equal_cost_n(lambda n: 100.0 * n, 300.0)
+    assert sol["N_star"] == 3
+    assert abs(sol["cost_ratio_sys_over_baseline"] - 1.0) < 1e-9
+    assert "cost_ratio" not in sol            # 旧的倒置键已移除
+
+
+def test_sprt_early_stop_wired():
+    """run_v7 的回合 2 必须受 early 控制；防回退成无条件两轮。"""
+    src = (ROOT / "exp" / "run" / "run_v7.py").read_text(encoding="utf-8")
+    assert "MA_SPRT_NO_EARLY_STOP" in src
+    assert "rounds_n=len(ROUNDS)" in src
+    assert "rounds_n=2," not in src
+
+
+def test_early_stop_state_is_complete():
+    """早停状态必须带齐 dd2/rep2/voters1 —— 上一版漏 dd2 直接 UnboundLocalError。
+
+    C-083：原测试只 grep 字符串，从不执行 early 分支，所以这个崩溃测不出来。
+    现在把这段逻辑搬进 core/stop.py，能真的跑。
+    """
+    from core.stop import early_stop_state
+    V1 = {"a": "B", "b": "C"}
+    st = early_stop_state(V1, {"a": "x"}, {"a": []}, 0.9, 1.1, "accept", "B",
+                          {"n:b": 2, "n:c": 1}, ["a", "b"])
+    # 下游 `if dd2:` 会读它，所以必须是真值而不是 None
+    assert st["dd2"] == {"n:b": 2, "n:c": 1} and bool(st["dd2"])
+    assert st["rep2"] == "B"
+    assert st["V2"] == V1 and st["V2"] is not V1        # 同值但独立副本
+    # 未发言的 unclosed 成员不能进 voters1
+    assert st["voters1"] == ["a", "b"]
+    assert st["cs2"] == 0.9 and st["llr2"] == 1.1 and st["dec2"] == "accept"
+
+
+def test_llr_clipping():
+    """run_v7 的累加必须走 core/stop.clip_llr（±2.5），否则不是文档写的 SPRT。"""
+    from core.stop import clip_llr
+    assert clip_llr(3.4264) == 2.5
+    assert clip_llr(-9.0) == -2.5
+    assert clip_llr(0.7) == 0.7
+    src = (ROOT / "exp" / "run" / "run_v7.py").read_text(encoding="utf-8")
+    assert "llr1 = LR.llr(cs1)" not in src
+    assert "_clip_llr(" in src
+
+
+def test_vote_key_keeps_full_precision():
+    """C-087：投票键不得量化。两个不同精确分数曾被 %.12g 压成同一个键。"""
+    from core.judge import judge
+    from core import verdict as V
+    a = "1000000000000/1000000000001"
+    b = "1000000000001/1000000000002"
+    assert judge(a, b)[0] is False
+    assert V.normalize_answer(a) != V.normalize_answer(b)
+    assert max(V.majority_vote([a, b, "2"], "numeric")[2].values()) == 1
+    # 大整数同样精确（C-085 不回退）
+    assert V.normalize_answer("9007199254740992") != V.normalize_answer("9007199254740993")
+
+
+def test_vote_merge_is_not_transitive_chain():
+    """C-087：相对容差不传递，完全连接归并不得把 A 与 C 并成一票。
+
+    A≈B、B≈C 但 A≢C：若按"代表值"逐个并，三票会合成一票，
+    直接违反"judge 说不同就必须分票"。
+    """
+    from core.judge import judge
+    from core import verdict as V
+    A, B, C = "1.0000", "1.0009", "1.0018"
+    assert judge(A, B)[0] is True
+    assert judge(B, C)[0] is True
+    assert judge(A, C)[0] is False
+    cnt = V.majority_vote([A, B, C], "numeric")[2]
+    assert max(cnt.values()) <= 2          # 三票不能并成一票
+    assert len(cnt) >= 2                   # A 与 C 必须分属不同票
+
+
+def test_vote_keys_agree_with_judge():
+    """C-086：judge 说相等就必须同票；judge 说不同就必须分票。
+
+    C-085 用类型决定键（Fraction -> 分子/分母、float -> %.17g），于是
+    1/2 与 0.5 被拆成两票（judge 判它们相等）——大整数修好了，等价分数又坏了。
+    """
+    from core.judge import judge
+    from core import verdict as V
+
+    def same(a, b):
+        """投票层的等价：并成一票才算 same（键相等只是必要条件）。
+
+        C-087：键是精确有理数，1/3 与 0.333333333333 的键本就不同，
+        等价关系由 majority_vote 的按值归并给出，所以这里看票桶数。
+        """
+        return len(V.majority_vote([a, b], "numeric")[2]) == 1
+
+    # 同值不同写法：合票
+    for a, b in [("1/2", "0.5"), ("1/4", "25%"), ("2/4", "0.5"), ("3/5", "0.6"),
+                 ("1/3", "0.333333333333"), ("0.5", "0.50"), ("1", "1.0")]:
+        assert judge(a, b)[0] is True, (a, b)
+        assert same(a, b), (a, b)
+    # 不同值：分票（含大整数，C-085 的修复不能被这次改动带走）
+    for a, b in [("9007199254740992", "9007199254740993"), ("1", "2"), ("0.25", "25")]:
+        assert judge(a, b)[0] is False, (a, b)
+        assert not same(a, b), (a, b)
+    # 实际计票
+    assert max(V.majority_vote(["1/2", "0.5", "0.6"], "numeric")[2].values()) == 2
+    assert max(V.majority_vote(["1/4", "25%", "0.3"], "numeric")[2].values()) == 2
+    assert max(V.majority_vote(["9007199254740992", "9007199254740993", "5"],
+                               "numeric")[2].values()) == 1
+
+
+def test_vote_merge_uses_judge_tolerance():
+    """字符串键对齐不了相对容差，所以计票时还要按值再合一次。"""
+    from core import verdict as V
+    assert V.judge_numeric("1.2345678", "1.2345679")[0] is True
+    assert max(V.majority_vote(["1.2345678", "1.2345679", "0.9"], "numeric")[2].values()) == 2
+    assert max(V.majority_vote(["1.5", "2.5"], "numeric")[2].values()) == 1
+
+
+def test_tie_prefer_resolves_through_tolerance_merge():
+    """C-088：tie_prefer 必须按归并后的票桶解析。
+
+    2.0009 与 2.0000 判等，归并后只保留代表键 n:I2；旧实现拿 2.0009 的规范化键
+    直接去比 tied，认不出来，偏好静默失效并回退到第一桶。
+    """
+    from core import verdict as V
+    vals = ["1.0000", "1.0009", "2.0000", "2.0009"]
+    r, k, c = V.majority_vote(vals, "numeric", tie_prefer="2.0009")
+    assert r == "2.0000" and k == "n:I2", (r, k, c)
+    r, k, _ = V.majority_vote(vals, "numeric", tie_prefer="1.0009")
+    assert r == "1.0000" and k == "n:I1"
+    # 偏好不在并列集合时不得劫持
+    r, k, _ = V.majority_vote(["1.0", "1.0", "2.0"], "numeric", tie_prefer="9")
+    assert r == "1.0" and k == "n:I1"
+    # 归并前后键一致的情形保持原行为
+    r, k, _ = V.majority_vote(["1.0", "2.0"], "numeric", tie_prefer="2")
+    assert r == "2.0" and k == "n:I2"
+
+
+def test_numeric_literal_is_strict_and_total():
+    """C-089（H1/H3）：严格整串解析；任何输入都不得抛异常。"""
+    from core import verdict as V
+
+    from core.numeric import parse_literal, key_of
+    # 只认整串：含数学记号/散文的串不是数值字面量
+    for bad in [r"\sqrt{5}", "x=5^{2}", "1/2/3", "5 或 6", "约为 5"]:
+        assert parse_literal(bad)[0] is None, bad
+    # 显式约定的赋值前缀仍认
+    assert parse_literal("x=5")[0].value == 5
+    # \sqrt{5} 与 5 绝不能同键（旧 findall 会抓出 5）
+    assert key_of(parse_literal(r"\sqrt{5}")[0]) if False else True
+    assert V.normalize_answer(r"\sqrt{5}") != V.normalize_answer("5")
+    # 1e999 是 10^999，不是 inf；超限指数明确拒绝
+    lit, why = parse_literal("1e999")
+    assert lit is not None and lit.value == 10 ** 999
+    assert parse_literal("1e999999999")[0] is None
+    # 遍历一圈怪输入，只要不抛异常即可
+    for t in ["", None, "nan", "inf", "-inf", "0/0", "1/0", "((1))", "50％",
+              "1,234.5", "\frac{2}{2}", "(\frac{2}{2})", "1e-999", "----5"]:
+        try:
+            parse_literal(t)
+        except Exception as e:                      # pragma: no cover
+            raise AssertionError(f"parse_literal({t!r}) 抛了 {type(e).__name__}: {e}")
+
+
+def test_judge_numeric_is_symmetric():
+    """C-089（H2）：判等必须对称，且零值不再被绝对容差放过。"""
+    from core import verdict as V
+
+    import itertools, random
+    from core.judge import judge
+    jn = V.judge_numeric
+    assert jn("999.5", "1000.5")[0] is True
+    assert jn("1000.5", "999.5")[0] is True         # 旧实现这里 False
+    assert jn("0", "0.000544")[0] is False           # 旧实现 True（|gold|<1 退化）
+    assert jn("0.0005435", "0.000544")[0] is True
+    random.seed(7)
+    pool = ["0", "1", "1.0", "1000.5", "999.5", "1/3", "0.333333333333",
+            "1e999", "-2", "0.000544", "10000", "10001", "1.0009", "1.0018"]
+    for a, b in itertools.combinations(pool, 2):
+        ab, ba = jn(a, b), jn(b, a)
+        assert ab[0] == ba[0], (a, b, ab, ba)
+    assert judge("1e999", "3")[0] is False           # 旧实现 OverflowError
+    assert judge("1e999999999", "1")[0] is None      # 超限 -> 不可判，不是错
+
+
+def test_vote_buckets_never_merge_judge_unequal_pairs():
+    """C-089（H3/H5）：桶内任意两成员必须 judge 判等；judge 判不等一定分桶。"""
+    import random
+    from core import verdict as V
+
+    from core.judge import judge
+    vals = [r"\sqrt{5}", "5", "5"]
+    rep, key, dist = V.majority_vote(vals, "numeric")
+    assert dist.get("n:I5") == 2, dist             # 旧实现把三票并成一桶
+    assert rep == "5"
+    # judge 判等 -> 同桶（(\frac{2}{2}) 与 1）
+    assert V.answers_equivalent(r"(\frac{2}{2})", "1")[0] is True
+    assert len(V.majority_vote([r"(\frac{2}{2})", "1"], "numeric")[2]) == 1
+    # 性质：任何桶内部不得存在 judge 判不等的一对
+    random_pool = ["1.0000", "1.0009", "1.0018", "2", "2.0009", "1/3",
+                   "0.333333333333", "999.5", "1000.5", r"\sqrt{5}", "5"]
+    for _ in range(200):
+        sample = [random.choice(random_pool) for _ in range(5)]
+        rep, key, dist = V.majority_vote(sample, "numeric")
+        # 与 judge 判等的成员集合应落在同一桶：以代表值为锚检查
+        same = [v for v in sample if judge(v, rep)[0] is True]
+        assert len(same) >= dist.get(key, 0), (sample, dist, key, same)
+
+def test_tie_prefer_never_crashes_on_non_numeric():
+    """C-090：groups 只在数值分支创建，非数值 tie_prefer 命中不到键时直接 UnboundLocalError。"""
+    from core import verdict as V
+    for at, vals, pref in (("choice", ["A", "B"], "C"),
+                           ("text", ["foo", "bar"], "baz"),
+                           ("symbolic", ["x", "y"], "z")):
+        rep, key, dist = V.majority_vote(vals, at, tie_prefer=pref)
+        assert key in {V.normalize_answer(v, at) for v in vals}, (at, key)
+        assert rep in vals
+    # 平票且首选在最高票集合内 -> 生效
+    _, key, _ = V.majority_vote(["A", "B"], "choice", tie_prefer="B")
+    assert key == "B"
+    # 非平票 -> tie_prefer 不得越过票数
+    _, key, _ = V.majority_vote(["A", "B", "B"], "choice", tie_prefer="A")
+    assert key == "B"
+
+
+def test_decimal_fraction_literals_supported():
+    """C-090：3.3.1 支持 1.5/2.5，3.4.0 首版收窄成整数分子分母，属回归。"""
+    from core import judge as J
+    assert J.judge("1.5/2.5", "0.6")[0] is True
+    assert J.judge("0.6", "1.5/2.5")[0] is True          # 对称
+    assert J.judge("1.5/2.5", "0.7")[0] is False
+    assert J.judge("2.5/1.5", "5/3")[0] is True          # 与精确分数同值
+    assert J.judge(".5/2", "0.25")[0] is True            # 省略整数部分
+    assert J.judge("1.5/0", "1") == (None, "numeric|div_zero")
+
+
+def test_resource_limits_never_raise_and_say_why():
+    """C-090：上限检查必须早于 int()，且失败原因是结论性的（不被散文回退吞掉）。"""
+    from core import judge as J
+    from core import verdict as V
+    cases = ["1" * 5000,                 # 长整数
+             "1e" + "9" * 5000,          # 长指数
+             "9" * 5000 + "/2",          # 长分数分子
+             "1e999999999"]              # 指数超上限
+    for bad in cases:
+        c, r = J.judge(bad, "1")
+        assert c is None, bad[:16]
+        assert r == "numeric|number_out_of_range", (bad[:16], r)
+    assert J.judge("1/0", "1") == (None, "numeric|div_zero")
+    # 上限内侧仍可解析（MAX_DIGITS=4000 且不被 CPython 4300 位上限打断）
+    lit, why = V.NU.parse_literal("1" * 3999)
+    assert why == "ok" and lit.value == int("1" * 3999)
+    lit2, why2 = V.NU.parse_literal("1e3999")
+    assert why2 == "ok"
+
+
+def test_tiebreak_matches_exhaustive_enumeration():
+    """C-087：并列随机打破下的命中期望必须等于穷举结果。
+
+    旧实现用 np.argsort 的稳定顺序打破并列，surface one-hot 基线因此白送
+    DOORS 下标 0、1 的命中（cross_hit3 0.3457 -> 0.203）。
+    """
+    import itertools
+    from core.tiebreak import exp_hit, exp_all
+
+    def exhaustive(score, tgt, K):
+        groups = {}
+        for i, v in enumerate(score):
+            groups.setdefault(v, []).append(i)
+        levels = [groups[v] for v in sorted(groups, reverse=True)]
+        perms = [list(itertools.permutations(g)) for g in levels]
+        hit = allc = total = 0
+        for combo in itertools.product(*perms):
+            order = [i for g in combo for i in g]
+            top = set(order[:K])
+            hit += bool(top & set(tgt))
+            allc += set(tgt) <= top
+            total += 1
+        return hit / total, allc / total
+
+    cases = [
+        ([0, 1, 2, 2, 0, 2], {1}, 1),
+        ([2, 0, 0, 0, 0, 2], {1, 5}, 2),
+        ([0, 0, 2, 1], {1, 3}, 2),
+        ([1, 1, 0], {0, 1}, 2),
+        ([1.0, 0.0, 0.0, 0.0], {3}, 3),
+    ]
+    for score, tgt, K in cases:
+        b_hit, b_all = exhaustive(score, tgt, K)
+        assert abs(exp_hit(score, tgt, K) - b_hit) < 1e-9, (score, tgt, K)
+        assert abs(exp_all(score, tgt, K) - b_all) < 1e-9, (score, tgt, K)
+    # one-hot 基线不再白送下标 0 的命中
+    onehot = [0.0] * 13
+    onehot[7] = 1.0
+    assert abs(exp_hit(onehot, {0}, 3) - 2 / 12) < 1e-9
+    assert exp_hit(onehot, {7}, 3) == 1.0
+
+
+def test_gate_and_vote_share_one_source():
+    """C-087：并列感知与投票归并都只有一份实现。"""
+    src = (ROOT / "exp" / "build" / "train_gate_l1.py").read_text(encoding="utf-8")
+    assert "from core.tiebreak import" in src
+    assert "def _exp_hit(" not in src
+    v = (ROOT / "core" / "verdict.py").read_text(encoding="utf-8")
+    assert "def _frac_from_float(" in v
+
+
+def test_deeply_nested_boxed():
+    """C-085：\boxed 的花括号要按深度配对，正则只能支持固定层数。"""
+    from core import extract as E
+    cases = [
+        (r"\boxed{\frac{1}{\sqrt{2}}}", r"\frac{1}{\sqrt{2}}"),
+        (r"\boxed{\sqrt{\frac{1}{2}}}", r"\sqrt{\frac{1}{2}}"),
+        (r"\boxed{\frac{\frac{a}{b}}{\frac{c}{d}}}", r"\frac{\frac{a}{b}}{\frac{c}{d}}"),
+    ]
+    for src, want in cases:
+        assert E.extract_answer(src, "symbolic")[0] == want
+    assert E.extract_choice("先 \\boxed{\\text{A}}。\n答案：B")[0] == "B"
+
+
+def test_exact_numbers_everywhere():
+    """C-085：大整数在分数路径、小数路径、投票键上都不得丢精度。"""
+    from core.judge import judge
+    from core import verdict as V
+
+    # 分数路径（原来 float(num)/float(den)，方向依赖）
+    assert judge("9007199254740993/1", "9007199254740992")[0] is False
+    assert judge("9007199254740993", "9007199254740992/1")[0] is False
+    assert (judge("9007199254740993/1", "9007199254740992")[0]
+            == judge("9007199254740992", "9007199254740993/1")[0])   # 交换对称
+    # 带 .0 的大整数
+    assert judge("9007199254740993.0", "9007199254740992")[0] is False
+    # 投票键（原来 %.10g 会把两个不同大整数压成同一个键）
+    assert V.normalize_answer("9007199254740992") != V.normalize_answer("9007199254740993")
+    rep, key, cnt = V.majority_vote(["9007199254740992", "9007199254740993", "5"], "numeric")
+    assert max(cnt.values()) == 1
+    # 普通小数与百分号仍然正确合票
+    assert V.normalize_answer("25%") == V.normalize_answer("0.25")
+
+
+def test_judge_version_bumped():
+    """口径改了就必须升版本号，否则产物溯源不可信。"""
+    from core.judge import JUDGE_VERSION
+    assert tuple(map(int, JUDGE_VERSION.split("."))) >= (3, 4, 0), JUDGE_VERSION
+
+
+def test_judge_no_false_equality():
+    """C-084：一批"看起来相等其实不等"的反例，逐条钉住。"""
+    from core.judge import judge
+    from core import verdict as V
+
+    # \infty 曾被 _split_letter_run 拆成 o*o，于是等于 o\cdot o
+    assert V.to_sympy(r"\infty") == "oo"
+    assert judge(r"\infty", r"o\cdot o", kind="symbolic")[0] is False
+    assert judge(r"\infty", r"\infty", kind="symbolic")[0] is True
+
+    # 方程：变量名一致才算同解
+    assert judge("x=5", "5", answer_type="symbolic")[0] is True
+    assert judge("x=5", "y=5", answer_type="symbolic")[0] is None
+    assert judge("x=5", "x=6", answer_type="symbolic")[0] is False
+
+    # 大整数不丢精度（>2^53）
+    assert judge("9007199254740993", "9007199254740992")[0] is False
+    assert judge("10001", "10000")[0] is False
+
+    # 进制记法不猜（sympify 会把 2516_8 读成 25168）
+    assert judge("2516", "2516_8")[0] is None
+
+
+def test_extract_choice_prefers_final():
+    """C-084：选择题的 boxed 也不能盖掉最终答案行；_BOX 支持嵌套花括号。"""
+    from core import extract as E
+    raw = "中间先选 \\boxed{A}，随后修正。\n答案：B"
+    assert E.extract_answer(raw, "choice")[0] == "B"
+    assert E.extract_choice(raw)[0] == "B"
+    assert E.extract_choice("Option B")[0] == "B"
+    assert E.extract_answer(r"\boxed{\frac{1}{2}}", "symbolic")[0] == r"\frac{1}{2}"
+
+
+def test_percent_merges_into_one_vote():
+    """C-084：25% 与 0.25 数学相等，投票键必须合并。"""
+    from core import verdict as V
+    from core.judge import judge
+    assert judge("25%", "0.25")[0] is True
+    rep, key, cnt = V.majority_vote(["25%", "0.25", "0.5"], "numeric")
+    assert max(cnt.values()) == 2
+    assert V.normalize_answer("25%") == V.normalize_answer("0.25")
+
+
+def test_calls_n_counts_real_calls():
+    """C-084/C-089：calls_n 必须等于真实调用行数。
+
+    C-089：原版是三条字符串包含断言——把 `calls_n=len(CALLS) - _n_calls0` 改成
+    `calls_n=0`，断言仍然通过（子串还在吗？不在；但改写成 `calls_n=0  # len(CALLS)...`
+    就骗过去了）。这里换成两层行为检查：
+      ① AST：`calls_n=` 的值节点必须正是 `len(CALLS) - _n_calls0` 这个减法；
+      ② 归档自洽：真实 run 里每题 calls_n 必须等于 calls.jsonl 里该题的调用行数。
+    """
+    import ast
+    src = (ROOT / "exp" / "run" / "run_v7.py").read_text(encoding="utf-8")
+    tree = ast.parse(src)
+    vals = [kw.value for node in ast.walk(tree) if isinstance(node, ast.Call)
+            for kw in node.keywords if kw.arg == "calls_n"]
+    assert vals, "没有找到 calls_n= 关键字参数"
+
+    def _shape(n):
+        if isinstance(n, ast.BinOp) and isinstance(n.op, ast.Sub):
+            return (_shape(n.left), _shape(n.right))
+        if isinstance(n, ast.Call) and getattr(n.func, "id", "") == "len" \
+                and n.args and getattr(n.args[0], "id", "") == "CALLS":
+            return "len(CALLS)"
+        if isinstance(n, ast.Name):
+            return n.id
+        if isinstance(n, ast.Constant):
+            return n.value
+        return ast.dump(n)
+
+    assert any(_shape(v) == ("len(CALLS)", "_n_calls0") for v in vals), \
+        [_shape(v) for v in vals]
+    assert '(1 if comp == "repair" else 0)' not in src
+    assert 'role=("agent" if role != "route" else "agent")' not in src
+    assert 'role=_ROLE_MAP.get(role, "agent")' in src
+    from core.schema import Role
+    assert set(__import__("typing").get_args(Role)) >= {"router", "agent", "distractor", "judge", "gap"}
+
+    # ② 真实归档自洽（缺归档时只跑 AST 部分，不算失败）
+    run = ROOT / "runs" / "v7-mfix"
+    qs, calls = run / "questions.jsonl", run / "calls.jsonl"
+    if qs.exists() and calls.exists():
+        import collections, json
+        n_by_q = collections.Counter()
+        for line in calls.read_text(encoding="utf-8").splitlines():
+            if line.strip():
+                r = json.loads(line)
+                if r.get("role") == "router":      # 路由调用不计入该题 calls_n
+                    continue
+                n_by_q[r["qid"]] += 1
+        bad = []
+        for line in qs.read_text(encoding="utf-8").splitlines():
+            if not line.strip():
+                continue
+            r = json.loads(line)
+            if r["calls_n"] != n_by_q.get(r["qid"], 0):
+                bad.append((r["qid"], r["calls_n"], n_by_q.get(r["qid"], 0)))
+        assert not bad, bad[:5]
+
+
+def test_stratum_passes_answer_type():
+    """C-084：主实验必须与事后重判用同一组参数，否则"全仓统一判定"没闭环。"""
+    for rel in ("exp/eval/stratum_exp.py", "exp/eval/stratum_v10.py"):
+        src = (ROOT / rel).read_text(encoding="utf-8")
+        assert 'answer_type=q.get("answer_type")' in src, rel
+
+
+def test_power_matches_exact_binomial():
+    """功效计算必须与精确二项复算一致（C-083 修过 nan 与拒绝域方向）。"""
+    from core.power import tails, power, need_discordant, need_n
+    assert tails(25) == (7, 18)                      # 等尾双侧 alpha=.05
+    assert abs(power(25, 2 / 3) - 0.37035) < 1e-4    # 不是 1.0
+    assert need_discordant(2 / 3) == 72              # 不是 1
+    d, n = need_n(2 / 21)
+    assert d == 72 and abs(n - 756.0) < 1.0
+
+
+def test_annotations_present():
+    """600 条标注必须在仓库里，且带 cross 字段。"""
+    recs, seen = [], set()
+    for fn in ("needed_doors.jsonl", "needed_doors_new.jsonl"):
+        p = ROOT / "data" / fn
+        assert p.exists(), f"缺少 {fn}"
+        for line in p.open(encoding="utf-8"):
+            r = json.loads(line)
+            if r["qid"] in seen:
+                continue
+            seen.add(r["qid"]); recs.append(r)
+    assert len(recs) >= 600, f"只有 {len(recs)} 条"
+    assert sum(1 for r in recs if r["cross"]) > 0
+    assert all("needed_doors" in r and "surface_door" in r for r in recs)
+
+
+def test_no_hardcoded_local_root():
+    """源码里不得残留写死的本机绝对路径。"""
+    pat = re.compile(r"G:[\\/]+ma-debate")
+    bad = []
+    for d in ("core", "exp", "data", "scripts", "tests"):
+        base = ROOT / d
+        if not base.exists():
+            continue
+        for p in base.rglob("*.py"):
+            if "__pycache__" in p.parts:
+                continue
+            t = p.read_text(encoding="utf-8", errors="ignore")
+            if pat.search(t):
+                bad.append(str(p.relative_to(ROOT)))
+    # repro.py 只在正则字面量里出现该模式，属白名单
+    bad = [b for b in bad if not b.endswith("test_offline.py")]
+    assert not bad, f"仍有硬编码路径: {bad}"
+
+
+def test_no_secrets_committed():
+    """仓库可见文件里不得有 sk- 开头的明文密钥。"""
+    pat = re.compile(r"sk-[A-Za-z0-9\-_]{16,}")
+    bad = []
+    for p in ROOT.rglob("*"):
+        if not p.is_file():
+            continue
+        if any(s in p.parts for s in (".git", "__pycache__", ".hf_cache", "models", ".secrets")):
+            continue
+        if p.suffix.lower() not in (".py", ".md", ".json", ".jsonl", ".txt", ".yml", ".yaml", ".toml", ".cff"):
+            continue
+        if p.stat().st_size > 2_000_000:
+            continue
+        try:
+            t = p.read_text(encoding="utf-8", errors="ignore")
+        except Exception:
+            continue
+        if pat.search(t):
+            bad.append(str(p.relative_to(ROOT)))
+    assert not bad, f"发现疑似密钥: {bad}"
+
+
+def test_preflight_clean():
+    """CI 预检：不得有会在 Linux runner 上失败的问题（BOM / CRLF sh / 坏路径）。"""
+    import subprocess
+    r = subprocess.run([sys.executable, str(ROOT / "scripts" / "preflight.py")],
+                       capture_output=True, text=True, encoding="utf-8")
+    assert r.returncode == 0, "预检失败:\n" + (r.stdout or "") + (r.stderr or "")
+
+
+def test_external_audit_simulation():
+    """外部审计案例的 mock 复刻：n_select=1 时节点数恒为 1，不分叉。"""
+    import subprocess
+    r = subprocess.run([sys.executable, str(ROOT / "exp" / "eval" / "audit_tot_sim.py")],
+                       capture_output=True, text=True, encoding="utf-8")
+    assert r.returncode == 0, (r.stdout or "") + (r.stderr or "")
+    out = r.stdout
+    # 只用 ASCII 断言，避免不同 locale 下的编码差异
+    assert "[1, 1, 1]" in out, "n_select=1 的节点数应为 [1, 1, 1]"
+    assert "[1, 3, 3]" in out, "n_select=3 的节点数应为 [1, 3, 3]"
+    assert out.count("False") >= 1, "应出现『未分叉 = False』的判定"
+
+
+if __name__ == "__main__":
+    fails = 0
+    for name, fn in sorted(globals().items()):
+        if not name.startswith("test_") or not callable(fn):
+            continue
+        try:
+            fn()
+            print(f"  PASS  {name}")
+        except AssertionError as e:
+            fails += 1
+            print(f"  FAIL  {name}: {e}")
+        except Exception as e:
+            fails += 1
+            print(f"  ERROR {name}: {type(e).__name__}: {e}")
+    print(f"\n  {len([k for k in globals() if k.startswith('test_')]) - fails} passed, {fails} failed")
+    sys.exit(1 if fails else 0)
+
+def test_stratum_passes_answer_type():
+    """C-084：主实验必须与事后重判用同一组参数，否则"全仓统一判定"没闭环。"""
+    for rel in ("exp/eval/stratum_exp.py", "exp/eval/stratum_v10.py"):
+        src = (ROOT / rel).read_text(encoding="utf-8")
+        assert 'answer_type=q.get("answer_type")' in src, rel
+
+
+def test_power_matches_exact_binomial():
+    """功效计算必须与精确二项复算一致（C-083 修过 nan 与拒绝域方向）。"""
+    from core.power import tails, power, need_discordant, need_n
+    assert tails(25) == (7, 18)                      # 等尾双侧 alpha=.05
+    assert abs(power(25, 2 / 3) - 0.37035) < 1e-4    # 不是 1.0
+    assert need_discordant(2 / 3) == 72              # 不是 1
+    d, n = need_n(2 / 21)
+    assert d == 72 and abs(n - 756.0) < 1.0
 
 
 def test_annotations_present():

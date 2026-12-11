@@ -71,7 +71,10 @@ for q in qids:
     row = {"qid": q, "gold": gold, "vals": vals}
     for name, members in COMBOS.items():
         present = [vals.get(m) for m in members]
-        pick = vote(present, tie_prefer=vals.get("a_kimi"))
+        # C-082：旧式无条件把 a_kimi 当平票偏好，即使它不在该组合里，
+        # 于是 1 票的 Kimi 可以替 3 个成员决定答案。
+        tp = vals.get("a_kimi") if "a_kimi" in members else None
+        pick = vote(present, tie_prefer=tp)
         row[name] = judge(pick, gold)
         row[name + "_pick"] = pick
     rows.append(row)

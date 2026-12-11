@@ -65,8 +65,11 @@ def cost_of_n(n):
     return n * 600
 sys_cost = 3 * 600          # 系统每题约 3 次 600 加权 token
 sol = cost.solve_equal_cost_n(cost_of_n, sys_cost, tol=0.05)
-N_star = sol["n"] if isinstance(sol, dict) and "n" in sol else 3
-print(f"\n  N(E2) 由等成本求解：N={N_star}  解详情={sol}")
+if not isinstance(sol, dict) or "N_star" not in sol:
+    raise RuntimeError(f"solve_equal_cost_n 返回结构异常: {sol!r}")
+N_star = sol["N_star"]
+print(f"\n  N(E2) 由等成本求解：N={N_star}  质量={sol['equal_cost_quality']}"
+      f"  相对偏差={sol['rel_gap']:.3f}  解详情={sol}")
 
 # ---- 超时阈值：从已有 run 的 latency（若无则用实测默认）----
 lat = []
