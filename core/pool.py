@@ -81,7 +81,10 @@ class DisciplinePool:
             rate = self.effective_rate(l)
             mid = abs(rate - 0.5)
             rec = self.turn - self.last_seen.get(l, -999)
-            return (rec > 20, mid, -rec)
+            # v1.2.0：注释要的是"最近未分发"优先，旧式 (rec > 20, mid, -rec) 升序
+            # 会把 True 排在后面，于是偏好刚用过的人；-rec 又偏好 rec 最大者。
+            # 现改为：陈旧优先（rec<=20 -> 1，排在后面），同档内 mid 小者先，再按 rec 大者先。
+            return (rec <= 20, mid, -rec)
         rest.sort(key=dist_key)
         distractors = rest[:n_dist]
         return {"selected": picked, "distractors": distractors,

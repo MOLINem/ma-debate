@@ -44,8 +44,19 @@ class Gate(nn.Module):
 
 
 ceval = [s for s in samples if s["source"] == "ceval" and s["y_disc"] >= 0]
-tr = [s for s in ceval if (hash(s["qid"]) % 100) >= 15]
-va = [s for s in ceval if (hash(s["qid"]) % 100) < 15]
+_B = {s["qid"]: _stable_bucket(s["qid"]) for s in ceval}
+tr = [s for s in ceval if _B[s["qid"]] >= 15]
+va = [s for s in ceval if _B[s["qid"]] < 15]
+
+def _stable_bucket(qid, mod: int = 100) -> int:
+    """qid 的稳定分桶。
+
+    C-083：Python 的 hash() 对 str 逐进程加盐，同一 qid 在两个进程里落不同折
+    （实测 MTL 验证集从 429 题变成 441 题），固定随机种子也治不了。
+    """
+    import hashlib
+    return int(hashlib.md5(str(qid).encode("utf-8")).hexdigest()[:8], 16) % mod
+
 ood = [s for s in samples if s["source"] in ("math500", "mmlupro") and s["y_disc"] >= 0]
 print(f"ceval train={len(tr)} val={len(va)}  ood={len(ood)}")
 

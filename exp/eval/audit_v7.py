@@ -5,7 +5,7 @@ def _R(s):
     return str(_ROOT / str(s).lstrip("\\/").replace("\\", "/"))
 # -*- coding: utf-8 -*-
 """v7 验收：逐条确认原始设计的 15 项是否真的进入执行路径（以 v7 日志为准）。"""
-import json, pathlib, collections
+import json, pathlib, collections, re
 import os
 RUN = os.environ.get("MA_RUN", "v7-mfix")
 R = pathlib.Path(_R(r"runs")) / RUN
@@ -29,8 +29,25 @@ rv = collections.Counter(x["round"] for x in rd)
 row("①", "多轮辩论 R>=2", f"round 分布 {dict(rv)}", set(rv) >= {0, 1})
 dec = collections.Counter(x["decision"] for x in rd)
 ap = [x["A_prime"] for x in rd]
-row("②", "SPRT 终止", f"decision={dict(dec)} A'={ap[0] if ap else 0:.2f}",
-    any(a and a > 0 for a in ap))
+# C-082：旧检查只验 A'>0。A' 由 alpha/beta 算出的常数，恒正，这条永远 OK。
+# 真检查：每一轮的 decision 必须与 llr_cum 相对 A'/B' 的位置一致。
+def _dec_ok(x):
+    """decision 与 llr_cum 是否自洽。
+
+    C-083：旧实现不认 "continue"——它和 round_cap 一样只是"还没越界"，
+    漏掉就地把所有未终止轮次算成不一致。
+    """
+    d, c = x["decision"], x["llr_cum"]
+    if d == "accept":
+        return c >= x["A_prime"]
+    if d == "reject":
+        return c <= x["B_prime"]
+    return x["B_prime"] < c < x["A_prime"]      # continue / round_cap
+
+
+_consistent = sum(1 for x in rd if _dec_ok(x))
+row("②", "SPRT 终止", f"decision={dict(dec)} 门槛一致 {_consistent}/{len(rd)}",
+    _consistent == len(rd) and bool(dec.get("accept") or dec.get("reject")))
 _rdt = [json.loads(l) for l in (RT / "rounds.jsonl").open(encoding="utf-8")] if (RT / "rounds.jsonl").exists() else []
 to = sum(1 for x in rd for p in x["positions"] if p["timed_out"]) + \
      sum(1 for x in _rdt for p in x["positions"] if p["timed_out"])
@@ -68,12 +85,28 @@ row("⑫", "语义扩散召回", f"扩散命中的题 {ndiff}/{len(rt)}", ndiff 
 expl = sum(1 for x in rt if (x["gap_flags"] or {}).get("explored"))
 row("⑬", "探索名额", f"explored 标记 {expl}/{len(rt)}", expl > 0)
 params = json.loads(pathlib.Path(_R(r"runs\params.json")).read_text(encoding="utf-8"))
-row("⑭", "自报置信度校准", f"似然比由 359 条真实 (score,correct) 拟合；"
-    f"决策 {dict(dec)}", True)
+# C-082：旧检查字面量 True，什么都没验。
+# 真检查：llr_delta 必须随 consensus_score 单调，且用到了 score 的多于一个取值。
+_pairs = [(x["consensus_score"], x["llr_delta"]) for x in rd]
+_mono = all(_pairs[i][1] <= _pairs[i + 1][1] + 1e-12
+            for i in range(len(_pairs) - 1) if _pairs[i][0] <= _pairs[i + 1][0])
+row("⑭", "自报置信度校准", f"(score,llr) 单调={_mono}；"
+    f"score 取值 {len({round(cs, 6) for cs, _ in _pairs})} 个；决策 {dict(dec)}",
+    _mono and len({round(cs, 6) for cs, _ in _pairs}) > 1)
+# C-082：旧检查字面量 True。归档里没有"这些数由哪段代码、在哪些数据上算出"的记录，
+# 于是"参数由数据校准"这条无法从产物验证 —— 如实报 MISS，而不是假装 OK。
+_prov = [k for k in ("provenance", "_source", "fitted_on", "derived_by") if k in params]
 row("⑮", "参数由数据校准", f"K={params['K']} M窗={params['M_window']} N={params['N_e2']} "
-    f"超时={params['timeout_ms_p95']}ms n_dist={params['n_distractors']}", True)
+    f"超时={params['timeout_ms_p95']}ms n_dist={params['n_distractors']}；"
+    f"来源字段={'有 ' + str(_prov) if _prov else '无'}", bool(_prov))
 print("=" * 92)
 print("\n额外读数：")
 print(f"  改判/投票数 见运行日志；questions.rounds_n 分布 "
       f"{dict(collections.Counter(x['rounds_n'] for x in qs))}")
-print(f"  calls 按 role 分布 {dict(collections.Counter(c['call_id'].split(':')[2] for c in cl if len(c['call_id'].split(':'))>2))}")
+# C-083：call_id 形如 "{qid}:r{round}:{role}:{model}[:{seq}]"，而 qid 自带冒号，
+# 原来取 split(':')[2] 拿到的是 qid 片段。改成从右侧结构里取 role。
+_roles = collections.Counter()
+for _c in cl:
+    _m = re.search(r":r\d+:([A-Za-z_]+):", _c["call_id"])
+    _roles[_m.group(1) if _m else "?"] += 1
+print(f"  calls 按 role 分布 {dict(_roles)}")

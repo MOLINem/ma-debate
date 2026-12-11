@@ -49,6 +49,58 @@ def fit_beta_lr(scores: Sequence[float], useful: Sequence[int],
         return BetaLR(1, 1, 1, 1, n, False, f"fit_failed:{type(e).__name__}")
 
 
+# ---------------------------------------------------------------- 限幅与早停状态
+MAX_ABS_LLR = 2.5
+
+
+def clip_llr(d: float, max_abs: float = MAX_ABS_LLR) -> float:
+    """单轮似然比的限幅。
+
+    C-083：`SPRT.step()` 内部一直有这一步（见 C-016），但 exp/run/run_v7.py 直接
+    累加 beta_lr.llr() 绕过了它——归档 48 条轮次里 36 条 |llr_delta| > 2.5，
+    最大 3.4264。也就是说 v7 实际跑的不是文档所述的那个 SPRT。
+    """
+    return max(-max_abs, min(max_abs, float(d)))
+
+
+def round1_reachable(bounds: dict, max_abs_llr: float = MAX_ABS_LLR,
+                     which: str = "raw") -> dict:
+    """回合 1 能不能触发 accept / reject。
+
+    C-089（H4）：单轮 LLR 被限幅到 ±max_abs_llr，边界若能超出这个范围，对应方向
+    在回合 1 就不可达。**仓库里同时存在两套边界，必须分清**：
+      * `corr.inflate_boundaries` 给出 A/B（原始）与 A'/B'（按 ICC 膨胀后）；
+      * `exp/run/run_v7.py` 的行内判定用的是 **A/B 原始**边界；
+      * `SPRT.step()` 用的是 **A'/B' 膨胀**边界。
+    实测 A=2.8904 / B=-2.2513 / A'=3.9313 / B'=-3.0621 / clip=2.5：
+      原始边界 -> 回合 1 可以 reject，不能 accept；
+      膨胀边界 -> 回合 1 **两个方向都不可达**（SPRT.step 的早停分支实际是死代码）。
+    修法不是调大 max_abs_llr 去"救活"它（那要重做整套校准），而是把可达性算出来、
+    写进日志、钉进测试，并让日志区分"真的省一轮"与"跑满两轮后 accept"。
+    """
+    hi = bounds["A_prime"] if which == "prime" else bounds["A"]
+    lo = bounds["B_prime"] if which == "prime" else bounds["B"]
+    return {"pair": which, "accept": max_abs_llr >= hi, "reject": -max_abs_llr <= lo,
+            "hi": hi, "lo": lo}
+
+
+def early_stop_state(V1, X1, D1, cs1, llr1, dec1, rep1, dd1, voters0):
+    """SPRT 在回合 1 就终止时的完整状态。
+
+    单独成函数是为了能被离线单测：C-083 上一版只把 rep2 带过去，漏了 dd2，
+    下游 `if dd2:` 在第一个早停题上就会 UnboundLocalError。
+
+    语义：
+      * 回合 2 不执行，V2/X2/D2 与回合 1 同值（不是空字典）；
+      * cs2/llr2/dec2 沿用回合 1；
+      * voters1 只含真正发过言的 voters0 —— 被拉入的 unclosed 成员本轮没有发言，
+        不能进 agents_used / calls_n / POOL.update，否则会被记成"失败"。
+    """
+    return {"V2": dict(V1), "X2": dict(X1), "D2": dict(D1),
+            "cs2": cs1, "llr2": llr1, "dec2": dec1,
+            "rep2": rep1, "dd2": dd1, "voters1": list(voters0)}
+
+
 class SPRT:
     """F-3：拟合不可用则整体禁用，退回固定轮数；不许用 logit 兜底。"""
 

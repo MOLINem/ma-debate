@@ -49,24 +49,21 @@ def run_cost(calls: Iterable[CallRec]) -> float:
 
 def solve_equal_cost_n(cost_of_n, c_sys: float, tol: float = 0.05,
                        n_max: int = 64) -> dict:
-    """口径一 1.4：解出等成本基线样本数 N*。不许手挑。"""
-    best = None
-    for n in range(1, n_max + 1):
-        c = cost_of_n(n)
-        d = abs(c - c_sys)
-        rel = d / c_sys if c_sys > 0 else float("inf")
-        if rel <= tol:
-            best = (n, c, rel, "exact")
-            break
-    if best is None:
-        cands = [(abs(cost_of_n(n) - c_sys) / max(c_sys, 1e-12), n, cost_of_n(n))
-                 for n in range(1, n_max + 1)]
-        rel, n, c = min(cands)
-        quality = "approximate" if rel <= 0.10 else "out_of_tolerance"
-        best = (n, c, rel, quality)
-    n, c, rel, q = best
+    """口径一 1.4：解出等成本基线样本数 N*。不许手挑。
+
+    v1.2.0：改为扫全区间取全局最小相对偏差。
+    旧实现 `break` 在第一个落在 ±tol 内的 n，得到的是"第一个够近的"，
+    不是"最接近的"；在成本关于 n 非单调时（缓存命中、批量折扣）会给出偏离更远的解。
+    """
+    cands = [(abs(cost_of_n(n) - c_sys) / c_sys if c_sys > 0 else float("inf"), n)
+             for n in range(1, n_max + 1)]
+    rel, n = min(cands)
+    c = cost_of_n(n)
+    quality = "exact" if rel <= tol else ("approximate" if rel <= 0.10 else "out_of_tolerance")
     return {"N_star": n, "C_baseline": c, "rel_gap": rel,
-            "equal_cost_quality": q, "cost_ratio": c / c_sys if c_sys > 0 else None,
+            "equal_cost_quality": quality,
+            # METRICS.md:19 定义的是 C_sys / C_baseline，旧实现写反了
+            "cost_ratio_sys_over_baseline": (c_sys / c) if c > 0 else None,
             "cost_model_version": COST_MODEL_VERSION}
 
 

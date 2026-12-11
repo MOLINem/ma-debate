@@ -16,14 +16,17 @@ from typing import Any, Literal, Optional
 
 from pydantic import BaseModel, ConfigDict, Field, ValidationError
 
-SCHEMA_VERSION = "1.4.0"
+SCHEMA_VERSION = "1.5.0"
 COST_MODEL_VERSION = "cm-2026-01"
 VERDICT_VERSION = "1.1.0"
 CORR_VERSION = "1.0.1"
 
 AnswerType = Literal["numeric", "choice", "symbolic", "code", "open"]
 Role = Literal["router", "agent", "distractor", "judge", "adjudicator", "gap", "embed"]
-StopBy = Literal["sprt_accept", "sprt_reject", "round_cap", "timeout", "error"]
+# C-089（H4）：早停要能区分"回合 1 就停"（真省一轮）与"跑满两轮才 accept"（不省调用）。
+# 旧标签 sprt_accept/sprt_reject 保留，用于读历史归档（extra="forbid"，不能删）。
+StopBy = Literal["sprt_accept", "sprt_reject", "round_cap", "timeout", "error",
+                 "sprt_accept_r1", "sprt_reject_r1", "sprt_accept_r2", "sprt_reject_r2"]
 Tier = Literal["t1", "t2", "t3"]
 Decision = Literal["continue", "accept", "reject", "round_cap"]
 Participant = Literal["agent", "distractor", "gap"]
@@ -175,6 +178,8 @@ class QuestionResult(_Base):
     latency_ms: int
     agents_used: list[str]
     clusters_used: list[str]
+    early_stop_round: Optional[int] = None          # C-089: 真正提前停止的回合（1-based）
+    calls_saved_by_early_stop: int = 0              # C-089: 因早停省掉的成员调用数
     true_labels: list[str] = Field(default_factory=list)   # v1.4.0: 层级标签真值
     total_tokens: int = 0                                   # v1.4.0: 加权 token 合计
     question_text: str = ""                                 # v1.4.0

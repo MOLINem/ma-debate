@@ -20,8 +20,14 @@ for k in common:
 n = len(common)
 print(f"配对题目 n={n}")
 print(f"  都对 {tab['both_ok']}  都错 {tab['both_bad']}  E2独对 {tab['e2_only']}  E3独对 {tab['e3_only']}")
-print(f"  E2 准确率 = {(tab['both_ok']+tab['e2_only'])/n:.1%}")
-print(f"  E3 准确率 = {(tab['both_ok']+tab['e3_only'])/n:.1%}")
+# C-083：准确率分母原先含 None（不可判），而下面 McNemar 又排除 None，
+# 两个数不同源。这里同时给"可判题"口径与"含不可判"口径。
+n_dec = n - tab["unjudged"]
+print(f"  E2 准确率 = {(tab['both_ok']+tab['e2_only'])/n_dec:.1%}  (可判 {n_dec} 题)")
+print(f"  E3 准确率 = {(tab['both_ok']+tab['e3_only'])/n_dec:.1%}  (可判 {n_dec} 题)")
+print(f"  含不可判的分母 {n} 题时为 "
+      f"{(tab['both_ok']+tab['e2_only'])/n:.1%} / {(tab['both_ok']+tab['e3_only'])/n:.1%}"
+      f"  —— 与 McNemar 不同源，不要混用")
 print(f"  不一致对 = {tab['e2_only']+tab['e3_only']}  ->  精确 McNemar p ≈ ", end="")
 k = min(tab['e2_only'], tab['e3_only']); n_d = tab['e2_only']+tab['e3_only']
 from math import comb

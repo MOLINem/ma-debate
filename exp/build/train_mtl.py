@@ -35,7 +35,17 @@ DIFF = 5
 
 
 def split_of(qid):
-    return "val" if (hash(qid) % 100) < 15 else "train"
+    return "val" if _stable_bucket(qid) < 15 else "train"
+
+def _stable_bucket(qid, mod: int = 100) -> int:
+    """qid 的稳定分桶。
+
+    C-083：Python 的 hash() 对 str 逐进程加盐，同一 qid 在两个进程里落不同折
+    （实测 MTL 验证集从 429 题变成 441 题），固定随机种子也治不了。
+    """
+    import hashlib
+    return int(hashlib.md5(str(qid).encode("utf-8")).hexdigest()[:8], 16) % mod
+
 
 
 tr = [s for s in samples if split_of(s["qid"]) == "train"]
@@ -123,6 +133,10 @@ def evaluate():
     acc_a = float((pa_[m2] == ya_[m2]).mean())
     # macro F1
     f1s = []
+    # C-083：y_disc=-1 是"无标签"，不是"第 -1 类"。旧写法把 (pred==c & y==-1)
+    # 全算成 c 的 FP，压低了归档 macro-F1。
+    _lab = yd_ >= 0
+    pd_, yd_ = pd_[_lab], yd_[_lab]
     for c in range(L):
         tp = int(((pd_ == c) & (yd_ == c)).sum()); fp = int(((pd_ == c) & (yd_ != c)).sum())
         fn = int(((pd_ != c) & (yd_ == c)).sum())

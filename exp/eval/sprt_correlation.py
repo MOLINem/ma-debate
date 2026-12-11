@@ -26,8 +26,11 @@ def sigmoid(x):
     return 1.0 / (1.0 + np.exp(-x))
 
 
-def gen_round_votes(state, m, lam, mu1=1.2, mu0=0.3, tau=0.8):
-    z = rng.normal()
+def gen_round_votes(state, m, lam, mu1=1.2, mu0=0.3, tau=0.8, z=None):
+    # C-087：z 是"题目级"潜在因子，必须在同一题的多个成员**和多个轮次**之间共享。
+    # 原实现每轮重抽，等于把跨轮相关抹平，测出来的误停率是独立情形。
+    if z is None:
+        z = rng.normal()
     mu = mu1 if state == 1 else mu0
     e = rng.normal(0, tau, m)
     p = sigmoid(mu + lam * z + e)
@@ -37,8 +40,9 @@ def gen_round_votes(state, m, lam, mu1=1.2, mu0=0.3, tau=0.8):
 def simulate(lam, m, state, bounds, lr):
     """返回 (是否接受, 轮数)。"""
     llr = 0.0
+    z = rng.normal()             # 本题的共享因子，所有轮次都用它
     for r in range(1, R_MAX + 1):
-        k = gen_round_votes(state, m, lam)
+        k = gen_round_votes(state, m, lam, z=z)
         cs = k / m
         llr += lr.llr(cs)
         if llr >= bounds["A_prime"]:

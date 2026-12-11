@@ -103,6 +103,7 @@ sem = {"ds": asyncio.Semaphore(8), "lo": asyncio.Semaphore(3), "km": asyncio.Sem
 STAT = collections.Counter(); CALLS = []; LASTERR = []; LASTOUT = []
 LAT = {k: collections.deque(maxlen=120) for k in ("ds", "lo", "km")}
 T_CUR = {"ds": 60.0, "lo": 90.0, "km": 90.0}
+T_SRC = {"ds": "default", "lo": "default", "km": "default"}   # C-089: 超时值从哪来
 
 def _do(mk_, text, mt):
     t0 = time.time()
@@ -220,6 +221,18 @@ LR, NP = fit_lr()
 ICC = 0.336
 bd = corr.inflate_boundaries(0.05, 0.10, 3, ICC)
 A, B, KINF = bd["A_prime"], bd["B_prime"], bd["k_inf"]
+
+# C-083：限幅与早停状态都在 core/stop.py 里（可离线单测）。
+# C-084：schema.Role 是固定 Literal，运行时的角色串（route/dist/sel/unclosed…）
+# 要映射进去；原来一律写 "agent"，真实角色只残留在 call_id 字符串里。
+_ROLE_MAP = {"route": "router", "router": "router",
+             "dist": "distractor", "distractor": "distractor",
+             "gap": "gap", "judge": "judge", "adjudicator": "adjudicator",
+             "repair": "adjudicator", "agent": "agent",
+             "sel": "agent", "unclosed": "agent", "embed": "embed"}
+
+from core.stop import (clip_llr as _clip_llr, early_stop_state,
+                       round1_reachable as _r1_reach, MAX_ABS_LLR as _MAX_LLR)
 print(f"似然比 n={NP} fitted={LR.fitted}；SPRT A'={A:.3f} B'={B:.3f} k_inf={KINF:.3f}", flush=True)
 
 def effective_n(voters, vals, rep):
@@ -239,6 +252,11 @@ async def main():
     hist_eff = collections.deque(maxlen=W_M)
     for i, q in enumerate(SEL):
         qid, at = q["qid"], q["answer_type"]
+        # C-084：calls_n 原按 "len(party0)+len(voters1)+(1 if comp=='repair')" 估，
+        # 但修复成功后 comp 会变成 repair+repaired、先裁决再修复是 judged+repair+repaired，
+        # 单独的 judge 调用也没算——成功的修复反而进不了 calls_n。
+        # 直接数本题新增的调用行，不再靠 comp 字符串推断。
+        _n_calls0 = len(CALLS)
         nch = len(q["choices"]) if q.get("choices") else None
         qtext = prompt.render_question(q); C = contract(at)
         POOL.turn = i
@@ -292,11 +310,21 @@ async def main():
         if T_FORCE > 0:
             for _k in ("ds", "lo", "km"):
                 T_CUR[_k] = T_FORCE
+                # C-090：强制覆盖要记 forced，否则 meta.timeout_source 会显示
+                # default/lat_p95，日志与真实取值对不上。
+                T_SRC[_k] = "forced" 
         for _k in ("ds", "lo", "km"):
             if T_FORCE > 0:
                 break
             if len(LAT[_k]) >= 20:
                 T_CUR[_k] = max(30.0, 2.5 * float(np.percentile(LAT[_k], 95)) / 1000.0)
+                T_SRC[_k] = "lat_p95"
+            elif T_P95 and T_P95 > 0:
+                # C-089：T_P95 原来只是被读出、打印、写进 meta，从不参与任何判定
+                # （"超时由延迟 P95 定"这句话只对 LAT 分支成立）。这里把它接成
+                # 无延迟样本时的默认超时，并记录来源，免得文档与实现再次脱节。
+                T_CUR[_k] = max(30.0, float(T_P95) / 1000.0)
+                T_SRC[_k] = "params_p95"
 
         # ---- 回合 1 ----
         o1 = await asyncio.gather(*[
@@ -320,28 +348,47 @@ async def main():
         v1 = [V1[m] for m in voters0 if V1.get(m)]
         rep1, _, dd1 = verdict.majority_vote(v1, at)
         cs1 = (max(dd1.values()) / sum(dd1.values())) if dd1 else 0.0
-        llr1 = LR.llr(cs1)
+        llr1 = _clip_llr(LR.llr(cs1))
         dec1 = "accept" if llr1 >= A else ("reject" if llr1 <= B else "continue")
 
-        # ---- 回合 2（含被拉入者）----
-        peers = "\n".join(f"- {m}：答案 {V1.get(m)}；依赖 {('、'.join(D1.get(m, [])) or '无')}；"
-                          f"理由 {(X1.get(m) or '')[:120].replace(chr(10), ' ')}"
-                          for m in party0 if V1.get(m))
-        o2 = await asyncio.gather(*[
-            call(MK[CL_OF(m)], qid, 1,
-                 ("sel" if m in sel else ("gap" if m in gap else "unclosed")),
-                 persona(m) + "\n\n题目：" + qtext + "\n\n其他成员：\n" + peers +
-                 "\n\n请判断是否修正。" + C, 700, T_CUR[MK[CL_OF(m)]])
-            for m in voters1])
-        V2, X2, D2 = {}, {}, {}
-        for m, o in zip(voters1, o2):
-            v, dep = parse(o, at, nch)
-            V2[m], X2[m], D2[m] = v, o["text"], (dep or [])
-        v2 = [V2[m] for m in voters1 if V2.get(m)]
-        rep2, _, dd2 = verdict.majority_vote(v2, at)
-        cs2 = (max(dd2.values()) / sum(dd2.values())) if dd2 else 0.0
-        llr2 = llr1 + LR.llr(cs2)
-        dec2 = "accept" if llr2 >= A else ("reject" if llr2 <= B else "round_cap")
+        # ---- 回合 2（含被拉入者）：SPRT 已终止就不再跑 ----
+        # C-082：旧实现无条件跑满两轮。归档里 15/24 题 stopped_by=sprt_accept
+        # 却 rounds_n=2，于是"SPRT 提前停止"这条机制在数据里没有对应证据。
+        # MA_SPRT_NO_EARLY_STOP=1 可复现旧行为（仅用于重建旧归档）。
+        if not globals().get("_BOUNDS_REPORTED"):
+            globals()["_BOUNDS_REPORTED"] = True
+            _r = _r1_reach(SPR.bounds, _MAX_LLR, "raw")
+            print(f"[sprt] 边界使用 A/B(原始) A={SPR.bounds['A']:.4f} "
+                  f"B={SPR.bounds['B']:.4f} clip={_MAX_LLR} -> 回合1可达 "
+                  f"accept={_r['accept']} reject={_r['reject']}；"
+                  f"若改用 A'/B' 则 accept={_r1_reach(SPR.bounds, _MAX_LLR, 'prime')['accept']} "
+                  f"reject={_r1_reach(SPR.bounds, _MAX_LLR, 'prime')['reject']}", flush=True)
+        early = (dec1 in ("accept", "reject")) and (os.environ.get("MA_SPRT_NO_EARLY_STOP") != "1")
+        if early:
+            _es = early_stop_state(V1, X1, D1, cs1, llr1, dec1, rep1, dd1, voters0)
+            V2, X2, D2 = _es["V2"], _es["X2"], _es["D2"]
+            cs2, llr2, dec2 = _es["cs2"], _es["llr2"], _es["dec2"]
+            rep2, dd2 = _es["rep2"], _es["dd2"]
+            voters1 = _es["voters1"]
+        else:
+            peers = "\n".join(f"- {m}：答案 {V1.get(m)}；依赖 {('、'.join(D1.get(m, [])) or '无')}；"
+                              f"理由 {(X1.get(m) or '')[:120].replace(chr(10), ' ')}"
+                              for m in party0 if V1.get(m))
+            o2 = await asyncio.gather(*[
+                call(MK[CL_OF(m)], qid, 1,
+                     ("sel" if m in sel else ("gap" if m in gap else "unclosed")),
+                     persona(m) + "\n\n题目：" + qtext + "\n\n其他成员：\n" + peers +
+                     "\n\n请判断是否修正。" + C, 700, T_CUR[MK[CL_OF(m)]])
+                for m in voters1])
+            V2, X2, D2 = {}, {}, {}
+            for m, o in zip(voters1, o2):
+                v, dep = parse(o, at, nch)
+                V2[m], X2[m], D2[m] = v, o["text"], (dep or [])
+            v2 = [V2[m] for m in voters1 if V2.get(m)]
+            rep2, _, dd2 = verdict.majority_vote(v2, at)
+            cs2 = (max(dd2.values()) / sum(dd2.values())) if dd2 else 0.0
+            llr2 = llr1 + _clip_llr(LR.llr(cs2))
+            dec2 = "accept" if llr2 >= A else ("reject" if llr2 <= B else "round_cap")
 
         # ---- 输出路由：① embedding 一致性筛查 ② 必要时 deepseek 裁决 ③ 格式合规 ----
         rep_fin, comp = rep2, "ok"
@@ -404,9 +451,14 @@ async def main():
         changed = sum(1 for m in voters1 if V1.get(m) and V2.get(m) and V1[m] != V2[m])
         STAT["changed"] += changed; STAT["voters"] += len(voters1)
         if comp != "ok": STAT[f"comp_{comp}"] += 1
+        # C-083：旧实现用当前题的测试 gold 更新学科池，而池子只影响后续题的
+        # distractor 排序，干扰者的答案又进后续题的 R2 上下文——测试标签因此
+        # 流进了后续答案路径。现改为"与最终共识是否一致"，不再读 gold；
+        # 同时 None（不可判）不再被 int(bool(None))=0 记成一次失败。
         for m in voters1:
-            POOL.update(m, (V2.get(m) is not None and
-                            js(at, V2.get(m), q["gold"], nch) is True))
+            v = V2.get(m)
+            agree = (v is not None and rep_fin is not None and str(v) == str(rep_fin))
+            POOL.update(m, agree)
         eff = effective_n(voters1, V2, rep_fin)
         if eff: hist_eff.append(eff)
 
@@ -423,11 +475,15 @@ async def main():
                        "gmax_ok": True, "diffusion_hit": bool(diff),
                        "premise_unclosed": bool(unclosed), "explored": True},
             coverage_misses=miss,
-            coverage_hit=(1.0 - len(miss) / max(len(l1), 1)),
+            # C-082：分母必须是"该题所需学科数"，旧实现用 L1 标签数，
+            # 两者不同量纲，算出的覆盖率可以是负数。
+            coverage_hit=(1.0 - len(miss) / max(len(need), 1)) if need else 1.0,
             layer="L1+L2/L3+diffusion", l1_labels=l1,
             l23_labels=dd.get("l23_labels", []), l23_conf=dd.get("l23_conf")))
-        for rnd, (VV, XX, DD, cs, llr, dec) in enumerate([
-                (V1, X1, D1, cs1, llr1, dec1), (V2, X2, D2, cs2, llr2, dec2)]):
+        ROUNDS = [(V1, X1, D1, cs1, llr1, dec1)]
+        if not early:
+            ROUNDS.append((V2, X2, D2, cs2, llr2, dec2))
+        for rnd, (VV, XX, DD, cs, llr, dec) in enumerate(ROUNDS):
             mem = party0 if rnd == 0 else voters1
             POS = [schema.Position(
                 agent_id=m, cluster_id=CL_OF(m), participant="agent",
@@ -438,17 +494,36 @@ async def main():
             schema.append_jsonl(RUNDIR / "rounds.jsonl", schema.RoundRec(
                 run_id=RUN, qid=qid, round=rnd, positions=POS,
                 voting_ids=(voters0 if rnd == 0 else voters1),
-                judge_scores=[cs], consensus_score=cs, llr_delta=LR.llr(cs),
+                judge_scores=[cs], consensus_score=cs, llr_delta=_clip_llr(LR.llr(cs)),
                 llr_cum=llr, A_prime=A, B_prime=B, k_inf=KINF, decision=dec))
-        for tag, rep, c in (("R1", rep1, c1), ("R2", rep_fin, c2)):
+        # 早停时 R2 == R1（没有发生第二轮），但仍要写一行，否则按 R1/R2 交集
+        # 配对的分析脚本会把所有早停题静默丢掉（C-083）。reason 里标明是早停。
+        LAB_ROWS = [("R1", rep1, c1), ("R2", rep_fin, c2)]
+        for tag, rep, c in LAB_ROWS:
             schema.append_jsonl(RUNDIR / "labels.jsonl", schema.LabelRec(
                 run_id=RUN, qid=f"{qid}#{tag}", pred=str(rep), gold=str(q["gold"]),
-                tier="t1", correct=c, reason=f"arm_{tag}_{comp}"))
-        STOP_MAP = {"accept": "sprt_accept", "reject": "sprt_reject", "round_cap": "round_cap"}
+                tier="t1", correct=c,
+                reason=f"arm_{tag}_{comp}" + ("_no_round2" if early and tag == "R2" else "")))
+        # C-089（H4）：把"真的早停"和"跑满两轮后 accept"分开记。
+        #   sprt_reject_r1  回合 1 就 reject -> 真省掉回合 2（唯一可达的早停）
+        #   sprt_accept_r2  回合 2 才 accept -> 不省调用，不是提前停止
+        #   round_cap       跑满轮数上限
+        # 回合 1 的 accept 在当前 max_abs_llr=2.5 < A'=2.89 下不可能发生；
+        # 若哪天有人调参让它可达，这里会显示 sprt_accept_r1 而不是继续伪装成早停收益。
+        if dec2 == "accept":
+            _lbl = "sprt_accept_r1" if early else "sprt_accept_r2"
+        elif dec2 == "reject":
+            _lbl = "sprt_reject_r1" if early else "sprt_reject_r2"
+        else:
+            _lbl = "round_cap"
+        STOP_MAP = {"accept": _lbl, "reject": _lbl, "round_cap": "round_cap"}
         schema.append_jsonl(RUNDIR / "questions.jsonl", schema.QuestionResult(
             run_id=RUN, qid=qid, final_answer=str(rep_fin), verdict={"correct": c2},
-            cost_usd_total=0.0, calls_n=len(party0) + len(voters1) + (1 if comp == "repair" else 0),
-            rounds_n=2, stopped_by=STOP_MAP[dec2], latency_ms=0,
+            cost_usd_total=0.0,
+            calls_n=len(CALLS) - _n_calls0,
+            rounds_n=len(ROUNDS), stopped_by=STOP_MAP[dec2], latency_ms=0,
+            early_stop_round=(1 if early else None),
+            calls_saved_by_early_stop=(1 if early else 0),
             agents_used=voters1, clusters_used=sorted({CL_OF(m) for m in voters1})))
         if (i + 1) % 5 == 0:
             print(f"  [{i+1}/{len(SEL)}] R1={STAT['R1_ok']}/{STAT['R1_j']} "
@@ -457,11 +532,13 @@ async def main():
                   f"超时={STAT['timeout']} 合规修复={STAT['comp_repair']+STAT['comp_repaired']} "
                   f"T={{{', '.join(f'{k}:{v:.0f}s' for k,v in T_CUR.items())}}}", flush=True)
 
-    for qid, rnd, role, mk_, p, c_, hit, miss, lat, ok in CALLS:
+    # C-083：call_id 原先不含序号，同一 qid 同一轮同 role 同模型的多次调用会撞成
+    # 一个 ID（v7-mfix 178 条调用只有 130 个唯一 ID），按 ID 连接就会折叠。
+    for _seq, (qid, rnd, role, mk_, p, c_, hit, miss, lat, ok) in enumerate(CALLS):
         lab = next((m for m in list(POOL.cluster) if MK[CL_OF(m)] == mk_), "unk")
         schema.append_jsonl(RUNDIR / "calls.jsonl", schema.CallRec(
-            run_id=RUN, call_id=f"{qid}:r{rnd}:{role}:{mk_}", qid=qid, round=rnd,
-            role=("agent" if role != "route" else "agent"),
+            run_id=RUN, call_id=f"{qid}:r{rnd}:{role}:{mk_}:{_seq}", qid=qid, round=rnd,
+            role=_ROLE_MAP.get(role, "agent"),
             model_key={"ds": "deepseek-flash", "lo": "local-qwen3-4b", "km": "kimi-k3"}[mk_],
             cluster_id=POOL.cluster.get(lab, "local:qwen3"), is_local=(mk_ == "lo"),
             in_tokens=p, out_tokens=c_, cost_usd=0.0, latency_ms=lat, ok=ok,
@@ -472,6 +549,7 @@ async def main():
         "system": {"name": "v7_full", "params": {
             "K": K, "M_window": W_M, "M_dynamic": True, "N_e2": N_E2,
             "timeout_p95_ms": T_P95, "n_distractors": N_DIST,
+         "timeout_used_s": dict(T_CUR), "timeout_source": dict(T_SRC),
             "R_max": 2, "sprt": True, "icc": ICC, "diffusion": "knn+llm",
             "depends_on": True, "output_routing": True, "exploration": "max(1,ceil(0.1M))"}},
         "models": {"deepseek-flash": {"vendor": "deepseek"},

@@ -80,9 +80,23 @@ class Usage:
 
 
 def cost_from_usage(model: str, us: Usage) -> float:
+    """按 token 计价。
+
+    v1.2.0：修正缓存命中时把整个 prompt 再按 miss 价计一遍的重复计费。
+    旧式 `miss = us.cache_miss_tokens if us.cache_miss_tokens else us.prompt_tokens`
+    在"全部命中"（miss=0, hit=prompt）时取到 prompt_tokens，
+    于是同一批 token 既按 hit 价收一次、又按 miss 价收一次。
+    """
     p = PRICE[model]
-    miss = us.cache_miss_tokens if us.cache_miss_tokens else us.prompt_tokens
-    hit = us.cache_hit_tokens
+    if us.cache_hit_tokens or us.cache_miss_tokens:
+        miss = us.cache_miss_tokens
+        hit = us.cache_hit_tokens
+        # 两字段都没填全时，用 prompt_tokens 兜住差额，保证总量守恒
+        gap = us.prompt_tokens - miss - hit
+        if gap > 0:
+            miss += gap
+    else:
+        miss, hit = us.prompt_tokens, 0
     return (miss * p["alpha_cache_miss_usd_per_mtok"] / 1e6
             + hit * p["alpha_cache_hit_usd_per_mtok"] / 1e6
             + us.completion_tokens * p["beta_usd_per_mtok"] / 1e6)

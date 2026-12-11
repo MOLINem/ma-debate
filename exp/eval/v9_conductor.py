@@ -404,6 +404,10 @@ async def main():
         print("  " + best.strip()[-420:].replace("\n", "\n  "))
     fin_raw = best or couts[0]
 
+    # C-083：下面会用代码结果覆盖 final，若此时不留底，"final_llm" 存的就是
+    # 代码算出来的值，不是原始 LLM 合成值。
+    final_llm_raw = final
+
     # ---- 代码执行优先于 LLM 算术 ----
     if final_c is not None:
         if str(final) != str(final_c):
@@ -418,7 +422,7 @@ async def main():
     print(f"  框架输出 = {final}" + (f"   gold = {GOLD}   {'✓' if str(final)==str(GOLD) else '✗'}" if GOLD else ""))
     print("="*92)
     json.dump({"plan": plan, "assign": assign, "vals": vals, "deps": deps,
-               "unclosed": unclosed, "final": final, "final_llm": final, "final_code": final_c, "gold": GOLD,
+               "unclosed": unclosed, "final": final, "final_llm": final_llm_raw, "final_code": final_c, "gold": GOLD,
                "raw": raw_g, "combine_raw": fin_raw},
               open(RUN/"result.json","w",encoding="utf-8"), ensure_ascii=False, indent=1)
     cli.close()

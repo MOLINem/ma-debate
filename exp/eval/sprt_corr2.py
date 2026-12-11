@@ -22,8 +22,10 @@ def sig(x):
     return 1.0 / (1.0 + np.exp(-x))
 
 
-def votes(state, lam, m=M):
-    z = rng.normal()
+def votes(state, lam, m=M, z=None):
+    # C-087：题目级因子跨轮共享（原每轮重抽）
+    if z is None:
+        z = rng.normal()
     mu = MU1 if state == 1 else MU0
     p = sig(mu + lam * z + rng.normal(0, TAU, m))
     return int((rng.random(m) < p).sum())
@@ -47,8 +49,9 @@ def run(state, lam, b, rmax=R_MAX, n=N):
     acc, rs = 0, 0
     for _ in range(n):
         llr = 0.0
+        z = rng.normal()          # C-087：题目级共享因子，跨轮复用
         for r in range(1, rmax + 1):
-            llr += lr.llr(votes(state, lam) / M)
+            llr += lr.llr(votes(state, lam, z=z) / M)
             if llr >= b["A_prime"]:
                 acc += 1; rs += r; break
             if llr <= b["B_prime"]:

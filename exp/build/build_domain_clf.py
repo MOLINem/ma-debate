@@ -88,7 +88,14 @@ print("saved gate_domain_clf.pt")
 
 # 用 math500/mmlupro 检验「跨源时门类判定是否退化」
 oth = [r for r in rows if r["source"] in ("math500", "mmlupro") and r.get("surface_domain")]
-oth = oth[:300]
+# C-083：原写法 oth[:300] 在当前题库顺序下 300/300 全是 MATH-500，
+# 于是"跨源"名义上含 MATH+MMLU-Pro，实际只测了 MATH。
+_by_src = {}
+for _r in oth:
+    _by_src.setdefault(_r["source"], []).append(_r)
+_per = max(1, 300 // max(1, len(_by_src)))
+oth = [r for src in sorted(_by_src) for r in _by_src[src][:_per]]
+print(f"跨源抽样：{ {src: min(len(v), _per) for src, v in _by_src.items()} }  共 {len(oth)} 条")
 e2 = tok([r["question"][:600] for r in oth], truncation=True, max_length=MAXLEN,
          padding=True, return_tensors="pt").to(dev)
 with torch.no_grad():

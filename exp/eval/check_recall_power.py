@@ -5,7 +5,7 @@ def _R(s):
     return str(_ROOT / str(s).lstrip("\\/").replace("\\", "/"))
 # -*- coding: utf-8 -*-
 """回答两个问题：学科 agent 召回率；样本量是否足够。"""
-import json, pathlib, collections
+import json, pathlib, collections, math
 import numpy as np
 from math import comb
 
@@ -42,12 +42,11 @@ for d in detail[:24]:
 print("\n" + "=" * 92)
 print("B. 样本量：当前 24 题能分辨多大的差异？")
 print("=" * 92)
-def need_n(disc_rate, ratio_hi=2/3, power=0.8, alpha=0.05):
-    """McNemar 需要的题量：给定不一致率与不一致对内的比例。"""
-    z_a, z_b = 1.959964, 0.8416212
-    psi = np.log(ratio_hi / (1 - ratio_hi))
-    n_disc = ((z_a * np.sqrt(1) + z_b * np.sqrt(1 - psi**2 * (1/ratio_hi/(1-ratio_hi)))) / psi) ** 2
-    return n_disc, n_disc / disc_rate if disc_rate > 0 else float("inf")
+import sys as _sys
+if _ROOT_S not in _sys.path:
+    _sys.path.insert(0, _ROOT_S)
+from core.power import need_n as _need_n
+
 
 lb = [json.loads(l) for l in (R / "v7-mfix" / "labels.jsonl").open(encoding="utf-8")]
 r1 = {x["qid"][:-3]: x["correct"] for x in lb if x["qid"].endswith("#R1")}
@@ -55,18 +54,22 @@ r2 = {x["qid"][:-3]: x["correct"] for x in lb if x["qid"].endswith("#R2")}
 ks = [k for k in r1 if k in r2 and r1[k] is not None and r2[k] is not None]
 nd = sum(1 for k in ks if r1[k] != r2[k])
 print(f"  R1 vs R2：配对 {len(ks)} 题，不一致对 {nd}，不一致率 {nd/len(ks):.1%}")
-nd_need, n_need = need_n(nd/len(ks))
-print(f"  以 2:1 不一致比、80% 功效、α=0.05 计：需约 {nd_need:.0f} 个不一致对 → 约 {n_need:.0f} 题")
-print(f"  当前 {len(ks)} 题，覆盖率 {len(ks)/n_need:.0%}")
+_d2, _n2 = _need_n(nd / len(ks))
+_d1, _n1 = _need_n(nd / len(ks), sided=1)
+print(f"  等尾双侧 80% 功效、α=0.05、真比例 2:1：需 {_d2} 个不一致对 → 约 {_n2:.0f} 题")
+print(f"  右尾单侧同条件：需 {_d1} 个不一致对 → 约 {_n1:.0f} 题")
+print(f"  当前 {len(ks)} 题，占双侧所需 {len(ks)/_n2:.1%}，占单侧所需 {len(ks)/_n1:.1%}")
 
 e2l = [json.loads(l) for l in (R / "v7-e2" / "labels.jsonl").open(encoding="utf-8")]
 e2 = {x["qid"]: x["correct"] for x in e2l}
 ks2 = [k for k in e2 if k in r2 and e2[k] is not None and r2[k] is not None]
 nd2 = sum(1 for k in ks2 if e2[k] != r2[k])
 print(f"\n  E2 vs v7-R2：配对 {len(ks2)} 题，不一致对 {nd2}，不一致率 {nd2/len(ks2):.1%}")
-nd_need2, n_need2 = need_n(nd2/len(ks2) if nd2 else 0.09)
-print(f"  需约 {nd_need2:.0f} 个不一致对 → 约 {n_need2:.0f} 题")
-print(f"  当前 {len(ks2)} 题，覆盖率 {len(ks2)/n_need2:.0%}")
+_rate2 = (nd2 / len(ks2)) if nd2 else 0.09
+_d2b, _n2b = _need_n(_rate2)
+_d1b, _n1b = _need_n(_rate2, sided=1)
+print(f"  等尾双侧：需 {_d2b} 个不一致对 → 约 {_n2b:.0f} 题；单侧 {_d1b} 个 → 约 {_n1b:.0f} 题")
+print(f"  当前 {len(ks2)} 题，占双侧所需 {len(ks2)/_n2b:.1%}")
 
 print("\n" + "=" * 92)
 print("C. 数据使用情况")
