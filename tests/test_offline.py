@@ -748,6 +748,40 @@ def test_format_patch_admission():
                      answer_format="interval")[0] is None, d["qid"]
 
 
+def test_format_patch_traps_unique_and_provenance():
+    """C-097：补丁反例不得重复（数量够两类才算两类）；补丁 gold 必须与题库一致；
+    报告必须可由生成器复现。"""
+    import json as _json
+    from exp.eval.rejudge_answer_format_patch import (build_answer_format_patch_report,
+                                                     REPORT, QBANK)
+    patch = _json.loads((ROOT / "runs/audit/answer_format_patch.json").read_text(encoding="utf-8"))
+    bank = {}
+    for line in QBANK.open(encoding="utf-8"):
+        if line.strip():
+            q = _json.loads(line)
+            bank[q["qid"]] = q
+    for q in patch["vectors"] + patch["intervals"]:
+        assert q["gold"] == str(bank[q["qid"]]["gold"]), q["qid"]
+        assert len(q["traps"]) == len(set(q["traps"])), q["qid"]
+        assert len(q["equivalents"]) == len(set(q["equivalents"])), q["qid"]
+        assert len(q["traps"]) >= 2, q["qid"]
+    have = _json.loads(REPORT.read_text(encoding="utf-8"))
+    fresh = build_answer_format_patch_report()
+    diff = [k for k in fresh if fresh[k] != have.get(k)]
+    assert diff == [], diff
+
+
+def test_interval_and_vector_bracket_pairing():
+    """C-097：混用闭合括号必须判解析失败；空有限集自比 True；±∞ 闭端规范化。"""
+    from core.verdict import vector_equivalent as ve, finite_set_equivalent as fe, \
+        symbolic_equivalent as se
+    assert ve("(1,2]", "(1,2)") == (None, "vector_parse_fail")
+    assert fe("{1,2]", "[1,2]") == (None, "finite_set_parse_fail")
+    assert fe("{}", "{}") == (True, "finite_set_equal")
+    assert se("(2,oo]", "(2,oo)", "interval") == (True, "interval_equal")
+    assert se("[-oo,0)", "(-oo,0)", "interval") == (True, "interval_equal")
+
+
 def test_archive_benchmarks():
     from core.judge import JUDGE_VERSION
 
