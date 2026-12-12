@@ -18,8 +18,10 @@
     "exact_mismatch": 1,
     "normalized_equal": 4,
     "sympy": 17,
-    "symbolic_parse_fail": 9,
+    "symbolic_parse_fail": 7,
     "sympy_bare_symbol": 1,
+    "interval_parse_fail": 1,
+    "vector_parse_fail": 1,
     "symbolic_base_notation": 1
    }
   },
@@ -37,8 +39,10 @@
     "choice_mismatch": 11,
     "normalized_equal": 4,
     "sympy": 17,
-    "symbolic_parse_fail": 9,
+    "symbolic_parse_fail": 7,
     "sympy_bare_symbol": 1,
+    "interval_parse_fail": 1,
+    "vector_parse_fail": 1,
     "symbolic_base_notation": 1
    }
   },
@@ -53,13 +57,14 @@
    "suspect_truncation": 5,
    "reasons": {
     "exact": 189,
-    "normalized_equal": 21,
+    "normalized_equal": 20,
     "sympy": 5,
     "parse_fail": 1,
     "symbolic_parse_fail": 3,
     "sympy_bare_symbol": 1,
     "choice_mismatch": 7,
     "interval_equal": 1,
+    "vector_equal": 1,
     "exact_mismatch": 1,
     "symbolic_base_notation": 1
    }
@@ -1564,7 +1569,7 @@
    "gold": "(-\\infty, 0]",
    "pred": "0",
    "ok": null,
-   "reason": "symbolic|symbolic_parse_fail",
+   "reason": "symbolic|interval_parse_fail",
    "kind": "symbolic",
    "archived_ok": false,
    "suspect_truncation": true
@@ -1888,7 +1893,7 @@
    "gold": "(1,-16,-4,43)",
    "pred": "1",
    "ok": null,
-   "reason": "symbolic|symbolic_parse_fail",
+   "reason": "symbolic|vector_parse_fail",
    "kind": "symbolic",
    "archived_ok": false,
    "suspect_truncation": true
@@ -4324,7 +4329,7 @@
    "gold": "(-\\infty, 0]",
    "pred": "0",
    "ok": null,
-   "reason": "symbolic|symbolic_parse_fail",
+   "reason": "symbolic|interval_parse_fail",
    "kind": "symbolic",
    "archived_ok": false,
    "suspect_truncation": true
@@ -4648,7 +4653,7 @@
    "gold": "(1,-16,-4,43)",
    "pred": "1",
    "ok": null,
-   "reason": "symbolic|symbolic_parse_fail",
+   "reason": "symbolic|vector_parse_fail",
    "kind": "symbolic",
    "archived_ok": false,
    "suspect_truncation": true
@@ -7408,7 +7413,7 @@
    "gold": "(1,-16,-4,43)",
    "pred": "\\((1,-16,-4,43)\\)",
    "ok": true,
-   "reason": "symbolic|normalized_equal",
+   "reason": "symbolic|vector_equal",
    "kind": "symbolic",
    "archived_ok": false,
    "suspect_truncation": false
@@ -8439,11 +8444,11 @@
    "runs/stratum/per_q.jsonl",
    "runs/stratum/v10_arm.jsonl"
   ],
-  "source_commit": "901467d",
-  "source_judge_version": "3.6.1",
+  "source_commit": "204b3b3",
+  "source_judge_version": "3.6.2",
   "current_judge_version": "3.6.2",
   "regeneration_mode": "string_level_rejudge",
   "numeric_policy": "3.4.0: strict literal parse + symmetric rel-tol (ATOL=0, RTOL=1e-3)",
-  "generated_at": "2026-12-12T13:06:00"
+  "generated_at": "2026-12-12T13:09:01"
  }
 }
