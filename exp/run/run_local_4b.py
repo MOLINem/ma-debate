@@ -53,7 +53,7 @@ def main():
     out = pathlib.Path(a.out)
     out.mkdir(parents=True, exist_ok=True)
 
-    records, failures = [], 0
+    records, failures, parse_fails = [], 0, 0
     for rid in range(a.runs):
         for qid, q in qs.items():
             entry = {"qid": qid, "run": rid, "stage": "ok"}
@@ -63,6 +63,7 @@ def main():
                 entry.update(c.to_dict())
                 parsed = extract_json(c.raw_text)
                 if parsed is None:
+                    parse_fails += 1
                     entry.update(stage="parse_fail", work=None, final_answer=None)
                 else:
                     entry.update(parsed)
@@ -99,12 +100,12 @@ def main():
                          "seed": a.seed, "temperature": 0.0},
               "inputs": {"questions_sha256": sha(a.questions),
                          "key_sha256": sha(a.key) if a.key else None},
-              "n_records": len(records), "n_failures": failures,
+              "n_records": len(records), "n_failures": failures, "n_parse_fail": parse_fails,
               "scored": scored, "records": records,
               "caveat": "描述性单臂试点，不作显著性结论；不与既有臂混算"}
     (out / "local4b_report.json").write_text(json.dumps(report, ensure_ascii=False, indent=1),
                                             encoding="utf-8")
-    print(f"记录 {len(records)} 条，运行失败 {failures} 条 -> {out/'local4b_report.json'}")
+    print(f"记录 {len(records)} 条，运行失败 {failures} 条，解析失败 {parse_fails} 条 -> {out/'local4b_report.json'}")
 
 
 if __name__ == "__main__":
