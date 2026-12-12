@@ -1244,6 +1244,97 @@ def test_openai_compat_adapter_mock():
             assert e.kind == "config"
 
 
+def test_openai_compat_scenario_coverage():
+    """C-114：8 个输入层场景各自归因，不依赖「第几个请求碰巧出错」。"""
+    import json as _j
+    from core import openai_compat as O
+
+    class Scen:
+        """按场景名驱动：responses 顺序消费，calls 记录真实请求次数。"""
+
+        def __init__(self, responses):
+            self.responses, self.calls = list(responses), 0
+
+        def __call__(self, url, headers, payload, timeout):
+            r = self.responses[min(self.calls, len(self.responses) - 1)]
+            self.calls += 1
+            if isinstance(r, Exception):
+                raise r
+            return r
+
+    def scen(name, responses):
+        return Scen(responses)
+    ok = lambda body: (200, {"x-request-id": "rid"}, body)          # noqa: E731
+    body = lambda text, **kw: _j.dumps(dict({"id": "req", "model": "m", "choices": [   # noqa: E731
+        {"message": {"content": text}, "finish_reason": "stop"}], "usage": {"total_tokens": 3}}, **kw))
+    args = ([{"role": "user", "content": "q"}],)
+    kw = dict(model="m", api_key="k")
+
+    # success
+    c = O.complete(*args, transport=scen("success", [ok(body("ans"))]), **kw)
+    assert c.attempts == 1 and c.determinism_verified is False
+    # prose（适配器成功，语义由 runner 判 parse_fail）
+    assert O.complete(*args, transport=scen("prose", [ok(body("大约 0.57"))]), **kw).raw_text
+    # retry_success：500,500,200
+    c = O.complete(*args, transport=scen("retry_success", [(500, {}, ""), (500, {}, ""), ok(body("x"))]), **kw)
+    assert c.attempts == 3
+    # http_400 不重试
+    t = scen("http_400", [(400, {}, '{"e":1}')])
+    try:
+        O.complete(*args, transport=t, **kw); raise AssertionError("未抛错")
+    except O.AdapterError as e:
+        assert e.kind == "http_status" and t.calls == 1
+    # empty_choices
+    try:
+        O.complete(*args, transport=scen("empty", [ok(_j.dumps({"choices": []}))]), **kw)
+        raise AssertionError("未抛错")
+    except O.AdapterError as e:
+        assert e.kind == "empty_choices"
+    # bad_json（HTTP 体坏 JSON -> 适配器错误，不是模型 parse_fail）
+    try:
+        O.complete(*args, transport=scen("bad_json", [ok("{not json")]), **kw)
+        raise AssertionError("未抛错")
+    except O.AdapterError as e:
+        assert e.kind == "bad_json"
+    # noise：JSON 前后夹噪声，适配器成功
+    text = '说明 {"work":"w","final_answer":"0.57"} 说明'
+    assert O.complete(*args, transport=scen("noise", [ok(body(text))]), **kw).raw_text == text
+    # timeout：两次超时后耗尽
+    t = scen("timeout", [O.AdapterError("timeout", "t")])
+    try:
+        O.complete(*args, transport=t, retries=1, **kw); raise AssertionError("未抛错")
+    except O.AdapterError as e:
+        assert e.kind == "timeout" and e.attempts == 2 and t.calls == 2
+
+    # seed 三态 + determinism_verified
+    assert O.complete(*args, transport=scen("s1", [ok(body("x", seed=7))]), seed=7, **kw).seed_status == "acknowledged"
+    assert O.complete(*args, transport=scen("s2", [ok(body("x"))]), seed=7, **kw).seed_status == "unverified"
+    assert O.complete(*args, transport=scen("s3", [ok(body("x", seed=9))]), seed=7, **kw).seed_status == "unsupported"
+    c = O.complete(*args, transport=scen("s4", [ok(body("x"))]), seed=None, **kw)
+    assert c.seed_status is None and c.determinism_verified is False
+
+
+def test_pilot_runner_invariants():
+    """C-114：报告不变式；三类和必须等于 runs，请求数等于 attempts 之和。"""
+    import importlib.util, pathlib
+    spec = importlib.util.spec_from_file_location(
+        "r4b", pathlib.Path(__file__).resolve().parents[1] / "exp" / "run" / "run_local_4b.py")
+    m = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    recs = [{"stage": "ok", "attempts": 1}, {"stage": "parse_fail", "attempts": 1},
+            {"stage": "run_fail:timeout", "attempts": 2}]
+    inv = m.check_invariants(recs, 3)
+    assert (inv["n_valid"], inv["n_parse_fail"], inv["n_run_fail"]) == (1, 1, 1)
+    assert inv["requests"] == 4
+    try:
+        m.check_invariants(recs, 4); raise AssertionError("未拦下条数不符")
+    except AssertionError as e:
+        assert "4" in str(e)
+    # extract_json 取最后一个合法块；纯散文不给答案
+    assert m.extract_json('噪声 {"work":"a","final_answer":"0.57"} 尾部')["final_answer"] == "0.57"
+    assert m.extract_json("大约 0.57") is None
+
+
 def test_archive_benchmarks():
     from core.judge import JUDGE_VERSION
 
