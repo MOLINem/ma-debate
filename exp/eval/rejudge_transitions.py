@@ -139,7 +139,7 @@ payload = {
     json.dumps(payload, ensure_ascii=False, indent=1), encoding="utf-8")
 
 print("=" * 78)
-print(f"判定器迁移矩阵：归档布尔（弱归一化）-> 当前 {J.JUDGE_VERSION}")
+print(f"判定器迁移矩阵：归档布尔（弱归一化）-> 当前 {_ver_pairs['to_version']}")
 print("=" * 78)
 for arm in ("E2", "E10"):
     print(f"  {arm}: " + "  ".join(f"{k}={v}" for k, v in sorted(trans[arm].items())))
