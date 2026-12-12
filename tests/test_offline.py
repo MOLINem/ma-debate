@@ -577,7 +577,64 @@ def test_stratum_passes_answer_type():
         assert 'answer_type=q.get("answer_type")' in src, rel
 
 
+def test_symbolic_interval_semantics():
+    """C-093：带类型的单区间比较；两个公开入口三值与原因必须一致。"""
+    from core.judge import judge
+    from core.verdict import answers_equivalent, symbolic_equivalent
+    cases = [("[0,1]", "[1,1]", False, "interval_mismatch"),
+             ("[0,1]", "[0,1)", False, "interval_endpoint_open_mismatch"),
+             ("[0,1]", "[0.0,1.0]", True, "interval_equal"),
+             ("(1,0)", "(2,1)", True, "interval_empty_equal"),
+             ("{1,1}", "{1}", True, "set_equal")]
+    for a, b, want, why in cases:
+        ok, r = symbolic_equivalent(a, b)
+        assert (ok, r) == (want, why), (a, b, ok, r)
+        assert judge(a, b, answer_type="symbolic") == (want, f"symbolic|{why}"), a
+        assert answers_equivalent(a, b, "symbolic") == (want, f"symbolic|{why}"), a
+
+
+def test_symbolic_uncertain_stays_none():
+    """规范形不同不等于数学不等：并集跨形、未解析端点都必须留在 None。"""
+    from core.judge import judge
+    from core.verdict import answers_equivalent
+    for a, b in (("(-oo,0]∪[0,oo)", "(-oo,oo)"), ("[a,b]", "[0,1]")):
+        ok, why = judge(a, b, answer_type="symbolic")
+        assert ok is None, (a, why)
+        assert answers_equivalent(a, b, "symbolic")[0] is None
+
+
+def test_vote_result_namedtuple_and_judge_majority():
+    """C-093：三元组仍可位置解包，但只有 representative 能回喂 judge。"""
+    from core.verdict import majority_vote, VoteResult
+    from core.judge import judge, judge_majority
+    v = majority_vote(["126000", "11760", "126000"], "numeric")
+    assert isinstance(v, VoteResult)
+    rep, key, counts = v                     # 旧调用方兼容
+    assert (rep, key) == (v.representative, v.key)
+    assert v.representative == "126000" and v.key == "n:I126000"
+    assert judge(v.representative, "126000", answer_type="numeric")[0] is True
+    vote, ok, why = judge_majority(["126000", "11760", "126000"], "11760", "numeric")
+    assert vote.representative == "126000" and ok is False and why.endswith("exact_mismatch")
+    assert majority_vote([], "numeric") == (None, None, {})
+
+
+def test_vote_merges_only_on_true_equivalence():
+    """容差非传递：判定器说不等的两端不得并桶。"""
+    from core.verdict import majority_vote
+    v = majority_vote(["1.0000", "1.0018", "1.0000"], "numeric")
+    assert v.counts["n:I1"] == 2 and len(v.counts) == 2, v.counts
+
+
+def test_tie_prefer_only_within_top_bucket():
+    """C-088：首选只在最高票集合内生效，1 票答案不得击败 2 票答案。"""
+    from core.verdict import majority_vote
+    v = majority_vote(["1", "1", "2"], "numeric", tie_prefer="2")
+    assert v.representative == "1", v
+
+
 def test_archive_benchmarks():
+    from core.judge import JUDGE_VERSION
+
     """C-089：文档里的关键数字必须能从归档复算出来（表从归档生成，不手抄）。
 
     只钉"结论级"数字：改判定器/改归档而忘了改文档，这里就会红。
@@ -590,7 +647,7 @@ def test_archive_benchmarks():
 
     rj = j("audit/rejudge_230.json")
     pa = rj["paired_E2_vs_E10_all"]
-    assert rj["judge_version"] == "3.4.0"
+    assert rj["judge_version"] == JUDGE_VERSION      # C-093：3.5.0
     assert pa["n_both"] == 218 and pa["discordant"] == 29
     assert pa["only_b"] == 24 and pa["only_a"] == 5
     assert round(pa["delta_pt"], 2) == 8.72
@@ -602,7 +659,7 @@ def test_archive_benchmarks():
 
     tr = j("audit/rejudge_transitions.json")
     assert tr["version_pairs"]["n_compared"] == 460
-    assert tr["version_pairs"]["n_diff"] == 0        # 3.4.0 是防错不是改判
+    assert tr["version_pairs"]["n_diff"] == 0        # 3.4.0 -> 3.5.0 补区间语义，不改判
     assert not tr["clean_subset_broken"]
 
     pl = j("pooled300.json")

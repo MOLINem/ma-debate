@@ -26,7 +26,7 @@ from typing import Optional
 
 from . import verdict as V
 
-JUDGE_VERSION = "3.4.0"
+JUDGE_VERSION = "3.5.0"
 
 
 def judge(pred, gold, kind: Optional[str] = None,
@@ -61,19 +61,9 @@ def judge(pred, gold, kind: Optional[str] = None,
         return c, f"numeric|{r}"
 
     if k == "symbolic":
-        # tier 1：字符串等价（剥掉定界符之后，不折叠大小写、不折叠字母间空白）
-        if V.norm_exact(pred) == V.norm_exact(gold):
-            return True, "symbolic|exact_equal"
-        # tier 2：集合/区间规范形式（并集与交集满足交换律，排序合法）
-        cp, cg = V.canon_set(pred), V.canon_set(gold)
-        if cp is not None and cg is not None:
-            if cp == cg:
-                return True, "symbolic|set_canon"
-            # C-083：区间合并（(-∞,0]∪[0,∞) ≡ (-∞,∞)）本模块做不了，
-            # 规范形不同不能当成"不等"，只能说"不可判"。
-            return None, "symbolic|set_canon_diff"
-        # tier 3：sympy 等价；解析失败 -> None
-        c, r = V.judge_symbolic(pred, gold)
+        # C-093：统一走 symbolic_equivalent（区间/有限集/赋值式/sympy 一层到底），
+        # 不再先比 canon_set——那会把 "[0,1] vs [1,1]" 这类可证不等的报成不可判。
+        c, r = V.symbolic_equivalent(pred, gold)
         return c, f"symbolic|{r}"
 
     # text：只有完全同形才算对，否则不可判——不拿「看起来像」充数
@@ -99,3 +89,16 @@ def judge_arm(pred, gold, n_choices: Optional[int] = None,
             "pred": None if pred is None else str(pred),
             "gold": None if gold is None else str(gold),
             "kind": r.split("|", 1)[0], "judge_version": JUDGE_VERSION}
+
+
+def judge_majority(values, gold, answer_type="numeric", tie_prefer=None, n_choices=None):
+    """一次调用完成「投票 + 判分」，从结构上杜绝把规范化键当答案回喂判定器。
+
+    返回 (VoteResult, ok, reason)；ok 为 True/False/None。
+    """
+    from core.verdict import majority_vote
+
+    vote = majority_vote(values, answer_type, tie_prefer)
+    ok, reason = judge(vote.representative, gold, answer_type=answer_type,
+                       n_choices=n_choices)
+    return vote, ok, reason
