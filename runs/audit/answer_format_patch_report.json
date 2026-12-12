@@ -3,10 +3,10 @@
  "generated_by": "python exp/eval/rejudge_answer_format_patch.py --check",
  "baseline": "live re-judge with answer_format=None (auto)",
  "provenance": {
-  "source_commit": "994b2b2037caf9b61c4d278cb7e8a6bc16d2ea70",
-  "questions_sha256": "976d817b67e2c33f0a27e9fb1545f0b53f30589bdeb1b592291123259763a8c0",
-  "rejudge_230_sha256": "dc1900521b4e79b88f6c9da24acd893d66f82c002d8aa163342be90a154b1613",
-  "patch_sha256": "3138d07d9dba42d363bce0d3e47541c52f7bcb09dcfbda0ad34ad93d3a86c9ec"
+  "source_commit": "de0addb7b03e6d72a8505233ad46c86a9bfaf495",
+  "questions_sha256": "b2c6cf2a1a7db9e66e62b7e21f970b0e3732ef2edbab0445d5a27f2db64946f9",
+  "rejudge_230_sha256": "22d9499e56c8b887d5dc2f0f947c6a8ee4e3def55e87061dd32a09ff7ee94283",
+  "patch_sha256": "c297c1462980a83f650b93378d0d4870aae8d47f37ac9fbdc701631b64f43eb9"
  },
  "patch_qids": [
   "math500:calib:103",
@@ -20,16 +20,27 @@
   "math500:holdout:314",
   "math500:holdout:356",
   "math500:holdout:364",
-  "math500:holdout:376"
- ],
- "deferred_qids": [],
- "union_ready_qids": [
+  "math500:holdout:376",
   "math500:holdout:380",
   "math500:holdout:435",
   "math500:holdout:495"
  ],
+ "deferred_qids": [],
+ "union_ready_qids": [],
  "metadata_changes": [
   {
+   "qid": "math500:holdout:495",
+   "arm": "E2",
+   "old_format": "auto",
+   "new_format": "interval"
+  },
+  {
+   "qid": "math500:holdout:380",
+   "arm": "E2",
+   "old_format": "auto",
+   "new_format": "interval"
+  },
+  {
    "qid": "math500:holdout:307",
    "arm": "E2",
    "old_format": "auto",
@@ -42,6 +53,18 @@
    "new_format": "vector"
   },
   {
+   "qid": "math500:holdout:495",
+   "arm": "E3",
+   "old_format": "auto",
+   "new_format": "interval"
+  },
+  {
+   "qid": "math500:holdout:380",
+   "arm": "E3",
+   "old_format": "auto",
+   "new_format": "interval"
+  },
+  {
    "qid": "math500:holdout:307",
    "arm": "E3",
    "old_format": "auto",
@@ -52,6 +75,18 @@
    "arm": "E3",
    "old_format": "auto",
    "new_format": "vector"
+  },
+  {
+   "qid": "math500:holdout:495",
+   "arm": "E10",
+   "old_format": "auto",
+   "new_format": "interval"
+  },
+  {
+   "qid": "math500:holdout:380",
+   "arm": "E10",
+   "old_format": "auto",
+   "new_format": "interval"
   },
   {
    "qid": "math500:holdout:307",
@@ -69,12 +104,27 @@
  "ok_transitions": {},
  "ok_changes": [],
  "reason_transitions": {
-  "symbolic|symbolic_parse_fail -> symbolic|interval_parse_fail": 2,
+  "symbolic|symbolic_parse_fail -> symbolic|interval_parse_fail": 6,
   "symbolic|symbolic_parse_fail -> symbolic|vector_parse_fail": 2,
+  "symbolic|normalized_equal -> symbolic|interval_union_equal": 2,
   "symbolic|normalized_equal -> symbolic|vector_equal": 1
  },
  "reason_changes": [
   {
+   "qid": "math500:holdout:495",
+   "arm": "E2",
+   "old": "symbolic|symbolic_parse_fail",
+   "new": "symbolic|interval_parse_fail",
+   "in_patch": true
+  },
+  {
+   "qid": "math500:holdout:380",
+   "arm": "E2",
+   "old": "symbolic|symbolic_parse_fail",
+   "new": "symbolic|interval_parse_fail",
+   "in_patch": true
+  },
+  {
    "qid": "math500:holdout:307",
    "arm": "E2",
    "old": "symbolic|symbolic_parse_fail",
@@ -89,6 +139,20 @@
    "in_patch": true
   },
   {
+   "qid": "math500:holdout:495",
+   "arm": "E3",
+   "old": "symbolic|symbolic_parse_fail",
+   "new": "symbolic|interval_parse_fail",
+   "in_patch": true
+  },
+  {
+   "qid": "math500:holdout:380",
+   "arm": "E3",
+   "old": "symbolic|symbolic_parse_fail",
+   "new": "symbolic|interval_parse_fail",
+   "in_patch": true
+  },
+  {
    "qid": "math500:holdout:307",
    "arm": "E3",
    "old": "symbolic|symbolic_parse_fail",
@@ -100,6 +164,20 @@
    "arm": "E3",
    "old": "symbolic|symbolic_parse_fail",
    "new": "symbolic|vector_parse_fail",
+   "in_patch": true
+  },
+  {
+   "qid": "math500:holdout:495",
+   "arm": "E10",
+   "old": "symbolic|normalized_equal",
+   "new": "symbolic|interval_union_equal",
+   "in_patch": true
+  },
+  {
+   "qid": "math500:holdout:380",
+   "arm": "E10",
+   "old": "symbolic|normalized_equal",
+   "new": "symbolic|interval_union_equal",
    "in_patch": true
   },
   {

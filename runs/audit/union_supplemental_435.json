@@ -1,0 +1,33 @@
+{
+ "qid": "math500:holdout:435",
+ "why": "该题有 E2/E3 作答但没有任何 E10/v10 归档记录，不在 rejudge_230 的 690 条主报告内",
+ "note": "不并入 690 条主报告，也不把『未出现』解释为『reason 相同』",
+ "records": [
+  {
+   "arm": "E2",
+   "answer": "2",
+   "auto": [
+    null,
+    "symbolic|symbolic_parse_fail"
+   ],
+   "interval": [
+    null,
+    "symbolic|interval_parse_fail"
+   ]
+  },
+  {
+   "arm": "E3",
+   "answer": "2",
+   "auto": [
+    null,
+    "symbolic|symbolic_parse_fail"
+   ],
+   "interval": [
+    null,
+    "symbolic|interval_parse_fail"
+   ]
+  }
+ ],
+ "gold": "(-\\infty, 2) \\cup (3, \\infty)",
+ "reading": "标量『2』不是并集写法，判 None（不可判）；该题对准确率没有可记录影响"
+}

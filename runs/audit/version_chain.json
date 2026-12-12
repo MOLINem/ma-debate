@@ -2,8 +2,8 @@
  "generated_by": "python exp/eval/rejudge_version_chain.py --check",
  "baseline": "engine_auto：全部不传 answer_format；current_policy：当前版本 auto vs 题库标注",
  "provenance": {
-  "source_commit": "994b2b2037caf9b61c4d278cb7e8a6bc16d2ea70",
-  "questions_sha256": "976d817b67e2c33f0a27e9fb1545f0b53f30589bdeb1b592291123259763a8c0",
+  "source_commit": "de0addb7b03e6d72a8505233ad46c86a9bfaf495",
+  "questions_sha256": "b2c6cf2a1a7db9e66e62b7e21f970b0e3732ef2edbab0445d5a27f2db64946f9",
   "per_q_sha256": "38099a1ac57e8e7f3fb21979404303a7aac28431a186cb05f1c0d81934c61132",
   "v10_sha256": "b4b064d1390ccd01b385e9bced3c3191c8c43ae35c888f58f7f6f2181c0bdeac"
  },
@@ -206,10 +206,48 @@
  ],
  "current_policy": {
   "n_compared": 690,
-  "metadata_records": 6,
+  "metadata_records": 12,
   "metadata_qids": [
    "math500:holdout:307",
-   "math500:holdout:364"
+   "math500:holdout:364",
+   "math500:holdout:380",
+   "math500:holdout:495"
+  ],
+  "archive_covered_patch_qids": [
+   "math500:holdout:307",
+   "math500:holdout:364",
+   "math500:holdout:380",
+   "math500:holdout:495"
+  ],
+  "patch_only_qids": [
+   "math500:calib:103",
+   "math500:calib:144",
+   "math500:calib:184",
+   "math500:calib:218",
+   "math500:calib:60",
+   "math500:calib:78",
+   "math500:holdout:312",
+   "math500:holdout:314",
+   "math500:holdout:356",
+   "math500:holdout:376",
+   "math500:holdout:435"
+  ],
+  "patch_qids": [
+   "math500:calib:103",
+   "math500:calib:144",
+   "math500:calib:184",
+   "math500:calib:218",
+   "math500:calib:60",
+   "math500:calib:78",
+   "math500:holdout:307",
+   "math500:holdout:312",
+   "math500:holdout:314",
+   "math500:holdout:356",
+   "math500:holdout:364",
+   "math500:holdout:376",
+   "math500:holdout:380",
+   "math500:holdout:435",
+   "math500:holdout:495"
   ],
   "tri_transitions": {
    "True->True": 596,
@@ -218,17 +256,23 @@
   },
   "n_tri_diff": 0,
   "reason_transitions": {
-   "symbolic|symbolic_parse_fail -> symbolic|interval_parse_fail": 2,
+   "symbolic|symbolic_parse_fail -> symbolic|interval_parse_fail": 6,
    "symbolic|symbolic_parse_fail -> symbolic|vector_parse_fail": 2,
+   "symbolic|normalized_equal -> symbolic|interval_union_equal": 2,
    "symbolic|normalized_equal -> symbolic|vector_equal": 1
   },
-  "n_reason_diff": 5,
+  "n_reason_diff": 11,
   "paired": {
    "n_paired": 230,
    "n_both": 218,
    "discordant": 29,
    "only_e10": 24,
    "only_e2": 5
+  },
+  "changed": {
+   "n_tri_diff": 0,
+   "n_reason_diff": 11,
+   "ok_changes": []
   }
  }
 }
