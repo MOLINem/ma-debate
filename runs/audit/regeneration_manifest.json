@@ -1,8 +1,8 @@
 {
  "_provenance": {
-  "source_commit": "d1a22dd",
-  "current_judge_version": "3.5.0",
-  "generated_at": "2026-12-12T11:15:40"
+  "source_commit": "beb3eba",
+  "current_judge_version": "3.6.0",
+  "generated_at": "2026-12-12T12:33:40"
  },
  "legend": {
   "string_level_rejudge": "只重放归档里的答案字符串，用当前判定器重判；不重跑模型，可完全离线复现。",
