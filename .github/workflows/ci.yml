@@ -61,7 +61,9 @@ jobs:
           for p in root.rglob("*.py"):
               if any(s in p.parts for s in (".git", "__pycache__", ".hf_cache", "models")):
                   continue
-              if p in allow:
+              # 冻结的历史判定器快照（exp/eval/legacy*/）按设计保存旧实现副本，
+              # 不是私有副本，必须放行，否则版本链无法复现旧结论。
+              if p in allow or any(part.startswith("legacy") for part in p.parts):
                   continue
               t = p.read_text(encoding="utf-8", errors="ignore")
               if re.search(r"^def (norm|norm_exact|extract_choice|extract_answer|find_boxed|exp_hit|exp_all|need_n|need_discordant|clip_llr)\(", t, re.M):
