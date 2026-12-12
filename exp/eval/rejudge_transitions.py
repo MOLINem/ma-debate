@@ -6,6 +6,16 @@
   runs/audit/regeneration_manifest.json 每份产物能怎么再生成、依赖哪个版本
 """
 import sys as _sys
+def _view(rep):
+    """新鲜度视图：source_commit 只作溯源，不参与比较。"""
+    out = dict(rep)
+    prov = dict(out.get("_provenance", {}))
+    prov.pop("source_commit", None)
+    prov.pop("generated_at", None)   # 时间戳同样只作溯源
+    out["_provenance"] = prov
+    return out
+
+
 CHECK_ONLY = "--check" in _sys.argv
 
 import json, pathlib, sys, collections, datetime, subprocess
