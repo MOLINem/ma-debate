@@ -743,9 +743,12 @@ def test_format_patch_admission():
         for t in q["traps"]:
             assert judge(t, gold, answer_type="symbolic", answer_format=fmt)[0] is False, (q["qid"], t)
         assert judge(q["undecidable"], gold, answer_type="symbolic", answer_format=fmt)[0] is None, q["qid"]
-    for d in patch["deferred"]:
+    # C-106：原先"并集不可判"而 deferred 的三题，现在并集支持已就位。
+    # 它们仍不在补丁集里（gold 标注与进补丁是单独一轮），但必须可自比判 True。
+    assert not patch.get("deferred"), patch.get("deferred")
+    for d in patch["union_ready"]:
         assert judge(d["gold"], d["gold"], answer_type="symbolic",
-                     answer_format="interval")[0] is None, d["qid"]
+                     answer_format="interval")[0] is True, d["qid"]
 
 
 def test_format_patch_traps_unique_and_provenance():
@@ -1055,6 +1058,33 @@ def test_judge_default_policy_explicit():
     lim = dict(base, known_limitations=[dict(value="0.37", under_policy="default",
                                              should_be=True, currently=False, why="x")])
     assert any("政策未注册" in x for x in validate_key_entry("q", lim))
+
+
+def test_interval_union_support():
+    """C-106：并集区间按集合语义合并后比较；单区间 reason 码不变。"""
+    from core.verdict import parse_interval_union, symbolic_equivalent as se
+    IV = "interval"
+    assert se("(0,9)∪(9,36)", "(0, 9) U (9, 36)", IV)[0] is True
+    assert se(r"(0,9)\cup(9,36)", "(0,9)∪(9,36)", IV)[0] is True
+    assert se("[0,1)∪[1,2]", "[0,2]", IV)[0] is True          # 相接分量合并
+    assert se("(0,1)∪(2,3)", "(2,3)∪(0,1)", IV)[0] is True    # 顺序无关
+    assert se("(-oo,2)∪(3,oo)", "(-∞, 2) ∪ (3, ∞)", IV)[0] is True
+    assert se("(2,12)∪(12,102)", "(2,102)", IV)[0] is False    # 少一个洞 -> 不等
+    assert se("(0,9)∪(9,36)", "(0,36)", IV)[0] is False
+    assert se("(0,9)∪(9,36)", "(0,9)∪(9,36]", IV)[0] is False
+    # auto 路径不放宽：并集在 auto 下仍为 None，保证归档三值不变
+    assert se("(0,9)∪(9,36)", "(0,36)")[0] is None
+    assert se("[0,1]", "[0,1]")[1] == "normalized_equal"   # 单区间路径保持原样
+    u = parse_interval_union("(0,9)∪(9,36)")
+    assert [str(c["lower"]) for c in u] == ["0", "9"]
+    # 三道真实题的 gold 与两条错误路径
+    for gold, ok_alt, bad in (
+            ("(0,9)∪(9,36)", r"(0, 9)\cup(9, 36)", "(0,36)"),
+            ("(-∞,2)∪(3,∞)", "(-oo, 2) ∪ (3, oo)", "(2,3)"),
+            ("(2,12)∪(12,102)", "(2, 12) ∪ (12, 102)", "(2,102)")):
+        assert se(gold, gold, IV)[0] is True
+        assert se(gold, ok_alt, IV)[0] is True
+        assert se(gold, bad, IV)[0] is False, (gold, bad)
 
 
 def test_archive_benchmarks():

@@ -2,7 +2,7 @@
  "generated_by": "python exp/eval/rejudge_version_chain.py --check",
  "baseline": "engine_auto：全部不传 answer_format；current_policy：当前版本 auto vs 题库标注",
  "provenance": {
-  "source_commit": "64e5b85873c76f7dd679d6891c02194e2e155054",
+  "source_commit": "95115749ef9d24b58f84c23343e547cf1040daae",
   "questions_sha256": "d5b1fa96627b911d8e332202e4fdde9df0f270254cb78749dc78f623bea32a30",
   "per_q_sha256": "38099a1ac57e8e7f3fb21979404303a7aac28431a186cb05f1c0d81934c61132",
   "v10_sha256": "b4b064d1390ccd01b385e9bced3c3191c8c43ae35c888f58f7f6f2181c0bdeac"
@@ -30,7 +30,7 @@
   },
   "3.6.2": {
    "path": "core",
-   "sha256": "200ef7bbc89c2822f7d89ba5c0447dbb80556f5bf3174616911c73c53a19c7f3",
+   "sha256": "235786f56bb13975599737731c74d24796ff3f3a9f9749ff0b1bc654356fb25a",
    "reason_available": true,
    "note": "当前实现，非冻结快照"
   }
