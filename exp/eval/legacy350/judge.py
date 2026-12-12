@@ -96,7 +96,7 @@ def judge_majority(values, gold, answer_type="numeric", tie_prefer=None, n_choic
 
     返回 (VoteResult, ok, reason)；ok 为 True/False/None。
     """
-    from core.verdict import majority_vote
+    from .verdict import majority_vote
 
     vote = majority_vote(values, answer_type, tie_prefer)
     ok, reason = judge(vote.representative, gold, answer_type=answer_type,

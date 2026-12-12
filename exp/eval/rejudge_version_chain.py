@@ -1,0 +1,206 @@
+# -*- coding: utf-8 -*-
+"""C-100：版本链正式化 —— 相邻版本对、460/690 双覆盖、engine_auto / current_policy 分离。
+
+engine_auto   : 所有版本都不传 answer_format，隔离「判定器语义」变化。
+current_policy: 当前版本分别按 auto 与题库 answer_format 判，隔离「题库标注」影响；
+                其数值必须与 runs/audit/answer_format_patch_report.json 一致（交叉断言）。
+reason 转移   ：只有两侧都 REASON_AVAILABLE 时计算；3.3.1 没有 reason，标 reason_available=false。
+"""
+from __future__ import annotations
+
+import argparse
+import collections
+import hashlib
+import inspect
+import json
+import pathlib
+import subprocess
+import sys
+
+ROOT = pathlib.Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT))
+
+OUT = ROOT / "runs" / "audit" / "version_chain.json"
+CMD = "python exp/eval/rejudge_version_chain.py --check"
+SNAP = {"3.3.1": "exp/eval/legacy331", "3.4.0": "exp/eval/legacy340",
+        "3.5.0": "exp/eval/legacy350", "3.6.0": "exp/eval/legacy360"}
+
+
+def _sha_dir(d: pathlib.Path) -> str:
+    h = hashlib.sha256()
+    for f in sorted(d.glob("*.py")):
+        h.update(f.name.encode())
+        h.update(f.read_bytes())
+    return h.hexdigest()
+
+
+def _commit() -> str:
+    return subprocess.run(["git", "rev-parse", "HEAD"], cwd=ROOT, capture_output=True,
+                          text=True).stdout.strip()
+
+
+def _load() -> tuple[list, list]:
+    """460 条历史覆盖（E2/E10）+ 690 条全臂覆盖（E2/E3/E10）。"""
+    qs = {}
+    for line in (ROOT / "data" / "questions.jsonl").open(encoding="utf-8"):
+        if line.strip():
+            q = json.loads(line)
+            qs[q["qid"]] = q
+    per_q = [json.loads(l) for l in (ROOT / "runs/stratum/per_q.jsonl").open(encoding="utf-8") if l.strip()]
+    v10 = {r["qid"]: r for r in
+           (json.loads(l) for l in (ROOT / "runs/stratum/v10_arm.jsonl").open(encoding="utf-8") if l.strip())}
+    hist = []
+    for r in per_q:
+        if r["qid"] in v10:
+            hist.append(dict(qid=r["qid"], arm="E2", pred=r["e2"]))
+            hist.append(dict(qid=r["qid"], arm="E10", pred=v10[r["qid"]]["e10"]))
+    arc = json.loads((ROOT / "runs/audit/rejudge_230.json").read_text(encoding="utf-8"))["records"]
+    full = [dict(qid=r["qid"], arm=r["arm"], pred=r["pred"]) for r in arc]
+    for rows in (hist, full):
+        for x in rows:
+            q = qs[x["qid"]]
+            x["gold"] = q["gold"]
+            x["answer_type"] = q.get("answer_type")
+            x["n_choices"] = len(q["choices"]) if q.get("choices") else None
+            x["answer_format"] = q.get("answer_format")
+    return hist, full
+
+
+def _judge(ver, row, fmt=None):
+    kw = dict(kind=None, n_choices=row["n_choices"], answer_type=row["answer_type"])
+    if ver == "3.3.1":
+        from exp.eval.legacy331.judge import judge_old as L331
+        return L331(row["pred"], row["gold"], **kw), None
+    from exp.eval.legacy340.judge import judge as J340
+    from exp.eval.legacy350.judge import judge as J350
+    from exp.eval.legacy360.judge import judge as J360
+    import core.judge as JC
+    fn = {"3.4.0": J340, "3.5.0": J350, "3.6.0": J360, "3.6.2": JC.judge}[ver]
+    if "answer_format" in inspect.signature(fn).parameters:
+        return fn(row["pred"], row["gold"], answer_format=fmt, **kw)
+    # 3.4.0/3.5.0/3.6.0 快照没有 answer_format 形参：engine_auto 口径即不传格式
+    return fn(row["pred"], row["gold"], **kw)
+
+
+def _pair(ver_a, ver_b, rows):
+    tri = collections.Counter()
+    rs = collections.Counter()
+    diffs = []
+    reasons = {"a": ver_a != "3.3.1", "b": ver_b != "3.3.1"}
+    for row in rows:
+        a, ra = _judge(ver_a, row, None)
+        b, rb = _judge(ver_b, row, None)
+        tri[f"{a}->{b}"] += 1
+        if a is not b:
+            diffs.append(dict(qid=row["qid"], arm=row["arm"], old=a, new=b))
+        if reasons["a"] and reasons["b"] and ra != rb:
+            rs[f"{ra} -> {rb}"] += 1
+    return {
+        "from_version": ver_a, "to_version": ver_b,
+        "n_compared": len(rows), "n_diff": len(diffs),
+        "tri_transitions": dict(tri),
+        "reason_available": reasons["a"] and reasons["b"],
+        "reason_transitions": dict(rs) if reasons["a"] and reasons["b"] else {},
+        "records": diffs,
+    }
+
+
+def build_version_chain() -> dict:
+    hist, full = _load()
+    order = ["3.3.1", "3.4.0", "3.5.0", "3.6.0", "3.6.2"]
+    snapshots = {}
+    for ver, rel in SNAP.items():
+        d = ROOT / rel
+        if not (d / "judge.py").exists():
+            raise SystemExit(f"快照缺失：{rel}（拒绝生成仅带 error 字段的报告）")
+        snapshots[ver] = {"path": rel, "sha256": _sha_dir(d),
+                          "reason_available": ver != "3.3.1"}
+    import core.judge as JC
+    snapshots["3.6.2"] = {"path": "core", "sha256": _sha_dir(ROOT / "core"),
+                          "reason_available": True, "note": "当前实现，非冻结快照"}
+
+    pairs = []
+    for a, b in zip(order, order[1:]):
+        pairs.append({"coverage_460": _pair(a, b, hist),
+                      "coverage_690": _pair(a, b, full)})
+
+    # current_policy：当前版本 auto vs 题库标注，必须与补丁报告一致
+    from exp.eval.rejudge_answer_format_patch import build_answer_format_patch_report
+    rep = build_answer_format_patch_report()
+    meta = collections.Counter()
+    tri = collections.Counter()
+    rs = collections.Counter()
+    for row in full:
+        o, ro = _judge("3.6.2", row, None)
+        n, rn = _judge("3.6.2", row, row["answer_format"])
+        if row["answer_format"]:
+            meta[row["qid"]] += 1
+        tri[f"{o}->{n}"] += 1
+        if ro != rn:
+            rs[f"{ro} -> {rn}"] += 1
+    cur = {"n_compared": len(full),
+           "metadata_records": sum(meta.values()), "metadata_qids": sorted(meta),
+           "tri_transitions": dict(tri), "n_tri_diff": sum(v for k, v in tri.items() if k.split("->")[0] != k.split("->")[1]),
+           "reason_transitions": dict(rs), "n_reason_diff": sum(rs.values()),
+           "paired": rep["paired"]}
+    # 交叉断言：两套计算必须是同一结果
+    assert cur["metadata_records"] == len(rep["metadata_changes"]), "元数据条数不一致"
+    assert cur["n_reason_diff"] == len(rep["reason_changes"]), "reason 转移条数不一致"
+    assert not rep["ok_transitions"], "补丁报告出现三值转移"
+    assert cur["n_tri_diff"] == 0, "current_policy 出现三值转移"
+
+    return {
+        "generated_by": CMD,
+        "baseline": "engine_auto：全部不传 answer_format；current_policy：当前版本 auto vs 题库标注",
+        "provenance": {"source_commit": _commit(),
+                       "questions_sha256": hashlib.sha256(
+                           (ROOT / "data/questions.jsonl").read_bytes()).hexdigest(),
+                       "per_q_sha256": hashlib.sha256(
+                           (ROOT / "runs/stratum/per_q.jsonl").read_bytes()).hexdigest(),
+                       "v10_sha256": hashlib.sha256(
+                           (ROOT / "runs/stratum/v10_arm.jsonl").read_bytes()).hexdigest()},
+        "snapshots": snapshots,
+        "skipped_versions": {"3.6.1": "工程管线版本（无判定语义变化），不单独成对"},
+        "historical_view": pairs[0]["coverage_460"],
+        "chain": pairs,
+        "current_policy": cur,
+    }
+
+
+def report_view(rep: dict) -> dict:
+    out = dict(rep)
+    prov = dict(out.get("provenance", {}))
+    prov.pop("source_commit", None)
+    out["provenance"] = prov
+    return out
+
+
+def report_diff(fresh: dict, have: dict) -> list:
+    a, b = report_view(fresh), report_view(have)
+    return [k for k in a if a[k] != b.get(k)]
+
+
+def main(argv=None) -> int:
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument("--check", action="store_true", help="只比对，不落盘（默认）")
+    ap.add_argument("--write", action="store_true")
+    args = ap.parse_args(argv)
+    fresh = build_version_chain()
+    if args.write:
+        OUT.write_text(json.dumps(fresh, ensure_ascii=False, indent=1), encoding="utf-8")
+        print(f"[write] 已写入 {OUT.relative_to(ROOT)}")
+        return 0
+    if not OUT.exists():
+        print("[check] 报告不存在，请先 --write")
+        return 1
+    diff = report_diff(fresh, json.loads(OUT.read_text(encoding="utf-8")))
+    if diff:
+        print(f"[check] 版本链与当前实现不一致，差异字段: {diff}")
+        return 1
+    print("[check] 版本链与当前实现一致（相邻对 "
+          f"{len(fresh['chain'])}，current_policy 三值差 0）")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
