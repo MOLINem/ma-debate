@@ -1022,6 +1022,31 @@ def test_key_schema_field_gates():
     assert any("列表" in x for x in validate_key_entry("q", dict(base, traps={})))
 
 
+def test_judge_default_policy_explicit():
+    """C-104：judge_default 是显式选择完整旧解析（分数/vector 都可用），
+    不是政策失败后的自动回退；known_limitations 只开放 legacy_rtol。"""
+    from exp.eval.key_schema import (UnsupportedPrecision, resolve_precision,
+                                     score_with_policy, validate_key_entry)
+    tag = resolve_precision({"kind": "judge_default"}, "symbolic")["tag"]
+    assert tag.endswith("/default") and tag.startswith("judge-")
+    frac = dict(gold="23.3333", answer_type="numeric",
+                expected_precision={"kind": "judge_default"})
+    assert score_with_policy("70/3", "23.3333", frac)[0] is True      # 分数等价仍可用
+    vec = dict(gold="[106.6667, 84.4444]", answer_type="symbolic", answer_format="vector",
+               expected_precision={"kind": "judge_default"})
+    assert score_with_policy("[320/3, 760/9]", vec["gold"], vec)[0] is True
+    # 政策失败不会被 judge_default 兜住：sigfig 解析失败必须 None
+    sf = dict(gold="0.3737", answer_type="numeric",
+              expected_precision={"kind": "sigfig", "digits": 2})
+    assert score_with_policy("70/3", "0.3737", sf)[0] is None
+    base = dict(gold="0.3737", answer_type="numeric",
+                expected_precision={"kind": "sigfig", "digits": 2},
+                equivalents=["0.37"], traps=[], undecidable=[None], witness="x")
+    lim = dict(base, known_limitations=[dict(value="0.37", under_policy="default",
+                                             should_be=True, currently=False, why="x")])
+    assert any("政策未注册" in x for x in validate_key_entry("q", lim))
+
+
 def test_archive_benchmarks():
     from core.judge import JUDGE_VERSION
 

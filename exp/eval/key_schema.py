@@ -19,8 +19,11 @@ sys.path.insert(0, str(ROOT))
 
 from core import precision as P                     # noqa: E402
 
-SUPPORTED = {"sigfig": (P.SIGFIG_ID,), "relative": (P.RTOL_ID,), "exact": (P.EXACT_ID,)}
-REGISTERED_POLICIES = {P.SIGFIG_ID, P.RTOL_ID, P.EXACT_ID, "legacy_rtol"}
+SUPPORTED = {"sigfig": (P.SIGFIG_ID,), "relative": (P.RTOL_ID,), "exact": (P.EXACT_ID,),
+             "judge_default": ("default",)}
+REGISTERED_POLICIES = {P.SIGFIG_ID, P.RTOL_ID, P.EXACT_ID, "default", "legacy_rtol"}
+# known_limitations 目前只有 legacy_rtol 能无歧义现场复算；其他政策未参数化前不开放。
+LIMIT_POLICIES = {"legacy_rtol"}
 TRAP_FIELDS = {"value", "reason_code", "error_path", "reviewed"}
 LIMIT_FIELDS = {"value", "under_policy", "should_be", "currently", "why"}
 REQUIRED_ENTRY = ("gold", "answer_type", "expected_precision", "traps",
@@ -38,6 +41,11 @@ def resolve_precision(spec, answer_type="numeric") -> dict:
     kind = spec["kind"]
     if kind not in SUPPORTED:
         raise UnsupportedPrecision(f"未实现的政策 {kind!r}；已实现 {sorted(SUPPORTED)}")
+    if kind == "judge_default":
+        # 显式选择完整旧解析能力（含分数等价、vector/interval 等）；不是失败回退。
+        from core.judge import JUDGE_VERSION
+        return {"kind": "judge_default", "policy": "default",
+                "tag": f"judge-{JUDGE_VERSION}/default"}
     if answer_type != "numeric":
         raise UnsupportedPrecision(
             f"{kind} 初版只支持标量 numeric，收到 answer_type={answer_type!r}")
@@ -68,8 +76,12 @@ def score_with_policy(pred, gold, entry):
         ok, rs = P.sigfig_equivalent(pred, gold, pol["digits"], pol["rounding"])
     elif pol["kind"] == "relative":
         ok, rs = P.rtol_equivalent(pred, gold, pol["rtol"], pol["atol"])
-    else:
+    elif pol["kind"] == "exact":
         ok, rs = P.exact_equivalent(pred, gold)
+    else:
+        from core.judge import judge
+        ok, rs = judge(pred, gold, answer_type=entry.get("answer_type", "numeric"),
+                       answer_format=entry.get("answer_format"))
     return ok, rs, pol["tag"]
 
 
@@ -131,7 +143,7 @@ def validate_key_entry(qid, entry) -> list:
         if LIMIT_FIELDS - set(c):
             problems.append(f"{qid}: known_limitation 缺字段 {sorted(LIMIT_FIELDS - set(c))}")
             continue
-        if c["under_policy"] not in REGISTERED_POLICIES:
+        if c["under_policy"] not in LIMIT_POLICIES:
             problems.append(f"{qid}: known_limitation 政策未注册: {c['under_policy']!r}")
         if c["should_be"] is not True or c["currently"] is not False:
             problems.append(f"{qid}: known_limitation 必须 should_be=True / currently=False")
