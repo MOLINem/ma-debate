@@ -1,5 +1,5 @@
 {
- "judge_version": "3.4.0",
+ "judge_version": "3.5.0",
  "n_paired": 230,
  "caveat": "字符串级重判：只比较归档中已抽取的答案，不重跑抽取。E2 的抽取器只保留答案行里首个数字（见 exp/eval/stratum_exp.py 的 letter()），E10 保留整段最多 40 字；两个抽取器不同，本产物无法消除该不对称。suspect_truncation 标出 E2 侧疑似被截断的题，人工盲复应优先看这些。",
  "arms": {
@@ -16,7 +16,7 @@
     "exact": 184,
     "choice_mismatch": 13,
     "exact_mismatch": 1,
-    "exact_equal": 4,
+    "normalized_equal": 4,
     "sympy": 17,
     "symbolic_parse_fail": 9,
     "sympy_bare_symbol": 1,
@@ -35,7 +35,7 @@
    "reasons": {
     "exact": 187,
     "choice_mismatch": 11,
-    "exact_equal": 4,
+    "normalized_equal": 4,
     "sympy": 17,
     "symbolic_parse_fail": 9,
     "sympy_bare_symbol": 1,
@@ -53,13 +53,13 @@
    "suspect_truncation": 5,
    "reasons": {
     "exact": 189,
-    "exact_equal": 21,
+    "normalized_equal": 21,
     "sympy": 5,
     "parse_fail": 1,
     "symbolic_parse_fail": 3,
     "sympy_bare_symbol": 1,
     "choice_mismatch": 7,
-    "set_canon": 1,
+    "interval_equal": 1,
     "exact_mismatch": 1,
     "symbolic_base_notation": 1
    }
@@ -304,7 +304,7 @@
    "gold": "36^\\circ",
    "pred": "36",
    "ok": true,
-   "reason": "symbolic|exact_equal",
+   "reason": "symbolic|normalized_equal",
    "kind": "symbolic",
    "archived_ok": false,
    "suspect_truncation": true
@@ -568,7 +568,7 @@
    "gold": "75^\\circ",
    "pred": "75",
    "ok": true,
-   "reason": "symbolic|exact_equal",
+   "reason": "symbolic|normalized_equal",
    "kind": "symbolic",
    "archived_ok": false,
    "suspect_truncation": true
@@ -760,7 +760,7 @@
    "gold": "120^\\circ",
    "pred": "120",
    "ok": true,
-   "reason": "symbolic|exact_equal",
+   "reason": "symbolic|normalized_equal",
    "kind": "symbolic",
    "archived_ok": false,
    "suspect_truncation": true
@@ -2788,7 +2788,7 @@
    "gold": "106^\\circ",
    "pred": "106",
    "ok": true,
-   "reason": "symbolic|exact_equal",
+   "reason": "symbolic|normalized_equal",
    "kind": "symbolic",
    "archived_ok": false,
    "suspect_truncation": true
@@ -3064,7 +3064,7 @@
    "gold": "36^\\circ",
    "pred": "36",
    "ok": true,
-   "reason": "symbolic|exact_equal",
+   "reason": "symbolic|normalized_equal",
    "kind": "symbolic",
    "archived_ok": false,
    "suspect_truncation": true
@@ -3328,7 +3328,7 @@
    "gold": "75^\\circ",
    "pred": "75",
    "ok": true,
-   "reason": "symbolic|exact_equal",
+   "reason": "symbolic|normalized_equal",
    "kind": "symbolic",
    "archived_ok": false,
    "suspect_truncation": true
@@ -3520,7 +3520,7 @@
    "gold": "120^\\circ",
    "pred": "120",
    "ok": true,
-   "reason": "symbolic|exact_equal",
+   "reason": "symbolic|normalized_equal",
    "kind": "symbolic",
    "archived_ok": false,
    "suspect_truncation": true
@@ -5548,7 +5548,7 @@
    "gold": "106^\\circ",
    "pred": "106",
    "ok": true,
-   "reason": "symbolic|exact_equal",
+   "reason": "symbolic|normalized_equal",
    "kind": "symbolic",
    "archived_ok": false,
    "suspect_truncation": true
@@ -5824,7 +5824,7 @@
    "gold": "36^\\circ",
    "pred": "36°",
    "ok": true,
-   "reason": "symbolic|exact_equal",
+   "reason": "symbolic|normalized_equal",
    "kind": "symbolic",
    "archived_ok": false,
    "suspect_truncation": false
@@ -5908,7 +5908,7 @@
    "gold": "\\frac{11+9a}{20}",
    "pred": "\\(\\frac{11+9a}{20}\\)",
    "ok": true,
-   "reason": "symbolic|exact_equal",
+   "reason": "symbolic|normalized_equal",
    "kind": "symbolic",
    "archived_ok": false,
    "suspect_truncation": false
@@ -6256,7 +6256,7 @@
    "gold": "\\sqrt{5}",
    "pred": "\\(\\sqrt{5}\\)",
    "ok": true,
-   "reason": "symbolic|exact_equal",
+   "reason": "symbolic|normalized_equal",
    "kind": "symbolic",
    "archived_ok": false,
    "suspect_truncation": false
@@ -6280,7 +6280,7 @@
    "gold": "120^\\circ",
    "pred": "120",
    "ok": true,
-   "reason": "symbolic|exact_equal",
+   "reason": "symbolic|normalized_equal",
    "kind": "symbolic",
    "archived_ok": false,
    "suspect_truncation": true
@@ -6316,7 +6316,7 @@
    "gold": "\\frac{16}{27}",
    "pred": "\\(\\frac{16}{27}\\)",
    "ok": true,
-   "reason": "symbolic|exact_equal",
+   "reason": "symbolic|normalized_equal",
    "kind": "symbolic",
    "archived_ok": false,
    "suspect_truncation": false
@@ -6424,7 +6424,7 @@
    "gold": "(2,12) \\cup (12,102)",
    "pred": "\\((2,12)\\cup(12,102)\\)",
    "ok": true,
-   "reason": "symbolic|exact_equal",
+   "reason": "symbolic|normalized_equal",
    "kind": "symbolic",
    "archived_ok": false,
    "suspect_truncation": false
@@ -6928,7 +6928,7 @@
    "gold": "\\frac{16}{5}",
    "pred": "\\(\\frac{16}{5}\\)",
    "ok": true,
-   "reason": "symbolic|exact_equal",
+   "reason": "symbolic|normalized_equal",
    "kind": "symbolic",
    "archived_ok": false,
    "suspect_truncation": false
@@ -6988,7 +6988,7 @@
    "gold": "2k",
    "pred": "\\(2k\\)",
    "ok": true,
-   "reason": "symbolic|exact_equal",
+   "reason": "symbolic|normalized_equal",
    "kind": "symbolic",
    "archived_ok": false,
    "suspect_truncation": false
@@ -7024,7 +7024,7 @@
    "gold": "(0,9) \\cup (9,36)",
    "pred": "\\((0,9)\\cup(9,36)\\)",
    "ok": true,
-   "reason": "symbolic|exact_equal",
+   "reason": "symbolic|normalized_equal",
    "kind": "symbolic",
    "archived_ok": false,
    "suspect_truncation": false
@@ -7072,7 +7072,7 @@
    "gold": "2k+2",
    "pred": "2k+2",
    "ok": true,
-   "reason": "symbolic|exact_equal",
+   "reason": "symbolic|normalized_equal",
    "kind": "symbolic",
    "archived_ok": true,
    "suspect_truncation": false
@@ -7084,7 +7084,7 @@
    "gold": "(-\\infty, 0]",
    "pred": "(−∞,0]",
    "ok": true,
-   "reason": "symbolic|set_canon",
+   "reason": "symbolic|interval_equal",
    "kind": "symbolic",
    "archived_ok": false,
    "suspect_truncation": false
@@ -7228,7 +7228,7 @@
    "gold": "\\text{Navin}",
    "pred": "Navin",
    "ok": true,
-   "reason": "symbolic|exact_equal",
+   "reason": "symbolic|normalized_equal",
    "kind": "symbolic",
    "archived_ok": false,
    "suspect_truncation": false
@@ -7288,7 +7288,7 @@
    "gold": "p - q",
    "pred": "\\(p-q\\)",
    "ok": true,
-   "reason": "symbolic|exact_equal",
+   "reason": "symbolic|normalized_equal",
    "kind": "symbolic",
    "archived_ok": false,
    "suspect_truncation": false
@@ -7312,7 +7312,7 @@
    "gold": "8n^2 + 4n + 1",
    "pred": "\\(8n^2+4n+1\\)",
    "ok": true,
-   "reason": "symbolic|exact_equal",
+   "reason": "symbolic|normalized_equal",
    "kind": "symbolic",
    "archived_ok": false,
    "suspect_truncation": false
@@ -7408,7 +7408,7 @@
    "gold": "(1,-16,-4,43)",
    "pred": "\\((1,-16,-4,43)\\)",
    "ok": true,
-   "reason": "symbolic|exact_equal",
+   "reason": "symbolic|normalized_equal",
    "kind": "symbolic",
    "archived_ok": false,
    "suspect_truncation": false
@@ -7504,7 +7504,7 @@
    "gold": "\\frac{3}{2}",
    "pred": "\\(\\frac{3}{2}\\)",
    "ok": true,
-   "reason": "symbolic|exact_equal",
+   "reason": "symbolic|normalized_equal",
    "kind": "symbolic",
    "archived_ok": false,
    "suspect_truncation": false
@@ -7576,7 +7576,7 @@
    "gold": "\\frac{\\sqrt{3}}{3}",
    "pred": "\\(\\frac{\\sqrt{3}}{3}\\)",
    "ok": true,
-   "reason": "symbolic|exact_equal",
+   "reason": "symbolic|normalized_equal",
    "kind": "symbolic",
    "archived_ok": false,
    "suspect_truncation": false
@@ -7720,7 +7720,7 @@
    "gold": "-2 + 7i",
    "pred": "\\(-2+7i\\)",
    "ok": true,
-   "reason": "symbolic|exact_equal",
+   "reason": "symbolic|normalized_equal",
    "kind": "symbolic",
    "archived_ok": false,
    "suspect_truncation": false
@@ -7864,7 +7864,7 @@
    "gold": "x^3+3x-6",
    "pred": "\\(x^3+3x-6\\)",
    "ok": true,
-   "reason": "symbolic|exact_equal",
+   "reason": "symbolic|normalized_equal",
    "kind": "symbolic",
    "archived_ok": false,
    "suspect_truncation": false
@@ -8308,7 +8308,7 @@
    "gold": "106^\\circ",
    "pred": "106",
    "ok": true,
-   "reason": "symbolic|exact_equal",
+   "reason": "symbolic|normalized_equal",
    "kind": "symbolic",
    "archived_ok": false,
    "suspect_truncation": true
@@ -8332,7 +8332,7 @@
    "gold": "(a+5)(b+2)",
    "pred": "$(a+5)(b+2)$",
    "ok": true,
-   "reason": "symbolic|exact_equal",
+   "reason": "symbolic|normalized_equal",
    "kind": "symbolic",
    "archived_ok": false,
    "suspect_truncation": false
@@ -8392,7 +8392,7 @@
    "gold": "\\pi",
    "pred": "\\(\\pi\\)",
    "ok": true,
-   "reason": "symbolic|exact_equal",
+   "reason": "symbolic|normalized_equal",
    "kind": "symbolic",
    "archived_ok": false,
    "suspect_truncation": false
@@ -8439,11 +8439,11 @@
    "runs/stratum/per_q.jsonl",
    "runs/stratum/v10_arm.jsonl"
   ],
-  "source_commit": "528a3b2",
-  "source_judge_version": "3.3.1",
-  "current_judge_version": "3.4.0",
+  "source_commit": "d1a22dd",
+  "source_judge_version": "3.4.0",
+  "current_judge_version": "3.5.0",
   "regeneration_mode": "string_level_rejudge",
   "numeric_policy": "3.4.0: strict literal parse + symmetric rel-tol (ATOL=0, RTOL=1e-3)",
-  "generated_at": "2026-12-11T23:13:28"
+  "generated_at": "2026-12-12T11:14:53"
  }
 }
