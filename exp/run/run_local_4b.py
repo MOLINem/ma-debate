@@ -59,6 +59,8 @@ def main():
     ap.add_argument("--model", default=None)
     ap.add_argument("--base-url", default=None)
     ap.add_argument("--seed", type=int, default=None)
+    ap.add_argument("--timeout", type=float, default=None)
+    ap.add_argument("--max-tokens", type=int, default=2048)
     a = ap.parse_args()
 
     qs = json.loads(pathlib.Path(a.questions).read_text(encoding="utf-8"))
@@ -72,7 +74,8 @@ def main():
             entry = {"qid": qid, "run": rid, "stage": "ok"}
             try:
                 c = complete([{"role": "user", "content": PROMPT.format(q=q["question"])}],
-                             model=a.model, base_url=a.base_url, seed=a.seed)
+                             model=a.model, base_url=a.base_url, seed=a.seed,
+                             timeout=a.timeout, max_tokens=a.max_tokens)
                 entry.update(c.to_dict())
                 parsed = extract_json(c.raw_text)
                 if parsed is None:

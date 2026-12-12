@@ -14,6 +14,7 @@ import json
 import os
 import time
 import urllib.error
+import socket
 import urllib.request
 from dataclasses import dataclass, field, asdict
 
@@ -58,8 +59,13 @@ def _urllib_transport(url, headers, payload, timeout):
             return r.status, dict(r.headers), r.read().decode("utf-8", "replace")
     except urllib.error.HTTPError as e:
         return e.code, dict(e.headers or {}), (e.read() or b"").decode("utf-8", "replace")
-    except (TimeoutError, urllib.error.URLError, OSError) as e:
-        raise AdapterError("timeout", f"连接或读取超时: {e}")
+    except (TimeoutError, socket.timeout) as e:
+        raise AdapterError("timeout", f"读取超时: {e}")
+    except urllib.error.URLError as e:
+        # 连接被拒/DNS/重置与「太慢」是两类失败：前者重试无意义，必须能区分出来
+        raise AdapterError("connect_error", f"连接失败: {e.reason}")
+    except OSError as e:
+        raise AdapterError("connect_error", f"连接失败: {e}")
 
 
 def _seed_status(doc, seed):
