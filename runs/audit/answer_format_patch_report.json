@@ -1,0 +1,148 @@
+{
+ "judge_version": "3.6.1",
+ "patch_qids": [
+  "math500:calib:103",
+  "math500:calib:144",
+  "math500:calib:184",
+  "math500:calib:218",
+  "math500:calib:60",
+  "math500:calib:78",
+  "math500:holdout:307",
+  "math500:holdout:312",
+  "math500:holdout:314",
+  "math500:holdout:356",
+  "math500:holdout:364",
+  "math500:holdout:376"
+ ],
+ "metadata_changes": [
+  {
+   "qid": "math500:holdout:307",
+   "arm": "E2",
+   "old_format": "auto",
+   "new_format": "interval"
+  },
+  {
+   "qid": "math500:holdout:364",
+   "arm": "E2",
+   "old_format": "auto",
+   "new_format": "vector"
+  },
+  {
+   "qid": "math500:holdout:307",
+   "arm": "E3",
+   "old_format": "auto",
+   "new_format": "interval"
+  },
+  {
+   "qid": "math500:holdout:364",
+   "arm": "E3",
+   "old_format": "auto",
+   "new_format": "vector"
+  },
+  {
+   "qid": "math500:holdout:307",
+   "arm": "E10",
+   "old_format": "auto",
+   "new_format": "interval"
+  },
+  {
+   "qid": "math500:holdout:364",
+   "arm": "E10",
+   "old_format": "auto",
+   "new_format": "vector"
+  }
+ ],
+ "ok_transitions": {},
+ "ok_changes": [],
+ "reason_transitions": {
+  "symbolic|symbolic_parse_fail -> symbolic|interval_parse_fail": 2,
+  "symbolic|symbolic_parse_fail -> symbolic|vector_parse_fail": 2,
+  "symbolic|normalized_equal -> symbolic|vector_equal": 1
+ },
+ "reason_changes": [
+  {
+   "qid": "math500:holdout:307",
+   "arm": "E2",
+   "old": "symbolic|symbolic_parse_fail",
+   "new": "symbolic|interval_parse_fail",
+   "in_patch": true
+  },
+  {
+   "qid": "math500:holdout:364",
+   "arm": "E2",
+   "old": "symbolic|symbolic_parse_fail",
+   "new": "symbolic|vector_parse_fail",
+   "in_patch": true
+  },
+  {
+   "qid": "math500:holdout:307",
+   "arm": "E3",
+   "old": "symbolic|symbolic_parse_fail",
+   "new": "symbolic|interval_parse_fail",
+   "in_patch": true
+  },
+  {
+   "qid": "math500:holdout:364",
+   "arm": "E3",
+   "old": "symbolic|symbolic_parse_fail",
+   "new": "symbolic|vector_parse_fail",
+   "in_patch": true
+  },
+  {
+   "qid": "math500:holdout:364",
+   "arm": "E10",
+   "old": "symbolic|normalized_equal",
+   "new": "symbolic|vector_equal",
+   "in_patch": true
+  }
+ ],
+ "arms": {
+  "E2": {
+   "n": 230,
+   "true": 189,
+   "false": 30,
+   "none": 11
+  },
+  "E3": {
+   "n": 230,
+   "true": 192,
+   "false": 27,
+   "none": 11
+  },
+  "E10": {
+   "n": 230,
+   "true": 215,
+   "false": 10,
+   "none": 5
+  }
+ },
+ "arms_acc": {
+  "E2": 0.863013698630137,
+  "E3": 0.8767123287671232,
+  "E10": 0.9555555555555556
+ },
+ "unexpected": [],
+ "paired": {
+  "n": 230,
+  "only_e10": 24,
+  "only_e2": 5
+ },
+ "registered_issues": [
+  {
+   "id": "finite_set_greedy_matching",
+   "detail": "finite_set_equivalent 目前首个命中即删除（贪心），非等价类二分图匹配。",
+   "counterexample": [
+    "[1.0009,1.0000]",
+    "[1.0000,1.0018]"
+   ],
+   "current": "False",
+   "expected": "True（存在完美匹配 1.0009↔1.0018、1.0000↔1.0000）",
+   "plan": "标注无序列表前改成匈牙利匹配；不影响本批 vector/interval。"
+  },
+  {
+   "id": "judge_arm_default_format",
+   "detail": "judge_arm 缺省 record 曾写 None，与文档说的 auto 不一致。",
+   "fixed_in_this_commit": true
+  }
+ ]
+}

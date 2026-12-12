@@ -88,7 +88,8 @@ def judge_arm(pred, gold, n_choices: Optional[int] = None,
     """单臂单题的判定记录。字段与 runs/audit/rejudge_230.json 对齐。"""
     c, r = judge(pred, gold, n_choices=n_choices, answer_type=answer_type,
                  answer_format=answer_format)
-    return {"ok": c, "reason": r, "answer_format": answer_format,
+    return {"ok": c, "reason": r,
+            "answer_format": "auto" if answer_format is None else answer_format,
             "pred": None if pred is None else str(pred),
             "gold": None if gold is None else str(gold),
             "kind": r.split("|", 1)[0], "judge_version": JUDGE_VERSION}

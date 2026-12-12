@@ -1,0 +1,214 @@
+{
+ "judge_version": "3.6.1",
+ "batch": "12 先行 / 3 暂缓",
+ "vectors": [
+  {
+   "qid": "math500:calib:60",
+   "answer_format": "vector",
+   "gold": "(6,31,-1)",
+   "equivalents": [
+    "(6, 31, -1.0001)",
+    "(6,31,-1)"
+   ],
+   "traps": [
+    "(31, 6, -1)",
+    "(6, 31, -1, 0)",
+    "(6, 31, -1.05)"
+   ],
+   "undecidable": "(a, 31, -1)",
+   "policy": "接受数值容差 RTOL=1e-3（与标量数值层一致）"
+  },
+  {
+   "qid": "math500:calib:78",
+   "answer_format": "vector",
+   "gold": "(-2,1)",
+   "equivalents": [
+    "(-2, 1.0001)",
+    "(-2,1)"
+   ],
+   "traps": [
+    "(-2, 1, 0)",
+    "(-2, 1.05)"
+   ],
+   "undecidable": "(a, 1)",
+   "policy": "接受数值容差 RTOL=1e-3（与标量数值层一致）"
+  },
+  {
+   "qid": "math500:calib:144",
+   "answer_format": "vector",
+   "gold": "(15,-29)",
+   "equivalents": [
+    "(15, -29.0029)",
+    "(15,-29)"
+   ],
+   "traps": [
+    "(15, -29, 0)",
+    "(15, -30.450000000000003)"
+   ],
+   "undecidable": "(a, -29)",
+   "policy": "接受数值容差 RTOL=1e-3（与标量数值层一致）"
+  },
+  {
+   "qid": "math500:calib:218",
+   "answer_format": "vector",
+   "gold": "(-1,6)",
+   "equivalents": [
+    "(-1, 6.0006)",
+    "(-1,6)"
+   ],
+   "traps": [
+    "(-1, 6, 0)",
+    "(-1, 6.300000000000001)"
+   ],
+   "undecidable": "(a, 6)",
+   "policy": "接受数值容差 RTOL=1e-3（与标量数值层一致）"
+  },
+  {
+   "qid": "math500:holdout:314",
+   "answer_format": "vector",
+   "gold": "(2,4)",
+   "equivalents": [
+    "(2, 4.0004)",
+    "(2,4)"
+   ],
+   "traps": [
+    "(2, 4, 0)",
+    "(2, 4.2)"
+   ],
+   "undecidable": "(a, 4)",
+   "policy": "接受数值容差 RTOL=1e-3（与标量数值层一致）"
+  },
+  {
+   "qid": "math500:holdout:364",
+   "answer_format": "vector",
+   "gold": "(1,-16,-4,43)",
+   "equivalents": [
+    "(1, -16, -4, 43.0043)",
+    "(1,-16,-4,43)"
+   ],
+   "traps": [
+    "(-16, 1, -4, 43)",
+    "(1, -16, -4, 43, 0)",
+    "(1, -16, -4, 45.15)"
+   ],
+   "undecidable": "(a, -16, -4, 43)",
+   "policy": "接受数值容差 RTOL=1e-3（与标量数值层一致）"
+  },
+  {
+   "qid": "math500:holdout:376",
+   "answer_format": "vector",
+   "gold": "(8,-2)",
+   "equivalents": [
+    "(8, -2.0002)",
+    "(8,-2)"
+   ],
+   "traps": [
+    "(8, -2, 0)",
+    "(8, -2.1)"
+   ],
+   "undecidable": "(a, -2)",
+   "policy": "接受数值容差 RTOL=1e-3（与标量数值层一致）"
+  }
+ ],
+ "intervals": [
+  {
+   "qid": "math500:calib:103",
+   "answer_format": "interval",
+   "gold": "(3,4]",
+   "equivalents": [
+    "(3,4]"
+   ],
+   "traps": [
+    "[3, 5]",
+    "[3, 4)"
+   ],
+   "undecidable": "[a, b]",
+   "policy": "精确集合语义，无容差"
+  },
+  {
+   "qid": "math500:calib:184",
+   "answer_format": "interval",
+   "gold": "(2,\\infty)",
+   "equivalents": [
+    "(2,\\infty)"
+   ],
+   "traps": [
+    "[2, oo]",
+    "[2, oo]"
+   ],
+   "undecidable": "[a, b]",
+   "policy": "精确集合语义，无容差"
+  },
+  {
+   "qid": "math500:holdout:307",
+   "answer_format": "interval",
+   "gold": "(-\\infty, 0]",
+   "equivalents": [
+    "(-\\infty,0]"
+   ],
+   "traps": [
+    "[-oo, 1]",
+    "[-oo, 0)"
+   ],
+   "undecidable": "[a, b]",
+   "policy": "精确集合语义，无容差"
+  },
+  {
+   "qid": "math500:holdout:312",
+   "answer_format": "interval",
+   "gold": "(5,\\infty)",
+   "equivalents": [
+    "(5,\\infty)"
+   ],
+   "traps": [
+    "[5, oo]",
+    "[5, oo]"
+   ],
+   "undecidable": "[a, b]",
+   "policy": "精确集合语义，无容差"
+  },
+  {
+   "qid": "math500:holdout:356",
+   "answer_format": "interval",
+   "gold": "(-\\sqrt{3}, \\sqrt{3})",
+   "equivalents": [
+    "(-\\sqrt{3},\\sqrt{3})"
+   ],
+   "traps": [
+    "[-sqrt(3), 1 + sqrt(3)]",
+    "[-sqrt(3), sqrt(3)]"
+   ],
+   "undecidable": "[a, b]",
+   "policy": "精确集合语义，无容差"
+  }
+ ],
+ "deferred": [
+  {
+   "qid": "math500:holdout:380",
+   "gold": "(0,9) \\cup (9,36)",
+   "self_compare": [
+    null,
+    "symbolic|interval_parse_fail"
+   ],
+   "reason": "并集区间，显式 interval 只支持单区间"
+  },
+  {
+   "qid": "math500:holdout:435",
+   "gold": "(-\\infty, 2) \\cup (3, \\infty)",
+   "self_compare": [
+    null,
+    "symbolic|interval_parse_fail"
+   ],
+   "reason": "并集区间，显式 interval 只支持单区间"
+  },
+  {
+   "qid": "math500:holdout:495",
+   "gold": "(2,12) \\cup (12,102)",
+   "self_compare": [
+    null,
+    "symbolic|interval_parse_fail"
+   ],
+   "reason": "并集区间，显式 interval 只支持单区间"
+  }
+ ]
+}

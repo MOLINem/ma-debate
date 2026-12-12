@@ -724,7 +724,7 @@ def finite_set_equivalent(a, b):
     元素用 NU.compare 匹配（等价类匹配，非贪心排序），匹配不上即不等。
     """
     def parse(t):
-        u = norm_exact(t)
+        u = strip_latex(unicodedata.normalize("NFKC", str(t or ""))).strip()
         if len(u) < 2 or u[0] not in "{[" or u[-1] not in "}]":
             return None
         parts = [x for x in (_split_top_commas(u[1:-1]) or []) if x.strip()]
@@ -779,7 +779,8 @@ def vector_equivalent(pred, gold):
     与区间/有限集语义严格区分：向量有序、分量有意义，才允许容差。
     """
     def parse(t):
-        u = str(t or "").strip()
+        # C-096：先剥 LaTeX 定界符（\((1,2)\) 与 (1,2) 同等对待）
+        u = strip_latex(unicodedata.normalize("NFKC", str(t or ""))).strip()
         if not u or u[0] not in "([" or u[-1] not in ")]":
             return None
         parts = _split_top_commas(u[1:-1])
