@@ -2,7 +2,7 @@
  "generated_by": "python exp/eval/rejudge_version_chain.py --check",
  "baseline": "engine_auto：全部不传 answer_format；current_policy：当前版本 auto vs 题库标注",
  "provenance": {
-  "source_commit": "b17345e1d94867cd86cd2d1520e2a7534d69337c",
+  "source_commit": "f5d903bf92e109306f5f886858174964a8fc8c61",
   "questions_sha256": "0512fd76c464aeb60ae3a1dec6c63fb6b3cdd5cb29f846218417309672855702",
   "per_q_sha256": "76e3051544b0a48d97abe64d8c6b2e82df261a364ce15efd0a99314bd61f79a1",
   "v10_sha256": "74895abc1fd158ef64565d26cf8f690bd608e4a9160c36c53748e7556c6f3f37"
@@ -28,7 +28,7 @@
    "sha256": "4bae386125dfd29e821f3e82325f6e5ae088b8a8ea517f343f7e84812d4f0c8d",
    "reason_available": true
   },
-  "3.6.2": {
+  "3.7.0": {
    "path": "core",
    "sha256": "9d16b576c69c65ca62195d131d53dbc629f7adbd2966b957feb78afb1c2fdd52",
    "reason_available": true,
@@ -36,7 +36,8 @@
   }
  },
  "skipped_versions": {
-  "3.6.1": "工程管线版本（无判定语义变化），不单独成对"
+  "3.6.1": "工程管线版本（无判定语义变化），不单独成对",
+  "3.6.2": "auto 覆盖下与 3.6.0/3.7.0 无差异；真实 3.6.2 应自 C-106 之前的提交冻结，本轮不做，故跳过而不伪造"
  },
  "historical_view": {
   "from_version": "3.3.1",
@@ -176,7 +177,7 @@
   {
    "coverage_460": {
     "from_version": "3.6.0",
-    "to_version": "3.6.2",
+    "to_version": "3.7.0",
     "n_compared": 460,
     "n_diff": 0,
     "tri_transitions": {
@@ -190,7 +191,7 @@
    },
    "coverage_690": {
     "from_version": "3.6.0",
-    "to_version": "3.6.2",
+    "to_version": "3.7.0",
     "n_compared": 690,
     "n_diff": 0,
     "tri_transitions": {

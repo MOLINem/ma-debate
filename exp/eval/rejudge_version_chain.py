@@ -83,7 +83,7 @@ def _judge(ver, row, fmt=None):
     from exp.eval.legacy350.judge import judge as J350
     from exp.eval.legacy360.judge import judge as J360
     import core.judge as JC
-    fn = {"3.4.0": J340, "3.5.0": J350, "3.6.0": J360, "3.6.2": JC.judge}[ver]
+    fn = {"3.4.0": J340, "3.5.0": J350, "3.6.0": J360, "3.7.0": JC.judge}[ver]
     if "answer_format" in inspect.signature(fn).parameters:
         return fn(row["pred"], row["gold"], answer_format=fmt, **kw)
     # 3.4.0/3.5.0/3.6.0 快照没有 answer_format 形参：engine_auto 口径即不传格式
@@ -115,7 +115,7 @@ def _pair(ver_a, ver_b, rows):
 
 def build_version_chain() -> dict:
     hist, full = _load()
-    order = ["3.3.1", "3.4.0", "3.5.0", "3.6.0", "3.6.2"]
+    order = ["3.3.1", "3.4.0", "3.5.0", "3.6.0", "3.7.0"]
     snapshots = {}
     for ver, rel in SNAP.items():
         d = ROOT / rel
@@ -124,7 +124,7 @@ def build_version_chain() -> dict:
         snapshots[ver] = {"path": rel, "sha256": _sha_dir(d),
                           "reason_available": ver != "3.3.1"}
     import core.judge as JC
-    snapshots["3.6.2"] = {"path": "core", "sha256": _sha_dir(ROOT / "core"),
+    snapshots["3.7.0"] = {"path": "core", "sha256": _sha_dir(ROOT / "core"),
                           "reason_available": True, "note": "当前实现，非冻结快照"}
 
     pairs = []
@@ -157,8 +157,8 @@ def build_version_chain() -> dict:
     tri = collections.Counter()
     rs = collections.Counter()
     for row in full:
-        o, ro = _judge("3.6.2", row, None)
-        n, rn = _judge("3.6.2", row, row["answer_format"])
+        o, ro = _judge("3.7.0", row, None)
+        n, rn = _judge("3.7.0", row, row["answer_format"])
         tri[f"{o}->{n}"] += 1
         if ro != rn:
             rs[f"{ro} -> {rn}"] += 1
@@ -191,7 +191,7 @@ def build_version_chain() -> dict:
                        "per_q_sha256": sha256_file(ROOT / "runs/stratum/per_q.jsonl"),
                        "v10_sha256": sha256_file(ROOT / "runs/stratum/v10_arm.jsonl")},
         "snapshots": snapshots,
-        "skipped_versions": {"3.6.1": "工程管线版本（无判定语义变化），不单独成对"},
+        "skipped_versions": dict({"3.6.1": "工程管线版本（无判定语义变化），不单独成对"}, **SKIPPED),
         "historical_view": pairs[0]["coverage_460"],
         "chain": pairs,
         "current_policy": cur,

@@ -85,7 +85,7 @@ def table_51():
             _all_p1, _all_p2, _all_d = p1, p2, len(d)
     print("\n  口径声明（C-082）：")
     print("    ① 两臂并非等成本：E2 每题只调用 1 次（归档 n2 全为 1），"
-          "v10 每题至少 2 次（nsteps>0 全 230，13 题 ≥3 次），且 v10 归档不含 token/cost，")
+          "v10 每题至少 2 次（nsteps>=2 全 230，nsteps>=3 为 227 题；nfix>=1 仅 13 题，那是自修复不是调用次数），且 v10 归档不含 token/cost，")
     print("       故本表只能称为「单次调用 vs 多阶段」的描述性比较。")
     _n_hood = sum(1 for a, _ in pairs if a["cross"] is False)
     print(f"    ② p 为右尾单侧；`同邻域` 一行的 p 属该层 {_n_hood} 题，不是全部 {len(pairs)} 题。")
