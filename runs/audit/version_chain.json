@@ -2,8 +2,8 @@
  "generated_by": "python exp/eval/rejudge_version_chain.py --check",
  "baseline": "engine_auto：全部不传 answer_format；current_policy：当前版本 auto vs 题库标注",
  "provenance": {
-  "source_commit": "8708b194cb129bfc11ab89b51afded767ae3bdbd",
-  "questions_sha256": "d5b1fa96627b911d8e332202e4fdde9df0f270254cb78749dc78f623bea32a30",
+  "source_commit": "994b2b2037caf9b61c4d278cb7e8a6bc16d2ea70",
+  "questions_sha256": "976d817b67e2c33f0a27e9fb1545f0b53f30589bdeb1b592291123259763a8c0",
   "per_q_sha256": "38099a1ac57e8e7f3fb21979404303a7aac28431a186cb05f1c0d81934c61132",
   "v10_sha256": "b4b064d1390ccd01b385e9bced3c3191c8c43ae35c888f58f7f6f2181c0bdeac"
  },

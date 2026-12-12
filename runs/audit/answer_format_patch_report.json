@@ -3,10 +3,10 @@
  "generated_by": "python exp/eval/rejudge_answer_format_patch.py --check",
  "baseline": "live re-judge with answer_format=None (auto)",
  "provenance": {
-  "source_commit": "95115749ef9d24b58f84c23343e547cf1040daae",
-  "questions_sha256": "d5b1fa96627b911d8e332202e4fdde9df0f270254cb78749dc78f623bea32a30",
-  "rejudge_230_sha256": "cf45521c4521f6f82153be2b78aa373edbe8ef3ad0799af072153ac663ac63ea",
-  "patch_sha256": "342b39c525f1f1311e413e79f40f042777f55f3c9249ff671554165900a0173f"
+  "source_commit": "994b2b2037caf9b61c4d278cb7e8a6bc16d2ea70",
+  "questions_sha256": "976d817b67e2c33f0a27e9fb1545f0b53f30589bdeb1b592291123259763a8c0",
+  "rejudge_230_sha256": "dc1900521b4e79b88f6c9da24acd893d66f82c002d8aa163342be90a154b1613",
+  "patch_sha256": "3138d07d9dba42d363bce0d3e47541c52f7bcb09dcfbda0ad34ad93d3a86c9ec"
  },
  "patch_qids": [
   "math500:calib:103",
