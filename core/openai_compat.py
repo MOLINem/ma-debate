@@ -62,7 +62,10 @@ def _urllib_transport(url, headers, payload, timeout):
     except (TimeoutError, socket.timeout) as e:
         raise AdapterError("timeout", f"读取超时: {e}")
     except urllib.error.URLError as e:
-        # 连接被拒/DNS/重置与「太慢」是两类失败：前者重试无意义，必须能区分出来
+        # 连接被拒/DNS/重置与「太慢」是两类失败：前者重试无意义，必须能区分出来。
+        # URLError 也可能包装 socket.timeout（读取阶段超时），必须还原成 timeout。
+        if isinstance(getattr(e, "reason", None), (TimeoutError, socket.timeout)):
+            raise AdapterError("timeout", f"读取超时: {e.reason}")
         raise AdapterError("connect_error", f"连接失败: {e.reason}")
     except OSError as e:
         raise AdapterError("connect_error", f"连接失败: {e}")
@@ -105,13 +108,21 @@ def complete(messages, *, model=None, base_url=None, api_key_env="OPENAI_API_KEY
     for attempt in range(retries + 1):
         try:
             status, rheaders, body = send(url, headers, payload, timeout)
-        except AdapterError as e:                     # 超时：可重试
+        except AdapterError as e:                     # 只有 timeout 可重试
             last = e
             last.attempts = attempt + 1
-            if attempt < retries:
+            if e.kind == "timeout" and attempt < retries:
                 time.sleep(min(2 ** attempt, 4))
                 continue
             raise
+        except Exception as e:      # transport 未包装的异常也要归类，不能裸抛
+            if isinstance(e, urllib.error.URLError) and isinstance(getattr(e, "reason", None), (TimeoutError, socket.timeout)):
+                err = AdapterError("timeout", f"读取超时: {e.reason}", attempts=attempt + 1)
+                if attempt < retries:
+                    time.sleep(min(2 ** attempt, 4))
+                    continue
+                raise err
+            raise AdapterError("connect_error", f"传输异常: {e}", attempts=attempt + 1)
         if status != 200:
             last = AdapterError("http_status", f"HTTP {status}", status=status,
                                 attempts=attempt + 1, body_head=(body or "")[:200])

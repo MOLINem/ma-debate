@@ -1335,6 +1335,52 @@ def test_pilot_runner_invariants():
     assert m.extract_json("大约 0.57") is None
 
 
+def test_connect_error_not_retried_and_invariants_multiq():
+    """C-116：connect_error 不重试（timeout 才重试）；多题记录数 runs×n。"""
+    import importlib.util, pathlib
+    from core import openai_compat as O
+
+    class S:
+        def __init__(self, exc):
+            self.exc, self.calls = exc, 0
+
+        def __call__(self, url, headers, payload, timeout):
+            self.calls += 1
+            raise self.exc
+
+    import urllib.error
+    t = S(urllib.error.URLError(ConnectionRefusedError("refused")))
+    try:
+        O.complete([{"role": "user", "content": "x"}], model="m", api_key="k",
+                   retries=2, transport=t)
+        raise AssertionError("未抛错")
+    except O.AdapterError as e:
+        assert e.kind == "connect_error" and e.attempts == 1 and t.calls == 1
+
+    # URLError 包装的 socket.timeout 要还原成 timeout 且可重试
+    import socket
+    t = S(urllib.error.URLError(socket.timeout("slow")))
+    try:
+        O.complete([{"role": "user", "content": "x"}], model="m", api_key="k",
+                   retries=2, transport=t)
+        raise AssertionError("未抛错")
+    except O.AdapterError as e:
+        assert e.kind == "timeout" and t.calls == 3
+
+    spec = importlib.util.spec_from_file_location(
+        "r4b2", pathlib.Path(__file__).resolve().parents[1] / "exp" / "run" / "run_local_4b.py")
+    m = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    recs = [{"stage": "ok", "attempts": 1}] * 4
+    inv = m.check_invariants(recs, 2, 2)
+    assert inv["n_valid"] == 4
+    try:
+        m.check_invariants(recs, 3, 2)
+        raise AssertionError("未拦下条数不符")
+    except AssertionError as e:
+        assert "6" in str(e)
+
+
 def test_archive_benchmarks():
     from core.judge import JUDGE_VERSION
 

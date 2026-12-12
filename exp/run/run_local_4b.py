@@ -37,13 +37,14 @@ def extract_json(text):
     return None
 
 
-def check_invariants(records, runs):
+def check_invariants(records, runs, n_questions=1):
     """报告不变式：条数、三类和、请求数。违反即抛错，不静默出报告。"""
     n_valid = sum(1 for x in records if x["stage"] == "ok")
     n_parse = sum(1 for x in records if x["stage"] == "parse_fail")
     n_run = sum(1 for x in records if x["stage"].startswith("run_fail"))
-    assert len(records) == runs, (len(records), runs)
-    assert n_valid + n_parse + n_run == runs, (n_valid, n_parse, n_run, runs)
+    expected = runs * n_questions
+    assert len(records) == expected, (len(records), expected)
+    assert n_valid + n_parse + n_run == expected, (n_valid, n_parse, n_run, expected)
     requests = sum(int(x.get("attempts") or 0) for x in records)
     covered = sorted({x["stage"] for x in records})
     return dict(n_valid=n_valid, n_parse_fail=n_parse, n_run_fail=n_run,
@@ -104,13 +105,15 @@ def main():
                     rep_ok = [score_with_policy(v, gold, k)[0] for v in vals]
                     row[f"per_arm_{pol}"] = rep_ok
                 v, ok, rs = judge_majority(
-                    vals, gold, answer_type=q.get("answer_type", "numeric"),
+                    vals, gold,
+                    answer_type=(k.get("answer_type") or q.get("answer_type") or "numeric"),
+                    answer_format=(k.get("answer_format") or q.get("answer_format")),
                     vote_policy=pol, precision=spec)
                 row[pol] = {"representative": v.representative, "ok": ok, "reason": rs,
                             "counts": {str(x): n for x, n in v.counts.items()}}
         scored[qid] = row
 
-    inv = check_invariants(records, a.runs)
+    inv = check_invariants(records, a.runs, len(qs))
     assert inv["requests"] == sum(int(x.get("attempts") or 0) for x in records)
     report = {"adapter": "openai_compat", "runs": a.runs, "invariants": inv,
               "config": {"model": a.model or os.environ.get("MODEL_ID"),
