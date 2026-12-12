@@ -182,33 +182,33 @@
    "policy": "精确集合语义，无容差"
   }
  ],
- "deferred": [
+ "union_ready": [
   {
    "qid": "math500:holdout:380",
    "gold": "(0,9) \\cup (9,36)",
    "self_compare": [
-    null,
-    "symbolic|interval_parse_fail"
+    true,
+    "symbolic|interval_union_equal"
    ],
-   "reason": "并集区间，显式 interval 只支持单区间"
+   "note": "并集已支持（C-106）；进补丁集与 gold 标注待单独一轮"
   },
   {
    "qid": "math500:holdout:435",
    "gold": "(-\\infty, 2) \\cup (3, \\infty)",
    "self_compare": [
-    null,
-    "symbolic|interval_parse_fail"
+    true,
+    "symbolic|interval_union_equal"
    ],
-   "reason": "并集区间，显式 interval 只支持单区间"
+   "note": "并集已支持（C-106）；进补丁集与 gold 标注待单独一轮"
   },
   {
    "qid": "math500:holdout:495",
    "gold": "(2,12) \\cup (12,102)",
    "self_compare": [
-    null,
-    "symbolic|interval_parse_fail"
+    true,
+    "symbolic|interval_union_equal"
    ],
-   "reason": "并集区间，显式 interval 只支持单区间"
+   "note": "并集已支持（C-106）；进补丁集与 gold 标注待单独一轮"
   }
  ]
 }

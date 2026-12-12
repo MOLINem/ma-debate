@@ -669,12 +669,18 @@ def symbolic_equivalent(a, b, answer_format=None):
         return finite_set_equivalent(a, b)
     if fmt == "interval":
         ia, ib = parse_interval(a), parse_interval(b)
-        if ia is None or ib is None:
-            return None, "interval_parse_fail"
-        return _compare_intervals(ia, ib)
+        if ia is not None and ib is not None:          # 单区间：保持原 reason 码
+            return _compare_intervals(ia, ib)
+        ua, ub = parse_interval_union(a), parse_interval_union(b)
+        if ua is not None and ub is not None:          # C-106：并集
+            return _compare_interval_unions(ua, ub)
+        return None, "interval_parse_fail"
     if norm_exact(a) == norm_exact(b):
         return True, "normalized_equal"
 
+    # C-106：并集只在显式 answer_format=interval 下启用（opt-in）。
+    # auto 路径保持单区间语义——放宽它会让已归档的 230 题出现三值变化，
+    # 那需要单独的版本升级与归档重生成，不混进"新增题型支持"。
     ia, ib = parse_interval(a), parse_interval(b)
     if ia is not None and ib is not None:
         return _compare_intervals(ia, ib)
@@ -740,6 +746,73 @@ def _compare_intervals(ia, ib):
     if not same:
         return False, "interval_mismatch"
     return False, "interval_endpoint_open_mismatch"
+
+
+_UNION_SEP = re.compile(r"\s*(?:∪|\\cup|\\bigcup|\\cup\b|\bU\b|\bor\b)\s*")
+
+
+def parse_interval_union(s):
+    """区间并集 -> 已合并、已排序的分量列表；任一分量解析失败返回 None。
+
+    单区间也合法（返回长度 1 的列表），因此并集比较可以覆盖原有代码路径。
+    集合语义：重叠或相接（含端点闭合条件）的分量合并，如 [0,1)∪[1,2] -> [0,2]。
+    """
+    t = strip_latex(unicodedata.normalize("NFKC", str(s or "")))
+    for k, v in _MINUS.items():
+        t = t.replace(k, v)
+    t = t.replace(r"\infty", "∞").replace("∞", "oo").strip()
+    parts = [x for x in _UNION_SEP.split(t) if x.strip()]
+    if not parts:
+        return None
+    comps = []
+    for part in parts:
+        iv = parse_interval(part)
+        if iv is None:
+            return None
+        if not iv["empty"]:
+            comps.append(_norm_inf_closed(iv))
+    return _merge_union(comps)
+
+
+def _merge_union(comps):
+    """按集合语义合并重叠/相接区间。"""
+    comps = sorted(comps, key=lambda iv: (str(iv["lower"]), iv["left_closed"]))
+    out = []
+    for iv in comps:
+        if not out:
+            out.append(dict(iv))
+            continue
+        cur = out[-1]
+        try:
+            overlap = bool(iv["lower"] < cur["upper"]) or (
+                bool(iv["lower"] == cur["upper"]) and (cur["right_closed"] or iv["left_closed"]))
+        except TypeError:
+            return None
+        if not overlap:
+            out.append(dict(iv))
+            continue
+        if bool(iv["upper"] > cur["upper"]):
+            cur["upper"], cur["right_closed"] = iv["upper"], iv["right_closed"]
+        elif bool(iv["upper"] == cur["upper"]):
+            cur["right_closed"] = cur["right_closed"] or iv["right_closed"]
+    return out
+
+
+def _compare_interval_unions(ua, ub):
+    """并集等价：分量数量、端点、开闭必须逐一相同（合并后已唯一）。"""
+    if ua is None or ub is None:
+        return None, "interval_union_parse_fail"
+    if len(ua) != len(ub):
+        return False, "interval_union_mismatch"
+    for x, y in zip(ua, ub):
+        try:
+            same = bool(x["lower"] == y["lower"] and x["upper"] == y["upper"])
+        except TypeError:
+            return None, "interval_union_undecidable"
+        if not (same and x["left_closed"] == y["left_closed"]
+                and x["right_closed"] == y["right_closed"]):
+            return False, "interval_union_mismatch"
+    return True, "interval_union_equal"
 
 
 def finite_set_equivalent(a, b):
