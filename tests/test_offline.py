@@ -910,6 +910,51 @@ def test_vote_policy_complete_link_synthetic():
     assert c095.representative == "[5600/61, 8200/61]"
 
 
+def test_sigfig_policy_v1():
+    """sigfig.v1：十进制量化、half-up、不经 float、解析失败给 None。"""
+    from core.precision import sigfig_equivalent as se, quantize_sigfig, parse_literal
+    assert se("0.3737", "0.37") == (True, "sigfig_equal")
+    assert se("0.3737", "0.3700") == (True, "sigfig_equal")
+    assert se("0.3737", "0.38") == (False, "sigfig_mismatch")
+    assert se("0.375", "0.38") == (True, "sigfig_equal")      # half-up（half-even 会给 0.38?）
+    assert se("0.365", "0.37") == (True, "sigfig_equal")      # half-even 会给 0.36
+    assert se("1234", "1.2e3") == (True, "sigfig_equal")
+    assert se("0", "0.0") == (True, "sigfig_equal")
+    assert se("abc", "1") == (None, "sigfig_parse_fail")
+    assert parse_literal("(0.3737)") is not None
+    assert str(quantize_sigfig(parse_literal("0.3737"), 2)) == "0.37"
+    assert str(quantize_sigfig(parse_literal("1234"), 2)) == "1.2E+3"
+
+
+def test_precision_gate_and_key_schema():
+    """未实现政策必须被拦截（不许静默退回 RTOL）；陷阱需 reason_code/error_path；
+    known_limitations 与 traps 不得同值。"""
+    from exp.eval.key_schema import (UnsupportedPrecision, resolve_precision,
+                                     validate_key_entry, scoring_pipeline)
+    assert resolve_precision({"kind": "sigfig", "digits": 2})["tag"] == "sigfig.v1:2g"
+    assert resolve_precision({"kind": "relative", "rtol": "1/1000"})["tag"] == "rtol.v1"
+    for bad in ({"kind": "decimal_places", "digits": 4}, {"kind": "sigfig", "digits": 0},
+                {"kind": "sigfig", "digits": 2, "rounding": "half_even"}, {}):
+        try:
+            resolve_precision(bad)
+            raise AssertionError(f"未拦截 {bad}")
+        except UnsupportedPrecision:
+            pass
+    entry = dict(gold="0.3737", answer_type="numeric",
+                 expected_precision={"kind": "sigfig", "digits": 2, "rounding": "half_up"},
+                 equivalents=["0.37", "0.374"],
+                 traps=[dict(value="0.5000", reason_code="wrong_denominator",
+                             error_path="忽略库仑项", reviewed=True)],
+                 undecidable=["无法确定", None], witness="theta=0.3737")
+    assert validate_key_entry("q", entry) == []
+    from core.judge import JUDGE_VERSION as _JV
+    assert scoring_pipeline(entry) == f"judge-{_JV} + sigfig.v1"
+    bad_entry = dict(entry, traps=[{"value": "0.5000"}])
+    assert any("reason_code" in x for x in validate_key_entry("q", bad_entry))
+    dup = dict(entry, known_limitations=[dict(value="0.5000", under_policy="legacy_rtol")])
+    assert any("同时出现" in x for x in validate_key_entry("q", dup))
+
+
 def test_archive_benchmarks():
     from core.judge import JUDGE_VERSION
 
