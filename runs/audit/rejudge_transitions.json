@@ -4,12 +4,12 @@
    "runs/stratum/per_q.jsonl",
    "runs/stratum/v10_arm.jsonl"
   ],
-  "source_commit": "de0addb",
+  "source_commit": "b4be6ae",
   "source_judge_version": "各脚本自带弱归一化（runs/stratum 归档布尔，早于 unified judge 3.x）",
-  "current_judge_version": "3.6.2",
+  "current_judge_version": "3.7.0",
   "regeneration_mode": "string_level_rejudge",
   "numeric_policy": "3.4.0: strict literal parse + symmetric rel-tol (ATOL=0, RTOL=1e-3)",
-  "generated_at": "2026-12-12T21:41:21"
+  "generated_at": "2026-12-12T21:51:54"
  },
  "transitions": {
   "E2": {

@@ -841,7 +841,8 @@ def finite_set_equivalent(a, b):
     """无序有限多重集等价（C-095 显式分派）。
 
     "{1,2}" 与 "{2,1}" 相等；"[2,1]" 在 finite_set 声明下按集合比较，不再当区间。
-    元素用 NU.compare 匹配（等价类匹配，非贪心排序），匹配不上即不等。
+    元素按 NU.compare 连边后求最大匹配（容差关系不传递，不是真正的等价类），
+    匹配不上即不等。
     """
     def parse(t):
         u = strip_latex(unicodedata.normalize("NFKC", str(t or ""))).strip()

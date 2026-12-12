@@ -24,6 +24,11 @@ OUT = ROOT / "runs" / "audit" / "version_chain.json"
 CMD = "python exp/eval/rejudge_version_chain.py --check"
 SNAP = {"3.3.1": "exp/eval/legacy331", "3.4.0": "exp/eval/legacy340",
         "3.5.0": "exp/eval/legacy350", "3.6.0": "exp/eval/legacy360"}
+# C-111：3.6.2 与 3.7.0 的差异（显式 interval 并集、显式 finite_set 最大匹配）只在
+# answer_format 非 auto 时生效；本链只跑 engine_auto，因此不冻结一个已含并集支持的
+# 假 3.6.2 快照来充数，而是显式跳过并记录理由。
+SKIPPED = {"3.6.2": "auto 覆盖下与 3.6.0/3.7.0 无差异；真实 3.6.2 应自 C-106 之前的提交"
+                    "冻结，本轮不做，故跳过而不伪造"}
 
 
 def _sha_dir(d: pathlib.Path) -> str:
