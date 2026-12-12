@@ -24,7 +24,8 @@ SUPPORTED = {"sigfig": (P.SIGFIG_ID,), "relative": (P.RTOL_ID,), "exact": (P.EXA
 REGISTERED_POLICIES = {P.SIGFIG_ID, P.RTOL_ID, P.EXACT_ID, "default", "legacy_rtol"}
 # known_limitations 目前只有 legacy_rtol 能无歧义现场复算；其他政策未参数化前不开放。
 LIMIT_POLICIES = {"legacy_rtol"}
-TRAP_FIELDS = {"value", "reason_code", "error_path", "reviewed"}
+TRAP_FIELDS = {"value", "expr", "expr_verified", "math_reviewed",
+               "reason_code", "error_path", "review_note"}
 LIMIT_FIELDS = {"value", "under_policy", "should_be", "currently", "why"}
 REQUIRED_ENTRY = ("gold", "answer_type", "expected_precision", "traps",
                   "equivalents", "undecidable", "witness")
@@ -123,8 +124,14 @@ def validate_key_entry(qid, entry) -> list:
         if missing:
             problems.append(f"{qid}: trap 缺字段 {sorted(missing)}: {t!r}")
             continue
-        if t["reviewed"] is not True:
-            problems.append(f"{qid}: trap 未复核: {t['value']}")
+        if t["expr_verified"] is not True:
+            problems.append(f"{qid}: trap 表达式未验证: {t['value']}")
+            continue
+        if not isinstance(t["math_reviewed"], bool):
+            problems.append(f"{qid}: trap math_reviewed 必须是布尔: {t['value']}")
+            continue
+        if t["math_reviewed"] and not t["review_note"]:
+            problems.append(f"{qid}: trap 声称已人工复核但缺 review_note: {t['value']}")
             continue
         ok, rs, _ = score_with_policy(t["value"], gold, entry)
         if ok is not False:

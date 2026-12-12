@@ -943,8 +943,9 @@ def test_precision_gate_and_key_schema():
     entry = dict(gold="0.3737", answer_type="numeric",
                  expected_precision={"kind": "sigfig", "digits": 2, "rounding": "half_up"},
                  equivalents=["0.37", "0.374"],
-                 traps=[dict(value="0.5000", reason_code="wrong_denominator",
-                             error_path="忽略库仑项", reviewed=True)],
+                 traps=[dict(value="0.5000", expr="0.5", expr_verified=True,
+                             math_reviewed=False, reason_code="wrong_denominator",
+                             error_path="忽略库仑项", review_note=None)],
                  undecidable=["无法确定", None], witness="theta=0.3737")
     assert validate_key_entry("q", entry) == []
     from core.judge import JUDGE_VERSION as _JV
@@ -1007,9 +1008,18 @@ def test_key_schema_field_gates():
                 expected_precision={"kind": "sigfig", "digits": 2, "rounding": "half_up"},
                 equivalents=["0.37"], traps=[], undecidable=["无法确定"], witness="theta=0.3737")
     assert validate_key_entry("q", base) == []
-    bad_trap = dict(base, traps=[{"value": "0.5", "reason_code": "x", "error_path": "y",
-                                  "extra": 1}])
+    bad_trap = dict(base, traps=[{"value": "0.5", "expr": "0.5", "expr_verified": True,
+                                  "math_reviewed": False, "reason_code": "x",
+                                  "error_path": "y", "extra": 1}])
     assert any("缺字段" in x for x in validate_key_entry("q", bad_trap))
+    unverified = dict(base, traps=[dict(value="0.5", expr="0.4", expr_verified=False,
+                                        math_reviewed=False, reason_code="x",
+                                        error_path="y", review_note=None)])
+    assert any("表达式未验证" in x for x in validate_key_entry("q", unverified))
+    claimed = dict(base, traps=[dict(value="0.5", expr="0.5", expr_verified=True,
+                                     math_reviewed=True, reason_code="x",
+                                     error_path="y", review_note=None)])
+    assert any("review_note" in x for x in validate_key_entry("q", claimed))
     bad_lim = dict(base, known_limitations=[{"value": "0.37", "under_policy": "nonsense",
                                              "should_be": False, "currently": True}])
     assert any("缺字段" in x for x in validate_key_entry("q", bad_lim))
