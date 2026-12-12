@@ -3,9 +3,9 @@
  "generated_by": "python exp/eval/rejudge_answer_format_patch.py --check",
  "baseline": "live re-judge with answer_format=None (auto)",
  "provenance": {
-  "source_commit": "6ca15dbd4d3b8809cd74f32d52ef9d28c2f740b4",
+  "source_commit": "b17345e1d94867cd86cd2d1520e2a7534d69337c",
   "questions_sha256": "0512fd76c464aeb60ae3a1dec6c63fb6b3cdd5cb29f846218417309672855702",
-  "rejudge_230_sha256": "f2e17a2b802e64a6311d9e6a2331db4e16f1bd9f7223a4bf21d981defce77052",
+  "rejudge_230_sha256": "eb3e7d0b6e78592950f2211fe831a554e0c9e0ebbea4d0cebaef6a6619810978",
   "patch_sha256": "1921739cee4e147ca4b88a3521749c50a704207b7ab0602d837d5bdd9d62a4f5"
  },
  "patch_qids": [

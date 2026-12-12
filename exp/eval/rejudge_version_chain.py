@@ -19,6 +19,8 @@ import sys
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
+from core.hashing import sha256_file  # noqa: E402
+sys.path.insert(0, str(ROOT))
 
 OUT = ROOT / "runs" / "audit" / "version_chain.json"
 CMD = "python exp/eval/rejudge_version_chain.py --check"
@@ -35,7 +37,8 @@ def _sha_dir(d: pathlib.Path) -> str:
     h = hashlib.sha256()
     for f in sorted(d.glob("*.py")):
         h.update(f.name.encode())
-        h.update(f.read_bytes())
+        from core.hashing import norm_bytes
+        h.update(norm_bytes(f.read_bytes()))
     return h.hexdigest()
 
 
@@ -184,12 +187,9 @@ def build_version_chain() -> dict:
         "generated_by": CMD,
         "baseline": "engine_auto：全部不传 answer_format；current_policy：当前版本 auto vs 题库标注",
         "provenance": {"source_commit": _commit(),
-                       "questions_sha256": hashlib.sha256(
-                           (ROOT / "data/questions.jsonl").read_bytes()).hexdigest(),
-                       "per_q_sha256": hashlib.sha256(
-                           (ROOT / "runs/stratum/per_q.jsonl").read_bytes()).hexdigest(),
-                       "v10_sha256": hashlib.sha256(
-                           (ROOT / "runs/stratum/v10_arm.jsonl").read_bytes()).hexdigest()},
+                       "questions_sha256": sha256_file(ROOT / "data/questions.jsonl"),
+                       "per_q_sha256": sha256_file(ROOT / "runs/stratum/per_q.jsonl"),
+                       "v10_sha256": sha256_file(ROOT / "runs/stratum/v10_arm.jsonl")},
         "snapshots": snapshots,
         "skipped_versions": {"3.6.1": "工程管线版本（无判定语义变化），不单独成对"},
         "historical_view": pairs[0]["coverage_460"],

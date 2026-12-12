@@ -23,7 +23,8 @@ CMD = "python exp/eval/rejudge_answer_format_patch.py --check"
 
 
 def _sha(p: pathlib.Path) -> str:
-    return hashlib.sha256(p.read_bytes()).hexdigest()
+    from core.hashing import sha256_file
+    return sha256_file(p)
 
 
 def _commit() -> str:
