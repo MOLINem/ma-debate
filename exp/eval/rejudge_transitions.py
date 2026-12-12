@@ -138,6 +138,16 @@ payload = {
                   "acc_E2": (sum(1 for _, a, _ in dec if a) / len(dec)) if dec else None,
                   "acc_E10": (sum(1 for _, _, b in dec if b) / len(dec)) if dec else None},
 }
+if CHECK_ONLY:                                    # C-100：比对后立即退出，绝不落盘
+    _tf = OUT / "rejudge_transitions.json"
+    if not _tf.exists():
+        print("[check] 转移产物不存在，请先 --write")
+        raise SystemExit(1)
+    _fresh, _old = _view(payload), _view(json.loads(_tf.read_text(encoding="utf-8")))
+    _diff = [k for k in _fresh if _fresh[k] != _old.get(k)]
+    print("[check] 差异字段: " + str(_diff) if _diff else "[check] 转移产物与当前实现一致")
+    raise SystemExit(1 if _diff else 0)
+
 (OUT / "rejudge_transitions.json").write_text(
     json.dumps(payload, ensure_ascii=False, indent=1), encoding="utf-8")
 
@@ -214,18 +224,6 @@ MANIFEST["modes"] = {
     "needs_new_run": MANIFEST["legend"]["needs_new_run"],
     "mixed": "按来源拆开（见 sources），不能统一标一档。",
 }
-if CHECK_ONLY:
-    _tf = OUT / "rejudge_transitions.json"
-    if not _tf.exists():
-        print("[check] 转移产物不存在，请先 --write")
-        raise SystemExit(1)
-    _have = json.loads(_tf.read_text(encoding="utf-8"))
-    _fresh = _view(payload)
-    _old = _view(_have)
-    _diff = [k for k in _fresh if _fresh[k] != _old.get(k)]
-    print("[check] 差异字段: " + str(_diff) if _diff else "[check] 转移产物与当前实现一致")
-    raise SystemExit(1 if _diff else 0)
-
 (OUT / "regeneration_manifest.json").write_text(
     json.dumps(MANIFEST, ensure_ascii=False, indent=1), encoding="utf-8")
 print(f"\n产物：{OUT / 'rejudge_transitions.json'}")
