@@ -120,6 +120,26 @@ def build_answer_format_patch_report() -> dict:
     }
 
 
+def report_view(report: dict) -> dict:
+    """新鲜度比较用的视图：剔除 source_commit。
+
+    source_commit 只是「生成时的 HEAD」这一条溯源信息。把它纳入比较会形成自引用：
+    报告随提交入库 -> HEAD 变化 -> --check 立刻变红 -> 再改报告再提交 -> 又变红。
+    真正决定报告是否过期的是三份输入的内容（题库 / 原始重判 / 补丁）。
+    """
+    out = dict(report)
+    prov = dict(out.get("provenance", {}))
+    prov.pop("source_commit", None)
+    out["provenance"] = prov
+    return out
+
+
+def report_diff(fresh: dict, have: dict) -> list:
+    """CLI 与测试共用同一比较规则，避免两处分叉。"""
+    a, b = report_view(fresh), report_view(have)
+    return [k for k in a if a[k] != b.get(k)]
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--check", action="store_true",
@@ -136,7 +156,7 @@ def main(argv=None) -> int:
         print("[check] 报告不存在，请先 --write")
         return 1
     have = json.loads(REPORT.read_text(encoding="utf-8"))
-    diff = [k for k in fresh if fresh[k] != have.get(k)]
+    diff = report_diff(fresh, have)
     if diff:
         print(f"[check] 报告与当前实现不一致，差异字段: {diff}")
         return 1

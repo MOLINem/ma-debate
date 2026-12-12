@@ -1,8 +1,8 @@
 {
  "_provenance": {
-  "source_commit": "204b3b3",
+  "source_commit": "4565f2b",
   "current_judge_version": "3.6.2",
-  "generated_at": "2026-12-12T13:09:01"
+  "generated_at": "2026-12-12T14:03:46"
  },
  "legend": {
   "string_level_rejudge": "只重放归档里的答案字符串，用当前判定器重判；不重跑模型，可完全离线复现。",
@@ -22,6 +22,13 @@
    "path": "runs/audit/rejudge_transitions.json",
    "mode": "string_level_rejudge",
    "cmd": "python exp/eval/rejudge_transitions.py"
+  },
+  {
+   "path": "runs/audit/answer_format_patch_report.json",
+   "mode": "string_level_rejudge",
+   "cmd": "python exp/eval/rejudge_answer_format_patch.py --write",
+   "check": "python exp/eval/rejudge_answer_format_patch.py --check",
+   "note": "题库 answer_format 标注的影响面报告；基线为现场按 auto 重判，source_commit 只作溯源、不参与新鲜度比较。"
   },
   {
    "path": "runs/vote_rules_cv.json",

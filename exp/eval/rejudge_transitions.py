@@ -167,6 +167,11 @@ MANIFEST = {
          "check": "python exp/eval/rejudge_230.py --check"},
         {"path": "runs/audit/rejudge_transitions.json", "mode": "string_level_rejudge",
          "cmd": "python exp/eval/rejudge_transitions.py"},
+        {"path": "runs/audit/answer_format_patch_report.json", "mode": "string_level_rejudge",
+         "cmd": "python exp/eval/rejudge_answer_format_patch.py --write",
+         "check": "python exp/eval/rejudge_answer_format_patch.py --check",
+         "note": "题库 answer_format 标注的影响面报告；基线为现场按 auto 重判，"
+                 "source_commit 只作溯源、不参与新鲜度比较。"},
         {"path": "runs/vote_rules_cv.json", "mode": "offline_revote",
          "cmd": "python exp/analyze/vote_rules.py",
          "note": "输入是归档的 correctness 标签（int(bool(correct))），不是成员答案文本；"
