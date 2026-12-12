@@ -8445,11 +8445,11 @@
    "runs/stratum/per_q.jsonl",
    "runs/stratum/v10_arm.jsonl"
   ],
-  "source_commit": "b4be6ae",
-  "source_judge_version": "3.6.2",
+  "source_commit": "6ca15db",
+  "source_judge_version": "3.7.0",
   "current_judge_version": "3.7.0",
   "regeneration_mode": "string_level_rejudge",
   "numeric_policy": "3.4.0: strict literal parse + symmetric rel-tol (ATOL=0, RTOL=1e-3)",
-  "generated_at": "2026-12-12T21:51:52"
+  "generated_at": "2026-12-12T23:22:39"
  }
 }

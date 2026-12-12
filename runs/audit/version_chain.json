@@ -2,35 +2,35 @@
  "generated_by": "python exp/eval/rejudge_version_chain.py --check",
  "baseline": "engine_auto：全部不传 answer_format；current_policy：当前版本 auto vs 题库标注",
  "provenance": {
-  "source_commit": "ea43d4599113dbff4b6404c459dccbd8cc2c9d35",
-  "questions_sha256": "b2c6cf2a1a7db9e66e62b7e21f970b0e3732ef2edbab0445d5a27f2db64946f9",
-  "per_q_sha256": "38099a1ac57e8e7f3fb21979404303a7aac28431a186cb05f1c0d81934c61132",
-  "v10_sha256": "b4b064d1390ccd01b385e9bced3c3191c8c43ae35c888f58f7f6f2181c0bdeac"
+  "source_commit": "6ca15dbd4d3b8809cd74f32d52ef9d28c2f740b4",
+  "questions_sha256": "0512fd76c464aeb60ae3a1dec6c63fb6b3cdd5cb29f846218417309672855702",
+  "per_q_sha256": "76e3051544b0a48d97abe64d8c6b2e82df261a364ce15efd0a99314bd61f79a1",
+  "v10_sha256": "74895abc1fd158ef64565d26cf8f690bd608e4a9160c36c53748e7556c6f3f37"
  },
  "snapshots": {
   "3.3.1": {
    "path": "exp/eval/legacy331",
-   "sha256": "bf7cdc5d36855f58f70226150c859a6d7c2a194a9df5a06a778ac460ce9cea9d",
+   "sha256": "926256e4adf4423eb8eb0d776c290ea2861507d0ee0a2a53554f52daef1e16fc",
    "reason_available": false
   },
   "3.4.0": {
    "path": "exp/eval/legacy340",
-   "sha256": "c1d5e4cb5498ff8301b474a6923312c2a38b91608d33b32d3e1c7e9cd8c26ba5",
+   "sha256": "97b28cb747a0c761ea2dd17f259335a7fae0340fc082a717ef94eda3eb8eb7d1",
    "reason_available": true
   },
   "3.5.0": {
    "path": "exp/eval/legacy350",
-   "sha256": "efccf26698a221dc9949ae041f673b120f9ecfa3d435cff3abad66ab697c7b8d",
+   "sha256": "895ccc9ecca7c3696700be372a846633ad568169b23522175731eceb1604ca4c",
    "reason_available": true
   },
   "3.6.0": {
    "path": "exp/eval/legacy360",
-   "sha256": "185da7ed249f8875e01dc3d0eb3eb4174447b063960a3cace530c4136107738b",
+   "sha256": "4bae386125dfd29e821f3e82325f6e5ae088b8a8ea517f343f7e84812d4f0c8d",
    "reason_available": true
   },
   "3.6.2": {
    "path": "core",
-   "sha256": "5b9b096237f0818cf83e775d974d14a868aa01647ad89eaef2c44687db3aabf4",
+   "sha256": "b5554d79bf2779d7eb001c87f35ec6f46dee5e0d52417f751d9920a057288c0a",
    "reason_available": true,
    "note": "当前实现，非冻结快照"
   }
