@@ -632,6 +632,56 @@ def test_tie_prefer_only_within_top_bucket():
     assert v.representative == "1", v
 
 
+def test_answer_format_vector_vs_interval():
+    """C-094：同一段文本，声明为 vector 走分量容差，声明为 interval 走精确集合语义。"""
+    from core.judge import judge
+    from core.verdict import answers_equivalent
+    assert judge("[0,1]", "[0,0.9995]", answer_type="symbolic",
+                 answer_format="interval") == (False, "symbolic|interval_mismatch")
+    assert judge("[0,1]", "[0,0.9995]", answer_type="symbolic",
+                 answer_format="vector") == (True, "symbolic|vector_tol")
+    assert answers_equivalent("[5600/61, 8200/61]", "[91.8033, 134.4262]", "symbolic",
+                              "vector") == (True, "symbolic|vector_tol")
+    # 缺省 auto 保持 3.5.0 行为
+    assert judge("[0,1]", "[0,0.9995]", answer_type="symbolic")[0] is False
+
+
+def test_vector_reason_codes():
+    """向量层四种失败面：长度、分量、不可判、解析失败。"""
+    from core.verdict import vector_equivalent as ve
+    assert ve("[1,2]", "[1,2,3]") == (False, "vector_length_mismatch")
+    assert ve("[1,2]", "[2,1]") == (False, "vector_component_mismatch")
+    assert ve("[a,b]", "[1,2]") == (None, "vector_component_undecidable")
+    assert ve("[1,2]", "(1;2)") == (None, "vector_parse_fail")
+    assert ve("[1, 2]", "[1.0, 2.0]") == (True, "vector_equal")
+
+
+def test_answer_format_reaches_all_entries():
+    """judge / answers_equivalent / judge_majority 必须传同一格式，否则直接判与投票后判分叉。"""
+    from core.judge import judge, judge_majority
+    from core.verdict import answers_equivalent
+    g = "[5600/61, 8200/61]"
+    approx = "[91.8033, 134.4262]"
+    assert judge(approx, g, answer_type="symbolic", answer_format="vector")[0] is True
+    assert answers_equivalent(approx, g, "symbolic", "vector")[0] is True
+    vote, ok, why = judge_majority([approx, g, approx], g, "symbolic",
+                                   answer_format="vector")
+    assert ok is True and why.startswith("symbolic|vector"), (ok, why)
+
+
+def test_archive_untouched_by_answer_format():
+    """没有 answer_format 的旧记录必须保持原判分（3.5.0 == 3.6.0）。"""
+    import json as _json
+    from exp.eval.legacy350.judge import judge as j350
+    from core.judge import judge as j360
+    recs = _json.loads((ROOT / "runs/audit/rejudge_230.json")
+                       .read_text(encoding="utf-8"))["records"]
+    diff = [(r["qid"], r["arm"]) for r in recs
+            if j350(r["pred"], r["gold"], answer_type=r["kind"])[0]
+            != j360(r["pred"], r["gold"], answer_type=r["kind"])[0]]
+    assert diff == [], diff[:5]
+
+
 def test_archive_benchmarks():
     from core.judge import JUDGE_VERSION
 
