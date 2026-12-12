@@ -1087,6 +1087,70 @@ def test_interval_union_support():
         assert se(gold, bad, IV)[0] is False, (gold, bad)
 
 
+def test_vote_precision_policy_plumbing():
+    """C-107：precision 只改「等价关系」与「代表值判分」，不进聚合、不引入 gold。"""
+    from core.judge import judge_majority
+    from core.precision import UnsupportedPrecision
+    SIG = {"kind": "sigfig", "digits": 2, "rounding": "half_up"}
+    GOLD = "0.5726"
+    prose = "θ ≈ 0.57（约 57%；严格值 0.5725，其中 ΔG_OC/kBT = 0.819，W = 3.370）"
+
+    # 1) round 7 原票
+    votes = ["0.57", prose, "0.57"]
+    _, ok0, _ = judge_majority(votes, GOLD, answer_type="numeric")
+    assert ok0 is False                                   # 历史行为不变
+    _, okE, rsE = judge_majority(votes, GOLD, answer_type="numeric", precision=SIG)
+    assert okE is True and rsE == "sigfig.v1|sigfig_equal"
+    v, okC, _ = judge_majority(votes, GOLD, answer_type="numeric",
+                               vote_policy="complete_link", precision=SIG)
+    assert okC is True and v.representative.strip() == "0.57"
+    assert "n:Q57/100" in v.counts                        # B 不被擅自拆分或并桶
+
+    # 2) 等价正确答案拆票：complete_link 下前两个合 2 票；exact_keys 不采用该语义
+    trio = ["0.57", "0.5726", "0.38"]
+    vE, okE2, _ = judge_majority(trio, GOLD, answer_type="numeric", precision=SIG)
+    assert len(vE.counts) == 3 and max(vE.counts.values()) == 1   # 三个单票桶，桶定义未变
+    assert vE.representative.strip() == "0.38"            # 默认按键字典序取平票代表
+    assert okE2 is False
+    vC, okC2, _ = judge_majority(trio, GOLD, answer_type="numeric",
+                                 vote_policy="complete_link", precision=SIG)
+    assert max(vC.counts.values()) == 2, vC.counts        # sigfig 下 0.57 与 0.5726 合桶
+    assert okC2 is True and vC.representative.strip() in ("0.57", "0.5726")
+
+    # 3) RTOL 非传递链不得链式三合一
+    chain = ["1.0000", "1.0009", "1.0018"]
+    vR, _, _ = judge_majority(chain, "1.0000", answer_type="numeric",
+                              vote_policy="complete_link",
+                              precision={"kind": "relative", "rtol": "1/1000", "atol": 0})
+    assert max(vR.counts.values()) == 2, vR.counts        # 1.0000~1.0009 合，1.0018 单列
+
+    # 4) tie_prefer 走同一政策，且只影响最高票集合
+    # 4a) 真平票（四桶各 1 票）+ 偏好只命中政策等价桶
+    tie = ["0.57", "0.5726", "0.38", "0.40"]
+    vT, okT, _ = judge_majority(tie, GOLD, answer_type="numeric", tie_prefer="0.5726",
+                                precision=SIG)
+    assert len(vT.counts) == 4 and set(vT.counts.values()) == {1}
+    assert vT.representative.strip() == "0.5726"          # 0.57 与 0.5726 政策等价，取偏好
+    assert okT is True
+    # 4b) 偏好不得越级：2 票的 0.38 击败 1 票的正确答案
+    vN, okN, _ = judge_majority(["0.57", "0.38", "0.38"], GOLD, answer_type="numeric",
+                                tie_prefer="0.57", precision=SIG)
+    assert vN.representative.strip() == "0.38" and okN is False
+
+    # 5) 类型门与不支持政策
+    for bad in ({"kind": "decimal_places", "digits": 4}, {"kind": "judge_default"}):
+        try:
+            judge_majority(["1"], "1", answer_type="numeric", precision=bad)
+            raise AssertionError(f"未拦截 {bad}")
+        except UnsupportedPrecision:
+            pass
+    try:
+        judge_majority(["1"], "1", answer_type="choice", precision=SIG)
+        raise AssertionError("sigfig 未拒绝非 numeric")
+    except UnsupportedPrecision:
+        pass
+
+
 def test_archive_benchmarks():
     from core.judge import JUDGE_VERSION
 
