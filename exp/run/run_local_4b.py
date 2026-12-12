@@ -8,7 +8,7 @@
 边界：不重改 gold/key；三份独立运行同一 prompt；主判分按各题声明政策，
 legacy RTOL 只作诊断；失败样本记运行失败、判定保持 None；描述性试点，不作显著性结论。
 """
-import argparse, hashlib, json, pathlib, re, sys
+import argparse, hashlib, json, os, pathlib, re, sys
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
