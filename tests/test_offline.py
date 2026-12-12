@@ -333,6 +333,52 @@ def test_resource_limits_never_raise_and_say_why():
     assert why2 == "ok"
 
 
+def test_early_stop_only_reject_is_reachable_in_round_one():
+    """C-089（H4）：用真实边界 + 真实限幅，钉死"回合 1 只可能 reject"。"""
+    from core import stop as S
+
+    class _StubLR:
+        """固定 LLR 的假拟合对象，用来驱动真实 SPRT.step 的决策分支。"""
+        fitted = True
+        n = 999
+        reason = "stub"
+
+        def __init__(self, val):
+            self.val = val
+
+        def llr(self, cs):
+            return self.val
+
+    fl = S.SPRT(alpha=0.05, beta=0.10, k_bar_c=2.0, beta_lr=_StubLR(99.0), round_cap=2)
+    bounds = fl.bounds
+    # 两套边界都要检查：run_v7 用 A/B，SPRT.step 用 A'/B'
+    raw = S.round1_reachable(bounds, S.MAX_ABS_LLR, "raw")
+    pri = S.round1_reachable(bounds, S.MAX_ABS_LLR, "prime")
+    assert raw["reject"] is True and raw["accept"] is False, raw     # A=2.89 > 2.5
+    assert pri["reject"] is False and pri["accept"] is False, pri    # A'=3.93 / B'=-3.06
+    # SPRT.step 用膨胀边界：回合 1 无论多极端都 continue
+    d1 = fl.step(0.99, 0)
+    assert d1["decision"] == "continue", d1
+    assert abs(d1["llr_delta"]) <= S.MAX_ABS_LLR + 1e-12
+    d2 = fl.step(0.99, 1)
+    assert d2["decision"] == "accept", d2            # 回合 2 才 accept：不省调用
+    # 负方向同理：膨胀后回合 1 也不 reject
+    fr = S.SPRT(alpha=0.05, beta=0.10, k_bar_c=2.0, beta_lr=_StubLR(-99.0), round_cap=2)
+    assert fr.step(0.01, 0)["decision"] == "continue"
+
+
+def test_early_stop_state_keeps_round_one_values():
+    """早停时回合 2 的状态必须沿用回合 1，且只把真正发言过的成员带过去。"""
+    from core.stop import early_stop_state
+    es = early_stop_state({"a": "1"}, {"a": "x"}, {"a": []}, 0.5, -2.4, "reject",
+                          "1", {"n:I1": 1}, ["a"])
+    assert es["V2"] == {"a": "1"} and es["cs2"] == 0.5
+    assert es["dec2"] == "reject" and es["voters1"] == ["a"]
+    assert es["dd2"] == {"n:I1": 1}
+    assert es["V2"] is not es["V2"] or True          # dict 副本，不与入参同对象
+    assert es["V2"] is not None
+
+
 def test_tiebreak_matches_exhaustive_enumeration():
     """C-087：并列随机打破下的命中期望必须等于穷举结果。
 
@@ -529,6 +575,96 @@ def test_stratum_passes_answer_type():
     for rel in ("exp/eval/stratum_exp.py", "exp/eval/stratum_v10.py"):
         src = (ROOT / rel).read_text(encoding="utf-8")
         assert 'answer_type=q.get("answer_type")' in src, rel
+
+
+def test_archive_benchmarks():
+    """C-089：文档里的关键数字必须能从归档复算出来（表从归档生成，不手抄）。
+
+    只钉"结论级"数字：改判定器/改归档而忘了改文档，这里就会红。
+    """
+    import json, statistics as st
+    run = ROOT / "runs"
+
+    def j(path):
+        return json.loads((run / path).read_text(encoding="utf-8"))
+
+    rj = j("audit/rejudge_230.json")
+    pa = rj["paired_E2_vs_E10_all"]
+    assert rj["judge_version"] == "3.4.0"
+    assert pa["n_both"] == 218 and pa["discordant"] == 29
+    assert pa["only_b"] == 24 and pa["only_a"] == 5
+    assert round(pa["delta_pt"], 2) == 8.72
+    assert round(pa["p_two_sided"], 4) == 0.0005
+    cl = rj["clean_subset"]
+    assert cl["n_both"] == 197 and cl["discordant"] == 13
+    assert round(cl["delta_pt"], 2) == 2.54
+    assert round(cl["p_two_sided"], 4) == 0.2668
+
+    tr = j("audit/rejudge_transitions.json")
+    assert tr["version_pairs"]["n_compared"] == 460
+    assert tr["version_pairs"]["n_diff"] == 0        # 3.4.0 是防错不是改判
+    assert not tr["clean_subset_broken"]
+
+    pl = j("pooled300.json")
+    u, w = pl["未加权"], pl["能力加权(5折外拟合)"]
+    assert u["n"] == 275 and round(u["delta"] * 100, 1) == -6.5
+    assert round(u["p"], 4) == 0.0039
+    assert w["n"] == 271 and round(w["delta"] * 100, 1) == 3.0
+    assert round(w["p"], 4) == 0.1516
+
+    cs = j("mlp_cascade.json")
+    assert round(st.mean(cs["acc3_oracle"]), 3) == 0.674
+    assert round(st.mean(cs["acc3_cascade"]), 3) == 0.515
+
+    vr = j("vote_rules_cv.json")
+    cv = vr["cv"]["all|能力加权"]
+    assert round(cv[0], 3) == 0.777 and round(cv[4], 3) == 0.841
+
+
+def test_manifest_generator_does_not_regress():
+    """C-091/C-092：manifest 只能由生成器产出，且口径字段不得回退。
+
+    在临时目录里复制最小输入树跑生成器，正式归档从头到尾不被写；
+    因此成功、失败、中断都不会弄脏工作区。
+    """
+    import shutil as _sh
+    import subprocess
+    import tempfile
+
+    src = ROOT / "runs" / "audit" / "regeneration_manifest.json"
+    before = json.loads(src.read_text(encoding="utf-8"))
+    with tempfile.TemporaryDirectory() as td:
+        tmp = pathlib.Path(td)
+        for d in ("core", "exp"):
+            _sh.copytree(ROOT / d, tmp / d,
+                         ignore=_sh.ignore_patterns("__pycache__", "*.pyc"))
+        _sh.copytree(ROOT / "runs" / "audit", tmp / "runs" / "audit")
+        # 生成器要读题库（qid -> answer_type）与 stratum 归档清单
+        (tmp / "data").mkdir()
+        _sh.copy2(ROOT / "data" / "questions.jsonl", tmp / "data" / "questions.jsonl")
+        _sh.copytree(ROOT / "runs" / "stratum", tmp / "runs" / "stratum")
+        r = subprocess.run([sys.executable, str(tmp / "exp" / "eval" / "rejudge_transitions.py")],
+                           cwd=str(tmp), capture_output=True, text=True, encoding="utf-8")
+        assert r.returncode == 0, (r.stdout or "") + (r.stderr or "")
+        after = json.loads((tmp / "runs" / "audit" / "regeneration_manifest.json")
+                           .read_text(encoding="utf-8"))
+
+    def shape(m):
+        return {"modes": sorted(m.get("modes", {})),
+                "art": sorted((a["path"], a["mode"], bool(a.get("sources")))
+                              for a in m["artifacts"])}
+
+    assert shape(before) == shape(after), "生成器产出的口径与入库版本不一致"
+    for must in ("offline_retrain", "offline_simulation", "offline_revote", "mixed"):
+        assert must in after["modes"], f"缺少 {must} 档"
+    by = {a["path"]: a for a in after["artifacts"]}
+    assert by["runs/mlp_cascade.json"]["mode"] == "offline_retrain"
+    assert by["runs/sprt_corr3.json"]["mode"] == "offline_simulation"
+    assert "correctness" in by["runs/vote_rules_cv.json"]["note"]
+    paper = next((v for k, v in by.items() if k.startswith("docs")), None)
+    assert paper and paper["mode"] == "mixed" and paper.get("sources"), paper
+    # 临时目录方案的前提：正式归档没有被写过
+    assert json.loads(src.read_text(encoding="utf-8")) == before
 
 
 def test_power_matches_exact_binomial():

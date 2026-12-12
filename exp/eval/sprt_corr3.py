@@ -20,8 +20,10 @@ def sig(x):
     return 1.0 / (1.0 + np.exp(-x))
 
 
-def votes(state, lam):
-    z = rng.normal()
+def votes(state, lam, z=None):
+    # C-087：题目级因子跨轮共享（原每轮重抽）
+    if z is None:
+        z = rng.normal()
     mu = MU1 if state == 1 else MU0
     p = sig(mu + lam * z + rng.normal(0, TAU, M))
     return int((rng.random(M) < p).sum())
@@ -49,8 +51,9 @@ def run(state, lam, lr, bounds, rmax=R_MAX, n=N):
     acc = rs = 0
     for _ in range(n):
         llr = 0.0
+        z = rng.normal()          # C-087：题目级共享因子，跨轮复用
         for r in range(1, rmax + 1):
-            llr += lr.llr(votes(state, lam) / M)
+            llr += lr.llr(votes(state, lam, z=z) / M)
             if llr >= bounds["A_prime"]:
                 acc += 1; rs += r; break
             if llr <= bounds["B_prime"]:
@@ -99,3 +102,16 @@ for lam, ic, *_ in res:
         print(f"  ICC={ic:+.3f} (lam={lam}) -> 不校正误停率 {res[LAMS.index(lam)][2]:.1%}，"
               f"重校准后 {res[LAMS.index(lam)][6]:.1%}")
 print(f"  插值估计 ICC=0.336 处不校正误停率约 14-17%，名义 5%")
+
+# C-090：落盘。公开正文 docs/PAPER.md 与 test_public_docs_match_archives 都读这份归档，
+# 不再靠人眼把终端输出抄进文档。
+import json as _json, pathlib as _pl
+_p = _pl.Path(__file__).resolve().parents[2] / "runs" / "sprt_corr3.json"
+_rows = [{"lam": r[0], "icc": r[1], "nocorr_fa": r[2], "nocorr_pw": r[3],
+          "inflate_fa": r[4], "inflate_pw": r[5], "recal_fa": r[6], "recal_pw": r[7],
+          "nocorr_rounds_h0": r[8], "nocorr_rounds_h1": r[9]} for r in res]
+_p.write_text(_json.dumps({"alpha": ALPHA, "rows": _rows,
+                           "note": "C-083 修正后的 SPRT 相关性模拟；"
+                                   "旧的 sprt_sim 模拟器结论已撤回（C-083），此处为修正后的重算。"},
+                          ensure_ascii=False, indent=1), encoding="utf-8")
+print(f"\nsaved -> {_p}")

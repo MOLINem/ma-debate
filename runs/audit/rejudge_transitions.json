@@ -1,0 +1,287 @@
+{
+ "_provenance": {
+  "source_run": [
+   "runs/stratum/per_q.jsonl",
+   "runs/stratum/v10_arm.jsonl"
+  ],
+  "source_commit": "2343326",
+  "source_judge_version": "各脚本自带弱归一化（runs/stratum 归档布尔，早于 unified judge 3.x）",
+  "current_judge_version": "3.4.0",
+  "regeneration_mode": "string_level_rejudge",
+  "numeric_policy": "3.4.0: strict literal parse + symmetric rel-tol (ATOL=0, RTOL=1e-3)",
+  "generated_at": "2026-12-12T10:59:53"
+ },
+ "transitions": {
+  "E2": {
+   "True->True": 184,
+   "False->False": 30,
+   "False->True": 5,
+   "False->None": 11
+  },
+  "E10": {
+   "True->True": 190,
+   "False->True": 25,
+   "False->False": 10,
+   "False->None": 5
+  }
+ },
+ "flips": {
+  "E2": [
+   {
+    "qid": "math500:calib:281",
+    "old": false,
+    "new": true
+   },
+   {
+    "qid": "math500:holdout:499",
+    "old": false,
+    "new": true
+   },
+   {
+    "qid": "math500:calib:127",
+    "old": false,
+    "new": null
+   },
+   {
+    "qid": "math500:holdout:364",
+    "old": false,
+    "new": null
+   },
+   {
+    "qid": "math500:holdout:398",
+    "old": false,
+    "new": null
+   },
+   {
+    "qid": "math500:holdout:408",
+    "old": false,
+    "new": null
+   },
+   {
+    "qid": "math500:calib:23",
+    "old": false,
+    "new": true
+   },
+   {
+    "qid": "math500:calib:71",
+    "old": false,
+    "new": null
+   },
+   {
+    "qid": "math500:holdout:460",
+    "old": false,
+    "new": true
+   },
+   {
+    "qid": "math500:calib:205",
+    "old": false,
+    "new": null
+   },
+   {
+    "qid": "math500:calib:296",
+    "old": false,
+    "new": null
+   },
+   {
+    "qid": "math500:holdout:307",
+    "old": false,
+    "new": null
+   },
+   {
+    "qid": "math500:holdout:495",
+    "old": false,
+    "new": null
+   },
+   {
+    "qid": "math500:calib:260",
+    "old": false,
+    "new": true
+   },
+   {
+    "qid": "math500:calib:181",
+    "old": false,
+    "new": null
+   },
+   {
+    "qid": "math500:holdout:380",
+    "old": false,
+    "new": null
+   }
+  ],
+  "E10": [
+   {
+    "qid": "math500:holdout:318",
+    "old": false,
+    "new": true
+   },
+   {
+    "qid": "math500:calib:281",
+    "old": false,
+    "new": true
+   },
+   {
+    "qid": "math500:calib:66",
+    "old": false,
+    "new": true
+   },
+   {
+    "qid": "math500:holdout:499",
+    "old": false,
+    "new": true
+   },
+   {
+    "qid": "math500:calib:28",
+    "old": false,
+    "new": true
+   },
+   {
+    "qid": "math500:holdout:339",
+    "old": false,
+    "new": true
+   },
+   {
+    "qid": "math500:calib:127",
+    "old": false,
+    "new": null
+   },
+   {
+    "qid": "math500:calib:85",
+    "old": false,
+    "new": true
+   },
+   {
+    "qid": "math500:calib:230",
+    "old": false,
+    "new": true
+   },
+   {
+    "qid": "math500:holdout:364",
+    "old": false,
+    "new": true
+   },
+   {
+    "qid": "math500:holdout:398",
+    "old": false,
+    "new": true
+   },
+   {
+    "qid": "math500:calib:17",
+    "old": false,
+    "new": true
+   },
+   {
+    "qid": "math500:holdout:408",
+    "old": false,
+    "new": null
+   },
+   {
+    "qid": "math500:calib:162",
+    "old": false,
+    "new": true
+   },
+   {
+    "qid": "math500:calib:23",
+    "old": false,
+    "new": true
+   },
+   {
+    "qid": "math500:calib:71",
+    "old": false,
+    "new": null
+   },
+   {
+    "qid": "math500:calib:82",
+    "old": false,
+    "new": true
+   },
+   {
+    "qid": "math500:holdout:481",
+    "old": false,
+    "new": true
+   },
+   {
+    "qid": "math500:calib:1",
+    "old": false,
+    "new": true
+   },
+   {
+    "qid": "math500:calib:205",
+    "old": false,
+    "new": null
+   },
+   {
+    "qid": "ceval:val:probability_and_statistics:16",
+    "old": false,
+    "new": null
+   },
+   {
+    "qid": "math500:holdout:426",
+    "old": false,
+    "new": true
+   },
+   {
+    "qid": "math500:calib:296",
+    "old": false,
+    "new": true
+   },
+   {
+    "qid": "math500:holdout:307",
+    "old": false,
+    "new": true
+   },
+   {
+    "qid": "math500:calib:102",
+    "old": false,
+    "new": true
+   },
+   {
+    "qid": "math500:holdout:495",
+    "old": false,
+    "new": true
+   },
+   {
+    "qid": "math500:calib:260",
+    "old": false,
+    "new": true
+   },
+   {
+    "qid": "math500:calib:220",
+    "old": false,
+    "new": true
+   },
+   {
+    "qid": "math500:calib:181",
+    "old": false,
+    "new": true
+   },
+   {
+    "qid": "math500:holdout:380",
+    "old": false,
+    "new": true
+   }
+  ]
+ },
+ "flip_total": {
+  "E2": 16,
+  "E10": 30
+ },
+ "version_pairs": {
+  "from_version": "3.3.1（数值层逐字重建）",
+  "to_version": "3.4.0",
+  "n_compared": 460,
+  "n_diff": 0,
+  "counts": {},
+  "records": [],
+  "why": "n_diff=0 说明归档里没有答案落在被修的四类情形上：科学计数法极值、gold 侧相对容差、含数学记号的散文、分数两侧括号。修改是防错（崩溃/方向依赖/误并票桶），不是改判。"
+ },
+ "clean_subset_n": 180,
+ "clean_subset_broken": [],
+ "recompute": {
+  "decidable": 218,
+  "discordant": 29,
+  "only_e10_right": 24,
+  "only_e2_right": 5,
+  "acc_E2": 0.8669724770642202,
+  "acc_E10": 0.9541284403669725
+ }
+}
