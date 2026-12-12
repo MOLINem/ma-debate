@@ -628,6 +628,17 @@ def parse_interval(s: str):
     return dict(lower=lo, upper=hi, left_closed=lc, right_closed=rc, empty=empty)
 
 
+ANSWER_FORMATS = ("auto", "expression", "interval", "vector", "finite_set")
+
+
+def check_answer_format(fmt):
+    """校验取值；拼错必须报错，不静默退回 auto（C-095）。"""
+    f = "auto" if fmt is None else str(fmt).strip().lower()
+    if f not in ANSWER_FORMATS:
+        raise ValueError(f"unknown answer_format: {fmt!r}; 允许 {ANSWER_FORMATS}")
+    return f
+
+
 def symbolic_equivalent(a, b, answer_format=None):
     """符号答案的**无方向**等价，统一原因码（不带 "symbolic|" 前缀，由调用方加）。
 
@@ -640,31 +651,22 @@ def symbolic_equivalent(a, b, answer_format=None):
     """
     if a is None or b is None:
         return None, "none_arg"
-    fmt = (answer_format or "auto").lower()
+    fmt = check_answer_format(answer_format)
     if fmt == "vector":
         return vector_equivalent(a, b)
+    if fmt == "finite_set":
+        return finite_set_equivalent(a, b)
+    if fmt == "interval":
+        ia, ib = parse_interval(a), parse_interval(b)
+        if ia is None or ib is None:
+            return None, "interval_parse_fail"
+        return _compare_intervals(ia, ib)
     if norm_exact(a) == norm_exact(b):
         return True, "normalized_equal"
 
     ia, ib = parse_interval(a), parse_interval(b)
     if ia is not None and ib is not None:
-        if ia["empty"] and ib["empty"]:
-            return True, "interval_empty_equal"
-        if ia["empty"] != ib["empty"]:
-            return False, "interval_mismatch"
-        same_bounds = None
-        try:
-            same_bounds = bool(ia["lower"] == ib["lower"] and ia["upper"] == ib["upper"])
-        except TypeError:
-            same_bounds = None
-        if same_bounds is None:
-            return None, "interval_undecidable"
-        if same_bounds and ia["left_closed"] == ib["left_closed"] \
-                and ia["right_closed"] == ib["right_closed"]:
-            return True, "interval_equal"
-        if not same_bounds:
-            return False, "interval_mismatch"
-        return False, "interval_endpoint_open_mismatch"
+        return _compare_intervals(ia, ib)
 
     def _finite_set(t):
         u = norm_exact(t)
@@ -696,6 +698,59 @@ def symbolic_equivalent(a, b, answer_format=None):
     if ok is None:
         return None, why
     return ok, why
+
+def _compare_intervals(ia, ib):
+    """区间结构化比较（供 auto 与显式 interval 共用）。"""
+    if ia["empty"] and ib["empty"]:
+        return True, "interval_empty_equal"
+    if ia["empty"] != ib["empty"]:
+        return False, "interval_mismatch"
+    try:
+        same = bool(ia["lower"] == ib["lower"] and ia["upper"] == ib["upper"])
+    except TypeError:
+        return None, "interval_undecidable"
+    if same and ia["left_closed"] == ib["left_closed"] \
+            and ia["right_closed"] == ib["right_closed"]:
+        return True, "interval_equal"
+    if not same:
+        return False, "interval_mismatch"
+    return False, "interval_endpoint_open_mismatch"
+
+
+def finite_set_equivalent(a, b):
+    """无序有限多重集等价（C-095 显式分派）。
+
+    "{1,2}" 与 "{2,1}" 相等；"[2,1]" 在 finite_set 声明下按集合比较，不再当区间。
+    元素用 NU.compare 匹配（等价类匹配，非贪心排序），匹配不上即不等。
+    """
+    def parse(t):
+        u = norm_exact(t)
+        if len(u) < 2 or u[0] not in "{[" or u[-1] not in "}]":
+            return None
+        parts = [x for x in (_split_top_commas(u[1:-1]) or []) if x.strip()]
+        return parts or None
+
+    pa, pb = parse(a), parse(b)
+    if pa is None or pb is None:
+        return None, "finite_set_parse_fail"
+    va = [NU.parse_literal(x)[0] for x in pa]
+    vb = [NU.parse_literal(x)[0] for x in pb]
+    if any(v is None for v in va) or any(v is None for v in vb):
+        return None, "finite_set_parse_fail"
+    if len(va) != len(vb):
+        return False, "finite_set_size_mismatch"
+    pool = list(vb)
+    for v in va:
+        hit = None
+        for i, w in enumerate(pool):
+            if NU.compare(v, w)[0] is True:
+                hit = i
+                break
+        if hit is None:
+            return False, "finite_set_mismatch"
+        pool.pop(hit)
+    return True, "finite_set_equal"
+
 
 def _split_top_commas(body: str):
     """按括号深度切分顶层逗号；切不开返回 None。"""

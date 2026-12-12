@@ -55,7 +55,8 @@ def rec(qid, arm):
         pred, old = _PQ[qid]["e2"], _PQ[qid]["e2_ok"]
     else:
         pred, old = v10[qid]["e10"], v10[qid]["e10_ok"]
-    new = J.judge(pred, q["gold"], n_choices=nc, answer_type=q.get("answer_type"))[0]
+    new = J.judge(pred, q["gold"], n_choices=nc, answer_type=q.get("answer_type"),
+                  answer_format=q.get("answer_format"))[0]
     return old, new
 
 
@@ -99,7 +100,8 @@ try:
             a = L331.judge_old(pred, q["gold"], n_choices=nc,
                                answer_type=q.get("answer_type"))
             b = J.judge(pred, q["gold"], n_choices=nc,
-                        answer_type=q.get("answer_type"))[0]
+                        answer_type=q.get("answer_type"),
+                        answer_format=q.get("answer_format"))[0]
             if a is not b:
                 _ver_pairs["n_diff"] += 1
                 _ver_pairs["counts"][f"{a}->{b}"] = _ver_pairs["counts"].get(f"{a}->{b}", 0) + 1

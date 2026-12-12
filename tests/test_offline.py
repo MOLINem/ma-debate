@@ -682,6 +682,43 @@ def test_archive_untouched_by_answer_format():
     assert diff == [], diff[:5]
 
 
+def test_public_entries_accept_answer_format():
+    """C-095：每个公开入口都必须接格式——只测 core.verdict 会漏掉包装器签名。"""
+    import core.judge as J
+    from core.verdict import answers_equivalent as veq
+    g, approx = "[5600/61, 8200/61]", "[91.8033, 134.4262]"
+    assert J.answers_equivalent(approx, g, "symbolic", "vector") == (True, "symbolic|vector_tol")
+    assert veq(approx, g, "symbolic", "vector") == (True, "symbolic|vector_tol")
+    assert J.judge(approx, g, answer_type="symbolic", answer_format="vector")[0] is True
+    rec = J.judge_arm(approx, g, answer_type="symbolic", answer_format="vector")
+    assert rec["answer_format"] == "vector" and rec["ok"] is True
+    vote, ok, why = J.judge_majority([approx, g, approx], g, "symbolic",
+                                     answer_format="vector")
+    assert ok is True and why.startswith("symbolic|vector")
+
+
+def test_answer_format_validation_and_dispatch():
+    """C-095：格式拼错必须报错；finite_set / interval 走各自语义。"""
+    import pytest as _pytest
+    from core.verdict import symbolic_equivalent as se, check_answer_format
+    _pytest.raises(ValueError, check_answer_format, "vectr")
+    assert check_answer_format(None) == "auto"
+    assert se("[2,1]", "[1,2]", "finite_set") == (True, "finite_set_equal")
+    assert se("[2,1]", "[1,2]", "auto") == (False, "interval_mismatch")
+    assert se("{1,2}", "{1,2,3}", "finite_set") == (False, "finite_set_size_mismatch")
+    assert se("[a,b]", "[1,2]", "interval") == (None, "interval_parse_fail")
+    assert se("[0,1]", "[0,0.9995]", "interval") == (False, "interval_mismatch")
+
+
+def test_answer_format_does_not_change_vote_buckets():
+    """C-095 口径声明：格式只作用于判分，不参与平票选桶（并桶仍按 auto）。"""
+    from core.verdict import majority_vote
+    v = majority_vote(["[5600/61, 8200/61]", "[91.8033, 134.4262]",
+                       "[5600/61, 8200/61]"], "symbolic")
+    assert len(v.counts) == 2, v.counts        # 近似写法仍单独成桶
+    assert v.representative == "[5600/61, 8200/61]"
+
+
 def test_archive_benchmarks():
     from core.judge import JUDGE_VERSION
 

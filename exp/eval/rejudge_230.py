@@ -72,6 +72,16 @@ if _qp.exists():
             _r = json.loads(_l)
             AT[_r["qid"]] = _r.get("answer_type")
 
+# C-095：answer_format 也从题库读（缺省 auto）。目前题库尚未标注，映射为空，
+# 因此重判行为与 3.6.0 完全一致；补标后重判会自动跟随，无需再改脚本。
+AF = {}
+if _qp.exists():
+    for _l in _qp.open(encoding="utf-8"):
+        if _l.strip():
+            _r = json.loads(_l)
+            if _r.get("answer_format"):
+                AF[_r["qid"]] = _r["answer_format"]
+
 
 def jl(p):
     p = _pl.Path(p)
@@ -131,7 +141,8 @@ for name, pred_of, archived_of in ARMS:
         at = AT.get(r["qid"])
         if at is None:
             at = "choice" if perq[r["qid"]].get("has_choice") else None
-        c, why = J.judge(p, g, n_choices=(4 if at == "choice" else None), answer_type=at)
+        c, why = J.judge(p, g, n_choices=(4 if at == "choice" else None), answer_type=at,
+                         answer_format=AF.get(r["qid"]))
         # C-083：pred_missing / gold_missing 里没有 "|"，旧式 split("|")[1] 会 IndexError。
         reasons[why.partition("|")[2] or why] += 1
         if c is True:
