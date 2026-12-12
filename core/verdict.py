@@ -699,8 +699,22 @@ def symbolic_equivalent(a, b, answer_format=None):
         return None, why
     return ok, why
 
+def _norm_inf_closed(iv):
+    """C-097：±∞ 处的闭端没有意义，统一规范化为开放，避免 (2,oo] 与 (2,oo) 被当成两个集合。"""
+    try:
+        import sympy as _sp
+        if iv["upper"] == _sp.oo and iv["right_closed"]:
+            iv = dict(iv, right_closed=False)
+        if iv["lower"] == -_sp.oo and iv["left_closed"]:
+            iv = dict(iv, left_closed=False)
+    except Exception:
+        pass
+    return iv
+
+
 def _compare_intervals(ia, ib):
     """区间结构化比较（供 auto 与显式 interval 共用）。"""
+    ia, ib = _norm_inf_closed(ia), _norm_inf_closed(ib)
     if ia["empty"] and ib["empty"]:
         return True, "interval_empty_equal"
     if ia["empty"] != ib["empty"]:
@@ -727,12 +741,16 @@ def finite_set_equivalent(a, b):
         u = strip_latex(unicodedata.normalize("NFKC", str(t or ""))).strip()
         if len(u) < 2 or u[0] not in "{[" or u[-1] not in "}]":
             return None
+        if "{[".index(u[0]) != "}]".index(u[-1]):    # C-097：拒绝混用闭合
+            return None
         parts = [x for x in (_split_top_commas(u[1:-1]) or []) if x.strip()]
-        return parts or None
+        return parts if parts else []                  # 空集是合法集合
 
     pa, pb = parse(a), parse(b)
     if pa is None or pb is None:
         return None, "finite_set_parse_fail"
+    if not pa and not pb:
+        return True, "finite_set_equal"
     va = [NU.parse_literal(x)[0] for x in pa]
     vb = [NU.parse_literal(x)[0] for x in pb]
     if any(v is None for v in va) or any(v is None for v in vb):
@@ -782,6 +800,8 @@ def vector_equivalent(pred, gold):
         # C-096：先剥 LaTeX 定界符（\((1,2)\) 与 (1,2) 同等对待）
         u = strip_latex(unicodedata.normalize("NFKC", str(t or ""))).strip()
         if not u or u[0] not in "([" or u[-1] not in ")]":
+            return None
+        if "([".index(u[0]) != ")]".index(u[-1]):      # C-097：拒绝混用闭合
             return None
         parts = _split_top_commas(u[1:-1])
         if not parts or len(parts) < 2 or any(x == "" for x in parts):

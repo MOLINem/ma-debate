@@ -26,7 +26,7 @@ from typing import Optional
 
 from . import verdict as V
 
-JUDGE_VERSION = "3.6.1"
+JUDGE_VERSION = "3.6.2"
 
 
 def judge(pred, gold, kind: Optional[str] = None,
