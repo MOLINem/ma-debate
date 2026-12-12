@@ -719,6 +719,35 @@ def test_answer_format_does_not_change_vote_buckets():
     assert v.representative == "[5600/61, 8200/61]"
 
 
+def test_vector_strips_latex_and_arm_records_auto():
+    """C-096：带 \\(...\\) 定界的向量必须能解析（否则 364 会 True->None 回归）；judge_arm 缺省记 auto。"""
+    import core.judge as J
+    from core.verdict import vector_equivalent as ve
+    assert ve("\\((1,-16,-4,43)\\)", "(1,-16,-4,43)") == (True, "vector_equal")
+    assert J.judge("\\((1,-16,-4,43)\\)", "(1,-16,-4,43)", answer_type="symbolic",
+                   answer_format="vector")[0] is True
+    assert J.judge_arm("1", "1", answer_type="numeric")["answer_format"] == "auto"
+
+
+def test_format_patch_admission():
+    """C-096：补丁里每题都必须自比 True、等价写法 True、反例 False、解析失败 None。"""
+    import json as _json
+    from core.judge import judge
+    patch = _json.loads((ROOT / "runs/audit/answer_format_patch.json")
+                        .read_text(encoding="utf-8"))
+    for q in patch["vectors"] + patch["intervals"]:
+        fmt, gold = q["answer_format"], q["gold"]
+        assert judge(gold, gold, answer_type="symbolic", answer_format=fmt)[0] is True, q["qid"]
+        for e in q["equivalents"]:
+            assert judge(e, gold, answer_type="symbolic", answer_format=fmt)[0] is True, (q["qid"], e)
+        for t in q["traps"]:
+            assert judge(t, gold, answer_type="symbolic", answer_format=fmt)[0] is False, (q["qid"], t)
+        assert judge(q["undecidable"], gold, answer_type="symbolic", answer_format=fmt)[0] is None, q["qid"]
+    for d in patch["deferred"]:
+        assert judge(d["gold"], d["gold"], answer_type="symbolic",
+                     answer_format="interval")[0] is None, d["qid"]
+
+
 def test_archive_benchmarks():
     from core.judge import JUDGE_VERSION
 
