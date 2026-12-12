@@ -854,6 +854,62 @@ def test_version_chain_report():
     assert (cur["paired"]["n_both"], cur["paired"]["only_e10"], cur["paired"]["only_e2"]) == (218, 24, 5)
 
 
+def test_vote_keys_numeric_and_tie_determinism():
+    """C-101：numeric 票键必须是 normalize_answer 的值键（不是 canon_set 的 None）；
+    无有效 tie_prefer 的平票与输入顺序无关。"""
+    import itertools as _it
+    from core.verdict import majority_vote, normalize_answer
+    v = majority_vote(["0.0003"] * 3)
+    assert v.key == normalize_answer("0.0003", "numeric") == "n:Q3/10000"
+    assert v.counts == {"n:Q3/10000": 3}
+    keys = {majority_vote(list(p), "text").key for p in _it.permutations(["b", "a"])}
+    assert keys == {"t:a"}, keys
+    reps = {majority_vote(list(p), "text").representative for p in _it.permutations(["b", "a"])}
+    assert reps == {"a"}, reps
+
+
+def test_vote_policy_complete_link_synthetic():
+    """C-101：complete_link 只并等价桶；非传递链不三桶归一；错误多数仍可获胜；
+    exact_keys 下 C-095 的 2:1 两桶不变。"""
+    from core.verdict import majority_vote, VOTE_POLICIES
+    from core.judge import judge_majority
+    assert VOTE_POLICIES == ("exact_keys", "complete_link")
+
+    # 1) 两种正确写法各 1 票 + 错误 1 票：并桶后正确桶 2 票
+    vals = ["[5600/61, 8200/61]", "[91.8033, 134.4262]", "[1, 2]"]
+    cl = majority_vote(vals, "symbolic", answer_format="vector", vote_policy="complete_link")
+    assert max(cl.counts.values()) == 2
+    ex = majority_vote(vals, "symbolic", answer_format="vector")
+    assert max(ex.counts.values()) == 1              # 默认不并桶
+
+    # 2) 非传递链 A≈B、B≈C、A≉C：不能并成一个桶
+    chain = ["1.0000", "1.0009", "1.0018"]
+    v2 = majority_vote(chain, "numeric", vote_policy="complete_link")
+    # 排序后 1.0009 先与 1.0000 并组，1.0018 只与 1.0009 等价、与 1.0000 不等
+    # -> 2 票 + 1 票两桶，绝不三桶归一
+    assert v2.counts["n:I1"] == 2, v2.counts
+    assert sum(v2.counts.values()) == 3 and len(v2.counts) == 2
+
+    # 3) 两个等价错误答案形成多数：允许错误多数获胜（并桶解决拆票，不解决相关错误）
+    bad = ["[1, 2]", "[1.0000, 2.0000]", "[9, 9]"]
+    v3, ok3, _ = judge_majority(bad, "[3, 4]", answer_type="symbolic",
+                               answer_format="vector", vote_policy="complete_link")
+    assert max(v3.counts.values()) == 2 and ok3 is False
+
+    # 4) 平票输入全排列：winner 确定
+    import itertools as _it
+    same = {majority_vote(list(p), "symbolic", answer_format="vector",
+                          vote_policy="complete_link").key
+            for p in _it.permutations(["[1, 2]", "[2, 1]"])}
+    assert len(same) == 1
+
+    # 5) 不传政策时 C-095 的 2:1 两桶保持不变
+    c095 = majority_vote(["[5600/61, 8200/61]"] * 2 + ["[91.8033, 134.4262]"],
+                         "symbolic", answer_format="vector")
+    assert c095.counts == {"t:[5600/61,8200/61]": 2, "t:[91.8033,134.4262]": 1}
+    assert c095.representative == "[5600/61, 8200/61]"
+
+
 def test_archive_benchmarks():
     from core.judge import JUDGE_VERSION
 

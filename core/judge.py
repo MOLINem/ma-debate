@@ -96,16 +96,19 @@ def judge_arm(pred, gold, n_choices: Optional[int] = None,
 
 
 def judge_majority(values, gold, answer_type="numeric", tie_prefer=None, n_choices=None,
-                   answer_format=None):
+                   answer_format=None, vote_policy="exact_keys"):
     """一次调用完成「投票 + 判分」，从结构上杜绝把规范化键当答案回喂判定器。
 
     返回 (VoteResult, ok, reason)；ok 为 True/False/None。
     """
     from core.verdict import majority_vote
 
-    # 口径声明：answer_format 只作用于判分，不参与平票选桶（C-095）。
-    # 若将来要让近似向量直接合票，需另行实现完全连接并桶并单独计入报告。
-    vote = majority_vote(values, answer_type, tie_prefer)
+    # 口径声明（C-095）：默认 exact_keys 下 answer_format 只作用于判分，不参与并桶，
+    # 因此改格式不会改动 C-095 的 2:1 两桶结论。
+    # C-101：vote_policy="complete_link" 是**显式可选**的投票政策，按判定器等价关系
+    # 完全连接并桶（入桶需与组内每个成员等价）；它属于投票政策，不改变判分语义，
+    # 也不并入 JUDGE_VERSION。
+    vote = majority_vote(values, answer_type, tie_prefer, answer_format, vote_policy)
     ok, reason = judge(vote.representative, gold, answer_type=answer_type,
                        n_choices=n_choices, answer_format=answer_format)
     return vote, ok, reason

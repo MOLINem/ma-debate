@@ -522,7 +522,11 @@ class VoteResult(NamedTuple):
     counts: dict
 
 
-def majority_vote(values, answer_type: str = "numeric", tie_prefer=None):
+VOTE_POLICIES = ("exact_keys", "complete_link")
+
+
+def majority_vote(values, answer_type: str = "numeric", tie_prefer=None,
+                  answer_format=None, vote_policy: str = "exact_keys"):
     """先规范化再投票；返回 (代表值, 规范化键, 票数分布)。
 
     v1.2.0：tie_prefer 只在「最高票集合」内生效。旧实现只要 tk 出现在票箱里
@@ -537,7 +541,14 @@ def majority_vote(values, answer_type: str = "numeric", tie_prefer=None):
     cnt = Counter(k for _, k in pairs)
     merged_of = {}          # 原始键 -> 归并后的票桶键
     groups = []             # 票桶；非数值题型不并桶，但下面 tie_prefer 要读它
-    if answer_type == "numeric" and len(cnt) > 1:
+    if vote_policy not in VOTE_POLICIES:
+        raise ValueError(f"vote_policy 必须是 {VOTE_POLICIES} 之一，收到 {vote_policy!r}")
+    # C-101：默认 exact_keys 只做数值容差并桶（C-087/C-089 行为不变）；
+    # complete_link 额外对 vector/interval/finite_set 按判定器等价关系完全连接并桶。
+    _merge = (answer_type == "numeric" and vote_policy == "exact_keys") or \
+             (vote_policy == "complete_link" and
+              (answer_type == "numeric" or answer_format in ("vector", "interval", "finite_set")))
+    if _merge and len(cnt) > 1:
         # 只需处理数值型：choice/text 的键相等等价于同形，没有容差这一层。
         # C-086：字符串键只能对齐"同值不同写法"（1/2 与 0.5）。判定器的等价关系
         # 还含一层相对容差（1.2345678 与 1.2345679 判等），键做不到。
@@ -555,7 +566,7 @@ def majority_vote(values, answer_type: str = "numeric", tie_prefer=None):
             raw = rep_raw.get(k, k)
             # C-089（H5）：用无方向的 answers_equivalent，和"打分"同一套关系。
             hit = next((g for g in groups
-                        if all(answers_equivalent(raw, m, answer_type)[0] is True
+                        if all(answers_equivalent(raw, m, answer_type, answer_format)[0] is True
                                for m in g["items"])), None)
             if hit is None:
                 groups.append({"key": k, "n": cnt[k], "items": [raw]})
@@ -567,7 +578,7 @@ def majority_vote(values, answer_type: str = "numeric", tie_prefer=None):
         cnt = Counter({g["key"]: g["n"] for g in groups})
     top_n = max(cnt.values())
     tied = [k for k, c in cnt.items() if c == top_n]
-    key = tied[0]
+    key = min(tied)          # C-101：无有效偏好时按规范化键字典序，与输入顺序无关
     if len(tied) > 1 and tie_prefer is not None:
         tk = normalize_answer(tie_prefer, answer_type)
         # C-088：容差归并后一个票桶可能含多个原始键，而 tied 只保留代表键。
@@ -588,7 +599,7 @@ def majority_vote(values, answer_type: str = "numeric", tie_prefer=None):
             # 保证结果与输入顺序无关。
             if cand:
                 key = sorted(cand, key=lambda k: (-cnt[k], k))[0]
-    rep = next(v for v, k in pairs if k == key)
+    rep = next(v for v, k in pairs if merged_of.get(k, k) == key)
     return VoteResult(rep, key, dict(cnt))
 
 _INTERVAL_ONE = re.compile(r"^\s*([\[(])\s*(.+?)\s*,\s*(.+?)\s*([\])])\s*$")
