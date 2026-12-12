@@ -26,7 +26,7 @@ from typing import Optional
 
 from . import verdict as V
 
-JUDGE_VERSION = "3.6.0"
+JUDGE_VERSION = "3.6.1"
 
 
 def judge(pred, gold, kind: Optional[str] = None,
@@ -73,20 +73,22 @@ def judge(pred, gold, kind: Optional[str] = None,
     return None, "text|undecidable"
 
 
-def answers_equivalent(a, b, answer_type: str = "numeric"):
+def answers_equivalent(a, b, answer_type: str = "numeric", answer_format=None):
     """**无方向**的答案等价，投票层用这个（judge 有 pred/gold 角色，不适合归并）。
 
     C-089（H5）：实现在 core/verdict.py（judge 依赖 verdict，不能反向 import），
     这里只作为对外统一入口导出，避免调用方各自拼一套等价关系。
     """
-    return V.answers_equivalent(a, b, answer_type)
+    return V.answers_equivalent(a, b, answer_type, answer_format)
 
 
 def judge_arm(pred, gold, n_choices: Optional[int] = None,
-              answer_type: Optional[str] = None) -> dict:
+              answer_type: Optional[str] = None,
+              answer_format: Optional[str] = None) -> dict:
     """单臂单题的判定记录。字段与 runs/audit/rejudge_230.json 对齐。"""
-    c, r = judge(pred, gold, n_choices=n_choices, answer_type=answer_type)
-    return {"ok": c, "reason": r,
+    c, r = judge(pred, gold, n_choices=n_choices, answer_type=answer_type,
+                 answer_format=answer_format)
+    return {"ok": c, "reason": r, "answer_format": answer_format,
             "pred": None if pred is None else str(pred),
             "gold": None if gold is None else str(gold),
             "kind": r.split("|", 1)[0], "judge_version": JUDGE_VERSION}
@@ -100,6 +102,8 @@ def judge_majority(values, gold, answer_type="numeric", tie_prefer=None, n_choic
     """
     from core.verdict import majority_vote
 
+    # 口径声明：answer_format 只作用于判分，不参与平票选桶（C-095）。
+    # 若将来要让近似向量直接合票，需另行实现完全连接并桶并单独计入报告。
     vote = majority_vote(values, answer_type, tie_prefer)
     ok, reason = judge(vote.representative, gold, answer_type=answer_type,
                        n_choices=n_choices, answer_format=answer_format)
