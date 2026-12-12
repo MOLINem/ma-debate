@@ -667,6 +667,64 @@ def test_manifest_generator_does_not_regress():
     assert json.loads(src.read_text(encoding="utf-8")) == before
 
 
+def test_public_docs_match_archives():
+    """公开正文里的关键数字与结论方向必须来自归档（docs/PAPER.md 是生成物）。"""
+    paper = ROOT.joinpath("docs", "PAPER.md")
+    assert paper.exists(), "公开正文必须入库（docs 下 PAPER.md，不豁免）"
+    t = paper.read_text(encoding="utf-8")
+    for must in ("+8.72pt", "218", "29", "0.0005", "197", "0.2668",
+                 "275", "271", "-6.5pt", "+3.0pt", "0.1516",
+                 "0.674", "0.515", "40.1%", "27.7%", "51.0%"):
+        assert must in t, f"公开正文缺 {must}"
+    # 被撤回/无来源的数字不许当结论出现（"已撤回"的引用说明行豁免）
+    for i, line in enumerate(t.splitlines(), 1):
+        if line.lstrip().startswith(">"):
+            continue
+        for bad in ("20.6%（4.1×）", "16.3%", "85.1%", "35.41", "0.1214", "0.392"):
+            assert bad not in line, f"公开正文第 {i} 行仍在引用 {bad}"
+    # 未加权行必须写明显著，加权行必须写明不显著
+    line = next(l for l in t.splitlines() if l.startswith("| 未加权 |"))
+    assert "0.0039" in line
+    line = next(l for l in t.splitlines() if l.startswith("| 能力加权"))
+    assert "0.1516" in line
+
+    # 私人草稿仍可引用说明性旧值，但不得把已删数字当结论
+    draft = ROOT.joinpath("docs", "PAPER_DRAFT.md")
+    if draft.exists():
+        for i, line in enumerate(draft.read_text(encoding="utf-8").splitlines(), 1):
+            if ("无归档来源" in line or "已撤回" in line or "C-089" in line
+                    or "C-090" in line or "请勿再引用" in line
+                    or line.lstrip().startswith(">")):
+                continue
+            assert "35.41" not in line, f"草稿:{i}"
+            assert "20.6%（4.1×）" not in line, f"草稿:{i}"
+            assert "85.1%" not in line, f"草稿:{i}"
+    for parts in (("README.md",), ("docs", "PAPER_DRAFT.md")):
+        f = ROOT.joinpath(*parts)
+        if not f.exists():
+            continue
+        rel = "/".join(parts)
+        for i, line in enumerate(f.read_text(encoding="utf-8").splitlines(), 1):
+            if ("无归档来源" in line or "已撤回" in line or "C-089" in line
+                    or "请勿再引用" in line or line.lstrip().startswith(">")):
+                continue
+            assert "35.41" not in line, f"{rel}:{i} 仍在引用无来源的 35.41"
+            assert "20.6%（4.1×）" not in line, f"{rel}:{i} 仍在引用被撤回的 SPRT 数字"
+            assert "85.1%" not in line, f"{rel}:{i} 仍在引用与归档不符的 85.1%"
+
+    # 公开正文必须存在且与归档重生成的结果逐字一致（不做存在性豁免）
+    import subprocess
+    gp = ROOT / "exp" / "build" / "gen_paper.py"
+    r = subprocess.run([sys.executable, str(gp), "--check"],
+                       capture_output=True, text=True, encoding="utf-8")
+    assert r.returncode == 0, r.stdout + r.stderr
+    paper = (ROOT / "docs" / "PAPER.md").read_text(encoding="utf-8")
+    # 结论方向：未加权这一行显著为负，不得再写"未达显著"
+    assert "p=0.0039" in paper and "-6.5pt" in paper
+    assert "未达显著" not in paper and "未显著" not in paper
+    assert "20.6%（4.1×）" not in paper and "85.1%" not in paper
+
+
 def test_power_matches_exact_binomial():
     """功效计算必须与精确二项复算一致（C-083 修过 nan 与拒绝域方向）。"""
     from core.power import tails, power, need_discordant, need_n

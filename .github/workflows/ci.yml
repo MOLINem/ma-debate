@@ -29,11 +29,10 @@ jobs:
             exp/eval/rejudge_230.py \
             exp/eval/rejudge_transitions.py \
             data/questions.jsonl \
-            runs/audit/rejudge_230.json \
-            runs/audit/rejudge_transitions.json \
-            runs/audit/regeneration_manifest.json \
-            runs/vote_rules_cv.json \
+            docs/PAPER.md \
             runs/sprt_corr3.json \
+            runs/audit/rejudge_230.json \
+            runs/vote_rules_cv.json \
             requirements-offline.txt
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -113,4 +112,7 @@ jobs:
 
       - name: Re-judge the 230-question archive (verify only, no write)
         run: python exp/eval/rejudge_230.py --check
+
+      - name: Public paper freshness (docs/PAPER.md 必须由归档生成)
+        run: python exp/build/gen_paper.py --check
 
