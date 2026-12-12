@@ -37,6 +37,19 @@ def extract_json(text):
     return None
 
 
+def check_invariants(records, runs):
+    """报告不变式：条数、三类和、请求数。违反即抛错，不静默出报告。"""
+    n_valid = sum(1 for x in records if x["stage"] == "ok")
+    n_parse = sum(1 for x in records if x["stage"] == "parse_fail")
+    n_run = sum(1 for x in records if x["stage"].startswith("run_fail"))
+    assert len(records) == runs, (len(records), runs)
+    assert n_valid + n_parse + n_run == runs, (n_valid, n_parse, n_run, runs)
+    requests = sum(int(x.get("attempts") or 0) for x in records)
+    covered = sorted({x["stage"] for x in records})
+    return dict(n_valid=n_valid, n_parse_fail=n_parse, n_run_fail=n_run,
+                requests=requests, covered_scenarios=covered)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--questions", required=True)
@@ -94,7 +107,9 @@ def main():
                             "counts": {str(x): n for x, n in v.counts.items()}}
         scored[qid] = row
 
-    report = {"adapter": "openai_compat", "runs": a.runs,
+    inv = check_invariants(records, a.runs)
+    assert inv["requests"] == sum(int(x.get("attempts") or 0) for x in records)
+    report = {"adapter": "openai_compat", "runs": a.runs, "invariants": inv,
               "config": {"model": a.model or os.environ.get("MODEL_ID"),
                          "base_url": a.base_url or os.environ.get("BASE_URL"),
                          "seed": a.seed, "temperature": 0.0},
@@ -102,7 +117,10 @@ def main():
                          "key_sha256": sha(a.key) if a.key else None},
               "n_records": len(records), "n_failures": failures, "n_parse_fail": parse_fails,
               "scored": scored, "records": records,
-              "caveat": "描述性单臂试点，不作显著性结论；不与既有臂混算"}
+              "vote_labels": {"exact_keys": "默认主投票（判定器 RTOL 并桶）",
+                              "complete_link": "声明政策等价并桶（描述性对照，非默认）"},
+              "caveat": "描述性单臂试点，不作显著性结论；不与既有臂混算；"
+                        "rc=0 只代表报告生成成功，不代表所有调用成功"}
     (out / "local4b_report.json").write_text(json.dumps(report, ensure_ascii=False, indent=1),
                                             encoding="utf-8")
     print(f"记录 {len(records)} 条，运行失败 {failures} 条，解析失败 {parse_fails} 条 -> {out/'local4b_report.json'}")

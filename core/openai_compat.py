@@ -39,7 +39,9 @@ class Completion:
     model: str
     request_id: str | None
     attempts: int
-    seed_supported: bool
+    seed_requested: int | None
+    seed_status: str | None      # acknowledged | unsupported | unverified
+    determinism_verified: bool   # 只有在做过重复响应对比后才可能为 True
     request: dict = field(default_factory=dict)
 
     def to_dict(self):
@@ -58,6 +60,16 @@ def _urllib_transport(url, headers, payload, timeout):
         return e.code, dict(e.headers or {}), (e.read() or b"").decode("utf-8", "replace")
     except (TimeoutError, urllib.error.URLError, OSError) as e:
         raise AdapterError("timeout", f"连接或读取超时: {e}")
+
+
+def _seed_status(doc, seed):
+    """三态：服务端回显匹配 seed=acknowledged；回显但不匹配=unsupported；无回显=unverified。
+    没有回显不等于明确不支持，所以默认 unverified 而不是 unsupported。"""
+    if seed is None:
+        return None
+    if "seed" not in doc:
+        return "unverified"
+    return "acknowledged" if doc.get("seed") == seed else "unsupported"
 
 
 def complete(messages, *, model=None, base_url=None, api_key_env="OPENAI_API_KEY",
@@ -118,7 +130,8 @@ def complete(messages, *, model=None, base_url=None, api_key_env="OPENAI_API_KEY
         return Completion(
             raw_text=text, finish_reason=first.get("finish_reason"), usage=doc.get("usage") or {},
             model=doc.get("model") or model, request_id=doc.get("id") or rheaders.get("x-request-id"),
-            attempts=attempt + 1, seed_supported=("seed" in doc) or bool(doc.get("system_fingerprint")),
+            attempts=attempt + 1, seed_requested=seed,
+            seed_status=_seed_status(doc, seed), determinism_verified=False,
             request={"url": url, "model": model, "temperature": temperature, "seed": seed,
                      "max_tokens": max_tokens, "attempts": attempt + 1})
     raise last or AdapterError("transport", "未知失败")
