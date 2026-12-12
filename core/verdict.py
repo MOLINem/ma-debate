@@ -22,7 +22,7 @@ v1.2.0 修正（证据 docs/CHANGELOG.md C-082，归宗后）：
 import re
 import unicodedata
 from fractions import Fraction
-from typing import Callable, Optional
+from typing import Callable, Optional, NamedTuple
 
 # C-089（judge 3.4.0）：容差的唯一定义在 core/numeric.py，用有理数表示。
 from . import numeric as NU                                    # noqa: E402
@@ -501,10 +501,25 @@ def answers_equivalent(a, b, answer_type: str = "numeric"):
     if la is not None and lb is not None:
         ok, why = NU.compare(la, lb)
         return ok, why
-    ok, why = judge_symbolic(a, b)
+    # C-093：符号层给出结论就用它的原因，不再用数值解析失败的原因覆盖
+    ok, why = symbolic_equivalent(a, b)
     if ok is not None:
-        return ok, why
+        return ok, f"symbolic|{why}"
+    if (ra if la is None else rb) == "prose_math":
+        return None, f"symbolic|{why}"
     return None, (ra if la is None else rb)
+
+
+class VoteResult(NamedTuple):
+    """多数投票结果。三元组仍可位置解包，但字段名点明哪个能回喂判定器。
+
+    representative: 能直接交给 judge() 的原始答案（如 "126000"）
+    key:            规范化键（如 "n:I126000"），**不可**回喂 judge()
+    counts:         规范化键 -> 票数
+    """
+    representative: object
+    key: object
+    counts: dict
 
 
 def majority_vote(values, answer_type: str = "numeric", tie_prefer=None):
@@ -518,7 +533,7 @@ def majority_vote(values, answer_type: str = "numeric", tie_prefer=None):
     from collections import Counter
     pairs = [(v, normalize_answer(v, answer_type)) for v in values if v is not None]
     if not pairs:
-        return None, None, {}
+        return VoteResult(None, None, {})
     cnt = Counter(k for _, k in pairs)
     merged_of = {}          # 原始键 -> 归并后的票桶键
     groups = []             # 票桶；非数值题型不并桶，但下面 tie_prefer 要读它
@@ -574,4 +589,108 @@ def majority_vote(values, answer_type: str = "numeric", tie_prefer=None):
             if cand:
                 key = sorted(cand, key=lambda k: (-cnt[k], k))[0]
     rep = next(v for v, k in pairs if k == key)
-    return rep, key, dict(cnt)
+    return VoteResult(rep, key, dict(cnt))
+
+_INTERVAL_ONE = re.compile(r"^\s*([\[(])\s*(.+?)\s*,\s*(.+?)\s*([\])])\s*$")
+
+
+def _num_endpoint(txt: str):
+    """端点 -> sympy 表达式；解析不了返回 None。"""
+    try:
+        import sympy as sp
+        e = sp.sympify(to_sympy(txt), rational=True)
+        return e
+    except Exception:
+        return None
+
+
+def parse_interval(s: str):
+    """单个区间的结构化表示；不是单区间返回 None。
+
+    返回 dict(lower, upper, left_closed, right_closed, empty)。
+    端点用 sympy 规范化，因此 [0,1] 与 [0.0,1.0] 得到同一个结构。
+    """
+    t = strip_latex(unicodedata.normalize("NFKC", str(s or "")))
+    for k, v in _MINUS.items():
+        t = t.replace(k, v)
+    t = t.replace(r"\infty", "∞").replace("∞", "oo").strip()
+    m = _INTERVAL_ONE.match(t)
+    if not m:
+        return None
+    lo, hi = _num_endpoint(m.group(2)), _num_endpoint(m.group(3))
+    if lo is None or hi is None:
+        return None
+    lc, rc = m.group(1) == "[", m.group(4) == "]"
+    try:
+        empty = bool(lo > hi) or (bool(lo == hi) and not (lc and rc))
+    except TypeError:
+        return None
+    return dict(lower=lo, upper=hi, left_closed=lc, right_closed=rc, empty=empty)
+
+
+def symbolic_equivalent(a, b):
+    """符号答案的**无方向**等价，统一原因码（不带 "symbolic|" 前缀，由调用方加）。
+
+    顺序（C-093 定案）：
+      1. 规范化字符串相同 -> True
+      2. 单区间结构化比较 -> True/False（端点不同可证不等；空区间单独处理）
+      3. 显式有限集合 {..} 比较 -> True/False
+      4. 区间并/交规范形相同 -> True；不同 -> None（不因规范形不同判错）
+      5. 赋值式 / sympy 等价 -> True/False/None
+    """
+    if a is None or b is None:
+        return None, "none_arg"
+    if norm_exact(a) == norm_exact(b):
+        return True, "normalized_equal"
+
+    ia, ib = parse_interval(a), parse_interval(b)
+    if ia is not None and ib is not None:
+        if ia["empty"] and ib["empty"]:
+            return True, "interval_empty_equal"
+        if ia["empty"] != ib["empty"]:
+            return False, "interval_mismatch"
+        same_bounds = None
+        try:
+            same_bounds = bool(ia["lower"] == ib["lower"] and ia["upper"] == ib["upper"])
+        except TypeError:
+            same_bounds = None
+        if same_bounds is None:
+            return None, "interval_undecidable"
+        if same_bounds and ia["left_closed"] == ib["left_closed"] \
+                and ia["right_closed"] == ib["right_closed"]:
+            return True, "interval_equal"
+        if not same_bounds:
+            return False, "interval_mismatch"
+        return False, "interval_endpoint_open_mismatch"
+
+    def _finite_set(t):
+        u = norm_exact(t)
+        if not (u.startswith("{") and u.endswith("}")):
+            return None
+        body = u[1:-1].strip()
+        if not body:
+            return frozenset()
+        parts = [x for x in re.split(r"[,，]", body) if x.strip()]
+        out = set()
+        for x in parts:
+            e = _num_endpoint(x)
+            if e is None:
+                return None
+            out.add(str(e))
+        return frozenset(out)
+
+    sa, sb = _finite_set(a), _finite_set(b)
+    if sa is not None and sb is not None:
+        return (True, "set_equal") if sa == sb else (False, "set_mismatch")
+
+    ca, cb = canon_set(a), canon_set(b)
+    if ca is not None and cb is not None:
+        if ca == cb:
+            return True, "set_canon_equal"
+        return None, "set_canon_diff"
+
+    ok, why = judge_symbolic(a, b)
+    if ok is None:
+        return None, why
+    return ok, why
+
