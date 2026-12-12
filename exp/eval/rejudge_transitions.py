@@ -5,6 +5,9 @@
   runs/audit/rejudge_transitions.json   逐题三值迁移（归档布尔 -> 当前判定器）
   runs/audit/regeneration_manifest.json 每份产物能怎么再生成、依赖哪个版本
 """
+import sys as _sys
+CHECK_ONLY = "--check" in _sys.argv
+
 import json, pathlib, sys, collections, datetime, subprocess
 
 sys.stdout.reconfigure(encoding="utf-8")
@@ -146,7 +149,7 @@ for arm in ("E2", "E10"):
     for f in flips[arm][:8]:
         print(f"      翻转 {f['qid']}  {f['old']} -> {f['new']}")
 print(f"  干净子集 {len(clean)} 题，3.4.0 下被破坏 {len(clean_broken)} 题")
-print(f"  3.3.1 -> {J.JUDGE_VERSION}：比较 {_ver_pairs.get('n_compared', 0)} 条，"
+print(f"  3.3.1 -> {_ver_pairs.get('to_version', '?')}：比较 {_ver_pairs.get('n_compared', 0)} 条，"
       f"差异 {_ver_pairs.get('n_diff', 'NA')} 条")
 rc = payload["recompute"]
 print(f"  重算：可判 {rc['decidable']}，不一致 {rc['discordant']}"
@@ -211,6 +214,18 @@ MANIFEST["modes"] = {
     "needs_new_run": MANIFEST["legend"]["needs_new_run"],
     "mixed": "按来源拆开（见 sources），不能统一标一档。",
 }
+if CHECK_ONLY:
+    _tf = OUT / "rejudge_transitions.json"
+    if not _tf.exists():
+        print("[check] 转移产物不存在，请先 --write")
+        raise SystemExit(1)
+    _have = json.loads(_tf.read_text(encoding="utf-8"))
+    _fresh = _view(payload)
+    _old = _view(_have)
+    _diff = [k for k in _fresh if _fresh[k] != _old.get(k)]
+    print("[check] 差异字段: " + str(_diff) if _diff else "[check] 转移产物与当前实现一致")
+    raise SystemExit(1 if _diff else 0)
+
 (OUT / "regeneration_manifest.json").write_text(
     json.dumps(MANIFEST, ensure_ascii=False, indent=1), encoding="utf-8")
 print(f"\n产物：{OUT / 'rejudge_transitions.json'}")
