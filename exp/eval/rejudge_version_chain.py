@@ -127,26 +127,52 @@ def build_version_chain() -> dict:
     # current_policy：当前版本 auto vs 题库标注，必须与补丁报告一致
     from exp.eval.rejudge_answer_format_patch import build_answer_format_patch_report
     rep = build_answer_format_patch_report()
-    meta = collections.Counter()
+    patch = json.loads((ROOT / "runs/audit/answer_format_patch.json").read_text(encoding="utf-8"))
+    patch_fmt = {e["qid"]: e["answer_format"]
+                 for key in ("vectors", "intervals") for e in patch[key]}
+    bank = {}
+    for line in (ROOT / "data/questions.jsonl").read_text(encoding="utf-8").splitlines():
+        if line.strip():
+            q = json.loads(line)
+            if q.get("qid") in patch_fmt:
+                bank[q["qid"]] = q.get("answer_format")
+
+    # 两个视图不得混为一谈：
+    #   归档评估集 = 230 qids / 690 records（有 pred，可逐臂重判）
+    #   补丁准入门 = 15 qids（gold 自比/等价/反例/不可判，与归档无关）
+    # 覆盖 = 归档题 ∩ 补丁题；其余补丁题仍是 patch_only，不进 690 条重判。
+    assert bank == patch_fmt, f"题库与补丁格式不一致: {set(bank.items()) ^ set(patch_fmt.items())}"
+    archive_qids = {row["qid"] for row in full}
+    covered = archive_qids & set(patch_fmt)
+    patch_only = sorted(set(patch_fmt) - archive_qids)
+
     tri = collections.Counter()
     rs = collections.Counter()
     for row in full:
         o, ro = _judge("3.6.2", row, None)
         n, rn = _judge("3.6.2", row, row["answer_format"])
-        if row["answer_format"]:
-            meta[row["qid"]] += 1
         tri[f"{o}->{n}"] += 1
         if ro != rn:
             rs[f"{ro} -> {rn}"] += 1
     cur = {"n_compared": len(full),
-           "metadata_records": sum(meta.values()), "metadata_qids": sorted(meta),
-           "tri_transitions": dict(tri), "n_tri_diff": sum(v for k, v in tri.items() if k.split("->")[0] != k.split("->")[1]),
+           "metadata_records": sum(1 for row in full if row["answer_format"]),
+           "metadata_qids": sorted(covered),
+           "archive_covered_patch_qids": sorted(covered),
+           "patch_only_qids": patch_only,
+           "patch_qids": sorted(patch_fmt),
+           "tri_transitions": dict(tri),
+           "n_tri_diff": sum(v for k, v in tri.items() if k.split("->")[0] != k.split("->")[1]),
            "reason_transitions": dict(rs), "n_reason_diff": sum(rs.values()),
            "paired": rep["paired"]}
-    # 交叉断言：两套计算必须是同一结果
-    assert cur["metadata_records"] == len(rep["metadata_changes"]), "元数据条数不一致"
-    assert cur["n_reason_diff"] == len(rep["reason_changes"]), "reason 转移条数不一致"
-    assert not rep["ok_transitions"], "补丁报告出现三值转移"
+    assert cur["metadata_qids"] == sorted(covered), "元数据题集与归档覆盖不一致"
+    assert cur["metadata_records"] == len(rep["metadata_changes"]), \
+        f"元数据条数 {cur['metadata_records']} != 报告 {len(rep['metadata_changes'])}"
+    assert cur["reason_transitions"] == rep["reason_transitions"], "reason 转移字典不一致"
+    assert cur["n_tri_diff"] == len(rep["ok_changes"]), \
+        f"三值差异数 {cur['n_tri_diff']} != 报告 ok_changes {len(rep['ok_changes'])}"
+    # 有变化就如实输出，供人工审查；不做「永久为零」的断言。
+    cur["changed"] = dict(n_tri_diff=cur["n_tri_diff"], n_reason_diff=cur["n_reason_diff"],
+                          ok_changes=rep["ok_changes"])
     assert cur["n_tri_diff"] == 0, "current_policy 出现三值转移"
 
     return {

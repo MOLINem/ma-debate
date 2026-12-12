@@ -850,9 +850,17 @@ def test_version_chain_report():
     cur = have["current_policy"]
     from exp.eval.rejudge_answer_format_patch import build_answer_format_patch_report
     rep = build_answer_format_patch_report()
-    assert cur["metadata_records"] == len(rep["metadata_changes"]) == 6
-    assert cur["n_tri_diff"] == 0 and not rep["ok_transitions"]
-    assert cur["n_reason_diff"] == len(rep["reason_changes"]) == 5
+    # 两个视图分开：归档评估集（230 qids/690 records，有 pred）与补丁准入门（15 qids）。
+    # 覆盖 = 归档题 ∩ 补丁题；其余为 patch_only，不进 690 条重判。
+    assert cur["patch_qids"] and len(cur["patch_qids"]) == 15
+    assert set(cur["metadata_qids"]) == set(cur["archive_covered_patch_qids"])
+    assert set(cur["metadata_qids"]) <= set(cur["patch_qids"])
+    assert set(cur["patch_only_qids"]) == set(cur["patch_qids"]) - set(cur["metadata_qids"])
+    assert "math500:holdout:435" in cur["patch_only_qids"]
+    assert cur["metadata_records"] == len(rep["metadata_changes"]) == 3 * len(cur["metadata_qids"])
+    assert cur["reason_transitions"] == rep["reason_transitions"]
+    assert cur["n_reason_diff"] == len(rep["reason_changes"])
+    assert cur["n_tri_diff"] == len(rep["ok_changes"])
     assert cur["paired"] == rep["paired"]
     assert (cur["paired"]["n_both"], cur["paired"]["only_e10"], cur["paired"]["only_e2"]) == (218, 24, 5)
 

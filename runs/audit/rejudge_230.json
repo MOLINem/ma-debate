@@ -18,9 +18,9 @@
     "exact_mismatch": 1,
     "normalized_equal": 4,
     "sympy": 17,
-    "symbolic_parse_fail": 7,
+    "symbolic_parse_fail": 5,
     "sympy_bare_symbol": 1,
-    "interval_parse_fail": 1,
+    "interval_parse_fail": 3,
     "vector_parse_fail": 1,
     "symbolic_base_notation": 1
    }
@@ -39,9 +39,9 @@
     "choice_mismatch": 11,
     "normalized_equal": 4,
     "sympy": 17,
-    "symbolic_parse_fail": 7,
+    "symbolic_parse_fail": 5,
     "sympy_bare_symbol": 1,
-    "interval_parse_fail": 1,
+    "interval_parse_fail": 3,
     "vector_parse_fail": 1,
     "symbolic_base_notation": 1
    }
@@ -57,11 +57,12 @@
    "suspect_truncation": 5,
    "reasons": {
     "exact": 189,
-    "normalized_equal": 20,
+    "normalized_equal": 18,
     "sympy": 5,
     "parse_fail": 1,
     "symbolic_parse_fail": 3,
     "sympy_bare_symbol": 1,
+    "interval_union_equal": 2,
     "choice_mismatch": 7,
     "interval_equal": 1,
     "vector_equal": 1,
@@ -909,7 +910,7 @@
    "gold": "(2,12) \\cup (12,102)",
    "pred": "2",
    "ok": null,
-   "reason": "symbolic|symbolic_parse_fail",
+   "reason": "symbolic|interval_parse_fail",
    "kind": "symbolic",
    "archived_ok": false,
    "suspect_truncation": true
@@ -1509,7 +1510,7 @@
    "gold": "(0,9) \\cup (9,36)",
    "pred": "0",
    "ok": null,
-   "reason": "symbolic|symbolic_parse_fail",
+   "reason": "symbolic|interval_parse_fail",
    "kind": "symbolic",
    "archived_ok": false,
    "suspect_truncation": true
@@ -3669,7 +3670,7 @@
    "gold": "(2,12) \\cup (12,102)",
    "pred": "2",
    "ok": null,
-   "reason": "symbolic|symbolic_parse_fail",
+   "reason": "symbolic|interval_parse_fail",
    "kind": "symbolic",
    "archived_ok": false,
    "suspect_truncation": true
@@ -4269,7 +4270,7 @@
    "gold": "(0,9) \\cup (9,36)",
    "pred": "0",
    "ok": null,
-   "reason": "symbolic|symbolic_parse_fail",
+   "reason": "symbolic|interval_parse_fail",
    "kind": "symbolic",
    "archived_ok": false,
    "suspect_truncation": true
@@ -6429,7 +6430,7 @@
    "gold": "(2,12) \\cup (12,102)",
    "pred": "\\((2,12)\\cup(12,102)\\)",
    "ok": true,
-   "reason": "symbolic|normalized_equal",
+   "reason": "symbolic|interval_union_equal",
    "kind": "symbolic",
    "archived_ok": false,
    "suspect_truncation": false
@@ -7029,7 +7030,7 @@
    "gold": "(0,9) \\cup (9,36)",
    "pred": "\\((0,9)\\cup(9,36)\\)",
    "ok": true,
-   "reason": "symbolic|normalized_equal",
+   "reason": "symbolic|interval_union_equal",
    "kind": "symbolic",
    "archived_ok": false,
    "suspect_truncation": false
@@ -8444,11 +8445,11 @@
    "runs/stratum/per_q.jsonl",
    "runs/stratum/v10_arm.jsonl"
   ],
-  "source_commit": "204b3b3",
+  "source_commit": "de0addb",
   "source_judge_version": "3.6.2",
   "current_judge_version": "3.6.2",
   "regeneration_mode": "string_level_rejudge",
   "numeric_policy": "3.4.0: strict literal parse + symmetric rel-tol (ATOL=0, RTOL=1e-3)",
-  "generated_at": "2026-12-12T13:09:01"
+  "generated_at": "2026-12-12T21:40:50"
  }
 }

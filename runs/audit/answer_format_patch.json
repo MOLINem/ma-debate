@@ -1,6 +1,6 @@
 {
  "judge_version": "3.6.1",
- "batch": "12 先行 / 3 暂缓",
+ "batch": "15 先行（12 + 3 并集）",
  "vectors": [
   {
    "qid": "math500:calib:60",
@@ -180,35 +180,58 @@
    ],
    "undecidable": "[a, b]",
    "policy": "精确集合语义，无容差"
-  }
- ],
- "union_ready": [
+  },
   {
    "qid": "math500:holdout:380",
+   "answer_format": "interval",
    "gold": "(0,9) \\cup (9,36)",
-   "self_compare": [
-    true,
-    "symbolic|interval_union_equal"
+   "equivalents": [
+    "(0,9) \\cup (9,36)",
+    "(9,36) \\cup (0,9)",
+    "(0, 9) \\cup (9, 36)"
    ],
-   "note": "并集已支持（C-106）；进补丁集与 gold 标注待单独一轮"
+   "traps": [
+    "(0,36)",
+    "(0,9]",
+    "(0,9] \\cup [9,36)"
+   ],
+   "undecidable": "[a, b]",
+   "policy": "并集按集合语义合并后逐分量比较；端点精确，无容差"
   },
   {
    "qid": "math500:holdout:435",
+   "answer_format": "interval",
    "gold": "(-\\infty, 2) \\cup (3, \\infty)",
-   "self_compare": [
-    true,
-    "symbolic|interval_union_equal"
+   "equivalents": [
+    "(-\\infty,2) \\cup (3,\\infty)",
+    "(3, \\infty) \\cup (-\\infty, 2)",
+    "(-∞, 2) ∪ (3, ∞)"
    ],
-   "note": "并集已支持（C-106）；进补丁集与 gold 标注待单独一轮"
+   "traps": [
+    "[2,3]",
+    "(-\\infty, 3) \\cup (2, \\infty)",
+    "(-\\infty, 2] \\cup [3, \\infty)"
+   ],
+   "undecidable": "[a, b]",
+   "policy": "并集按集合语义合并后逐分量比较；端点精确，无容差"
   },
   {
    "qid": "math500:holdout:495",
+   "answer_format": "interval",
    "gold": "(2,12) \\cup (12,102)",
-   "self_compare": [
-    true,
-    "symbolic|interval_union_equal"
+   "equivalents": [
+    "(2,12) \\cup (12,102)",
+    "(12,102) \\cup (2,12)",
+    "(2, 12) ∪ (12, 102)"
    ],
-   "note": "并集已支持（C-106）；进补丁集与 gold 标注待单独一轮"
+   "traps": [
+    "(2,102)",
+    "(2,102] ",
+    "(2,12] \\cup [12,102)"
+   ],
+   "undecidable": "[a, b]",
+   "policy": "并集按集合语义合并后逐分量比较；端点精确，无容差"
   }
- ]
+ ],
+ "union_ready": []
 }
