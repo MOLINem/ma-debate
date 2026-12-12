@@ -1159,6 +1159,91 @@ def test_vote_precision_policy_plumbing():
         pass
 
 
+def test_finite_set_maximal_matching():
+    """C-110：元素匹配必须是最大匹配，贪心会错判。"""
+    from core.verdict import finite_set_equivalent as FS
+    assert FS("[1.0009,1.0000]", "[1.0000,1.0018]")[0] is True   # 贪心会得 False
+    assert FS("{1,2}", "{2,1}") == (True, "finite_set_equal")
+    assert FS("[1.0000,1.0000]", "[1.0000,1.0009]")[0] is True
+    assert FS("{1,2}", "{1,3}") == (False, "finite_set_mismatch")
+    assert FS("{1,2,3}", "{1,2}") == (False, "finite_set_size_mismatch")
+
+
+def test_openai_compat_adapter_mock():
+    """C-110：适配器的成功与失败路径；CI 不访问真实服务。"""
+    import json as _j
+    from core import openai_compat as O
+
+    def ok_body(text="hi"):
+        return _j.dumps({"id": "req_1", "model": "m", "choices": [
+            {"message": {"content": text}, "finish_reason": "stop"}],
+            "usage": {"total_tokens": 7}})
+
+    def mk(responses):
+        calls = {"n": 0}
+
+        def transport(url, headers, payload, timeout):
+            i = calls["n"]
+            calls["n"] += 1
+            r = responses[min(i, len(responses) - 1)]
+            if isinstance(r, Exception):
+                raise r
+            return r
+        return transport, calls
+
+    # 成功
+    t, c = mk([(200, {}, ok_body("hello"))])
+    out = O.complete([{"role": "user", "content": "x"}], model="m", api_key="sk-test",
+                     transport=t)
+    assert out.raw_text == "hello" and out.attempts == 1 and c["n"] == 1
+    assert out.to_dict()["usage"] == {"total_tokens": 7}
+    assert "sk-test" not in _j.dumps(out.to_dict(), ensure_ascii=False)   # key 不落盘
+
+    # 超时后可重试成功
+    t, c = mk([O.AdapterError("timeout", "boom"), (200, {}, ok_body("late"))])
+    assert O.complete([{"role": "user", "content": "x"}], model="m", api_key="k",
+                      transport=t).attempts == 2
+
+    # 500 重试到成功；重试耗尽则抛 http_status
+    t, c = mk([(500, {}, ""), (200, {}, ok_body("ok"))])
+    assert O.complete([{"role": "user", "content": "x"}], model="m", api_key="k",
+                      transport=t).attempts == 2
+    t, c = mk([(500, {}, "")])
+    try:
+        O.complete([{"role": "user", "content": "x"}], model="m", api_key="k",
+                   retries=1, transport=t)
+        raise AssertionError("未抛错")
+    except O.AdapterError as e:
+        assert e.kind == "http_status" and e.attempts == 2 and c["n"] == 2
+
+    # 4xx 不重试
+    t, c = mk([(400, {}, '{"error":"bad"}')])
+    try:
+        O.complete([{"role": "user", "content": "x"}], model="m", api_key="k", transport=t)
+        raise AssertionError("未抛错")
+    except O.AdapterError as e:
+        assert e.kind == "http_status" and c["n"] == 1
+
+    # 空 choices / 坏 JSON / 空文本
+    for body, kind in ((_j.dumps({"choices": []}), "empty_choices"),
+                       ("{not json", "bad_json"),
+                       (_j.dumps({"choices": [{"message": {"content": "  "}}]}), "empty_choices")):
+        t, c = mk([(200, {}, body)])
+        try:
+            O.complete([{"role": "user", "content": "x"}], model="m", api_key="k", transport=t)
+            raise AssertionError(f"未拦截 {kind}")
+        except O.AdapterError as e:
+            assert e.kind == kind, (e.kind, kind)
+
+    # 配置缺失
+    for kw in ({"model": ""}, ):
+        try:
+            O.complete([{"role": "user", "content": "x"}], api_key="k", **kw)
+            raise AssertionError("未拦截 config")
+        except O.AdapterError as e:
+            assert e.kind == "config"
+
+
 def test_archive_benchmarks():
     from core.judge import JUDGE_VERSION
 

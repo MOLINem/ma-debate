@@ -863,16 +863,28 @@ def finite_set_equivalent(a, b):
         return None, "finite_set_parse_fail"
     if len(va) != len(vb):
         return False, "finite_set_size_mismatch"
-    pool = list(vb)
-    for v in va:
-        hit = None
-        for i, w in enumerate(pool):
-            if NU.compare(v, w)[0] is True:
-                hit = i
-                break
-        if hit is None:
+    # C-110：元素匹配必须求最大匹配，不能贪心。
+    # 反例（真实归档形态）：[1.0009, 1.0000] vs [1.0000, 1.0018]
+    #   RTOL=1e-3 下 1.0009~1.0000 与 1.0009~1.0018 都判等，贪心会把 1.0009 先配给
+    #   1.0000，剩下 1.0000 配不上 1.0018，于是错判 False；实际存在匹配
+    #   1.0009~1.0018、1.0000~1.0000，应为 True。
+    n = len(va)
+    adj = [[j for j in range(n) if NU.compare(va[i], vb[j])[0] is True] for i in range(n)]
+    match_b = [-1] * n
+
+    def _try(i, seen):
+        for j in adj[i]:
+            if seen[j]:
+                continue
+            seen[j] = True
+            if match_b[j] == -1 or _try(match_b[j], seen):
+                match_b[j] = i
+                return True
+        return False
+
+    for i in range(n):
+        if not _try(i, [False] * n):
             return False, "finite_set_mismatch"
-        pool.pop(hit)
     return True, "finite_set_equal"
 
 
