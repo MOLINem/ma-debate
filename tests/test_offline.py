@@ -753,7 +753,7 @@ def test_format_patch_traps_unique_and_provenance():
     报告必须可由生成器复现。"""
     import json as _json
     from exp.eval.rejudge_answer_format_patch import (build_answer_format_patch_report,
-                                                     REPORT, QBANK)
+                                                     report_diff, REPORT, QBANK)
     patch = _json.loads((ROOT / "runs/audit/answer_format_patch.json").read_text(encoding="utf-8"))
     bank = {}
     for line in QBANK.open(encoding="utf-8"):
@@ -767,7 +767,7 @@ def test_format_patch_traps_unique_and_provenance():
         assert len(q["traps"]) >= 2, q["qid"]
     have = _json.loads(REPORT.read_text(encoding="utf-8"))
     fresh = build_answer_format_patch_report()
-    diff = [k for k in fresh if fresh[k] != have.get(k)]
+    diff = report_diff(fresh, have)
     assert diff == [], diff
 
 
@@ -780,6 +780,24 @@ def test_interval_and_vector_bracket_pairing():
     assert fe("{}", "{}") == (True, "finite_set_equal")
     assert se("(2,oo]", "(2,oo)", "interval") == (True, "interval_equal")
     assert se("[-oo,0)", "(-oo,0)", "interval") == (True, "interval_equal")
+
+
+def test_patch_report_ci_check_and_no_self_reference():
+    """C-099：CI 必须显式跑 --check；source_commit 不得参与新鲜度比较（否则每次提交自红）。"""
+    import subprocess as _sp
+    from exp.eval.rejudge_answer_format_patch import report_view, report_diff
+    r = _sp.run([sys.executable, "exp/eval/rejudge_answer_format_patch.py", "--check"],
+                cwd=ROOT, capture_output=True, text=True, encoding="utf-8")
+    assert r.returncode == 0, (r.stdout + r.stderr)[-400:]
+    have = {"provenance": {"source_commit": "aaa", "questions_sha256": "q"},
+            "patch_qids": ["x"]}
+    fresh = {"provenance": {"source_commit": "bbb", "questions_sha256": "q"},
+             "patch_qids": ["x"]}
+    assert report_diff(fresh, have) == []          # 只有 commit 变了：仍然新鲜
+    have2 = {"provenance": {"source_commit": "aaa", "questions_sha256": "OLD"},
+             "patch_qids": ["x"]}
+    assert report_diff(fresh, have2) == ["provenance"]   # 输入哈希变了：必须报过期
+    assert "source_commit" not in report_view(fresh)["provenance"]
 
 
 def test_archive_benchmarks():
