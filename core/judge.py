@@ -26,12 +26,13 @@ from typing import Optional
 
 from . import verdict as V
 
-JUDGE_VERSION = "3.5.0"
+JUDGE_VERSION = "3.6.0"
 
 
 def judge(pred, gold, kind: Optional[str] = None,
           n_choices: Optional[int] = None,
-          answer_type: Optional[str] = None) -> tuple[Optional[bool], str]:
+          answer_type: Optional[str] = None,
+          answer_format: Optional[str] = None) -> tuple[Optional[bool], str]:
     """返回 (三值, reason)。reason 形如 "<kind>|<detail>"，便于事后归因。"""
     if pred is None or str(pred).strip() == "":
         return None, "pred_missing"
@@ -63,7 +64,7 @@ def judge(pred, gold, kind: Optional[str] = None,
     if k == "symbolic":
         # C-093：统一走 symbolic_equivalent（区间/有限集/赋值式/sympy 一层到底），
         # 不再先比 canon_set——那会把 "[0,1] vs [1,1]" 这类可证不等的报成不可判。
-        c, r = V.symbolic_equivalent(pred, gold)
+        c, r = V.symbolic_equivalent(pred, gold, answer_format)
         return c, f"symbolic|{r}"
 
     # text：只有完全同形才算对，否则不可判——不拿「看起来像」充数
@@ -91,7 +92,8 @@ def judge_arm(pred, gold, n_choices: Optional[int] = None,
             "kind": r.split("|", 1)[0], "judge_version": JUDGE_VERSION}
 
 
-def judge_majority(values, gold, answer_type="numeric", tie_prefer=None, n_choices=None):
+def judge_majority(values, gold, answer_type="numeric", tie_prefer=None, n_choices=None,
+                   answer_format=None):
     """一次调用完成「投票 + 判分」，从结构上杜绝把规范化键当答案回喂判定器。
 
     返回 (VoteResult, ok, reason)；ok 为 True/False/None。
@@ -100,5 +102,5 @@ def judge_majority(values, gold, answer_type="numeric", tie_prefer=None, n_choic
 
     vote = majority_vote(values, answer_type, tie_prefer)
     ok, reason = judge(vote.representative, gold, answer_type=answer_type,
-                       n_choices=n_choices)
+                       n_choices=n_choices, answer_format=answer_format)
     return vote, ok, reason

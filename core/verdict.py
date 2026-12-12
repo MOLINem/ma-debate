@@ -475,7 +475,7 @@ def normalize_answer(text, answer_type: str = "numeric") -> str:
     return NU.key_of(lit)
 
 
-def answers_equivalent(a, b, answer_type: str = "numeric"):
+def answers_equivalent(a, b, answer_type: str = "numeric", answer_format=None):
     """**无方向**的答案等价——投票用的就是这一个入口（judge 有 pred/gold 角色，不合适）。
 
     C-089（H5）：上一版并桶直接调 judge_numeric，而打分走 judge（可能进 sympy tier），
@@ -502,7 +502,7 @@ def answers_equivalent(a, b, answer_type: str = "numeric"):
         ok, why = NU.compare(la, lb)
         return ok, why
     # C-093：符号层给出结论就用它的原因，不再用数值解析失败的原因覆盖
-    ok, why = symbolic_equivalent(a, b)
+    ok, why = symbolic_equivalent(a, b, answer_format)
     if ok is not None:
         return ok, f"symbolic|{why}"
     if (ra if la is None else rb) == "prose_math":
@@ -628,7 +628,7 @@ def parse_interval(s: str):
     return dict(lower=lo, upper=hi, left_closed=lc, right_closed=rc, empty=empty)
 
 
-def symbolic_equivalent(a, b):
+def symbolic_equivalent(a, b, answer_format=None):
     """符号答案的**无方向**等价，统一原因码（不带 "symbolic|" 前缀，由调用方加）。
 
     顺序（C-093 定案）：
@@ -640,6 +640,9 @@ def symbolic_equivalent(a, b):
     """
     if a is None or b is None:
         return None, "none_arg"
+    fmt = (answer_format or "auto").lower()
+    if fmt == "vector":
+        return vector_equivalent(a, b)
     if norm_exact(a) == norm_exact(b):
         return True, "normalized_equal"
 
@@ -693,4 +696,68 @@ def symbolic_equivalent(a, b):
     if ok is None:
         return None, why
     return ok, why
+
+def _split_top_commas(body: str):
+    """按括号深度切分顶层逗号；切不开返回 None。"""
+    out, depth, cur = [], 0, []
+    for ch in body:
+        if ch in "([{":
+            depth += 1
+        elif ch in ")]}":
+            depth -= 1
+            if depth < 0:
+                return None
+        if ch == "," and depth == 0:
+            out.append("".join(cur))
+            cur = []
+        else:
+            cur.append(ch)
+    if depth != 0:
+        return None
+    out.append("".join(cur))
+    return [x.strip() for x in out]
+
+
+def vector_equivalent(pred, gold):
+    """有序数值向量：逐分量比较，分量走 core.numeric 的对称容差（C-094）。
+
+    与区间/有限集语义严格区分：向量有序、分量有意义，才允许容差。
+    """
+    def parse(t):
+        u = str(t or "").strip()
+        if not u or u[0] not in "([" or u[-1] not in ")]":
+            return None
+        parts = _split_top_commas(u[1:-1])
+        if not parts or len(parts) < 2 or any(x == "" for x in parts):
+            return None
+        return parts
+
+    pa, pg = parse(pred), parse(gold)
+    if pa is None or pg is None:
+        return None, "vector_parse_fail"
+    if len(pa) != len(pg):
+        return False, "vector_length_mismatch"
+
+    undecided = False
+    tol_used = False
+    for x, y in zip(pa, pg):
+        la, ra = NU.parse_literal(x)
+        lb, rb = NU.parse_literal(y)
+        if la is not None and lb is not None:
+            ok, why = NU.compare(la, lb)
+            if ok is False:
+                return False, "vector_component_mismatch"
+            if ok is None:
+                undecided = True
+            elif why != "exact":
+                tol_used = True
+            continue
+        ok, why = symbolic_equivalent(x, y)
+        if ok is False:
+            return False, "vector_component_mismatch"
+        if ok is None:
+            undecided = True
+    if undecided:
+        return None, "vector_component_undecidable"
+    return True, ("vector_tol" if tol_used else "vector_equal")
 
