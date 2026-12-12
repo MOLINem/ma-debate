@@ -526,7 +526,8 @@ VOTE_POLICIES = ("exact_keys", "complete_link")
 
 
 def majority_vote(values, answer_type: str = "numeric", tie_prefer=None,
-                  answer_format=None, vote_policy: str = "exact_keys"):
+                  answer_format=None, vote_policy: str = "exact_keys",
+                  precision=None):
     """先规范化再投票；返回 (代表值, 规范化键, 票数分布)。
 
     v1.2.0：tie_prefer 只在「最高票集合」内生效。旧实现只要 tk 出现在票箱里
@@ -535,6 +536,28 @@ def majority_vote(values, answer_type: str = "numeric", tie_prefer=None,
     因此**与输入顺序无关**（C-089 更正：旧文档写"取先出现者"，实现一直是字典序）。
     """
     from collections import Counter
+    # C-107：精度政策只改变「等价关系」，不参与聚合、不引入 gold。
+    # precision=None 时完全保留历史行为（answers_equivalent + answer_format）。
+    _pol = None
+    if precision is not None:
+        from core import precision as _P
+        _pol = (precision if isinstance(precision, dict) and "policy" in precision
+                else _P.resolve(precision, answer_type))
+
+    def _eq_impl(x, y):
+        if _pol is None:
+            return answers_equivalent(x, y, answer_type, answer_format)[0] is True
+        from core import precision as _P
+        return _P.equivalent(x, y, _pol)[0] is True
+
+    def _bucket_eq(x, y):
+        """并桶用的等价关系。
+
+        exact_keys 的票桶定义是「判定器 RTOL 容差并桶」，C-107 不改变它——
+        否则精度政策会偷偷改掉 exact_keys 的语义。complete_link 才是按政策等价。
+        """
+        return answers_equivalent(x, y, answer_type, answer_format)[0] is True
+
     pairs = [(v, normalize_answer(v, answer_type)) for v in values if v is not None]
     if not pairs:
         return VoteResult(None, None, {})
@@ -565,9 +588,9 @@ def majority_vote(values, answer_type: str = "numeric", tie_prefer=None,
         for k in sorted(cnt, key=lambda k: (-cnt[k], k)):
             raw = rep_raw.get(k, k)
             # C-089（H5）：用无方向的 answers_equivalent，和"打分"同一套关系。
+            _eq = _eq_impl if vote_policy == "complete_link" else _bucket_eq
             hit = next((g for g in groups
-                        if all(answers_equivalent(raw, m, answer_type, answer_format)[0] is True
-                               for m in g["items"])), None)
+                        if all(_eq(raw, m) for m in g["items"])), None)
             if hit is None:
                 groups.append({"key": k, "n": cnt[k], "items": [raw]})
                 merged_of[k] = k
@@ -593,8 +616,7 @@ def majority_vote(values, answer_type: str = "numeric", tie_prefer=None,
             # C-090：非数值题型没有票桶（groups 为空），回退到 键 -> 原始串。
             rep_of = ({g["key"]: g["items"][0] for g in groups}
                       if groups else {k: raw for raw, k in pairs})
-            cand = [k for k in tied
-                    if answers_equivalent(tie_prefer, rep_of.get(k, k), answer_type)[0] is True]
+            cand = [k for k in tied if _eq_impl(tie_prefer, rep_of.get(k, k))]
             # 非传递容差下可能同时等价于多个并列桶：按 (票数降序, 键字典序) 取第一个，
             # 保证结果与输入顺序无关。
             if cand:

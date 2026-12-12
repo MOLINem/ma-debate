@@ -96,7 +96,7 @@ def judge_arm(pred, gold, n_choices: Optional[int] = None,
 
 
 def judge_majority(values, gold, answer_type="numeric", tie_prefer=None, n_choices=None,
-                   answer_format=None, vote_policy="exact_keys"):
+                   answer_format=None, vote_policy="exact_keys", precision=None):
     """一次调用完成「投票 + 判分」，从结构上杜绝把规范化键当答案回喂判定器。
 
     返回 (VoteResult, ok, reason)；ok 为 True/False/None。
@@ -108,7 +108,17 @@ def judge_majority(values, gold, answer_type="numeric", tie_prefer=None, n_choic
     # C-101：vote_policy="complete_link" 是**显式可选**的投票政策，按判定器等价关系
     # 完全连接并桶（入桶需与组内每个成员等价）；它属于投票政策，不改变判分语义，
     # 也不并入 JUDGE_VERSION。
-    vote = majority_vote(values, answer_type, tie_prefer, answer_format, vote_policy)
-    ok, reason = judge(vote.representative, gold, answer_type=answer_type,
-                       n_choices=n_choices, answer_format=answer_format)
+    # C-107：精度政策同样只作用于「等价关系」与「代表值判分」，不参与聚合，
+    # 也不把 gold 引入投票；precision=None 时行为与历史完全一致。
+    vote = majority_vote(values, answer_type, tie_prefer, answer_format, vote_policy,
+                         precision=precision)
+    if precision is None:
+        ok, reason = judge(vote.representative, gold, answer_type=answer_type,
+                           n_choices=n_choices, answer_format=answer_format)
+    else:
+        from core import precision as _P
+        pol = (precision if isinstance(precision, dict) and "policy" in precision
+               else _P.resolve(precision, answer_type))
+        ok, reason = _P.equivalent(vote.representative, gold, pol)
+        reason = f"{pol['policy']}|{reason}"
     return vote, ok, reason

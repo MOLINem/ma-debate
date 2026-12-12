@@ -96,3 +96,51 @@ def sigfig_equivalent(pred, gold, digits=2, rounding="half_up"):
     if quantize_sigfig(a, digits, rounding) == quantize_sigfig(b, digits, rounding):
         return True, "sigfig_equal"
     return False, "sigfig_mismatch"
+
+class UnsupportedPrecision(ValueError):
+    """政策未实现或不支持该题型：调用方必须停止，不得静默退回默认 judge。"""
+
+
+SUPPORTED_KINDS = ("sigfig", "relative", "exact")
+
+
+def resolve(spec, answer_type="numeric"):
+    """结构化精度声明 -> 可执行政策；不支持即抛错（不静默回退）。"""
+    if spec is None:
+        return None
+    if not isinstance(spec, dict) or "kind" not in spec:
+        raise UnsupportedPrecision(f"precision 必须是含 kind 的对象，收到 {spec!r}")
+    kind = spec["kind"]
+    if kind not in SUPPORTED_KINDS:
+        raise UnsupportedPrecision(
+            f"未实现的政策 {kind!r}；core.precision 支持 {SUPPORTED_KINDS}；"
+            f"judge_default 由调用方映射成 precision=None")
+    if answer_type != "numeric":
+        raise UnsupportedPrecision(
+            f"{kind} 只支持标量 numeric，收到 answer_type={answer_type!r}")
+    if kind == "sigfig":
+        digits = spec.get("digits")
+        if type(digits) is not int or digits < 1:
+            raise UnsupportedPrecision(f"sigfig 需要正整数 digits，收到 {digits!r}")
+        rounding = spec.get("rounding", "half_up")
+        if rounding != "half_up":
+            raise UnsupportedPrecision(f"{SIGFIG_ID} 只实现 half_up，收到 {rounding!r}")
+        return {"kind": kind, "digits": digits, "rounding": rounding,
+                "policy": SIGFIG_ID, "tag": f"{SIGFIG_ID}:{digits}g"}
+    if kind == "relative":
+        rtol, atol = str(spec.get("rtol", "1/1000")), str(spec.get("atol", 0))
+        if rtol not in ("1/1000", "0.001") or atol not in ("0", "0.0"):
+            raise UnsupportedPrecision(
+                f"rtol 初版只支持 rtol=1/1000、atol=0，收到 rtol={rtol!r} atol={atol!r}")
+        return {"kind": kind, "rtol": Decimal("1") / Decimal("1000"), "atol": Decimal(0),
+                "policy": RTOL_ID, "tag": f"{RTOL_ID}:1e-3"}
+    return {"kind": "exact", "policy": EXACT_ID, "tag": EXACT_ID}
+
+
+def equivalent(pred, gold, policy):
+    """按政策判等价；policy 必须是 resolve() 的结果。"""
+    if policy["kind"] == "sigfig":
+        return sigfig_equivalent(pred, gold, policy["digits"], policy["rounding"])
+    if policy["kind"] == "relative":
+        return rtol_equivalent(pred, gold, policy["rtol"], policy["atol"])
+    return exact_equivalent(pred, gold)
