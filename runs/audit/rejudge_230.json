@@ -1,5 +1,5 @@
 {
- "judge_version": "3.6.2",
+ "judge_version": "3.7.0",
  "n_paired": 230,
  "caveat": "字符串级重判：只比较归档中已抽取的答案，不重跑抽取。E2 的抽取器只保留答案行里首个数字（见 exp/eval/stratum_exp.py 的 letter()），E10 保留整段最多 40 字；两个抽取器不同，本产物无法消除该不对称。suspect_truncation 标出 E2 侧疑似被截断的题，人工盲复应优先看这些。",
  "arms": {
@@ -8445,11 +8445,11 @@
    "runs/stratum/per_q.jsonl",
    "runs/stratum/v10_arm.jsonl"
   ],
-  "source_commit": "de0addb",
+  "source_commit": "b4be6ae",
   "source_judge_version": "3.6.2",
-  "current_judge_version": "3.6.2",
+  "current_judge_version": "3.7.0",
   "regeneration_mode": "string_level_rejudge",
   "numeric_policy": "3.4.0: strict literal parse + symmetric rel-tol (ATOL=0, RTOL=1e-3)",
-  "generated_at": "2026-12-12T21:40:50"
+  "generated_at": "2026-12-12T21:51:52"
  }
 }
