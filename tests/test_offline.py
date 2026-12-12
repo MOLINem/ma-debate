@@ -932,7 +932,7 @@ def test_precision_gate_and_key_schema():
     from exp.eval.key_schema import (UnsupportedPrecision, resolve_precision,
                                      validate_key_entry, scoring_pipeline)
     assert resolve_precision({"kind": "sigfig", "digits": 2})["tag"] == "sigfig.v1:2g"
-    assert resolve_precision({"kind": "relative", "rtol": "1/1000"})["tag"] == "rtol.v1"
+    assert resolve_precision({"kind": "relative", "rtol": "1/1000"})["tag"] == "rtol.v1:1e-3"
     for bad in ({"kind": "decimal_places", "digits": 4}, {"kind": "sigfig", "digits": 0},
                 {"kind": "sigfig", "digits": 2, "rounding": "half_even"}, {}):
         try:
@@ -953,6 +953,73 @@ def test_precision_gate_and_key_schema():
     assert any("reason_code" in x for x in validate_key_entry("q", bad_entry))
     dup = dict(entry, known_limitations=[dict(value="0.5000", under_policy="legacy_rtol")])
     assert any("同时出现" in x for x in validate_key_entry("q", dup))
+
+
+def test_precision_policy_binding_and_strict_parse():
+    """C-103：政策不得伪装（exact/rtol 真实生效）、sigfig 限标量、解析不得拼接数字。"""
+    from decimal import Decimal
+    from core.precision import (exact_equivalent, rtol_equivalent, parse_literal,
+                                sigfig_equivalent)
+    from exp.eval.key_schema import (UnsupportedPrecision, resolve_precision,
+                                     score_with_policy)
+    num = "numeric"
+    exact_entry = dict(gold="0.3737", answer_type=num,
+                       expected_precision={"kind": "exact"})
+    assert score_with_policy("0.374", "0.3737", exact_entry)[:2] == (False, "exact_mismatch")
+    assert score_with_policy("0.3737", "0.3737", exact_entry)[:2] == (True, "exact_equal")
+    rt_entry = dict(gold="100", answer_type=num,
+                    expected_precision={"kind": "relative", "rtol": "1/1000", "atol": 0})
+    assert score_with_policy("100.05", "100", rt_entry)[:2] == (True, "rtol_equal")
+    assert score_with_policy("100.2", "100", rt_entry)[:2] == (False, "rtol_mismatch")
+    assert resolve_precision({"kind": "relative", "rtol": "1/1000"})["tag"] == "rtol.v1:1e-3"
+    for bad in ({"kind": "relative", "rtol": "1/10", "atol": 0},
+                {"kind": "relative", "rtol": "1/1000", "atol": 1},
+                {"kind": "sigfig", "digits": True},
+                {"kind": "decimal_places", "digits": 4}):
+        try:
+            resolve_precision(bad, num)
+            raise AssertionError(f"未拦截 {bad}")
+        except UnsupportedPrecision:
+            pass
+    for at in ("choice", "symbolic", "text"):
+        try:
+            score_with_policy("1", "1", dict(gold="1", answer_type=at,
+                                             expected_precision={"kind": "sigfig", "digits": 2}))
+            raise AssertionError(f"sigfig 未拒绝 answer_type={at}")
+        except UnsupportedPrecision:
+            pass
+    # 严格解析：绝不把片段拼成数字
+    for bad_text in ("1,2", "1 2", "(1]", "[1,2", "{[1]}", "1$2", "1,23", "(1,2)"):
+        assert parse_literal(bad_text) is None, bad_text
+    assert parse_literal("(0.3737)") == Decimal("0.3737")
+    assert parse_literal("1,234") == Decimal("1234")
+    assert parse_literal("$0.37$") == Decimal("0.37")
+    assert parse_literal(r"\(0.37\)") == Decimal("0.37")
+    assert exact_equivalent("0.3700", "0.37")[0] is True
+    assert rtol_equivalent("0", "0")[0] is True
+    assert sigfig_equivalent("0.3737", "0.3700")[0] is True
+
+
+def test_key_schema_field_gates():
+    """C-103：trap 缺字段不得 KeyError；known_limitations 全字段 + 现场重算。"""
+    from exp.eval.key_schema import validate_key_entry
+    base = dict(gold="0.3737", answer_type="numeric",
+                expected_precision={"kind": "sigfig", "digits": 2, "rounding": "half_up"},
+                equivalents=["0.37"], traps=[], undecidable=["无法确定"], witness="theta=0.3737")
+    assert validate_key_entry("q", base) == []
+    bad_trap = dict(base, traps=[{"value": "0.5", "reason_code": "x", "error_path": "y",
+                                  "extra": 1}])
+    assert any("缺字段" in x for x in validate_key_entry("q", bad_trap))
+    bad_lim = dict(base, known_limitations=[{"value": "0.37", "under_policy": "nonsense",
+                                             "should_be": False, "currently": True}])
+    assert any("缺字段" in x for x in validate_key_entry("q", bad_lim))
+    lim = dict(base, known_limitations=[dict(value="0.37", under_policy="legacy_rtol",
+                                             should_be=True, currently=False, why="sigfig")])
+    assert validate_key_entry("q", lim) == []
+    lim_bad = dict(base, known_limitations=[dict(value="0.3737", under_policy="legacy_rtol",
+                                                 should_be=True, currently=False, why="x")])
+    assert any("现场重算" in x for x in validate_key_entry("q", lim_bad))
+    assert any("列表" in x for x in validate_key_entry("q", dict(base, traps={})))
 
 
 def test_archive_benchmarks():
