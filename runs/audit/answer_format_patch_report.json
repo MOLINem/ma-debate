@@ -1,10 +1,11 @@
 {
  "judge_version": "3.6.2",
  "generated_by": "python exp/eval/rejudge_answer_format_patch.py --check",
+ "baseline": "live re-judge with answer_format=None (auto)",
  "provenance": {
-  "source_commit": "901467de953815b2651320bf5ad2e333a652b03f",
-  "questions_sha256": "ede981884f4a905bf5806472e7e8615abc6fbf48c04f93ed7a30d02778b3d718",
-  "rejudge_230_sha256": "293e3493039606a5b60158b647c652c611f790b1e65076e5ab44fb1c8531a3c2",
+  "source_commit": "204b3b3b3d83b7d3ddd0c5b9f0d84b86e6277739",
+  "questions_sha256": "d5b1fa96627b911d8e332202e4fdde9df0f270254cb78749dc78f623bea32a30",
+  "rejudge_230_sha256": "cf45521c4521f6f82153be2b78aa373edbe8ef3ad0799af072153ac663ac63ea",
   "patch_sha256": "44eae851243db53ba1a391c7fc21313a8eb25ee87484b1bdaf1b95e944297630"
  },
  "patch_qids": [

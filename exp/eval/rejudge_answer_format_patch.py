@@ -48,20 +48,23 @@ def build_answer_format_patch_report() -> dict:
         f = fmt.get(r["qid"])
         kw = dict(kind=r["kind"], answer_type=r["kind"],
                   n_choices=(4 if r["kind"] == "choice" else None))
+        # 基线必须现场按 auto 重算：题库一旦标注，归档记录本身已带格式，
+        # 直接比较 record.ok 会退化成自己比自己（转移恒为 0）。
+        old_ok, old_rs = judge(r["pred"], r["gold"], answer_format=None, **kw)
         new_ok, new_rs = judge(r["pred"], r["gold"], answer_format=f, **kw)
         if f:
             meta.append(dict(qid=r["qid"], arm=r["arm"], old_format="auto", new_format=f))
-        if new_ok != r["ok"]:
-            ok_t[f"{r['ok']}->{new_ok}"] += 1
-            ok_changes.append(dict(qid=r["qid"], arm=r["arm"], old=r["ok"], new=new_ok,
-                                   old_reason=r["reason"], new_reason=new_rs,
+        if new_ok != old_ok:
+            ok_t[f"{old_ok}->{new_ok}"] += 1
+            ok_changes.append(dict(qid=r["qid"], arm=r["arm"], old=old_ok, new=new_ok,
+                                   old_reason=old_rs, new_reason=new_rs,
                                    in_patch=bool(f)))
             if not f:
                 unexpected.append(dict(qid=r["qid"], arm=r["arm"]))
-        if new_rs != r["reason"]:
-            key = f"{r['reason']} -> {new_rs}"
+        if new_rs != old_rs:
+            key = f"{old_rs} -> {new_rs}"
             rs_t[key] += 1
-            rs_changes.append(dict(qid=r["qid"], arm=r["arm"], old=r["reason"],
+            rs_changes.append(dict(qid=r["qid"], arm=r["arm"], old=old_rs,
                                    new=new_rs, in_patch=bool(f)))
         a = arms[r["arm"]]
         a["n"] += 1
@@ -95,6 +98,7 @@ def build_answer_format_patch_report() -> dict:
     return {
         "judge_version": JUDGE_VERSION,
         "generated_by": CMD,
+        "baseline": "live re-judge with answer_format=None (auto)",
         "provenance": {
             "source_commit": _commit(),
             "questions_sha256": _sha(QBANK),
