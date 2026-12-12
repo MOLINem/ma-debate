@@ -1,0 +1,234 @@
+{
+ "generated_by": "python exp/eval/rejudge_version_chain.py --check",
+ "baseline": "engine_auto：全部不传 answer_format；current_policy：当前版本 auto vs 题库标注",
+ "provenance": {
+  "source_commit": "6585fcef40ed73adaa80090979b48ac17c9e4037",
+  "questions_sha256": "d5b1fa96627b911d8e332202e4fdde9df0f270254cb78749dc78f623bea32a30",
+  "per_q_sha256": "38099a1ac57e8e7f3fb21979404303a7aac28431a186cb05f1c0d81934c61132",
+  "v10_sha256": "b4b064d1390ccd01b385e9bced3c3191c8c43ae35c888f58f7f6f2181c0bdeac"
+ },
+ "snapshots": {
+  "3.3.1": {
+   "path": "exp/eval/legacy331",
+   "sha256": "bf7cdc5d36855f58f70226150c859a6d7c2a194a9df5a06a778ac460ce9cea9d",
+   "reason_available": false
+  },
+  "3.4.0": {
+   "path": "exp/eval/legacy340",
+   "sha256": "c1d5e4cb5498ff8301b474a6923312c2a38b91608d33b32d3e1c7e9cd8c26ba5",
+   "reason_available": true
+  },
+  "3.5.0": {
+   "path": "exp/eval/legacy350",
+   "sha256": "efccf26698a221dc9949ae041f673b120f9ecfa3d435cff3abad66ab697c7b8d",
+   "reason_available": true
+  },
+  "3.6.0": {
+   "path": "exp/eval/legacy360",
+   "sha256": "185da7ed249f8875e01dc3d0eb3eb4174447b063960a3cace530c4136107738b",
+   "reason_available": true
+  },
+  "3.6.2": {
+   "path": "core",
+   "sha256": "474d745c7728e4ed6d49720b6887b77316d550da5754ccb329f073779f0b2f1b",
+   "reason_available": true,
+   "note": "当前实现，非冻结快照"
+  }
+ },
+ "skipped_versions": {
+  "3.6.1": "工程管线版本（无判定语义变化），不单独成对"
+ },
+ "historical_view": {
+  "from_version": "3.3.1",
+  "to_version": "3.4.0",
+  "n_compared": 460,
+  "n_diff": 1,
+  "tri_transitions": {
+   "True->True": 403,
+   "False->False": 40,
+   "None->None": 16,
+   "None->True": 1
+  },
+  "reason_available": false,
+  "reason_transitions": {},
+  "records": [
+   {
+    "qid": "math500:holdout:307",
+    "arm": "E10",
+    "old": null,
+    "new": true
+   }
+  ]
+ },
+ "chain": [
+  {
+   "coverage_460": {
+    "from_version": "3.3.1",
+    "to_version": "3.4.0",
+    "n_compared": 460,
+    "n_diff": 1,
+    "tri_transitions": {
+     "True->True": 403,
+     "False->False": 40,
+     "None->None": 16,
+     "None->True": 1
+    },
+    "reason_available": false,
+    "reason_transitions": {},
+    "records": [
+     {
+      "qid": "math500:holdout:307",
+      "arm": "E10",
+      "old": null,
+      "new": true
+     }
+    ]
+   },
+   "coverage_690": {
+    "from_version": "3.3.1",
+    "to_version": "3.4.0",
+    "n_compared": 690,
+    "n_diff": 1,
+    "tri_transitions": {
+     "True->True": 595,
+     "False->False": 67,
+     "None->None": 27,
+     "None->True": 1
+    },
+    "reason_available": false,
+    "reason_transitions": {},
+    "records": [
+     {
+      "qid": "math500:holdout:307",
+      "arm": "E10",
+      "old": null,
+      "new": true
+     }
+    ]
+   }
+  },
+  {
+   "coverage_460": {
+    "from_version": "3.4.0",
+    "to_version": "3.5.0",
+    "n_compared": 460,
+    "n_diff": 0,
+    "tri_transitions": {
+     "True->True": 404,
+     "False->False": 40,
+     "None->None": 16
+    },
+    "reason_available": true,
+    "reason_transitions": {
+     "symbolic|exact_equal -> symbolic|normalized_equal": 25,
+     "symbolic|set_canon -> symbolic|interval_equal": 1
+    },
+    "records": []
+   },
+   "coverage_690": {
+    "from_version": "3.4.0",
+    "to_version": "3.5.0",
+    "n_compared": 690,
+    "n_diff": 0,
+    "tri_transitions": {
+     "True->True": 596,
+     "False->False": 67,
+     "None->None": 27
+    },
+    "reason_available": true,
+    "reason_transitions": {
+     "symbolic|exact_equal -> symbolic|normalized_equal": 29,
+     "symbolic|set_canon -> symbolic|interval_equal": 1
+    },
+    "records": []
+   }
+  },
+  {
+   "coverage_460": {
+    "from_version": "3.5.0",
+    "to_version": "3.6.0",
+    "n_compared": 460,
+    "n_diff": 0,
+    "tri_transitions": {
+     "True->True": 404,
+     "False->False": 40,
+     "None->None": 16
+    },
+    "reason_available": true,
+    "reason_transitions": {},
+    "records": []
+   },
+   "coverage_690": {
+    "from_version": "3.5.0",
+    "to_version": "3.6.0",
+    "n_compared": 690,
+    "n_diff": 0,
+    "tri_transitions": {
+     "True->True": 596,
+     "False->False": 67,
+     "None->None": 27
+    },
+    "reason_available": true,
+    "reason_transitions": {},
+    "records": []
+   }
+  },
+  {
+   "coverage_460": {
+    "from_version": "3.6.0",
+    "to_version": "3.6.2",
+    "n_compared": 460,
+    "n_diff": 0,
+    "tri_transitions": {
+     "True->True": 404,
+     "False->False": 40,
+     "None->None": 16
+    },
+    "reason_available": true,
+    "reason_transitions": {},
+    "records": []
+   },
+   "coverage_690": {
+    "from_version": "3.6.0",
+    "to_version": "3.6.2",
+    "n_compared": 690,
+    "n_diff": 0,
+    "tri_transitions": {
+     "True->True": 596,
+     "False->False": 67,
+     "None->None": 27
+    },
+    "reason_available": true,
+    "reason_transitions": {},
+    "records": []
+   }
+  }
+ ],
+ "current_policy": {
+  "n_compared": 690,
+  "metadata_records": 6,
+  "metadata_qids": [
+   "math500:holdout:307",
+   "math500:holdout:364"
+  ],
+  "tri_transitions": {
+   "True->True": 596,
+   "False->False": 67,
+   "None->None": 27
+  },
+  "n_tri_diff": 0,
+  "reason_transitions": {
+   "symbolic|symbolic_parse_fail -> symbolic|interval_parse_fail": 2,
+   "symbolic|symbolic_parse_fail -> symbolic|vector_parse_fail": 2,
+   "symbolic|normalized_equal -> symbolic|vector_equal": 1
+  },
+  "n_reason_diff": 5,
+  "paired": {
+   "n_paired": 230,
+   "n_both": 218,
+   "discordant": 29,
+   "only_e10": 24,
+   "only_e2": 5
+  }
+ }
+}

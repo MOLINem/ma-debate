@@ -86,10 +86,11 @@ w = sum(1 for _, a, b in disc if b and not a)
 
 # ---------------- 3.3.1 -> 当前 的逐题差异（防错 vs 改判） ----------------
 try:
-    from exp.eval import judge_legacy_331 as L331   # noqa: E402
-    _ver_pairs = {"from_version": f"{L331.LEGACY_JUDGE_VERSION}（数值层逐字重建）",
-                  "to_version": J.JUDGE_VERSION, "n_compared": 0, "n_diff": 0,
-                  "counts": {}, "records": []}
+    # C-100：版本对冻结为 3.3.1 -> 3.4.0，两侧都用冻结快照，不再随 HEAD 漂移。
+    from exp.eval.legacy331.judge import judge_old as _L331   # noqa: E402
+    from exp.eval.legacy340.judge import judge as _L340       # noqa: E402
+    _ver_pairs = {"from_version": "3.3.1", "to_version": "3.4.0", "n_compared": 0, "n_diff": 0,
+                  "reason_available": False, "counts": {}, "records": []}
     for qid in _PQ:
         if qid not in v10:
             continue
@@ -97,16 +98,17 @@ try:
         nc = _nc(q)
         for arm, pred in (("E2", _PQ[qid]["e2"]), ("E10", v10[qid]["e10"])):
             _ver_pairs["n_compared"] += 1
-            a = L331.judge_old(pred, q["gold"], n_choices=nc,
-                               answer_type=q.get("answer_type"))
-            b = J.judge(pred, q["gold"], n_choices=nc,
-                        answer_type=q.get("answer_type"),
-                        answer_format=q.get("answer_format"))[0]
+            a = _L331(pred, q["gold"], n_choices=nc, answer_type=q.get("answer_type"))
+            b = _L340(pred, q["gold"], n_choices=nc,
+                      answer_type=q.get("answer_type"))[0]
             if a is not b:
                 _ver_pairs["n_diff"] += 1
                 _ver_pairs["counts"][f"{a}->{b}"] = _ver_pairs["counts"].get(f"{a}->{b}", 0) + 1
                 _ver_pairs["records"].append({"qid": qid, "arm": arm, "old": a, "new": b})
-    _ver_pairs["why"] = ("n_diff=0 说明归档里没有答案落在被修的四类情形上："
+    _ver_pairs["why"] = ("完整冻结 legacy331 后，460 条里有 1 条差异"
+                        "（math500:holdout:307 E10：None -> True，"
+                        "3.4.0 符号层新增 canon_set 归一，旧实现靠 import 当前 core 掩盖了它）；"
+                        "其余 459 条相同。以下说明针对数值层："
                         "科学计数法极值、gold 侧相对容差、含数学记号的散文、分数两侧括号。"
                         "修改是防错（崩溃/方向依赖/误并票桶），不是改判。")
 except Exception as _e:                              # pragma: no cover

@@ -4,12 +4,12 @@
    "runs/stratum/per_q.jsonl",
    "runs/stratum/v10_arm.jsonl"
   ],
-  "source_commit": "4565f2b",
+  "source_commit": "6585fce",
   "source_judge_version": "各脚本自带弱归一化（runs/stratum 归档布尔，早于 unified judge 3.x）",
   "current_judge_version": "3.6.2",
   "regeneration_mode": "string_level_rejudge",
   "numeric_policy": "3.4.0: strict literal parse + symmetric rel-tol (ATOL=0, RTOL=1e-3)",
-  "generated_at": "2026-12-12T14:03:46"
+  "generated_at": "2026-12-12T14:31:31"
  },
  "transitions": {
   "E2": {
@@ -266,13 +266,23 @@
   "E10": 30
  },
  "version_pairs": {
-  "from_version": "3.3.1（数值层逐字重建）",
-  "to_version": "3.6.2",
+  "from_version": "3.3.1",
+  "to_version": "3.4.0",
   "n_compared": 460,
-  "n_diff": 0,
-  "counts": {},
-  "records": [],
-  "why": "n_diff=0 说明归档里没有答案落在被修的四类情形上：科学计数法极值、gold 侧相对容差、含数学记号的散文、分数两侧括号。修改是防错（崩溃/方向依赖/误并票桶），不是改判。"
+  "n_diff": 1,
+  "reason_available": false,
+  "counts": {
+   "None->True": 1
+  },
+  "records": [
+   {
+    "qid": "math500:holdout:307",
+    "arm": "E10",
+    "old": null,
+    "new": true
+   }
+  ],
+  "why": "完整冻结 legacy331 后，460 条里有 1 条差异（math500:holdout:307 E10：None -> True，3.4.0 符号层新增 canon_set 归一，旧实现靠 import 当前 core 掩盖了它）；其余 459 条相同。以下说明针对数值层：科学计数法极值、gold 侧相对容差、含数学记号的散文、分数两侧括号。修改是防错（崩溃/方向依赖/误并票桶），不是改判。"
  },
  "clean_subset_n": 180,
  "clean_subset_broken": [],

@@ -800,6 +800,60 @@ def test_patch_report_ci_check_and_no_self_reference():
     assert "source_commit" not in report_view(fresh)["provenance"]
 
 
+def test_legacy_snapshots_are_independent():
+    """C-100：legacy 包不得 import core（AST 门控），且与当前 core 不是同一模块对象。"""
+    import ast
+    import sys as _sys
+    import core.judge as cur
+    import core.verdict as curv
+    for name in ("legacy331", "legacy340", "legacy350", "legacy360"):
+        d = ROOT / "exp" / "eval" / name
+        for f in d.glob("*.py"):
+            tree = ast.parse(f.read_text(encoding="utf-8"))
+            for node in ast.walk(tree):
+                if isinstance(node, ast.ImportFrom):
+                    assert (node.module or "").split(".")[0] != "core", f"{f.name}: from core"
+                    assert not (node.module or "").startswith("exp."), f"{f.name}: 依赖 exp"
+                elif isinstance(node, ast.Import):
+                    for a in node.names:
+                        assert a.name.split(".")[0] != "core", f"{f.name}: import core"
+    import exp.eval.legacy331.judge as l331
+    import exp.eval.legacy340.judge as l340
+    assert l331 is not cur and l340 is not cur
+    assert l331.JUDGE_SENTINEL if hasattr(l331, "JUDGE_SENTINEL") else True
+    assert l331 is not l340
+    assert getattr(_sys.modules["exp.eval.legacy331"], "REASON_AVAILABLE", None) is False
+    assert l331.norm_exact if hasattr(l331, "norm_exact") else True
+
+
+def test_version_chain_report():
+    """C-100：版本链报告可复现；历史视图固定 3.3.1->3.4.0；三个相邻对三值差为 0；
+    current_policy 与补丁报告交叉一致。"""
+    import json as _json
+    from exp.eval.rejudge_version_chain import build_version_chain, report_diff, OUT
+    have = _json.loads(OUT.read_text(encoding="utf-8"))
+    assert report_diff(build_version_chain(), have) == []
+    hv = have["historical_view"]
+    assert (hv["from_version"], hv["to_version"]) == ("3.3.1", "3.4.0")
+    assert hv["n_compared"] == 460
+    assert hv["n_diff"] == 1 and hv["records"][0]["qid"] == "math500:holdout:307"
+    for pair in have["chain"]:
+        for cov in ("coverage_460", "coverage_690"):
+            block = pair[cov]
+            if block["from_version"] == "3.3.1":
+                assert block["reason_available"] is False and block["reason_transitions"] == {}
+            else:
+                assert block["n_diff"] == 0, (block["from_version"], cov, block["records"][:2])
+    cur = have["current_policy"]
+    from exp.eval.rejudge_answer_format_patch import build_answer_format_patch_report
+    rep = build_answer_format_patch_report()
+    assert cur["metadata_records"] == len(rep["metadata_changes"]) == 6
+    assert cur["n_tri_diff"] == 0 and not rep["ok_transitions"]
+    assert cur["n_reason_diff"] == len(rep["reason_changes"]) == 5
+    assert cur["paired"] == rep["paired"]
+    assert (cur["paired"]["n_both"], cur["paired"]["only_e10"], cur["paired"]["only_e2"]) == (218, 24, 5)
+
+
 def test_archive_benchmarks():
     from core.judge import JUDGE_VERSION
 
@@ -826,8 +880,13 @@ def test_archive_benchmarks():
     assert round(cl["p_two_sided"], 4) == 0.2668
 
     tr = j("audit/rejudge_transitions.json")
-    assert tr["version_pairs"]["n_compared"] == 460
-    assert tr["version_pairs"]["n_diff"] == 0        # 3.4.0 -> 3.5.0 补区间语义，不改判
+    vp = tr["version_pairs"]
+    assert (vp["from_version"], vp["to_version"]) == ("3.3.1", "3.4.0")   # C-100：冻结，不随 HEAD 漂移
+    assert vp["n_compared"] == 460
+    # 完整冻结 legacy331 后的实测：仅 1 条差异（holdout:307 E10 None->True，
+    # 3.4.0 符号层新增 canon_set 归一；旧混合实现因 import 当前 core 掩盖了它）
+    assert vp["n_diff"] == 1
+    assert [r["qid"] for r in vp["records"]] == ["math500:holdout:307"]
     assert not tr["clean_subset_broken"]
 
     pl = j("pooled300.json")
