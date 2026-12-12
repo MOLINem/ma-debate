@@ -1,5 +1,12 @@
 {
- "judge_version": "3.6.1",
+ "judge_version": "3.6.2",
+ "generated_by": "python exp/eval/rejudge_answer_format_patch.py --check",
+ "provenance": {
+  "source_commit": "901467de953815b2651320bf5ad2e333a652b03f",
+  "questions_sha256": "ede981884f4a905bf5806472e7e8615abc6fbf48c04f93ed7a30d02778b3d718",
+  "rejudge_230_sha256": "293e3493039606a5b60158b647c652c611f790b1e65076e5ab44fb1c8531a3c2",
+  "patch_sha256": "44eae851243db53ba1a391c7fc21313a8eb25ee87484b1bdaf1b95e944297630"
+ },
  "patch_qids": [
   "math500:calib:103",
   "math500:calib:144",
@@ -13,6 +20,11 @@
   "math500:holdout:356",
   "math500:holdout:364",
   "math500:holdout:376"
+ ],
+ "deferred_qids": [
+  "math500:holdout:380",
+  "math500:holdout:435",
+  "math500:holdout:495"
  ],
  "metadata_changes": [
   {
@@ -123,26 +135,10 @@
  },
  "unexpected": [],
  "paired": {
-  "n": 230,
+  "n_paired": 230,
+  "n_both": 218,
+  "discordant": 29,
   "only_e10": 24,
   "only_e2": 5
- },
- "registered_issues": [
-  {
-   "id": "finite_set_greedy_matching",
-   "detail": "finite_set_equivalent 目前首个命中即删除（贪心），非等价类二分图匹配。",
-   "counterexample": [
-    "[1.0009,1.0000]",
-    "[1.0000,1.0018]"
-   ],
-   "current": "False",
-   "expected": "True（存在完美匹配 1.0009↔1.0018、1.0000↔1.0000）",
-   "plan": "标注无序列表前改成匈牙利匹配；不影响本批 vector/interval。"
-  },
-  {
-   "id": "judge_arm_default_format",
-   "detail": "judge_arm 缺省 record 曾写 None，与文档说的 auto 不一致。",
-   "fixed_in_this_commit": true
-  }
- ]
+ }
 }
