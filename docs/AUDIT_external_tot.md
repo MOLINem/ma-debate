@@ -48,7 +48,9 @@ select   : greedy 取 values 最大的 n_select_sample 个
 
 **所以每两步之间节点数恒为 1，"树"从未分叉。**
 
-BFS 与 DFS 在 `n_select_sample=1` 下的行为，都等价于同一条线性链：
+BFS 在 `n_select_sample=1` 下的行为等价于一条线性链（最新快照 `src/tot/methods/` 只剩 `bfs.py`，
+DFS 只存在于 crosswords 的 notebook `scripts/crosswords/search_crosswords-dfs.ipynb`，
+因此“DFS 同样退化”这一说法对最新版没有可执行代码路径，只能算旧版推断）：
 
 ```
 y0=[] → 5 候选 → 5 票 → 取 1 → 5 候选 → 5 票 → 取 1 → 输出

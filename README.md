@@ -227,12 +227,20 @@ demo.py             离线自检 + 四判据端到端
 
 ## 方法在别人代码上的验证
 
-我不只在自己做过的题上用了这套审计。用它审了 **ToT 官方实现**的一个配置：
+我不只在自己做过的题上用了这套审计。用它审了 **ToT 官方实现**的一个配置
+（仓库 `princeton-nlp/tree-of-thought-llm`，提交 `8050e67`；旧名 `tree-of-thoughts` 已 404）：
 
-`scripts/text/bfs.sh` 用的是 `--n_select_sample 1`。按 `bfs.py::solve()` 的循环，
-每步展开 5 个候选、5 票排序、只留 1 个 —— **节点数序列是 [1, 1, 1]，树从未分叉**。
+`scripts/text/bfs.sh` 用的是 `--n_select_sample 1`。按 `src/tot/methods/bfs.py::solve()` 的循环，
+每步展开 5 个候选、5 票排序、只留 1 个 —— **层级宽度是 [1, 1, 1]（text 题 steps=2），树从未分叉**。
 
-也就是说这个配置下，ToT 等价于「两步 best-of-5」，与 CoT 的差别在候选数和评分，不在搜索。
+这不是 mock 推演：作者归档的 100 条 text 轨迹，每步都是 `(ys, 生成, 保留) = (1, 5, 1)`，无一例外。
+同仓库 `scripts/game24/bfs.sh` 用 `n_select_sample 5`，归档轨迹是
+`[(1,12,5), (5,35,5), (5,19,5), (5,14,5)]`——那才是真分叉。
+
+也就是说这个配置下，ToT 是**串行贪心 best-of-5**（每步 5 票评分），与 CoT 的差别在候选数和评分，不在搜索。
+
+> 一条限制：不能拿该归档日志引用 text 任务的准确率差。ToT 那份日志 100 条记录的 `accs` 全是 `[0]`
+> （评分正则未命中，属度量失效），CoT best-of-10 的 `infos[0]['r']` 均值是 6.94。结构结论成立，分数比较不成立。
 
 这条可复现：`python exp/eval/audit_tot_sim.py`
 
