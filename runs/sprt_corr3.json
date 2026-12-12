@@ -1,0 +1,78 @@
+{
+ "alpha": 0.05,
+ "rows": [
+  {
+   "lam": 0.0,
+   "icc": 0.08549563739813176,
+   "nocorr_fa": 0.0764,
+   "nocorr_pw": 0.9836,
+   "inflate_fa": 0.0712,
+   "inflate_pw": 0.9816,
+   "recal_fa": 0.0868,
+   "recal_pw": 0.9816,
+   "nocorr_rounds_h0": 3.938,
+   "nocorr_rounds_h1": 3.1372
+  },
+  {
+   "lam": 0.6,
+   "icc": 0.16942835526560596,
+   "nocorr_fa": 0.174,
+   "nocorr_pw": 0.9368,
+   "inflate_fa": 0.164,
+   "inflate_pw": 0.9224,
+   "recal_fa": 0.1728,
+   "recal_pw": 0.9384,
+   "nocorr_rounds_h0": 4.3608,
+   "nocorr_rounds_h1": 3.526
+  },
+  {
+   "lam": 1.2,
+   "icc": 0.22945646878488254,
+   "nocorr_fa": 0.2896,
+   "nocorr_pw": 0.8256,
+   "inflate_fa": 0.2756,
+   "inflate_pw": 0.822,
+   "recal_fa": 0.2624,
+   "recal_pw": 0.818,
+   "nocorr_rounds_h0": 4.9632,
+   "nocorr_rounds_h1": 4.8412
+  },
+  {
+   "lam": 1.8,
+   "icc": 0.3421107991048818,
+   "nocorr_fa": 0.3456,
+   "nocorr_pw": 0.762,
+   "inflate_fa": 0.336,
+   "inflate_pw": 0.724,
+   "recal_fa": 0.304,
+   "recal_pw": 0.7108,
+   "nocorr_rounds_h0": 5.2636,
+   "nocorr_rounds_h1": 5.9872
+  },
+  {
+   "lam": 2.4,
+   "icc": 0.4795758326189796,
+   "nocorr_fa": 0.3792,
+   "nocorr_pw": 0.6828,
+   "inflate_fa": 0.3776,
+   "inflate_pw": 0.6716,
+   "recal_fa": 0.308,
+   "recal_pw": 0.6384,
+   "nocorr_rounds_h0": 6.2036,
+   "nocorr_rounds_h1": 6.6012
+  },
+  {
+   "lam": 3.0,
+   "icc": 0.5166319950767398,
+   "nocorr_fa": 0.4008,
+   "nocorr_pw": 0.6588,
+   "inflate_fa": 0.3944,
+   "inflate_pw": 0.6508,
+   "recal_fa": 0.2768,
+   "recal_pw": 0.5096,
+   "nocorr_rounds_h0": 7.2516,
+   "nocorr_rounds_h1": 7.9232
+  }
+ ],
+ "note": "C-083 修正后的 SPRT 相关性模拟；runs/sprt_sim.json 那台旧模拟器的结论已撤回。"
+}

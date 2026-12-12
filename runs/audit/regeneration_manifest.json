@@ -1,0 +1,86 @@
+{
+ "_provenance": {
+  "source_commit": "2343326",
+  "current_judge_version": "3.4.0",
+  "generated_at": "2026-12-12T10:59:53"
+ },
+ "legend": {
+  "string_level_rejudge": "只重放归档里的答案字符串，用当前判定器重判；不重跑模型，可完全离线复现。",
+  "offline_revote": "重放归档里的答案或正确性标签做投票/聚合；不重跑模型。",
+  "offline_retrain": "离线重训分类头（固定种子可复算），不调用外部模型。",
+  "offline_simulation": "离线重跑统计模拟（固定种子可复算）；不涉及投票或成员聚合。",
+  "needs_new_run": "依赖模型实际输出（抽取、分层、级联、投票规则输入），离线无法重算；只能标注，不得改写。"
+ },
+ "artifacts": [
+  {
+   "path": "runs/audit/rejudge_230.json",
+   "mode": "string_level_rejudge",
+   "cmd": "python exp/eval/rejudge_230.py --write",
+   "check": "python exp/eval/rejudge_230.py --check"
+  },
+  {
+   "path": "runs/audit/rejudge_transitions.json",
+   "mode": "string_level_rejudge",
+   "cmd": "python exp/eval/rejudge_transitions.py"
+  },
+  {
+   "path": "runs/vote_rules_cv.json",
+   "mode": "offline_revote",
+   "cmd": "python exp/analyze/vote_rules.py",
+   "note": "输入是归档的 correctness 标签（int(bool(correct))），不是成员答案文本；5 折内重算 M 曲线。平票/加权两行在归档里标为 heuristic_only。"
+  },
+  {
+   "path": "runs/stratum/per_q.jsonl",
+   "mode": "needs_new_run",
+   "cmd": "python exp/eval/stratum_exp.py",
+   "note": "E2/E3 两臂的模型输出；离线只能重判、不能重跑。"
+  },
+  {
+   "path": "runs/stratum/v10_arm.jsonl",
+   "mode": "needs_new_run",
+   "cmd": "python exp/eval/stratum_v10.py",
+   "note": "v10 多阶段臂；同样只可重判。"
+  },
+  {
+   "path": "runs/pooled300.json",
+   "mode": "offline_revote",
+   "cmd": "python exp/analyze/analyze_pooled.py",
+   "note": "5 折 out-of-fold 权重依赖逐题模型输出；改判定器不会自动更正结论。"
+  },
+  {
+   "path": "runs/mlp_cascade.json",
+   "mode": "offline_retrain",
+   "cmd": "python exp/eval/mlp_cascade.py",
+   "note": "离线重训：BGE 向量 + 5 折 MLP，种子固定可复算；依赖训练过程，不是 offline_revote。"
+  },
+  {
+   "path": "runs/sprt_corr3.json",
+   "mode": "offline_simulation",
+   "cmd": "python exp/eval/sprt_corr3.py",
+   "note": "相关性模拟重算；旧的 sprt_sim 结论已撤回。"
+  },
+  {
+   "path": "docs/PAPER.md",
+   "mode": "mixed",
+   "cmd": "python exp/build/gen_paper.py",
+   "check": "python exp/build/gen_paper.py --check",
+   "sources": [
+    "runs/audit/rejudge_230.json",
+    "runs/pooled300.json",
+    "runs/mlp_cascade.json",
+    "runs/vote_rules_cv.json",
+    "runs/sprt_corr3.json",
+    "data/questions.jsonl"
+   ],
+   "note": "公开正文按来源混合：重判=string_level_rejudge；池化/投票=offline_revote；级联=offline_retrain；SPRT=offline_simulation。"
+  }
+ ],
+ "modes": {
+  "string_level_rejudge": "只重放归档里的答案字符串，用当前判定器重判；不重跑模型，可完全离线复现。",
+  "offline_revote": "重放归档里的答案或正确性标签做投票/聚合；不重跑模型。",
+  "offline_retrain": "离线重训分类头（固定种子可复算），不调用外部模型。",
+  "offline_simulation": "离线重跑统计模拟（固定种子可复算）；不涉及投票或成员聚合。",
+  "needs_new_run": "依赖模型实际输出（抽取、分层、级联、投票规则输入），离线无法重算；只能标注，不得改写。",
+  "mixed": "按来源拆开（见 sources），不能统一标一档。"
+ }
+}
