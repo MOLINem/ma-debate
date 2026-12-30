@@ -1,5 +1,3 @@
-> ⚠️ **历史归档（v2–v10 旧框架、230 题那套）**——结论已被 600 题 TOST 主线取代；现行结论以仓库根 `README.md` 与 `docs/CHANGELOG.md` C-131 为准。
-
 # 多智能体辩论的调用口径审计（公开正文）
 
 > **本文件是生成物，不要手改。** 由 `python exp/build/gen_paper.py` 从 `runs/` 下的
