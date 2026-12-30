@@ -59,7 +59,7 @@ def main():
                     if cand.exists():
                         n = len(list(cand.glob("*.json")))
                         print("   chains:", cand, f"({n} files)")
-                        break'
+                        break
     print("-" * 70)
     for q in jl(Path(a.queue)):
         if q.get("qid") == qid:

@@ -49,11 +49,11 @@ def jl(p):
 def load_solutions():
     """返回 qid -> solution text"""
     sol = {}
-    for r in jl(ROOT / "data/raw/math/test.jsonl"):
+    for r in jl(ROOT / "data" / "raw" / "math" / "test.jsonl"):
         sol[f"new:math:{r['unique_id']}"] = r.get("solution") or ""
-    for i, r in enumerate(jl(ROOT / "data/raw/gsm8k/test.jsonl")):
+    for i, r in enumerate(jl(ROOT / "data" / "raw" / "gsm8k" / "test.jsonl")):
         sol[f"new:gsm8k:{i}"] = r.get("answer") or ""
-    for f in (ROOT / "data/raw/OlympiadBench").glob("*.json"):
+    for f in (ROOT / "data" / "raw" / "OlympiadBench").glob("*.json"):
         for r in json.loads(f.read_text(encoding="utf-8", errors="ignore")):
             s = r.get("solution")
             if isinstance(s, list):
