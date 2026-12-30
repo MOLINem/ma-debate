@@ -47,7 +47,10 @@ def jl(p):
 
 
 def load_solutions():
-    """返回 qid -> solution text"""
+    """返回 qid -> solution text（需要 data/raw/，不在 git 里；缺了就直接说）。"""
+    if not (ROOT / "data" / "raw").exists():
+        raise SystemExit("缺少 data/raw/（原始数据集不进 git）。请先按 data/SOURCES.md 下载并解压到 data/raw/。")
+
     sol = {}
     for r in jl(ROOT / "data" / "raw" / "math" / "test.jsonl"):
         sol[f"new:math:{r['unique_id']}"] = r.get("solution") or ""
