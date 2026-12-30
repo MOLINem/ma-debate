@@ -126,6 +126,12 @@ python exp/analyze/train_type_mlp.py                  # 类型 MLP（17 条 topk
 - 异质辩论只有旧框架小样本（E3 n=120、φ 跨厂商 n=23）；等强异质辩论未做
 - 4b 的 ② 只做了数值题（choice 未做 pass@k）；step-hint 的中间值抽取质量参差
 
+## 数据来源与引用
+
+题目来自 10 个公开数据集（mmlupro / cmmlu / bbh / agieval / math / olympiadbench / logiqa / gsm8k / gpqa / aime）与旧池 4 源
+（ceval / mmlupro / math500 / theoremqa）。**出处、论文引用与用量见 [`data/SOURCES.md`](data/SOURCES.md)**；
+请与 `CITATION.cff` 一并引用原数据集。
+
 ## 许可 / 引用
 
 MIT（见 `LICENSE`）。引用格式见 `CITATION.cff`。
