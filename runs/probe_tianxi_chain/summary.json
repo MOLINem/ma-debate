@@ -1,0 +1,25 @@
+{
+ "n_rows": 120,
+ "n_filled": 120,
+ "acc": 0.9833,
+ "correct": 118,
+ "none": 0,
+ "n_by_type": {
+  "symbolic": 25,
+  "numeric": 95
+ },
+ "vs_4b_same_chain": {
+  "n": 120,
+  "both_agree": 71,
+  "4b_acc": 0.5917
+ },
+ "tianxi_solo_same_120": {
+  "n": 120,
+  "correct": 114,
+  "acc": 0.95
+ },
+ "flips_vs_solo": {
+  "wrong_to_right": 4,
+  "right_to_wrong": 0
+ }
+}

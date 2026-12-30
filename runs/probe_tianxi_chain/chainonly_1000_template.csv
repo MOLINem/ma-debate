@@ -1,0 +1,121 @@
+qid,answer,reason,confidence,mode
+math500:calib:109,120,分子=cos25+cos85=√3cos55，分母=sin25−sin85=−cos55，故tanθ=−√3，最小正角120°；数值atan2验算得120,high,multi
+math500:calib:112,13,"上下乘(2−√3)得2+2√2−√3−√6=2(1+√2)−(√3+√6)，A=2,B=2,C=3,D=6，和为13",high,multi
+math500:calib:113,8000,26²−24²=100，减10得90，90²−10²=8100−100=8000,high,multi
+math500:calib:129,3840/289,8²+15²=17²则∠C=90°，面积60，CD=120/17，AD=AC²/AB=64/17，面积=½·AD·CD=3840/289；坐标法复核一致,high,multi
+math500:calib:131,8,f(−3)=81a−9b+2=2故81a=9b，f(3)=81a−9b+3+5=8,high,multi
+math500:calib:138,1/3,Alice放入某色后Bob袋6球中该色有2个，须取回同色，概率2/6=1/3,high,multi
+math500:calib:14,\sqrt{51},"∠E为直角，EF=7为∠D对边，DF=7/0.7=10，DE=√(100−49)=√51，与图中D=(√51,7)吻合",high,multi
+math500:calib:142,28800,三党各成一块，圆排列(3−1)!=2，块内5!·5!，共2·120·120=28800,high,multi
+math500:calib:158,2107,105到196共14项，和=14(105+196)/2=2107,high,multi
+math500:calib:160,18,"n(n+2)=288得n=16，两数为16,18，较大者18；16·18=288验算",high,multi
+math500:calib:177,30,"由坐标PQ=2√3,PS=2,QS=4，(2√3)²+2²=4²为直角三角形，最小角在Q为30°",high,multi
+math500:calib:180,3,"gcd(100,150)=50，其两位数因数10,25,50共3个",high,multi
+math500:calib:183,23,=3√2/2+4√3/3=(9√2+8√3)/6，需c为6的倍数故c=6最小，a+b+c=9+8+6=23,high,multi
+math500:calib:192,30,等腰三角形底边中线即高，QM=√(34²−16²)=√900=30,high,multi
+math500:calib:200,40,42 baps=42·5/3=70 yaps=70·4/7=40 daps,high,multi
+math500:calib:208,1,"须被3,4,5即60整除，1至100中仅60，共1个",high,multi
+math500:calib:214,110,"容斥345=180+p+2p−30−75−75+15得3p=330，p=110；Venn分解b=20,c=85回代验证",high,multi
+math500:calib:215,2,x²=x+1，x³=x(x+1)=2x+1，故x³−2x+1=2,high,multi
+math500:calib:224,9/256,sin100=sin80等，积=(sin20sin40sin60sin80)²=(√3/8·√3/2)²=9/256，数值0.03515625验证,high,multi
+math500:calib:225,11,原式=(3x−2)[(4x+1)−4x]+1=3x−1，x=4得11；直接代入170−160+1=11,high,multi
+math500:calib:241,17,"设图上点为(x,y)，距离平方=x^2+y^2=2(y+9)+y^2=(y+1)^2+17，最小值17，故a^2=17。",high,multi
+math500:calib:247,10/11,4-sqrt11为根则共轭亦为根，p(x)=c(x^2-8x+5)；p(3)=-10c，p(4)=-11c，比值10/11。,high,multi
+math500:calib:249,17,t(t+2)≡1 mod23 即(t+1)^2≡2，5^2≡2，故t≡4或17，奇数解t=17；验17*19=323≡1。,high,multi
+math500:calib:250,13,a=4，b=12，斜率m=-12/4=-3，故a+b+m=4+12-3=13。,high,multi
+math500:calib:252,81,4(x+7)(2-x)=-4(x+5/2)^2+81，最大值为81，在x=-5/2处取得。,high,multi
+math500:calib:256,8/21,(1/5)(8/7)=8/35，除以12/20即乘5/3，得40/105=8/21。,high,multi
+math500:calib:263,15,内角加外角为180度，6.5e+e=180得e=24，边数n=360/24=15。,high,multi
+math500:calib:271,333,997≡-3 mod1000，3*667=2001≡1，故逆元为-667≡333；验997*333=332001≡1。,high,multi
+math500:calib:272,1030,0.1331循环=1331/9999，约去公因子11得121/909，a+b=121+909=1030。,high,multi
+math500:calib:276,11,令n=sqrt(120-sqrtx)为非负整数，需n^2≤120，n=0..10共11个，各对应唯一x=(120-n^2)^2。,high,multi
+math500:calib:282,129,"依次+1,*1,+2,*2,+3,*3,+4,*4,+5得0,1,1,3,6,9,27,31,124,129，首个大于125者为129。",high,multi
+math500:calib:48,3/2,4^x=8即2^(2x)=2^3，故2x=3，x=3/2。,high,multi
+math500:calib:51,x^5-x^4+x^3-x^2+x-1,x^6-3=(x+1)(x^5-x^4+x^3-x^2+x-1)-2，故商为x^5-x^4+x^3-x^2+x-1，余-2。,high,multi
+math500:calib:53,-\frac{\pi}{6},"sin(-pi/6)=-1/2且arcsin值域为[-pi/2,pi/2]，故arcsin(-1/2)=-pi/6。",high,multi
+math500:calib:75,11/36,乘积为5的倍数需至少一颗为5，1-(5/6)^2=11/36；枚举36种中恰11种符合。,high,multi
+math500:calib:78,"(-2,1)",f(x)-f(a)=(x-a)(x^2+(a+3)x+a^2+3a)，令x=a为其根得3a^2+6a=0，a≠0故a=-2，商=(x+2)(x-1)，b=1，验展开相等。,high,multi
+math500:holdout:304,9,原式=x+6+4/(x+1)，令u=x+1>1，u+4/u在u=2取最小4，故最小值9（x=1时）。,high,multi
+math500:holdout:314,"(2,4)","(0,0)关于x=1对称得(2,0)，再关于y=2对称得(2,4)。",high,multi
+math500:holdout:319,-128,|x-4|=12，x=16或x=-8，乘积16*(-8)=-128。,high,multi
+math500:holdout:320,-\frac{24}{25},"由图Q,P,S共线且P在中间，∠RPS=180°-∠RPQ；cos∠RPQ=24/25，故cos∠RPS=-24/25。",high,multi
+math500:holdout:321,10,速度=1000米/2.5时=400米/时；90秒=1/40时，长度=400/40=10米。回代与单位换算一致。,high,multi
+math500:holdout:322,-1,q(1)=b+1，f(q(1))=b+1-3=b-2=-3，故b=-1。回代f(q(1))=-3成立。,high,multi
+math500:holdout:325,4,烧杯体积π·9·8=72π，球体积(4/3)π·216=288π，288π/72π=4，恰为整数杯。,high,multi
+math500:holdout:329,4,20英尺/分=240英寸/60秒=4英寸/秒。反向验证：4英寸/秒×60=20英尺/分。,high,multi
+math500:holdout:330,1940,"总数C(14,5)=2002，减去全共和党C(8,5)=56与全民主党C(6,5)=6，得2002-56-6=1940。",high,multi
+math500:holdout:331,13/6,各项提出√5：5/√80=√5/4，√845/9=13√5/9，√45=3√5；和=√5·169/36，除以√5再开方得13/6。,high,multi
+math500:holdout:334,-120,"三式相加得2(a+b+c)=0，即和为0，故a=3,b=5,c=-8，abc=-120。回代三式均成立。",high,multi
+math500:holdout:337,6,4·5·6=120，均值5，120/5=24满足条件，最大整数为6。数值枚举验证唯一。,high,multi
+math500:holdout:344,5,连续需4a+3=7a-12，即15=3a，a=5。回代两侧同为23，连续成立。,high,multi
+math500:holdout:346,66,两边立方得(x-2)^2=4096，x-2=±64，x=66或-62，取正值得66。回代立方根为16。,high,multi
+math500:holdout:348,4495,"C(31,28)=C(31,3)=31·30·29/6=4495。用对称性与除法验算一致。",high,multi
+math500:holdout:354,81,27个连续整数和=27×中位数=3^7=2187，中位数=81；对应68到94，验证和为2187。,high,multi
+math500:holdout:360,7/4,"由图中两点(-5,4)、(-1,3)得方向(4,-1)，缩放使x分量为-7得(-7,7/4)，故b=7/4。；斜率-1/4验证。",high,multi
+math500:holdout:365,8,210=2·3·5·7，lcm指数3。每个素数a取指数1或3，共2^4=16个有序对，a<b取一半得8。,high,multi
+math500:holdout:366,4,1到199的奇数和=100^2=10000，10000=7·1428+4，余4。逐项模7验证一致。,high,multi
+math500:holdout:367,1,f^{-1}(6)=2（因f(2)=6），再f^{-1}(2)=1（因f(1)=2），故结果为1。逐步回代验证。,high,multi
+math500:holdout:372,90,AD=BD=CD说明D为外心，图中D在BC上即BC为直径，故∠BAC=90°；坐标验证∠BCA=40°、∠ABC=50°。,high,multi
+math500:holdout:373,1+2i,(-3+4i)/(1+2i)乘以(1-2i)/5，分子=-3+6i+4i+8=5+10i，除以5得1+2i。乘法回代验证。,high,multi
+math500:holdout:390,12,距离平方x^2+(x^2-3)^2/2，令u=x^2求导得u=2，最小距离√(5/2)=√10/2，a+b=12。数值最小2.5验证。,high,multi
+math500:holdout:402,1-12i,顺时针90°即乘-i：w=(-4-5i)+(-i)(3+4+5i)=(-4-5i)+(-7i+5)=1-12i。数值验证模长保持、夹角-90°。,high,multi
+math500:holdout:415,9,129≡8≡-3，3^5≡1，129^34≡3^34≡3^4≡4；96≡8，96^38≡3^38≡3^3≡5；和≡9。,high,multi
+math500:holdout:429,50,"令x=a^4,y=b^8，则xy=(ab^2)^4=5^4=625，x+y≥2√625=50；a=√5,b=5^{1/4}时取等且ab^2=5，验算成立。",high,multi
+math500:holdout:434,32,斜边上的高=s/√2=4√2故腰s=8，面积=s^2/2=32；另算(1/2)(8√2)(4√2)=32，一致。,high,multi
+math500:holdout:436,4,"P=C(n,2)(5/6)^2(1/6)^{n-2}=25/216得C(n,2)6^{3-n}=1，n=4时C(4,2)=6成立，回代得25/216。",high,multi
+math500:holdout:442,256,"f(1)=2,f(2)=4,f(4)=16,f(16)=2^16=65536，开方得256；验证256^2=65536。",high,multi
+math500:holdout:443,45,等差中项2x=3^2+3^4=9+81=90，x=45；检验45-9=81-45=36，公差相同。,high,multi
+math500:holdout:452,143,"a+b=13且9(a-b)=27得a-b=3，故a=8,b=5，原数85与58之和=143，且85-58=27验算无误。",high,multi
+math500:holdout:454,y=2x+3,"解得M=[[4,-1],[2,1]]，直线上点映为(2x-1,4x+1)，消参得Y=2X+3；点(0,1)→(-1,1)满足该式。",high,multi
+math500:holdout:470,27648,"对数加权AM-GM：a=b/2=c/3=d/4，即a=1,b=2,c=3,d=4时取最大，积=1·4·27·256=27648；随机数值搜索最大比值0.9997验证。",high,multi
+math500:holdout:482,202,"1/n有限小数⇔n只含因子2,5；n为奇数故n=5^k，小于2010者仅1,5,25,125,625；概率5/1005=1/201，a+b=202。",high,multi
+math500:holdout:483,8/15,(1/2)bc sinA=a^2-(b-c)^2=2bc(1-cosA)得sinA=4(1-cosA)，故tan(A/2)=1/4，tanA=2(1/4)/(1-1/16)=8/15。,high,multi
+math500:holdout:486,216,半径3的球需内切于边长最小的立方体，边长=2r=6，体积6^3=216；顶点8角削去即为该球。,high,multi
+math500:holdout:491,64,2眉×1眼×2耳×2唇×2鞋×(3发型+光头)=2·1·2·2·2·4=64。,high,multi
+math500:holdout:492,y=-2x,"投影为零向量⇔v·(2,1)=0，即2x+y=0，故y=-2x+0，形如y=mx+b得y=-2x；取(1,-2)验证点积为0。",high,multi
+theoremqa:test:106,362880,只有1个圆桌且10人全坐，圆排列数=(10-1)!=9!=362880（单桌相同性不产生额外因子）。,high,multi
+theoremqa:test:127,30,五边形ABCDE周长为AB+BC+CD+DE+EA=8+8+4+6+4=30。,high,multi
+theoremqa:test:149,26,"中位线为两底平均：9x-1=(14x+10)/2=7x+5得x=3，RS=26；此时MN=33,PO=19，(33+19)/2=26验算一致。",high,multi
+theoremqa:test:187,15/2,EB∥DC故△ABE∽△ACD，AE/AD=AB/AC=3/5；AE=AD-3，解得AD=15/2，AE=9/2，比值3/5验算成立。,high,multi
+theoremqa:test:194,33389,复利终值=30000·1.018^6=30000·1.1129787≈33389.35，取整约33389（约3.34×10^4）。,medium,multi
+theoremqa:test:199,1/1837,静止衰变动量守恒p_p=p_e，非相对论动能p^2/2m正比1/m，质子占份额=m_e/(m_e+m_p)=1/(1+1836)=1/1837。,high,multi
+theoremqa:test:204,56,"无三角平面图满足 e≤2n-4，n=30 得 56；完全二分图 K(2,28) 是平面图且无三角形、恰有 2×28=56 条边，故最大值为 56。",high,multi
+theoremqa:test:222,442.01,存储费季度预付现值1.4672，远期价=(412+1.4672)×1.0225³=442.01。,high,multi
+theoremqa:test:239,3.958,"弧长被积函数 √(1+x^6)，h=0.2，六个节点值 1.4142,1.9965,2.9205,4.2163,5.9171,8.0623；T5=h/2(f0+f5+2Σ中间)=3.9577。",high,multi
+theoremqa:test:242,1,条件期望 E[H(n+1)(s)^Z(n+1)|Zn]=G(H(n+1)(s))^Zn；由 G(n+1)=G∘Gn 可归纳证 G(H(n+1)(s))=Hn(s)，故期望等于 Mn，是鞅，填 1。,high,multi
+theoremqa:test:255,"[2,2]","行关系 r3=3r2-r1、r4=4r2-r1，r1,r2 线性无关，故秩为 2；行秩恒等于列秩，故为 [2,2]。",high,multi
+theoremqa:test:292,0.400,子弹角动量 L=0.01×400×0.5=2.0，门转动惯量 (1/3)×15×1^2 + 0.01×0.5^2=5.0025，ω=L/I=0.3998≈0.400 rad/s。,high,multi
+theoremqa:test:311,196/3,原函数 7x^3/3+x^2/2+x；上限值 23/6，下限值 -123/2，相减得 23/6+123/2=196/3≈65.33。,high,multi
+theoremqa:test:332,89.4,切向加速度 αr=50×0.8=40，法向加速度 ω^2r=100×0.8=80，合成为 √(1600+6400)=89.44 m/s^2，取三位有效数字 89.4。,high,multi
+theoremqa:test:334,5.93,每像素 3×1 字节，总量 1920×1080×3=6220800 字节；除以 1048576 得 5.9326 MiB，三位有效数字为 5.93。,high,multi
+theoremqa:test:337,7.01%,无套利：(1+s2)^2=(1+s1)(1+f)，f=(1.06)^2/1.05-1=0.070095，即 7.01%。,high,multi
+theoremqa:test:339,2002.08,"付款在 t=5,6,7，v=1/1.07，PV=1000(v^5+v^6+v^7)=1000(0.71299+0.66634+0.62275)=2002.08 美元。",high,multi
+theoremqa:test:350,105,"两球口味可重复、不计叠放顺序，口味组合数为 C(6+2-1,2)=C(7,2)=21；再乘 5 种蛋筒得 21×5=105。",medium,multi
+theoremqa:test:355,3,"即求 Ramsey 数 R(3,2)=3：3 点图若无长为 2 的独立集则三点两两相邻而含三角形；2 点取 K2 为反例，故最小为 3。",high,multi
+theoremqa:test:367,1,"W(t)~N(0,t)，故 E[e^{iW(t)}]=e^{-t/2}，M(t)=e^{iW(t)+t/2}；利用增量独立与 E[e^{i(Wt-Ws)}]=e^{-(t-s)/2} 得 E[M(t)|Fs]=M(s)，是鞅，填 1。",high,multi
+theoremqa:test:386,26,欧拉公式 V-E+F=2，代入 V=15、E=39 得 F=2-15+39=26。,high,multi
+theoremqa:test:411,3,抽屉原理：1000 人分配到 365(或 366) 天，⌈1000/365⌉=3，故至少 3 人同一天生日。,high,multi
+theoremqa:test:429,600,买方边际产值 5(240-4x)，卖方边际成本 20x（成本 10x^2），准竞争令相等得 x=30，均衡毛皮价 p=20×30=600。,high,multi
+theoremqa:test:446,17,仿射化设矩形，AE=3、AB=20；梯形 AEFD 面积=(h/2)(3+DF)，另一半=(h/2)(37-DF)，相等解得 DF=17（即 DF=EB），验算两区均为 10h。,high,multi
+theoremqa:test:454,0,有限维 Banach 空间上任何线性算子都是有限秩从而紧的；A 非紧，故 H 必为无限维，填 0。,high,multi
+theoremqa:test:475,114.3,按Jacobson算法逐次更新：RTTs=64.97，RTTD=12.33，RTO=RTTs+4·RTTD=114.3ms。,medium,multi
+theoremqa:test:495,205,令x=7+11k，对8取余得3k≡6即k≡2 mod 8，x=29+88j；再对3取余得j≡2，故x=205，回代三余数为5、1、7。,high,multi
+theoremqa:test:498,0.572,冲突概率=1-0.65⁵-5×0.35×0.65⁴=0.571585，约0.572。,high,multi
+theoremqa:test:511,320,"1~5各占一个分量即5棵指定根的树，Moon公式 k·n^(n-k-1)=5·8^2=320；按6,7,8归属枚举求和亦得80+180+60=320。",high,multi
+theoremqa:test:534,8,每个是/否问题至多提供1比特，256个等可能值需log2(256)=8比特，用二分式提问8次可达下界。,high,multi
+theoremqa:test:540,3,对应边FA↔ZV、CD↔WY，相似比6/9=2/3，故ZV=12·(2/3)=8=3y-1，得y=3。,high,multi
+theoremqa:test:543,1,泰勒展开：e^(x^4/2)=1+x^4/2+O(x^8)，cos(x^2)=1-x^4/2+O(x^8)，分子=x^4+O(x^8)，极限为1。,high,multi
+theoremqa:test:550,250,千兆线速10^9 bit/s，2ms内传输2×10^6 bit=2.5×10^5字节，每帧1000字节，故毁坏250帧。,high,multi
+theoremqa:test:617,"[2,0]","可行域顶点(0,0),(0,1),(1,2),(2,0)，目标3x+y在(2,0)取最大值6。",high,multi
+theoremqa:test:650,5,约束0.10t+0.25s=1下最大化ts，拉格朗日乘子得两商品各花一半预算0.5，故t=0.5/0.10=5杯汽水2。,high,multi
+theoremqa:test:660,2/3,被积函数可分离，积分=(∫0^2 x dx)(∫0^1 y^2 dy)=2·(1/3)=2/3。,high,multi
+theoremqa:test:664,-42,按第一行展开：2(0·5-1·2)-4(3·5-1·1)+3(3·2-0·1)=-4-56+18=-42，sympy行列式校验一致。,high,multi
+theoremqa:test:666,1/12,"极坐标：θ∈[0,π/2]，r∈[0,cosθ]，积分=∫sinθcos³θ/3 dθ=1/12。",high,multi
+theoremqa:test:680,8,x=3+5a，对7取余5a≡5得a≡1 mod 7，x=8+35b；对3取余2b≡0得b≡0，最小正解x=8，验证余数2、3、1。,high,multi
+theoremqa:test:690,1.6%,CAPM必要收益=4%+1.8(12%-4%)=18.4%；实际收益=(60000-50000)/50000=20%；超额=20%-18.4%=1.6%。,high,multi
+theoremqa:test:698,9,"设kl=mn=p，令a=k+l,b=m+n：a+b=-3，e3=p(a+b)=-9故p=3；e2=2p+ab=11故ab=5；A=klmn=p^2=9，因式分解验证。",high,multi
+theoremqa:test:729,-154,对z求导并代入x=1，精确值约-153.5948，按三位有效数字取-154。,high,multi
+theoremqa:test:736,9,二阶差分6=2c得c=3；(b+c(4-1))=4得b=-5；a=1-3+5=1。f(t)=1-5t+3t^2，f(-1)=1+5+3=9，三点回代成立。,high,multi
+theoremqa:test:761,84,简单平面图边数上界3n-6=3·30-6=84，由极大平面图（三角剖分）可取到。,high,multi
+theoremqa:test:796,2.38,半长轴a=(8.75e7+5.26e9)/2 km=2.674e12 m，T=2π√(a³/GM)=2.384e9 s，故X=2.38。,high,multi
+theoremqa:test:799,0,若E可测，内正则与外正则给出sup_F m(F)=inf_G m(G)=m(E)，与题设严格小于矛盾，故E不可测，答0。,high,multi

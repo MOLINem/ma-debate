@@ -1,0 +1,159 @@
+[551] theoremqa:test:543
+Using Taylor's Approximation Theorem to show: What is $\lim_{x \to 0} \frac{e^\frac{x^4}{2}-\cos(x^2)}{x^4}$
+
+[552] theoremqa:test:55
+The dependence between adjacent n-blocks of a stationary process grows linearly with n. True or False?
+
+[553] theoremqa:test:550
+In a Gigabit Ethernet LAN, the average size of a frame is 1000 bytes. If a noise of 2ms occurs on the LAN, how many frames are destroyed?
+
+[554] theoremqa:test:563
+You throw a ball from your window $8.0 \mathrm{~m}$ above the ground. When the ball leaves your hand, it is moving at $10.0 \mathrm{~m} / \athrm{s}$ at an angle of $20^{\circ}$ below the horizontal. How far horizontally from your window will the ball hit the ground? Ignore air resistance. (Unit: m)
+
+[555] theoremqa:test:565
+The root of the equation x = (1 / 2) + sin x by using the iteration method: x_{k+1} = 1/2 + sin(x_k), x_0 = 1 correct to o six decimals is x = 1.497300. Determine the number of iteration steps required to reach the root by linear iteration. If the Aitken ∆2-process is used after three approximations are available, how many iterations are required?
+
+[556] theoremqa:test:567
+A Chord based distributed hash table (DHT) with 26 address space is used in a peer- to-peer file sharing network. There are currently 10 active peers in the network with node ID N1, N11, N15, N23, N31, N40, N45, N51, N60, and N63. Show all the target key (in ascending order, ignore the node's identifier itself) for N1.
+
+[557] theoremqa:test:571
+Derive the solution y = f(t) to the following IVP. $ty' - 2y = t^5sin(2t) - t^3 + 4t^4$, where $y(\pi) = 3\pi^4/2$. What is y(t) when $t=pi/2$.
+
+[558] theoremqa:test:574
+For any triangle ABC, we have sin(A) + sin(B) + sin(C) $\le$ 3\sqrt(3)/2, is this true or false?
+
+[559] theoremqa:test:576
+Let {N(t), t \in [0, \infty)} be a Poisson process with rate of $\lambda = 4$. Find it covariance function $C_N(t1, t2) for t1, t2 \in [0, \infy)$. What is C_N(2, 4)?
+
+[560] theoremqa:test:578
+Does r(t) = [8 - 4t^3, 2 + 5t^2, 9t^3] parametrize a line?
+
+[561] theoremqa:test:582
+Is the conditional entropy $H(X_0|X_n)$ non-decreasing with n for any Markov chain?
+
+[562] theoremqa:test:585
+Does the following series $\sum_{i=0}^{\infty} \frac{n-1}{n^3+1}$ converge?
+
+[563] theoremqa:test:586
+Given 2 colors whose HSI representations are given as follows: (a) $(pi, 0.3,0.5)$, (b) $(0.5 pi, 0.8,0.3)$, which color is brighter?
+
+[564] theoremqa:test:587
+If p is a prime number and a is an integer, what is (a^p  - a) mod p?
+
+[565] theoremqa:test:589
+Point charges q1=50μC and  q2=−25μC are placed 1.0 m apart. What is the force on a third charge q3=20μC placed midway between q1 and q2?
+
+[566] theoremqa:test:593
+Let S be the set of integers between 1 and 2^40 that contain two 1’s when written in base 2. What is the probability that a random integer from S is divisible by 9?
+
+[567] theoremqa:test:605
+Find all positive integers $n<2^{250}$ for which simultaneously $n$ divides $2^n$, $n-1$ divides $2^n-1$, and $n-2$ divides $2^n - 2$. Return all positive integers as an ascending list.
+
+[568] theoremqa:test:609
+Consider the following graph, with links costs listed, and assume we are using shortest-path (or lowest-cost) routing, and that routing has equilibrated to a constant set of routing tables. The routing algorithm uses poisoned reverse, advertising an infinite weight for the poisoned paths. is the distance that B advertise to C infinity?
+
+[569] theoremqa:test:616
+Is 10 a quadratic residue modulo 19? Use Gauss's Lemma to answer it.
+
+[570] theoremqa:test:617
+Solve the following linear programming problems: maximize 3x + y subject to (1) -x + y <= 1, (2) 2x + y <= 4, (3) x>= 0 and y >= 0. What's [x, y] for the optimal solution?
+
+[571] theoremqa:test:632
+For a $1,000 investment, what is the future value of the investment if the interest rate is 8% compounded annually for 3 years?
+
+[572] theoremqa:test:649
+An ordinary deck of cards containing 26 red cards and 26 black cards is shuffled and dealt out one card at a time without replacement. Let $X_i$ be the color of the $i$th card. Compute $H(X_1,X_2,\ldots,X_{52})$ in bits.
+
+[573] theoremqa:test:650
+Each day Paul, who is in third grade, eats lunch at school. He likes only Twinkies (t) and soda (s), and these provide him a utility of utility = U(t,s) = \sqrt{ts}. If Twinkies cost $0.10 each and soda costs $0.25 per cup, Paul's mom gives him $1, how many Twinkies should Paul buy to maximize utility?
+
+[574] theoremqa:test:660
+Compute the integral $\iint_D xy^2 dA$, where $D$ is the rectangle defined by 0 <= x <= 2 and 0 <= y <= 1.
+
+[575] theoremqa:test:664
+For matrix A = [[2, 4, 3], [3, 0, 1], [1, 2, 5]], what is its determinant?
+
+[576] theoremqa:test:666
+Passing to polar coordinates, calculate the double integral $\iint_S ydxdy$ with $y$ > 0, where S is a semicircle of a diameter 1 with center at point C(1/2, 0) above the X axis.
+
+[577] theoremqa:test:67
+If there exists an ordered numbering of the nodes such that for each node there are no links going to a lower-numbered node, then there are no directed cycles in a directed graph. True or false?
+
+[578] theoremqa:test:673
+A linear learning machine based on the kernel $k(x,x')=f(x)f(x')$ will always find a solution proportional to $f(x)$. True or false?
+
+[579] theoremqa:test:680
+Find the smallest positive integer that leaves a remainder of 2 when divided by 3, a remainder of 3 when divided by 5, and a remainder of 1 when divided by 7.
+
+[580] theoremqa:test:688
+Portfolio | Portfolio 1 | Portfolio 2 | Portfolio 3
+Expected Portfolio Return |  5.3% | 6.5% | 7.2%
+Portfolio Standard Deviation | 8.2% | 9.1% | 10.1%
+
+If we use Roy's safety-first criterion to decide with portfolio is optimal, with a threshold return of 5%. Is portfolio 2 the optimal one? Answer True or False.
+
+[581] theoremqa:test:690
+Suppose we are given the following information. Use this information to calculate abnormal return. Rf: 4%
+Rm: 12%
+Beta of the Portfolio: 1.8
+Beginning Value of Portfolio: $50,000
+Ending Value of Portfolio: $60,000
+What is the abnormal return?
+
+[582] theoremqa:test:697
+You have a coin and you would like to check whether it is fair or biased. More specifically, let $\theta$ be the probability of heads, $\theta = P(H)$. Suppose that you need to choose between the following hypotheses: H_0 (null hypothesis): The coin is fair, i.e. $\theta = \theta_0 = 1 / 2$. H_1 (the alternative hypothesis): The coin is not fair, i.e. $\theta > 1 / 2$. We toss 100 times and observe 60 heads. Can we reject H_0 at significance level $\alpha = 0.05$?
+
+[583] theoremqa:test:698
+If the quartic x^4 + 3x^3 + 11x^2 + 9x + A has roots k, l, m, and n such that kl = mn, find A.
+
+[584] theoremqa:test:705
+The difference equation of a digital system is given by $$ y[n]=8 x[n]+2 x[n-1]-x[n-2], $$ where $x[n]$ and $y[n]$ are, respectively the current samples of the input and the output signals of the system. Determine if the system is a FIR.
+
+[585] theoremqa:test:708
+A bird is lost in a 3 by 3 by 3 cubical maze. The bird flies from room to room going to adjoining rooms with equal probability through each of the walls. To be specific, the corner rooms have 3 exits. What is the entropy rate of this random walk? Use base 2 logarithm and return the entropy rate in bits.
+
+[586] theoremqa:test:729
+If z = \frac{1 + e^{-2x}}{x + tan(12x)}, what's the derivative of $\frac{\partial z}{\partial x}$ at $x = 1$.
+
+[587] theoremqa:test:736
+Suppose the graph of a polynomial f(t) = a + bt + ct^2 passes through points (1, -1), (2, 3), and (3, 13). What is f(-1)?
+
+[588] theoremqa:test:738
+H(z) = $\int_0^1 e^{-z^2 t^2} dt$, what is H'(1)?
+
+[589] theoremqa:test:761
+What's the maximum number of edges in a simple planar graph with 30 vertices?
+
+[590] theoremqa:test:776
+In a particular semiconductor device, electrons that are accelerated through a potential of 5 V attempt to tunnel through a barrier of width 0.8 nm and height 10 V. What fraction of the electrons are able to tunnel through the barrier if the potential is zero outside the barrier?
+
+[591] theoremqa:test:785
+Which of the following matrices takes any vector $v$ and projects it onto the space spanned by the columns of $\Phi$? (a) $(\Phi^T\Phi)^{-1}$. (b) $\Phi(\Phi^T\Phi)^{-1}$. (c) $\Phi(\Phi^T\Phi)^{-1}\Phi^T$. (d) $\Phi^T(\Phi^T\Phi)^{-1}\Phi^T$.
+
+[592] theoremqa:test:791
+what is the value of \int_a^b \frac{dx}{\sqrt{(x-a)(b-x)}}? Round the answer to the thousands decimal.
+
+[593] theoremqa:test:796
+Comet Halley moves in an elongated elliptical orbit around the sun (Fig. 13.20). Its distances from the sun at perihelion and aphelion are $8.75 \times 10^7 km$ and $5.26 \times 10^9 km$, respectively. The orbital period is X * 10^9 s. What is X?
+
+[594] theoremqa:test:799
+Denote m(\cdot) to be Lebesgue measure. Given a point set E. Suppose for any closed set F and open set G with F \subset E \subset G, it holds $\sup _F {m(F)}<\inf _G {m(G)}$. Is set E Lebesgue measurable? Answer 1 for yes and 0 for no. Return the number
+
+[595] theoremqa:test:83
+Is the Fourier transform of the signal x(t)=(1-e^{-|t|})[u(t+1)-u(t-1)] real?
+
+[596] theoremqa:test:91
+If a stock pays a $5 dividend this year, and the dividend has been growing 6% annually, what will be the stock’s intrinsic value, assuming a required rate of return of 12%?
+
+[597] theoremqa:test:93
+In Image processing, opening is a process in which first dilation operation is performed and then erosion operation is performed. Is it true?
+
+[598] theoremqa:test:94
+Determine the number of positive real zero of the given function: $f(x)=x^5+4*x^4-3x^2+x-6$.
+
+[599] theoremqa:test:95
+Consider a source X with a distortion measure $d(x, \hat{x})$ that satisfies the following property: all columns of the distortion matrix are permutations of the set $\{d_1, d_2, \ldots, d_m\}$. The function $\phi(D) = \max_{b:\sum_{i=1}^m p_i d_i \leq D} H(p)$ is concave. True or False?
+
+[600] theoremqa:test:97
+Fig. Q4 shows the contour of an object. Represent it with an 8-directional chain code. The resultant chain code should be normalized with respect to the starting point of the chain code. Represent the answer as a list with each digit as a element.
+

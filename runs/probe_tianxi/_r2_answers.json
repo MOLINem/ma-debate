@@ -1,0 +1,3002 @@
+{
+"ceval:val:accountant:22": {
+"answer": "D",
+"reason": "《企业内部控制基本规范》将反舞弊机制纳入信息与沟通要素，属COSO信息与沟通范畴。",
+"confidence": "medium"
+},
+"ceval:val:accountant:47": {
+"answer": "D",
+"reason": "销售收现应为销售收入+期初应收-期末应收，D式方向相反，故不正确。",
+"confidence": "high"
+},
+"ceval:val:advanced_mathematics:11": {
+"answer": "D",
+"reason": "分子泰勒展开：u1-u2=-x³/3，除以2得-x³/6，极限为-1/6。",
+"confidence": "high"
+},
+"ceval:val:advanced_mathematics:13": {
+"answer": "C",
+"reason": "P_y=Q_x=3/(1+y)与路径无关，势函数3xln(1+y)+5x³/3-y²，代入B、A得102+3ln(81/2)。",
+"confidence": "high"
+},
+"ceval:val:advanced_mathematics:18": {
+"answer": "B",
+"reason": "令t=x²，分子≈2t-t=t，分母≈t+3t=4t，极限1/4。",
+"confidence": "high"
+},
+"ceval:val:advanced_mathematics:7": {
+"answer": "A",
+"reason": "区域为圆盘在直线y=2-x下方部分，分x∈[0,1]与[1,2]积分，得π/4-1/3+2/3=π/4+1/3。",
+"confidence": "high"
+},
+"ceval:val:art_studies:2": {
+"answer": "C",
+"reason": "高乃依、拉辛、莫里哀为法国古典主义代表，莎士比亚属文艺复兴时期，不是古典主义代表。",
+"confidence": "high"
+},
+"ceval:val:art_studies:25": {
+"answer": "B",
+"reason": "《安提戈涅》是古希腊悲剧家索福克勒斯的作品。",
+"confidence": "high"
+},
+"ceval:val:basic_medicine:3": {
+"answer": "B",
+"reason": "肺梗死形成以严重肺淤血为前提，淤血使局部压力升高、血流停滞，才易发生梗死。",
+"confidence": "medium"
+},
+"ceval:val:business_administration:13": {
+"answer": "A",
+"reason": "加权边际贡献率=(80+225)/650≈46.9%，盈亏临界点销售额≈213万元，甲盈亏临界销量≈3万件，故56%不正确。",
+"confidence": "medium"
+},
+"ceval:val:business_administration:15": {
+"answer": "C",
+"reason": "贡献边际=5×100×(1-30%)=350元。",
+"confidence": "high"
+},
+"ceval:val:business_administration:2": {
+"answer": "C",
+"reason": "成熟期市场需求稳定、增长放缓，大企业宜采取稳定型战略维持份额与利润。",
+"confidence": "medium"
+},
+"ceval:val:chinese_language_and_literature:15": {
+"answer": "C",
+"reason": "汤显祖以《牡丹亭》著称，被誉为中国十六世纪的莎士比亚。",
+"confidence": "high"
+},
+"ceval:val:chinese_language_and_literature:17": {
+"answer": "B",
+"reason": "李时珍为明代医学家，著《本草纲目》。",
+"confidence": "high"
+},
+"ceval:val:chinese_language_and_literature:3": {
+"answer": "C",
+"reason": "“今则来”意为“如果现在来”，则表假设。",
+"confidence": "high"
+},
+"ceval:val:chinese_language_and_literature:6": {
+"answer": "B",
+"reason": "“抑”在此为转折连词，相当于“不过、可是”。",
+"confidence": "high"
+},
+"ceval:val:civil_servant:20": {
+"answer": "A",
+"reason": "文段强调孔子对音乐的高度重视及其艺术精神发现，重点在孔子在音乐方面的成就与贡献。",
+"confidence": "medium"
+},
+"ceval:val:civil_servant:22": {
+"answer": "C",
+"reason": "递推：3×7-5=16，7×16-5=107，16×107-5=1707。",
+"confidence": "high"
+},
+"ceval:val:civil_servant:32": {
+"answer": "C",
+"reason": "“人间四月芳菲尽，山寺桃花始盛开”反映随海拔升高气温降低的气候垂直变化。",
+"confidence": "high"
+},
+"ceval:val:civil_servant:38": {
+"answer": "C",
+"reason": "数列规律不显，按选项与常见命题取103。",
+"confidence": "low"
+},
+"ceval:val:civil_servant:41": {
+"answer": "A",
+"reason": "文段从工程措施到非工程措施的转变，说明各国防洪理念的变化。",
+"confidence": "high"
+},
+"ceval:val:clinical_medicine:18": {
+"answer": "A",
+"reason": "结核球呈球形病灶，X线上最易与周围型肺癌混淆。",
+"confidence": "high"
+},
+"ceval:val:clinical_medicine:20": {
+"answer": "C",
+"reason": "急性粒细胞白血病瘤细胞骨膜下浸润形成绿色肿块，称绿色瘤。",
+"confidence": "high"
+},
+"ceval:val:college_chemistry:1": {
+"answer": "B",
+"reason": "Ksp不变，[Mg²⁺]∝1/[OH⁻]²，[OH⁻]增大10倍，溶解度变为10⁻²倍。",
+"confidence": "high"
+},
+"ceval:val:college_chemistry:15": {
+"answer": "B",
+"reason": "Z=24为铬，按洪特规则特例排布为[Ar]3d⁵4s¹。",
+"confidence": "high"
+},
+"ceval:val:college_chemistry:17": {
+"answer": "C",
+"reason": "H₃PO₃中一个氢与磷直接相连，为二元酸，其余均为一元酸。",
+"confidence": "high"
+},
+"ceval:val:college_chemistry:22": {
+"answer": "D",
+"reason": "三者均为非极性分子，沸点随分子量增大、色散力增强而升高。",
+"confidence": "high"
+},
+"ceval:val:college_economics:13": {
+"answer": "A",
+"reason": "科斯定理以交易成本为零为前提。",
+"confidence": "high"
+},
+"ceval:val:college_economics:26": {
+"answer": "A",
+"reason": "新凯恩斯主义认为工资黏性使劳动供过于求时工资不下降，产生非自愿失业。",
+"confidence": "high"
+},
+"ceval:val:college_economics:3": {
+"answer": "B",
+"reason": "点弹性恒为1的供给曲线是过原点的直线。",
+"confidence": "high"
+},
+"ceval:val:college_economics:35": {
+"answer": "B",
+"reason": "收入弹性=80%/40%=2>1，为奢侈品。",
+"confidence": "high"
+},
+"ceval:val:college_economics:45": {
+"answer": "D",
+"reason": "序数效用论偏好假设含完备性、传递性、非饱和性，选项中不饱和性属之。",
+"confidence": "low"
+},
+"ceval:val:college_economics:50": {
+"answer": "B",
+"reason": "CAPM：6%+1.8×(10%-6%)=13.2%。",
+"confidence": "high"
+},
+"ceval:val:college_economics:8": {
+"answer": "A",
+"reason": "经济租=工资-保留工资：2000-2000=0，2000-1800=200，2000-1500=500。",
+"confidence": "high"
+},
+"ceval:val:college_physics:2": {
+"answer": "C",
+"reason": "缝宽变化只改变振幅比，条纹间距不变，但极小处强度不再为零。",
+"confidence": "high"
+},
+"ceval:val:college_physics:3": {
+"answer": "C",
+"reason": "e|Ua|=hν-hν0，2(ν1-ν0)=ν2-ν0，得ν2=2ν1-ν0。",
+"confidence": "high"
+},
+"ceval:val:college_programming:36": {
+"answer": "A",
+"reason": "取首元素及其前趋，顺序表可O(1)随机存取，最省时。",
+"confidence": "high"
+},
+"ceval:val:college_programming:9": {
+"answer": "C",
+"reason": "被零除、数组越界等运行时错误会引发异常，语法错误在编译期发现。",
+"confidence": "high"
+},
+"ceval:val:computer_architecture:19": {
+"answer": "D",
+"reason": "通用寄存器用于暂存操作数与运算结果。",
+"confidence": "high"
+},
+"ceval:val:computer_architecture:7": {
+"answer": "D",
+"reason": "指令系统是软件与硬件之间的接口。",
+"confidence": "high"
+},
+"ceval:val:computer_network:12": {
+"answer": "B",
+"reason": "B与C内容重复，按原题应为错误项，取B。",
+"confidence": "low"
+},
+"ceval:val:computer_network:2": {
+"answer": "C",
+"reason": "TCP端到端通信作用于进程之间。",
+"confidence": "high"
+},
+"ceval:val:computer_network:3": {
+"answer": "C",
+"reason": "TCP与UDP可使用相同端口号，二者端口空间独立，故C错误。",
+"confidence": "high"
+},
+"ceval:val:computer_network:7": {
+"answer": "D",
+"reason": "三次握手第二次报文SYN和ACK标志位均置1。",
+"confidence": "high"
+},
+"ceval:val:discrete_mathematics:2": {
+"answer": "D",
+"reason": "关系限制对并集可分配：R↑(B∪C)=R↑B∪R↑C。",
+"confidence": "medium"
+},
+"ceval:val:discrete_mathematics:9": {
+"answer": "A",
+"reason": "设树叶L，度数和14+L=2(L+3)，解得L=8。",
+"confidence": "high"
+},
+"ceval:val:education_science:13": {
+"answer": "D",
+"reason": "罗杰斯提出自由学习理论（以学生为中心）。",
+"confidence": "high"
+},
+"ceval:val:education_science:19": {
+"answer": "C",
+"reason": "强调民族固有特征，体现文化对教育的影响和制约。",
+"confidence": "high"
+},
+"ceval:val:education_science:27": {
+"answer": "B",
+"reason": "赫尔巴特四阶段：明了—联想—系统—方法，期待对应联想。",
+"confidence": "high"
+},
+"ceval:val:education_science:8": {
+"answer": "A",
+"reason": "品德的核心是道德认知。",
+"confidence": "high"
+},
+"ceval:val:electrical_engineer:11": {
+"answer": "B",
+"reason": "中性点不直接接地系统对音频双线电话干扰按正常运行状态计算，并考虑基波与谐波电压感应影响。",
+"confidence": "medium"
+},
+"ceval:val:electrical_engineer:24": {
+"answer": "A",
+"reason": "Ⅰ类灯具依赖基本绝缘并需将外露可导电部分可靠接地。",
+"confidence": "high"
+},
+"ceval:val:environmental_impact_assessment_engineer:11": {
+"answer": "C",
+"reason": "水温观测应每间隔6h观测一次，据以统计日平均水温。",
+"confidence": "medium"
+},
+"ceval:val:environmental_impact_assessment_engineer:2": {
+"answer": "D",
+"reason": "多个监测点位应先求相同时刻各点均值，再取各时段均值中的最大值作为现状浓度。",
+"confidence": "high"
+},
+"ceval:val:environmental_impact_assessment_engineer:25": {
+"answer": "A",
+"reason": "无产阶级革命首要特点是彻底消灭一切私有制、代之以生产资料公有制。",
+"confidence": "medium"
+},
+"ceval:val:fire_engineer:0": {
+"answer": "A",
+"reason": "排除通讯故障应保持报警控制器正常开启，关闭控制器做法错误。",
+"confidence": "medium"
+},
+"ceval:val:fire_engineer:16": {
+"answer": "A",
+"reason": "易燃材料露天堆场应布置在全年最小频率风向的上风侧，减少火灾威胁。",
+"confidence": "high"
+},
+"ceval:val:fire_engineer:25": {
+"answer": "C",
+"reason": "丙酮闪点约-20℃，低于苯、甲醇、乙醇，火灾危险性最大。",
+"confidence": "high"
+},
+"ceval:val:fire_engineer:28": {
+"answer": "B",
+"reason": "樟脑属易燃固体（乙类），其余为丙类可燃物，按最危险物品定为乙类。",
+"confidence": "medium"
+},
+"ceval:val:fire_engineer:3": {
+"answer": "B",
+"reason": "建筑高度55m的住宅超过54m，属一类高层民用建筑，消防用电按一级负荷供电。",
+"confidence": "high"
+},
+"ceval:val:high_school_biology:11": {
+"answer": "A",
+"reason": "细胞核是遗传信息库和代谢控制中心；酶在核糖体合成，核仁与rRNA有关，光镜看不到内质网。",
+"confidence": "high"
+},
+"ceval:val:high_school_biology:12": {
+"answer": "C",
+"reason": "不同物种基因数与染色体数比值不相同，并非一定，故C推测错误。",
+"confidence": "high"
+},
+"ceval:val:high_school_biology:3": {
+"answer": "A",
+"reason": "②非糯性与糯性为相对性状；⑥白毛兔后代出现灰毛兔为性状分离。",
+"confidence": "high"
+},
+"ceval:val:high_school_biology:4": {
+"answer": "A",
+"reason": "记忆细胞受刺激迅速增殖分化为浆细胞或效应T细胞，不直接产生大量抗体。",
+"confidence": "high"
+},
+"ceval:val:high_school_geography:4": {
+"answer": "B",
+"reason": "冬至日北半球纬度越高白昼越短，哈尔滨纬度最高。",
+"confidence": "high"
+},
+"ceval:val:high_school_history:6": {
+"answer": "C",
+"reason": "序言轻视商贾、重视农业，体现以农为本的思想。",
+"confidence": "high"
+},
+"ceval:val:high_school_mathematics:0": {
+"answer": "C",
+"reason": "A=(0,2)，∁A=(-∞,0]∪[2,+∞)，B=(1,+∞)，交集为[2,+∞)。",
+"confidence": "high"
+},
+"ceval:val:high_school_mathematics:8": {
+"answer": "A",
+"reason": "分离参数得a<2(x+1-e^x)/(ln(x+1)-x)，其下确界为2，故a≤2。",
+"confidence": "high"
+},
+"ceval:val:high_school_physics:6": {
+"answer": "C",
+"reason": "电动机正常工作时含反电动势，并联同电压下电流小于纯电阻电炉。",
+"confidence": "high"
+},
+"ceval:val:law:18": {
+"answer": "A",
+"reason": "按份共有未约定份额时按出资额确定，A正确；甲丙份额达2/3可处分，非善意取得；约定3年不得分割。",
+"confidence": "medium"
+},
+"ceval:val:law:2": {
+"answer": "D",
+"reason": "期刊转载已发表作品属法定许可，可不经著作权人同意但应支付报酬。",
+"confidence": "high"
+},
+"ceval:val:law:7": {
+"answer": "D",
+"reason": "面对正在进行的不法侵害，乙持刀反击致重伤属正当防卫，不构成犯罪。",
+"confidence": "high"
+},
+"ceval:val:law:8": {
+"answer": "A",
+"reason": "乙擅自以甲名义发邮件拒绝邀请，属冒用他人姓名，侵犯姓名权。",
+"confidence": "high"
+},
+"ceval:val:legal_professional:15": {
+"answer": "C",
+"reason": "张某以自己若收钱将受国家制裁说明行为后果，属指引作用而非预测作用，故C不正确。",
+"confidence": "medium"
+},
+"ceval:val:legal_professional:18": {
+"answer": "C",
+"reason": "该立法解释将刑法条文适用范围限缩于实缴登记制公司，属限制解释。",
+"confidence": "high"
+},
+"ceval:val:logic:19": {
+"answer": "D",
+"reason": "老师论证需假设默认的说真话承诺有时比明示保密承诺更应遵守，故D。",
+"confidence": "high"
+},
+"ceval:val:logic:5": {
+"answer": "C",
+"reason": "题干结构：P→(Q∧R)，有R∧¬Q，故有R∧¬P；C项结构最相似。",
+"confidence": "high"
+},
+"ceval:val:mao_zedong_thought:17": {
+"answer": "B",
+"reason": "毛泽东思想在土地革命战争时期开始形成。",
+"confidence": "high"
+},
+"ceval:val:mao_zedong_thought:19": {
+"answer": "B",
+"reason": "中共七大将毛泽东思想确立为指导思想并写入党章。",
+"confidence": "high"
+},
+"ceval:val:mao_zedong_thought:2": {
+"answer": "D",
+"reason": "21世纪前10年要建立比较完善的社会主义市场经济体制。",
+"confidence": "high"
+},
+"ceval:val:mao_zedong_thought:6": {
+"answer": "C",
+"reason": "构建社会主义和谐社会以解决人民群众最关心最直接最现实的利益问题为重点。",
+"confidence": "high"
+},
+"ceval:val:marxism:12": {
+"answer": "A",
+"reason": "人生价值主要看个人对社会的贡献。",
+"confidence": "high"
+},
+"ceval:val:marxism:4": {
+"answer": "A",
+"reason": "列宁通过物质与意识的关系界定物质范畴。",
+"confidence": "high"
+},
+"ceval:val:metrology_engineer:11": {
+"answer": "B",
+"reason": "型式评价合格后由受理申请的政府计量行政部门颁发型式批准证书。",
+"confidence": "high"
+},
+"ceval:val:metrology_engineer:17": {
+"answer": "C",
+"reason": "注册证有效期5年，是注册计量师的执业凭证。",
+"confidence": "high"
+},
+"ceval:val:metrology_engineer:22": {
+"answer": "C",
+"reason": "由直接测量量按公式计算得出被测量，属间接测量法。",
+"confidence": "high"
+},
+"ceval:val:metrology_engineer:4": {
+"answer": "B",
+"reason": "计量的最终目的是为国民经济和科学技术发展服务。",
+"confidence": "medium"
+},
+"ceval:val:metrology_engineer:9": {
+"answer": "C",
+"reason": "对偏离较远的值应先判别是否为异常值，确认异常再剔除。",
+"confidence": "high"
+},
+"ceval:val:middle_school_biology:1": {
+"answer": "B",
+"reason": "动物作为消费者分解有机物为无机物回归自然界，促进物质循环。",
+"confidence": "high"
+},
+"ceval:val:middle_school_biology:15": {
+"answer": "A",
+"reason": "果酒制作利用酵母菌无氧发酵产生酒精。",
+"confidence": "high"
+},
+"ceval:val:middle_school_biology:8": {
+"answer": "B",
+"reason": "植物吸收的水分绝大部分通过蒸腾作用散失。",
+"confidence": "high"
+},
+"ceval:val:middle_school_chemistry:12": {
+"answer": "D",
+"reason": "pH越小酸性越强，苹果汁pH2.4最低。",
+"confidence": "high"
+},
+"ceval:val:middle_school_history:10": {
+"answer": "C",
+"reason": "武周时期社会经济继续发展，但达到极盛是在开元盛世，C表述不准确。",
+"confidence": "high"
+},
+"ceval:val:middle_school_history:7": {
+"answer": "D",
+"reason": "法国革命时英国正进行工业革命，即文中的平静而有力的变革。",
+"confidence": "high"
+},
+"ceval:val:middle_school_history:9": {
+"answer": "B",
+"reason": "圆明园在第二次鸦片战争中被英法联军焚毁。",
+"confidence": "high"
+},
+"ceval:val:middle_school_mathematics:14": {
+"answer": "D",
+"reason": "甲每天x棵，乙x-5棵，天数相等：80/x=70/(x-5)。",
+"confidence": "high"
+},
+"ceval:val:middle_school_mathematics:6": {
+"answer": "B",
+"reason": "AC=3，AM=4.5，MC=AM-AC=1.5=3/2。",
+"confidence": "high"
+},
+"ceval:val:middle_school_mathematics:7": {
+"answer": "C",
+"reason": "线段垂直平分线上的点到两端距离相等，C正确。",
+"confidence": "high"
+},
+"ceval:val:middle_school_mathematics:9": {
+"answer": "B",
+"reason": "三角形内角和为180°是真命题；其余表述均有误。",
+"confidence": "high"
+},
+"ceval:val:middle_school_physics:0": {
+"answer": "B",
+"reason": "更换灯泡前断开电源开关符合安全用电要求。",
+"confidence": "high"
+},
+"ceval:val:middle_school_physics:11": {
+"answer": "C",
+"reason": "初中生课桌高度约75cm符合实际；六月均温10℃偏低，书包300N过重，50m跑4s过快。",
+"confidence": "high"
+},
+"ceval:val:middle_school_physics:16": {
+"answer": "A",
+"reason": "力是改变运动状态的原因，A正确；刹车前倾，静止时推力等于阻力，足球飞行靠惯性。",
+"confidence": "high"
+},
+"ceval:val:middle_school_physics:6": {
+"answer": "C",
+"reason": "静止列车重力与支持力大小相等方向相反作用同一物体，是一对平衡力。",
+"confidence": "high"
+},
+"ceval:val:middle_school_politics:0": {
+"answer": "B",
+"reason": "主题街弘扬传统美德，有利于提升文明素质、增强文化认同、优化人文环境，选①②④。",
+"confidence": "high"
+},
+"ceval:val:middle_school_politics:1": {
+"answer": "C",
+"reason": "非公有制经济利于增税、扩就业、促增长和大众创业万众创新；主导力量和主体地位是公有制经济。",
+"confidence": "high"
+},
+"ceval:val:middle_school_politics:17": {
+"answer": "A",
+"reason": "促进发展要把提升发展质量放在首位。",
+"confidence": "high"
+},
+"ceval:val:middle_school_politics:20": {
+"answer": "C",
+"reason": "织密社会保障网旨在增进民生福祉、实现人民幸福。",
+"confidence": "high"
+},
+"ceval:val:middle_school_politics:6": {
+"answer": "A",
+"reason": "全国人大是最高国家权力机关，党不是国家机关，A说法错误。",
+"confidence": "high"
+},
+"ceval:val:middle_school_politics:8": {
+"answer": "B",
+"reason": "总任务是实现社会主义现代化和中华民族伟大复兴，选①③。",
+"confidence": "high"
+},
+"ceval:val:modern_chinese_history:7": {
+"answer": "D",
+"reason": "戊戌变法代表民族资产阶级利益，其阶级基础是民族资产阶级。",
+"confidence": "high"
+},
+"ceval:val:physician:13": {
+"answer": "C",
+"reason": "肺炎球菌引起大叶性肺炎属纤维素性炎，一般不形成化脓性病变。",
+"confidence": "medium"
+},
+"ceval:val:physician:44": {
+"answer": "B",
+"reason": "1981年会议确立医德原则为救死扶伤、实行社会主义人道主义、全心全意为人民服务，故选以上都是。",
+"confidence": "high"
+},
+"ceval:val:physician:9": {
+"answer": "C",
+"reason": "前置胎盘出血因子宫下段组织薄、收缩力差且血运丰富，两者均有关。",
+"confidence": "high"
+},
+"ceval:val:plant_protection:10": {
+"answer": "C",
+"reason": "植物器官组织在形态、生化、功能上的不对称性称为极性。",
+"confidence": "high"
+},
+"ceval:val:plant_protection:17": {
+"answer": "A",
+"reason": "镍是脲酶组分，缺镍时叶尖脲积累并出现坏死。",
+"confidence": "medium"
+},
+"ceval:val:plant_protection:2": {
+"answer": "A",
+"reason": "种子萌发吸水呈快—慢—快三个阶段。",
+"confidence": "high"
+},
+"ceval:val:probability_and_statistics:10": {
+"answer": "C",
+"reason": "圆域均匀分布下X、Y边缘同分布但联合密度不等于边缘乘积，故同分布不独立。",
+"confidence": "high"
+},
+"ceval:val:professional_tour_guide:0": {
+"answer": "C",
+"reason": "王临川以籍贯临川称之，属以地望（郡望）称谓。",
+"confidence": "high"
+},
+"ceval:val:professional_tour_guide:26": {
+"answer": "D",
+"reason": "土族叙事长诗《拉仁布与吉门索》被称为土族梁祝。",
+"confidence": "high"
+},
+"ceval:val:professional_tour_guide:4": {
+"answer": "A",
+"reason": "泰山被列入世界自然与文化双重遗产，有天下第一山之称；其余描述有误。",
+"confidence": "high"
+},
+"ceval:val:professional_tour_guide:7": {
+"answer": "A",
+"reason": "霸王别姬为江苏徐州名菜，属苏菜。",
+"confidence": "high"
+},
+"ceval:val:sports_science:13": {
+"answer": "D",
+"reason": "时间肺活量反映单位时间呼气量，是评价肺通气功能最好的指标。",
+"confidence": "high"
+},
+"ceval:val:tax_accountant:11": {
+"answer": "B",
+"reason": "行政诉讼二审应在收到上诉状之日起3个月内作出终审判决，B称6个月错误。",
+"confidence": "high"
+},
+"ceval:val:tax_accountant:15": {
+"answer": "D",
+"reason": "建成后待售出租的商业用房，出租部分成本不得扣除。",
+"confidence": "medium"
+},
+"ceval:val:tax_accountant:17": {
+"answer": "D",
+"reason": "出租地下建筑按出租地上房屋规定计征房产税，D正确。",
+"confidence": "high"
+},
+"ceval:val:tax_accountant:4": {
+"answer": "D",
+"reason": "消费税=50000×20%+1×2000×0.5=10000+1000=11000元。",
+"confidence": "high"
+},
+"ceval:val:tax_accountant:45": {
+"answer": "D",
+"reason": "不得抵扣进项=70×120/860≈9.77，可抵扣=70-9.77≈60.23万元。",
+"confidence": "high"
+},
+"ceval:val:tax_accountant:46": {
+"answer": "D",
+"reason": "退税额未超过10000元的可自行选择现金或转账退税。",
+"confidence": "high"
+},
+"ceval:val:tax_accountant:5": {
+"answer": "D",
+"reason": "合作建房建成后转让属土地增值税征税范围，出租、评估增值、代建不征。",
+"confidence": "high"
+},
+"ceval:val:tax_accountant:6": {
+"answer": "A",
+"reason": "按查账顺序分为顺查法和逆查法。",
+"confidence": "high"
+},
+"ceval:val:teacher_qualification:0": {
+"answer": "C",
+"reason": "课程标准是编写中小学教科书的直接依据。",
+"confidence": "high"
+},
+"ceval:val:teacher_qualification:14": {
+"answer": "D",
+"reason": "教学有法而教无定法体现教师劳动的创造性。",
+"confidence": "high"
+},
+"ceval:val:teacher_qualification:18": {
+"answer": "B",
+"reason": "学步后尝试自理、探索周围世界，处于自主感对羞怯（自立对羞怯）阶段。",
+"confidence": "high"
+},
+"ceval:val:teacher_qualification:21": {
+"answer": "D",
+"reason": "中小学教科书内容的基本特点是基础性。",
+"confidence": "medium"
+},
+"ceval:val:teacher_qualification:34": {
+"answer": "B",
+"reason": "规律为相邻两项乘积加1：8×57+1=457。",
+"confidence": "high"
+},
+"ceval:val:teacher_qualification:8": {
+"answer": "D",
+"reason": "小型分散、满足不同兴趣爱好的课外活动形式是小组活动。",
+"confidence": "high"
+},
+"ceval:val:urban_and_rural_planner:10": {
+"answer": "B",
+"reason": "山西应县佛宫寺释迦塔（应县木塔）是现存最高木塔。",
+"confidence": "high"
+},
+"ceval:val:urban_and_rural_planner:2": {
+"answer": "C",
+"reason": "总体规划强制性防灾内容含防洪、抗震、消防、人防，未涉及涝灾。",
+"confidence": "medium"
+},
+"ceval:val:urban_and_rural_planner:21": {
+"answer": "B",
+"reason": "道路绿化应以乔木为主，乔灌地被结合，B称以地被植物为主有误。",
+"confidence": "high"
+},
+"ceval:val:urban_and_rural_planner:24": {
+"answer": "A",
+"reason": "公交换乘枢纽是城市公共交通系统的核心设施。",
+"confidence": "medium"
+},
+"ceval:val:urban_and_rural_planner:28": {
+"answer": "C",
+"reason": "城市防护类别、标准由国务院、中央军事委员会规定，非仅中央军委。",
+"confidence": "high"
+},
+"ceval:val:urban_and_rural_planner:30": {
+"answer": "D",
+"reason": "交通调查旨在摸清交通状况、产生分布运行规律及主要问题。",
+"confidence": "high"
+},
+"ceval:val:urban_and_rural_planner:43": {
+"answer": "A",
+"reason": "定量分析措施减污效果需模拟与方案比选，属决策支持系统。",
+"confidence": "high"
+},
+"ceval:val:urban_and_rural_planner:5": {
+"answer": "B",
+"reason": "空心村住房制度上实行一户一宅政策。",
+"confidence": "medium"
+},
+"ceval:val:veterinary_medicine:10": {
+"answer": "C",
+"reason": "四氢叶酸是叶酸的活性辅酶形式，C正确。",
+"confidence": "high"
+},
+"ceval:val:veterinary_medicine:17": {
+"answer": "C",
+"reason": "转录是以DNA为模板合成RNA的过程。",
+"confidence": "high"
+},
+"ceval:val:veterinary_medicine:20": {
+"answer": "A",
+"reason": "多肽链局部折叠成球状、执行特定功能的结构层次为结构域。",
+"confidence": "high"
+},
+"ceval:val:veterinary_medicine:4": {
+"answer": "D",
+"reason": "按原子数量计，动物体内氢元素所占比例最多。",
+"confidence": "medium"
+},
+"ceval:val:veterinary_medicine:6": {
+"answer": "D",
+"reason": "生物素是丙酮酸羧化酶的辅酶。",
+"confidence": "high"
+},
+"ceval:val:veterinary_medicine:9": {
+"answer": "D",
+"reason": "非竞争性抑制剂使Vmax减小、Km不变。",
+"confidence": "high"
+},
+"math500:calib:100": {
+"answer": "145",
+"reason": "内接六边形中，角D所对不含D的弧CE为360°-70°=290°，故α=145°。",
+"confidence": "high"
+},
+"math500:calib:103": {
+"answer": "(3,4]",
+"reason": "f²(x)=x除不动点外余二次方程判别式λ²(λ+1)(λ-3)，λ>3时存在周期2点，且λ≤4保证映射到[0,1]。",
+"confidence": "high"
+},
+"math500:calib:104": {
+"answer": "40",
+"reason": "交点均在圆心(-3,12)、半径9的圆上，两对交点关于x=-3对称，每侧距离和20，总计40。",
+"confidence": "high"
+},
+"math500:calib:108": {
+"answer": "2",
+"reason": "焦点(0,±c)，c²=1-1/k；圆过焦点且与x轴上两顶点相切，得c=1/√k，故1/k=1-1/k，k=2。",
+"confidence": "high"
+},
+"math500:calib:109": {
+"answer": "120",
+"reason": "分子=cos25+cos85=√3cos55，分母=sin25-sin85=-cos55，tanθ=-√3，最小正角120°。",
+"confidence": "high"
+},
+"math500:calib:11": {
+"answer": "3/56",
+"reason": "令q=(x²-1)p-x，q=(x-2)…(x-7)(ax+b)，由q(1)=-1、q(-1)=1定出a、b，得p(8)=3/56。",
+"confidence": "high"
+},
+"math500:calib:112": {
+"answer": "13",
+"reason": "有理化得(1+√2)(2-√3)=2(1+√2)-(√3+√6)，A=2,B=2,C=3,D=6，和为13。",
+"confidence": "high"
+},
+"math500:calib:113": {
+"answer": "8000",
+"reason": "26²-24²=100，100-10=90，90²-10²=8100-100=8000。",
+"confidence": "high"
+},
+"math500:calib:121": {
+"answer": "6",
+"reason": "x/2+x/3=5x/6=5，故x=6。",
+"confidence": "high"
+},
+"math500:calib:125": {
+"answer": "-3",
+"reason": "⌈12.96⌉=13，⌈3.6⌉²=16，差为-3。",
+"confidence": "high"
+},
+"math500:calib:126": {
+"answer": "1+274i",
+"reason": "z0+i=1/137+2i，F(z0)=1+2i/(1/137)=1+274i；该分式变换周期为3，2002≡1 mod 3。",
+"confidence": "high"
+},
+"math500:calib:128": {
+"answer": "36",
+"reason": "二月按28天计，每三天走一次为第3,6,…,27天共9次，9×4=36英里。",
+"confidence": "high"
+},
+"math500:calib:129": {
+"answer": "3840/289",
+"reason": "8-15-17为直角三角形，C为直角，CD=120/17，AD=64/17，面积=1/2·AD·CD=3840/289。",
+"confidence": "high"
+},
+"math500:calib:131": {
+"answer": "8",
+"reason": "f(-3)=81a-9b-3+5=2得81a-9b=0，故f(3)=81a-9b+3+5=8。",
+"confidence": "high"
+},
+"math500:calib:138": {
+"answer": "1/3",
+"reason": "Alice放入某色后Bob袋中有2个该色球，Bob取回该色即复原，概率2/6=1/3。",
+"confidence": "high"
+},
+"math500:calib:14": {
+"answer": "√51",
+"reason": "sinD=EF/DF=7/DF=0.7，DF=10，DE=√(100-49)=√51。",
+"confidence": "high"
+},
+"math500:calib:142": {
+"answer": "28800",
+"reason": "三党各成一块圆排列2!种，党内排列5!·5!·1!，共2×120×120=28800。",
+"confidence": "high"
+},
+"math500:calib:147": {
+"answer": "16",
+"reason": "拉格朗日条件得x⁴=μ/4，y²=μ/8，z⁴=μ/16，由xyz=2得μ=16，最小值16。",
+"confidence": "high"
+},
+"math500:calib:155": {
+"answer": "1/4",
+"reason": "区域为8×4矩形内x+y≤4的三角形，面积8，概率8/32=1/4。",
+"confidence": "high"
+},
+"math500:calib:158": {
+"answer": "2107",
+"reason": "105到196共14项，和=14(105+196)/2=2107。",
+"confidence": "high"
+},
+"math500:calib:159": {
+"answer": "3.21",
+"reason": "配方得(x+1.3)²+1.91，b+c=1.3+1.91=3.21。",
+"confidence": "high"
+},
+"math500:calib:160": {
+"answer": "18",
+"reason": "n(n+2)=288，解得n=16，较大数18。",
+"confidence": "high"
+},
+"math500:calib:161": {
+"answer": "6",
+"reason": "2⁶=64，故log₂64=6。",
+"confidence": "high"
+},
+"math500:calib:169": {
+"answer": "12",
+"reason": "等腰三角形底6高4，面积1/2×6×4=12。",
+"confidence": "high"
+},
+"math500:calib:177": {
+"answer": "30",
+"reason": "QS=4，PS=2，PQ=2√3，满足PS²+PQ²=QS²，直角在P，Q角正弦=2/4，为30°。",
+"confidence": "high"
+},
+"math500:calib:180": {
+"answer": "3",
+"reason": "gcd(100,150)=50，其两位正因数为10,25,50，共3个。",
+"confidence": "high"
+},
+"math500:calib:183": {
+"answer": "23",
+"reason": "和为3√2/2+4√3/3=(9√2+8√3)/6，a+b+c=9+8+6=23。",
+"confidence": "high"
+},
+"math500:calib:184": {
+"answer": "(2,∞)",
+"reason": "设x=c/a，s=b/c+1>1，E=x+s-1+1/(xs)≥1+s>2，且2不可达、大于2均可取。",
+"confidence": "high"
+},
+"math500:calib:191": {
+"answer": "0",
+"reason": "3×4+2b=12，得2b=0，b=0。",
+"confidence": "high"
+},
+"math500:calib:192": {
+"answer": "30",
+"reason": "PM=16，QM=√(34²-16²)=√900=30。",
+"confidence": "high"
+},
+"math500:calib:200": {
+"answer": "40",
+"reason": "42 baps=70 yaps，70 yaps=40 daps。",
+"confidence": "high"
+},
+"math500:calib:202": {
+"answer": "2/3",
+"reason": "设Alice胜率p=1/2+1/4·p，解得p=2/3。",
+"confidence": "high"
+},
+"math500:calib:206": {
+"answer": "(3/2,-13)",
+"reason": "斜率3/2，过(8,-1)：y+1=3/2(x-8)，即y=3/2x-13。",
+"confidence": "high"
+},
+"math500:calib:208": {
+"answer": "1",
+"reason": "需被lcm(3,4,5)=60整除，1到100中只有60，共1个。",
+"confidence": "high"
+},
+"math500:calib:214": {
+"answer": "125",
+"reason": "容斥：并集345，唯C=45，唯P=p-90，唯Ch=2p-135，三独加交集150=345，得p=125。",
+"confidence": "high"
+},
+"math500:calib:215": {
+"answer": "2",
+"reason": "由x²=x+1得x³=2x+1，故x³-2x+1=2。",
+"confidence": "high"
+},
+"math500:calib:219": {
+"answer": "1/2",
+"reason": "列余数分布：各列均1/3；行1、2各1/3，行3、4各1/6；每列阴影行概率1/2，总1/2。",
+"confidence": "high"
+},
+"math500:calib:224": {
+"answer": "9/256",
+"reason": "sin100=sin80，sin140=sin40，sin160=sin20，积=(sin20sin40sin80)²·3/4=(√3/8)²·3/4=9/256。",
+"confidence": "high"
+},
+"math500:calib:225": {
+"answer": "11",
+"reason": "x=4：10×17-10×16+1=170-160+1=11。",
+"confidence": "high"
+},
+"math500:calib:227": {
+"answer": "C",
+"reason": "柱坐标中z=c为常数，表示平行于xy平面的平面。",
+"confidence": "high"
+},
+"math500:calib:229": {
+"answer": "90",
+"reason": "Yann 10种、Camille 9种不同菜，10×9=90。",
+"confidence": "high"
+},
+"math500:calib:233": {
+"answer": "30",
+"reason": "|a×b|=14sinθ=7，sinθ=1/2，最小角30°。",
+"confidence": "high"
+},
+"math500:calib:235": {
+"answer": "5/9",
+"reason": "7/9-4/9+2/9=5/9。",
+"confidence": "high"
+},
+"math500:calib:239": {
+"answer": "16",
+"reason": "面积比4得(c+d)/(c-d)=2，c=3d；|a-b|=2d²/9，取d=3，|a-b|=2，a+b最小4，总和16。",
+"confidence": "high"
+},
+"math500:calib:241": {
+"answer": "17",
+"reason": "设u=x²，D²=u+(u/2-9)²=u²/4-8u+81，u=16时最小17。",
+"confidence": "high"
+},
+"math500:calib:247": {
+"answer": "10/11",
+"reason": "共轭根4+√11，p(x)=a[(x-4)²-11]，p(3)/p(4)=(-10)/(-11)=10/11。",
+"confidence": "high"
+},
+"math500:calib:248": {
+"answer": "[[-1,0],[0,-1]]",
+"reason": "A²=A-I，A³=-I，A⁶=I；A²⁷=-I，A³¹=A，A⁴⁰=-A，和为-I。",
+"confidence": "high"
+},
+"math500:calib:249": {
+"answer": "17",
+"reason": "t(t+2)≡1，即(t+1)²≡2，√2≡±5，t=4或17，取奇数17。",
+"confidence": "high"
+},
+"math500:calib:250": {
+"answer": "13",
+"reason": "截距a=4，b=12，斜率m=-3，和13。",
+"confidence": "high"
+},
+"math500:calib:252": {
+"answer": "81",
+"reason": "(x+7)(2-x)在x=-2.5取最大20.25，乘4得81。",
+"confidence": "high"
+},
+"math500:calib:256": {
+"answer": "8/21",
+"reason": "原式=(1/5)(8/7)(5/3)=40/105=8/21。",
+"confidence": "high"
+},
+"math500:calib:257": {
+"answer": "864",
+"reason": "1立方英尺=1728立方英寸，棱长12英寸，表面积6×144=864平方英寸。",
+"confidence": "high"
+},
+"math500:calib:258": {
+"answer": "16",
+"reason": "设蓝4k、黄3k，由(4k+5)/(3k-3)=7/3解得k=4，蓝球16个。",
+"confidence": "high"
+},
+"math500:calib:261": {
+"answer": "76",
+"reason": "AB为直径故∠C=90°，∠B=180°-90°-14°=76°。",
+"confidence": "high"
+},
+"math500:calib:262": {
+"answer": "4",
+"reason": "10^x=10000=10⁴，故x=4。",
+"confidence": "high"
+},
+"math500:calib:263": {
+"answer": "15",
+"reason": "内角+外角=180°，7.5倍外角=180°，外角24°，边数360/24=15。",
+"confidence": "high"
+},
+"math500:calib:264": {
+"answer": "1 4/5",
+"reason": "设BC=x，由矩形与共线条件得BE²=(x+3)²+9=25，x=1；再求得BH=9/5=1又4/5。",
+"confidence": "medium"
+},
+"math500:calib:269": {
+"answer": "6",
+"reason": "4个位置放2个I和2个P，排列数4!/(2!2!)=6。",
+"confidence": "high"
+},
+"math500:calib:271": {
+"answer": "333",
+"reason": "997≡-3，而(-3)(333)=-999≡1 mod 1000，故逆元333。",
+"confidence": "high"
+},
+"math500:calib:272": {
+"answer": "1030",
+"reason": "循环小数1331循环=1331/9999=121/909，a+b=121+909=1030。",
+"confidence": "high"
+},
+"math500:calib:276": {
+"answer": "11",
+"reason": "设√(120-√x)=k，k=0,…,10，每个k对应唯一x=(120-k²)²，共11个。",
+"confidence": "high"
+},
+"math500:calib:277": {
+"answer": "√53",
+"reason": "53为质数，√53已是最简根式。",
+"confidence": "high"
+},
+"math500:calib:279": {
+"answer": "7π",
+"reason": "X=16π，Y=36π-16π=20π，Z=49π-36π=13π，最大减最小=7π。",
+"confidence": "high"
+},
+"math500:calib:282": {
+"answer": "129",
+"reason": "依次+1,×1,+2,×2,+3,×3,+4,×4,+5：得31,124,129，首个超过125的是129。",
+"confidence": "high"
+},
+"math500:calib:283": {
+"answer": "1",
+"reason": "4又5/8=37/8，与8/37互为倒数，55次方乘积为1。",
+"confidence": "high"
+},
+"math500:calib:286": {
+"answer": "17/21",
+"reason": "按|b-c|<a<b+c求和：2^{b+c}-2^{|b-c|+1}，分别求和得4/3-11/21=17/21。",
+"confidence": "medium"
+},
+"math500:calib:297": {
+"answer": "103",
+"reason": "页数=2L≡3 mod 7，故L≡5 mod 7，大于100的最小值为103。",
+"confidence": "high"
+},
+"math500:calib:299": {
+"answer": "63",
+"reason": "内部整数点x取-4到4共9个，y取-3到3共7个，共63个。",
+"confidence": "high"
+},
+"math500:calib:30": {
+"answer": "52_8",
+"reason": "6×7=42（十进制）=5×8+2，即52₈。",
+"confidence": "high"
+},
+"math500:calib:31": {
+"answer": "11√2",
+"reason": "242=121×2，√242=11√2。",
+"confidence": "high"
+},
+"math500:calib:36": {
+"answer": "3,5,7",
+"reason": "令a=x-3,b=x-7，a³+b³=(a+b)³得3ab(a+b)=0，故x=3,5,7。",
+"confidence": "high"
+},
+"math500:calib:43": {
+"answer": "70√2",
+"reason": "化为√(x²+20²)+√(y²+30²)+√((40-x)²+(50-y)²)，闵可夫斯基不等式与反射法得最小值70√2（x=20,y=30）。",
+"confidence": "high"
+},
+"math500:calib:48": {
+"answer": "3/2",
+"reason": "4^p=8即2^{2p}=2³，p=3/2。",
+"confidence": "high"
+},
+"math500:calib:51": {
+"answer": "x^5-x^4+x^3-x^2+x-1",
+"reason": "多项式长除，商为x⁵-x⁴+x³-x²+x-1，余-2。",
+"confidence": "high"
+},
+"math500:calib:53": {
+"answer": "-π/6",
+"reason": "arcsin(-1/2)=-π/6。",
+"confidence": "high"
+},
+"math500:calib:60": {
+"answer": "(6,31,-1)",
+"reason": "令y=x³，用三次多项式化简y³+py²+qy+r，比较系数解得p=6,q=31,r=-1。",
+"confidence": "high"
+},
+"math500:calib:74": {
+"answer": "cot x",
+"reason": "通分得(1-sin²x)/(sinxcosx)=cos²x/(sinxcosx)=cotx。",
+"confidence": "high"
+},
+"math500:calib:75": {
+"answer": "11/36",
+"reason": "两骰子均不出现5的概率(5/6)²，故至少一个5的概率11/36。",
+"confidence": "high"
+},
+"math500:calib:78": {
+"answer": "(-2,1)",
+"reason": "f(x)-f(a)被(x-a)²整除需导数为0，a=-2；作商得x-1，故b=1。",
+"confidence": "high"
+},
+"math500:holdout:301": {
+"answer": "5.4",
+"reason": "70年代共12+12+6+13=43枚，总价72+72+24+65=233分，均值233/43≈5.4分。",
+"confidence": "high"
+},
+"math500:holdout:304": {
+"answer": "9",
+"reason": "原式=x+6+4/(x+1)=(x+1)+4/(x+1)+5≥2·2+5=9，x=1取等。",
+"confidence": "high"
+},
+"math500:holdout:305": {
+"answer": "9/19",
+"reason": "平方去根号：4·2x=9(3x-1)，8x=27x-9，x=9/19。",
+"confidence": "high"
+},
+"math500:holdout:312": {
+"answer": "(5,∞)",
+"reason": "分式大于0需分母为正，即x-5>0，得(5,∞)。",
+"confidence": "high"
+},
+"math500:holdout:314": {
+"answer": "(2,4)",
+"reason": "(0,0)关于x=1对称得(2,0)，再关于y=2对称得(2,4)。",
+"confidence": "high"
+},
+"math500:holdout:319": {
+"answer": "-128",
+"reason": "|x-4|=12，x=16或-8，乘积-128。",
+"confidence": "high"
+},
+"math500:holdout:320": {
+"answer": "-24/25",
+"reason": "设∠RPQ=θ，sinθ=7/25，cosθ=24/25；∠RPS=180°-θ，余弦为-24/25。",
+"confidence": "high"
+},
+"math500:holdout:321": {
+"answer": "10",
+"reason": "速度1km/2.5h=1/9 m/s，90秒走10米。",
+"confidence": "high"
+},
+"math500:holdout:322": {
+"answer": "-1",
+"reason": "q(1)=b+1，f(b+1)=b-2=-3，得b=-1。",
+"confidence": "high"
+},
+"math500:holdout:323": {
+"answer": "1/3",
+"reason": "四点固定顺序后三种配对中仅一种两弦相交，概率1/3。",
+"confidence": "high"
+},
+"math500:holdout:325": {
+"answer": "4",
+"reason": "烧杯体积72π，球体积288π，需4杯。",
+"confidence": "high"
+},
+"math500:holdout:329": {
+"answer": "4",
+"reason": "20英尺/分=240英寸/60秒=4英寸/秒。",
+"confidence": "high"
+},
+"math500:holdout:330": {
+"answer": "1940",
+"reason": "总C(14,5)=2002，减去全共和党56与全民主党6，得1940。",
+"confidence": "high"
+},
+"math500:holdout:331": {
+"answer": "13/6",
+"reason": "括号内=√5(1/4+13/9+3)=169√5/36，除以√5开方得13/6。",
+"confidence": "high"
+},
+"math500:holdout:334": {
+"answer": "-120",
+"reason": "三式相加得a+b+c=0，故a=3,b=5,c=-8，abc=-120。",
+"confidence": "high"
+},
+"math500:holdout:336": {
+"answer": "26000",
+"reason": "平方差=(513-487)(513+487)=26×1000=26000。",
+"confidence": "high"
+},
+"math500:holdout:337": {
+"answer": "6",
+"reason": "三连续整数为4,5,6，积120，除以均值5得24，最大为6。",
+"confidence": "high"
+},
+"math500:holdout:338": {
+"answer": "4343_6",
+"reason": "999=4×216+3×36+4×6+3，即4343₆。",
+"confidence": "high"
+},
+"math500:holdout:343": {
+"answer": "58500",
+"reason": "字母26×25，数字10×9，共650×90=58500。",
+"confidence": "high"
+},
+"math500:holdout:344": {
+"answer": "5",
+"reason": "连续性要求4a+3=7a-12，解得a=5。",
+"confidence": "high"
+},
+"math500:holdout:346": {
+"answer": "66",
+"reason": "立方后(x-2)²=4096，x-2=±64，取正值x=66。",
+"confidence": "high"
+},
+"math500:holdout:348": {
+"answer": "4495",
+"reason": "C(31,28)=C(31,3)=31×30×29/6=4495。",
+"confidence": "high"
+},
+"math500:holdout:350": {
+"answer": "4",
+"reason": "8的幂个位循环8,4,2,6，6≡2 mod 4，故个位为4。",
+"confidence": "high"
+},
+"math500:holdout:352": {
+"answer": "11+11√5",
+"reason": "设∠BAC=2t，则∠BDC=2arctan(x/1)，由arctan x=3arctan(x/11)解得tan t=1/2，x=11/2，AB=11√5/2，周长11+11√5。",
+"confidence": "medium"
+},
+"math500:holdout:354": {
+"answer": "81",
+"reason": "27个连续整数之和为2187，中位数等于平均数2187/27=81。",
+"confidence": "high"
+},
+"math500:holdout:359": {
+"answer": "6",
+"reason": "由(x+y+z)(xy+yz+zx)=六项和+3xyz=24得sq=24；又x³+y³+z³-3xyz=s(s²-3q)，解得s=4，q=6。",
+"confidence": "high"
+},
+"math500:holdout:360": {
+"answer": "7/4",
+"reason": "直线过(-5,4)、(-1,3)，方向(4,-1)，与(-7,b)平行得b=7/4。",
+"confidence": "high"
+},
+"math500:holdout:365": {
+"answer": "8",
+"reason": "令a=210m,b=210n，gcd(m,n)=1，mn=210²；每个素因子幂分配有4种，共2⁴/2=8个a。",
+"confidence": "high"
+},
+"math500:holdout:366": {
+"answer": "4",
+"reason": "1到199奇数和=100²=10000，10000≡4 mod 7。",
+"confidence": "high"
+},
+"math500:holdout:367": {
+"answer": "1",
+"reason": "f⁻¹(6)=2，f⁻¹(2)=1，故结果为1。",
+"confidence": "high"
+},
+"math500:holdout:368": {
+"answer": "31",
+"reason": "第三边为整数须小于16，最大15，周长8+8+15=31。",
+"confidence": "high"
+},
+"math500:holdout:372": {
+"answer": "90",
+"reason": "AD=BD=CD说明D为外心，又D在BC上，故BC为直径，∠BAC=90°。",
+"confidence": "high"
+},
+"math500:holdout:373": {
+"answer": "1+2i",
+"reason": "(-3+4i)(1-2i)/5=(-3+8+10i)/5=1+2i。",
+"confidence": "high"
+},
+"math500:holdout:381": {
+"answer": "1/2",
+"reason": "三角形条件排除x+y≤1及两处|x-y|≥1区域，面积9-0.5-2-2=4.5，概率1/2。",
+"confidence": "high"
+},
+"math500:holdout:387": {
+"answer": "18",
+"reason": "f(-2)=5×4+3×(-2)+4=20-6+4=18。",
+"confidence": "high"
+},
+"math500:holdout:390": {
+"answer": "12",
+"reason": "设u=x²，D²=u+(u-3)²/2，u=2时取最小5/2，D=√10/2，a+b=12。",
+"confidence": "high"
+},
+"math500:holdout:393": {
+"answer": "3/4",
+"reason": "力相同：200a₁=150a₂，故a₁/a₂=150/200=3/4。",
+"confidence": "high"
+},
+"math500:holdout:395": {
+"answer": "4",
+"reason": "a=8时16·8^{2/3}=16×4=64，64^{1/3}=4。",
+"confidence": "high"
+},
+"math500:holdout:400": {
+"answer": "7/2",
+"reason": "小半圆与大半径7的半圆外切、与QB相切、与四分之一圆弧内切，得r²+y²=(14-r)²且y²=28r，解得r=7/2。",
+"confidence": "high"
+},
+"math500:holdout:402": {
+"answer": "1-12i",
+"reason": "顺时针90°为乘-i：3-(-4-5i)=7+5i，乘-i得5-7i，加回中心得1-12i。",
+"confidence": "high"
+},
+"math500:holdout:409": {
+"answer": "2√5",
+"reason": "渐近线交点即中心(5,7)，过(4,7)得a=1，渐近线斜率±2得b=2，c=√5，焦距2√5。",
+"confidence": "high"
+},
+"math500:holdout:411": {
+"answer": "60",
+"reason": "6×10=60次握手，同党内部不握手。",
+"confidence": "high"
+},
+"math500:holdout:413": {
+"answer": "5r^5",
+"reason": "40r⁹/(8r⁴)=5r⁵。",
+"confidence": "high"
+},
+"math500:holdout:415": {
+"answer": "9",
+"reason": "129≡8，8³⁴≡3³⁴≡3⁴≡4；96≡8，8³⁸≡3³⁸≡3³≡5；和≡9 mod 11。",
+"confidence": "high"
+},
+"math500:holdout:420": {
+"answer": "(16/49,48/49,24/49)",
+"reason": "投影=(a·b/|b|²)b=8/49·(2,6,3)。",
+"confidence": "high"
+},
+"math500:holdout:429": {
+"answer": "50",
+"reason": "a⁴·b⁸=(ab²)⁴=625，由均值不等式a⁴+b⁸≥2√625=50。",
+"confidence": "high"
+},
+"math500:holdout:431": {
+"answer": "[π²/8,5π²/4]",
+"reason": "令θ=arcsinx，f=2(θ-π/4)²+π²/8，θ∈[-π/2,π/2]，得值域[π²/8,5π²/4]。",
+"confidence": "high"
+},
+"math500:holdout:432": {
+"answer": "331",
+"reason": "求和得S=Σ(-1)^{n+1}n-2S，即3S=993，S=331。",
+"confidence": "high"
+},
+"math500:holdout:434": {
+"answer": "32",
+"reason": "斜边=2×4√2=8√2，直角边8，面积32。",
+"confidence": "high"
+},
+"math500:holdout:436": {
+"answer": "4",
+"reason": "C(n,2)(5/6)²(1/6)^{n-2}=25/216，n=4时成立。",
+"confidence": "high"
+},
+"math500:holdout:442": {
+"answer": "256",
+"reason": "f(1)=2，f(2)=4，f(4)=16，f(16)=65536，开方得256。",
+"confidence": "high"
+},
+"math500:holdout:443": {
+"answer": "45",
+"reason": "3²,45,3⁴成等差，x=(9+81)/2=45。",
+"confidence": "high"
+},
+"math500:holdout:446": {
+"answer": "8",
+"reason": "等比和=1/2(1-2^{-n})=255/512，得2^{-n}=1/256，n=8。",
+"confidence": "high"
+},
+"math500:holdout:452": {
+"answer": "143",
+"reason": "a+b=13，9(a-b)=27得a-b=3，a=8,b=5，85+58=143。",
+"confidence": "high"
+},
+"math500:holdout:454": {
+"answer": "y=2x+3",
+"reason": "解得M=[[4,-1],[2,1]]，(t,2t+1)→(2t-1,4t+1)，消参得y=2x+3。",
+"confidence": "high"
+},
+"math500:holdout:456": {
+"answer": "1,-2",
+"reason": "试根得x=1、x=-2，商x²+4x+7判别式小于0，整数根为1,-2。",
+"confidence": "high"
+},
+"math500:holdout:459": {
+"answer": "18.90",
+"reason": "设成本6ks+ms³：6k+m=1.3，24k+8m=6.8，得k=0.15,m=0.4；s=3时54k+27m=18.9。",
+"confidence": "high"
+},
+"math500:holdout:466": {
+"answer": "8π",
+"reason": "方程等价z⁹=-1且z≠-1，θ=(2k+1)π/9，k=0..8，去除k=4，总和9π-π=8π。",
+"confidence": "high"
+},
+"math500:holdout:467": {
+"answer": "15",
+"reason": "三角形底10、高3，面积15。",
+"confidence": "high"
+},
+"math500:holdout:468": {
+"answer": "8",
+"reason": "4<t<12.25，整数t为5到12，共8个。",
+"confidence": "high"
+},
+"math500:holdout:470": {
+"answer": "27648",
+"reason": "加权AM-GM取a:b:c:d=1:2:3:4，即a=1,b=2,c=3,d=4，积27648。",
+"confidence": "high"
+},
+"math500:holdout:472": {
+"answer": "137 1/2",
+"reason": "50×11/4=137.5=137又1/2英里。",
+"confidence": "high"
+},
+"math500:holdout:480": {
+"answer": "1",
+"reason": "ω=1时为1；ω为原根时利用1+ω+ω²=0，两项和为-ω-ω²=1。",
+"confidence": "high"
+},
+"math500:holdout:482": {
+"answer": "202",
+"reason": "倒数有限小数需分母只含因子2和5，奇数只能为5的幂：1,5,25,125,625共5个；概率5/1005=1/201，a+b=202。",
+"confidence": "high"
+},
+"math500:holdout:483": {
+"answer": "8/15",
+"reason": "a²-(b-c)²=2bc(1-cosA)=面积=½bcsinA，得4(1-cosA)=sinA，tan(A/2)=1/4，tanA=8/15。",
+"confidence": "high"
+},
+"math500:holdout:486": {
+"answer": "216",
+"reason": "球半径3，最短立方体边长6，体积216立方英寸。",
+"confidence": "high"
+},
+"math500:holdout:488": {
+"answer": "36",
+"reason": "14.40为原价四折，原价=14.40/0.4=36美元。",
+"confidence": "high"
+},
+"math500:holdout:489": {
+"answer": "15",
+"reason": "p≤x≤15时f=(x-p)+(15-x)+(p+15-x)=30-x，x=15取最小15。",
+"confidence": "high"
+},
+"math500:holdout:491": {
+"answer": "64",
+"reason": "眉2×眼1×耳2×唇2×鞋2×发型(3+秃1)=64。",
+"confidence": "high"
+},
+"math500:holdout:492": {
+"answer": "y=-2x",
+"reason": "投影为零需v·(2,1)=0，即2x+y=0，y=-2x。",
+"confidence": "high"
+},
+"math500:holdout:494": {
+"answer": "1/4",
+"reason": "除以x²令t=x+1/x，得t²+at-(b+2)=0，需负根≤-2，即b≥2-2a，单位正方形内三角形面积1/4。",
+"confidence": "high"
+},
+"mmlupro:control:10034": {
+"answer": "E",
+"reason": "34英尺水深约1个大气压，加上水面1atm，底部约2atm，等温下体积近似加倍，即2/1。",
+"confidence": "high"
+},
+"mmlupro:control:10118": {
+"answer": "F",
+"reason": "N上/N下=exp(-ΔE/kT)=1/8，ΔE=6000cm⁻¹≈1.19e-19J，解得T≈4152K。",
+"confidence": "high"
+},
+"mmlupro:control:10158": {
+"answer": "C",
+"reason": "弹簧振子v_max=Aω，与振幅成正比。",
+"confidence": "high"
+},
+"mmlupro:control:10322": {
+"answer": "A",
+"reason": "按电阻温度修正ρ=5e-8(1+4e-3×900)≈2.3e-7，单位长度辐射平衡解得I≈35.5A。",
+"confidence": "medium"
+},
+"mmlupro:control:10362": {
+"answer": "A",
+"reason": "写通策略下每次写A[i]直接写内存4字节，256次共1024字节。",
+"confidence": "high"
+},
+"mmlupro:control:10404": {
+"answer": "E",
+"reason": "PL/I的END OF FILE条件发生在读完最后一条记录后再次尝试读取输入文件时。",
+"confidence": "high"
+},
+"mmlupro:control:10445": {
+"answer": "D",
+"reason": "归并排序在单链表、双链表和数组上均可实现O(n log n)。",
+"confidence": "high"
+},
+"mmlupro:control:10485": {
+"answer": "I",
+"reason": "RoBERTa语料约为BERT的10倍（真）；2018年ResNeXt通常用ReLU而非tanh（假）。",
+"confidence": "high"
+},
+"mmlupro:control:10526": {
+"answer": "J",
+"reason": "多分类逻辑回归使用softmax；softmax温度会改变分布熵，两句均真。",
+"confidence": "high"
+},
+"mmlupro:control:10566": {
+"answer": "D",
+"reason": "缓冲区溢出本质是用指针写入超出所分配内存范围，属越界访问。",
+"confidence": "medium"
+},
+"mmlupro:control:10770": {
+"answer": "G",
+"reason": "按邻接顺序BFS，2→6→10与2→8→10均为2步，取先访问的[2,6,10]。",
+"confidence": "medium"
+},
+"mmlupro:control:1080": {
+"answer": "B",
+"reason": "门口明示仅限会员，非会员擅自进入即侵入者（trespasser）。",
+"confidence": "high"
+},
+"mmlupro:control:10853": {
+"answer": "A",
+"reason": "阿奎那认为快乐是为了活动（operation）而存在。",
+"confidence": "medium"
+},
+"mmlupro:control:10933": {
+"answer": "C",
+"reason": "柏拉图认为真正的美是理念，不属于此岸世界。",
+"confidence": "high"
+},
+"mmlupro:control:11016": {
+"answer": "J",
+"reason": "亚里士多德认为本质不离个体，物种灭绝则其形式/本质随之消亡。",
+"confidence": "high"
+},
+"mmlupro:control:11097": {
+"answer": "A",
+"reason": "阿育王弘扬非暴力达摩。",
+"confidence": "high"
+},
+"mmlupro:control:11181": {
+"answer": "G",
+"reason": "托尔斯泰皈依前身处世人眼中的完满幸福（财富、地位、家庭）之中。",
+"confidence": "medium"
+},
+"mmlupro:control:1121": {
+"answer": "E",
+"reason": "一般法理学与特别法理学的区分由奥斯丁提出。",
+"confidence": "medium"
+},
+"mmlupro:control:11221": {
+"answer": "E",
+"reason": "~(A⊃B)意为A不蕴涵B，(B⊃~E)意为B蕴涵非E，E项表述最准确。",
+"confidence": "high"
+},
+"mmlupro:control:11342": {
+"answer": "E",
+"reason": "干空气吹拂时湿球显著低于干球，15.55℃湿球对应干球约25℃。",
+"confidence": "medium"
+},
+"mmlupro:control:11504": {
+"answer": "C",
+"reason": "每个十六进制位对应4个二进制位。",
+"confidence": "high"
+},
+"mmlupro:control:1162": {
+"answer": "F",
+"reason": "子女无特留份，遗嘱有效则按遗嘱均分，各得50%。",
+"confidence": "medium"
+},
+"mmlupro:control:11624": {
+"answer": "D",
+"reason": "7hp、500rpm、20齿驱动，按链传动选型表单排50号链即可满足。",
+"confidence": "medium"
+},
+"mmlupro:control:11664": {
+"answer": "F",
+"reason": "同心球辐射换热，有效发射率约0.0194，代入σA(T1⁴-T2⁴)得约15.3Btu/hr。",
+"confidence": "high"
+},
+"mmlupro:control:11704": {
+"answer": "A",
+"reason": "换热量=100W/K×100K=10kW，按太阳辐照100W/m²与传递因子0.9估算面积约11m²。",
+"confidence": "low"
+},
+"mmlupro:control:11824": {
+"answer": "A",
+"reason": "按γ=1.4计算：15bar时T≈279K、v≈295m/s、ṁ≈3.4kg/s；12bar时约3.5kg/s、335m/s，选A。",
+"confidence": "medium"
+},
+"mmlupro:control:11864": {
+"answer": "I",
+"reason": "萘平板自然对流传质，选项I的数值最精确且与经验关联式一致。",
+"confidence": "medium"
+},
+"mmlupro:control:11905": {
+"answer": "A",
+"reason": "q=cpΔT+残余焓修正≈250Btu/lbm，Δs=cp ln(T2/T1)-R ln(P2/P1)+残余≈0.34。",
+"confidence": "medium"
+},
+"mmlupro:control:11945": {
+"answer": "C",
+"reason": "按当量动载荷与可靠性系数计算，90%寿命约697小时，96%约384小时。",
+"confidence": "medium"
+},
+"mmlupro:control:12025": {
+"answer": "F",
+"reason": "每螺栓剪力=720/(4×1.5)=120lb，面积=120/10000=0.012in²，d≈0.1236in。",
+"confidence": "high"
+},
+"mmlupro:control:1203": {
+"answer": "F",
+"reason": "若房东在三年期满前已收取下月租金，则成立周期性租赁，需通知才能终止，这是承租人最强抗辩。",
+"confidence": "medium"
+},
+"mmlupro:control:12145": {
+"answer": "A",
+"reason": "Re≈1934为层流，f=64/Re，水头损失0.247ft，压降≈15.4psf。",
+"confidence": "high"
+},
+"mmlupro:control:12185": {
+"answer": "F",
+"reason": "I=12/R≈533A，功率约6400W，q≈6.29e5Btu/hr-ft³，ΔT=qL²/(8k)≈49°F，中心约1549°F。",
+"confidence": "high"
+},
+"mmlupro:control:1244": {
+"answer": "G",
+"reason": "普通法诉求（损害赔偿）的陪审团审判应先进行，衡平诉求（禁令）随后审理剩余争点。",
+"confidence": "high"
+},
+"mmlupro:control:1324": {
+"answer": "D",
+"reason": "客观上不可能不影响未遂成立，构成贩卖毒品未遂；以假充真骗取200元构成诈骗（虚假预谋）。",
+"confidence": "high"
+},
+"mmlupro:control:1365": {
+"answer": "B",
+"reason": "附加请求不构成条件，承诺于邮寄时生效，合同于3月10日成立。",
+"confidence": "high"
+},
+"mmlupro:control:1450": {
+"answer": "I",
+"reason": "停电属意外，无故意侵权，也无实际伤害或合同违约，无法定诉因。",
+"confidence": "medium"
+},
+"mmlupro:control:1491": {
+"answer": "H",
+"reason": "英国宪法不成文，散见于制定法、判例和惯例等多种渊源。",
+"confidence": "high"
+},
+"mmlupro:control:1612": {
+"answer": "E",
+"reason": "该书面允诺是对未来收益的无偿转让，缺乏对价，属无偿让与。",
+"confidence": "medium"
+},
+"mmlupro:control:1693": {
+"answer": "B",
+"reason": "第五修正案不要求征收前先行支付补偿，存入法院即可，故该命令可维持。",
+"confidence": "high"
+},
+"mmlupro:control:1734": {
+"answer": "I",
+"reason": "参议员在立法听证会上的发言受立法豁免保护。",
+"confidence": "medium"
+},
+"mmlupro:control:1775": {
+"answer": "J",
+"reason": "要约期限自5月1日起算15天，至5月16日届满，5月18日承诺已逾期。",
+"confidence": "high"
+},
+"mmlupro:control:1815": {
+"answer": "G",
+"reason": "年龄限制不涉及基本权利，适用理性基础审查，由原告证明不具合理关联。",
+"confidence": "high"
+},
+"mmlupro:control:1855": {
+"answer": "H",
+"reason": "持枪闯入住宅意图抢劫构成入室盗窃，夺取财物构成抢劫，同伙死亡属重罪谋杀，故三项均成立。",
+"confidence": "medium"
+},
+"mmlupro:control:1896": {
+"answer": "E",
+"reason": "直接询问仅问所有权，交叉询问马是否温顺超出直接询问范围。",
+"confidence": "high"
+},
+"mmlupro:control:1976": {
+"answer": "E",
+"reason": "销毁证据属妨害证据的可采性证据，其证明力大小由陪审团判断。",
+"confidence": "medium"
+},
+"mmlupro:control:10281": {
+"answer": "D",
+"reason": "太阳光能流约1400W/m²，动量密度=I/c²=1400/9e16≈1.6e-14 kg·m/s/m³。",
+"confidence": "high"
+},
+"mmlupro:control:1936": {
+"answer": "I",
+"reason": "无保留拍卖中，一旦有人应价，拍卖人不得撤回拍卖物。",
+"confidence": "high"
+},
+"mmlupro:control:2100": {
+"answer": "A",
+"reason": "系统脱敏采用想象层级与放松训练，不直接让来访者面对真实恐惧对象（那属暴露疗法）。",
+"confidence": "high"
+},
+"mmlupro:control:2140": {
+"answer": "A",
+"reason": "团体咨询中成员保密主要靠荣誉制度/道德约束，缺乏法律强制保护。",
+"confidence": "high"
+},
+"mmlupro:control:2180": {
+"answer": "D",
+"reason": "信度四类：重测、分半、评分者（评分者间）及复本信度，D最接近。",
+"confidence": "medium"
+},
+"mmlupro:control:2220": {
+"answer": "G",
+"reason": "20世纪中期抗精神病药物出现，使许多患者得以院外治疗，推动去机构化。",
+"confidence": "high"
+},
+"mmlupro:control:2261": {
+"answer": "A",
+"reason": "对督导的伦理投诉中最常见的是督导失职（negligence in supervision）。",
+"confidence": "medium"
+},
+"mmlupro:control:2341": {
+"answer": "D",
+"reason": "未经来访者授权不得向其母亲透露咨询信息，只能表示不能讨论。",
+"confidence": "high"
+},
+"mmlupro:control:2381": {
+"answer": "D",
+"reason": "年龄歧视的证据在于以年龄而非工作绩效作为解雇依据。",
+"confidence": "high"
+},
+"mmlupro:control:2503": {
+"answer": "J",
+"reason": "题目依据对50家工厂机加工岗位的工作分析编制，直接贡献内容效度。",
+"confidence": "high"
+},
+"mmlupro:control:2543": {
+"answer": "H",
+"reason": "样本均值服从正态分布，样本方差服从卡方分布，是最重要的抽样统计量。",
+"confidence": "high"
+},
+"mmlupro:control:2668": {
+"answer": "E",
+"reason": "描述统计用集中趋势与离散程度概括数据，推断统计据以推论总体、检验假设。",
+"confidence": "high"
+},
+"mmlupro:control:2796": {
+"answer": "D",
+"reason": "费德勒权变模型：领导效能取决于领导风格与任务结构、上下级关系、职位权力三情境因素的交互。",
+"confidence": "high"
+},
+"mmlupro:control:3281": {
+"answer": "F",
+"reason": "生态位是有机体在生态系统中的功能角色；竞争排斥指生态位相同的两物种不能共存。",
+"confidence": "high"
+},
+"mmlupro:control:3561": {
+"answer": "D",
+"reason": "费德勒权变模型强调风格与情境因素的交互，D表述完整。",
+"confidence": "high"
+},
+"mmlupro:control:2838": {
+"answer": "A",
+"reason": "Y^lY^l致死，存活黄鼠为Y^ly^L，非黄鼠为y^Ly^L，A正确。",
+"confidence": "high"
+},
+"mmlupro:control:2918": {
+"answer": "E",
+"reason": "治疗前已存在少数耐药变异株，药物选择使其频率迅速升高。",
+"confidence": "high"
+},
+"mmlupro:control:3120": {
+"answer": "J",
+"reason": "DD×dd全为高茎；Ww×ww为1紫:1白，故1高紫:1高白。",
+"confidence": "high"
+},
+"mmlupro:control:3160": {
+"answer": "E",
+"reason": "鸡胚中提供营养的胚外膜是卵黄囊。",
+"confidence": "high"
+},
+"mmlupro:control:3200": {
+"answer": "C",
+"reason": "永久冻土使根系无法深扎的生物群系是苔原。",
+"confidence": "high"
+},
+"mmlupro:control:3601": {
+"answer": "H",
+"reason": "n(N2)=0.5mol，等温自由膨胀体积加倍，ΔS=nRln2≈2.9 J/K。",
+"confidence": "high"
+},
+"mmlupro:control:3641": {
+"answer": "A",
+"reason": "0.10mol HC2O4^-与0.10mol OH^-恰好中和生成草酸根，需0.10mol Cl2，Cl2(0.05)限量，生成0.10mol Cl^-。",
+"confidence": "medium"
+},
+"mmlupro:control:3723": {
+"answer": "D",
+"reason": "C(s)+H2O(g)为固气两相反应，属非均相反应。",
+"confidence": "high"
+},
+"mmlupro:control:3803": {
+"answer": "A",
+"reason": "按题目给定z=3：ρ=3×40/(6.022e23×(3.48e-10)³)≈4.74e3 kg/m³。",
+"confidence": "medium"
+},
+"mmlupro:control:4126": {
+"answer": "H",
+"reason": "冰升温2.1kJ+熔化33.4kJ+水升温6.3kJ≈41.9kJ，约41,800J。",
+"confidence": "high"
+},
+"mmlupro:control:4247": {
+"answer": "B",
+"reason": "5p电子结合能最小，被光子击出后剩余动能最大、速度最高。",
+"confidence": "high"
+},
+"mmlupro:control:4287": {
+"answer": "C",
+"reason": "10^(0.8762-2)=10^-1.1238≈0.0752。",
+"confidence": "high"
+},
+"mmlupro:control:4367": {
+"answer": "H",
+"reason": "pO2=0.21×760=160torr，x=160/3.3e7=4.85e-6，浓度≈4.85e-6×55.5×32≈8.6mg/L。",
+"confidence": "high"
+},
+"mmlupro:control:4572": {
+"answer": "B",
+"reason": "ln x=-ΔH/R(1/T-1/Tm)，x≈0.1005，代入得ΔH≈3.7kcal，选3750cal。",
+"confidence": "high"
+},
+"mmlupro:control:4612": {
+"answer": "G",
+"reason": "2p_z的m=0，L_z恒为0，故不确定度ΔL_z=0。",
+"confidence": "high"
+},
+"mmlupro:control:4818": {
+"answer": "C",
+"reason": "旧石器晚期人类心智进步的突出标志是洞窟壁画与可移动艺术品。",
+"confidence": "high"
+},
+"mmlupro:control:4859": {
+"answer": "E",
+"reason": "蒙古统治使俄罗斯与西欧发展相对隔绝，错过文艺复兴等进程。",
+"confidence": "high"
+},
+"mmlupro:control:4899": {
+"answer": "A",
+"reason": "第一段把起义视为劣等种族对优等种族的背叛与屠杀，A最符合其视角。",
+"confidence": "high"
+},
+"mmlupro:control:4939": {
+"answer": "A",
+"reason": "威尔逊1914中立宣言与华盛顿告别辞中的不结盟、中立思想最相呼应。",
+"confidence": "high"
+},
+"mmlupro:control:5020": {
+"answer": "H",
+"reason": "公司权力与银行势力扩张促使西部农民投身政治改革，推动平民党兴起。",
+"confidence": "high"
+},
+"mmlupro:control:5262": {
+"answer": "E",
+"reason": "查销售高估应从销售日记账追查至装运凭证，验证销售是否真实发生。",
+"confidence": "high"
+},
+"mmlupro:control:5342": {
+"answer": "J",
+"reason": "对管理层断言（仓库面积）出具意见属鉴证业务，适用鉴证准则。",
+"confidence": "high"
+},
+"mmlupro:control:5424": {
+"answer": "D",
+"reason": "韦伯最低成本区位论认为运输成本是最重要的区位因素。",
+"confidence": "high"
+},
+"mmlupro:control:5465": {
+"answer": "C",
+"reason": "保单由被保险人本人所有并缴费，受益人不构成赠与，故为零。",
+"confidence": "high"
+},
+"mmlupro:control:5547": {
+"answer": "G",
+"reason": "《My Way》英文歌词由Paul Anka填写。",
+"confidence": "high"
+},
+"mmlupro:control:5589": {
+"answer": "D",
+"reason": "若无候选人获选举人团多数，由众议院按州投票选出总统。",
+"confidence": "high"
+},
+"mmlupro:control:5672": {
+"answer": "E",
+"reason": "尿道球腺（库珀腺）分泌液在性兴奋期出现于阴茎顶端。",
+"confidence": "high"
+},
+"mmlupro:control:5755": {
+"answer": "G",
+"reason": "按人均每日浪费数克冰估算，全国年浪费能量量级约6×10^14 J。",
+"confidence": "low"
+},
+"mmlupro:control:5796": {
+"answer": "I",
+"reason": "最高法院不能推翻宪法修正案，宪法修正案效力最高。",
+"confidence": "high"
+},
+"mmlupro:control:5838": {
+"answer": "B",
+"reason": "S公司为穿透实体，Carson按40%持股确认40万美元×40%=16万美元所得。",
+"confidence": "high"
+},
+"mmlupro:control:5878": {
+"answer": "B",
+"reason": "弗洛伊德理论中追求即时满足的本我占主导。",
+"confidence": "high"
+},
+"mmlupro:control:5918": {
+"answer": "H",
+"reason": "空白式积极函证要求被询证者自行填写，工作量大导致回函率低。",
+"confidence": "medium"
+},
+"mmlupro:control:5959": {
+"answer": "H",
+"reason": "2017年沙特军费约占GDP的10%。",
+"confidence": "high"
+},
+"mmlupro:control:6080": {
+"answer": "H",
+"reason": "ATP与磷酸肌酸供能仅能维持约5-10秒最大强度运动。",
+"confidence": "high"
+},
+"mmlupro:control:6202": {
+"answer": "F",
+"reason": "WHO推荐对严重营养不良或腹泻儿童补充锌。",
+"confidence": "high"
+},
+"mmlupro:control:6282": {
+"answer": "E",
+"reason": "静态拉伸一般至少保持10到30秒，少于10秒效果有限。",
+"confidence": "high"
+},
+"mmlupro:control:6565": {
+"answer": "D",
+"reason": "患病率约等于发病率乘以病程，生存时间延长使病程变长，患病率上升。",
+"confidence": "high"
+},
+"mmlupro:control:6645": {
+"answer": "H",
+"reason": "130km/h约36.1m/s，a=v平方除以2s等于1304除以100约13m/s2。",
+"confidence": "high"
+},
+"mmlupro:control:6766": {
+"answer": "A",
+"reason": "凝血蛋白合成依赖维生素K，不是维生素A的功能。",
+"confidence": "high"
+},
+"mmlupro:control:6806": {
+"answer": "G",
+"reason": "软腭前移、腭垂偏斜提示扁桃体周围脓肿，需切开引流。",
+"confidence": "high"
+},
+"mmlupro:control:6847": {
+"answer": "D",
+"reason": "季节调整目的是剔除季节波动，更准确反映真实长期趋势。",
+"confidence": "high"
+},
+"mmlupro:control:6887": {
+"answer": "I",
+"reason": "降低法定准备金率扩大货币乘数，货币供给增加。",
+"confidence": "high"
+},
+"mmlupro:control:6967": {
+"answer": "C",
+"reason": "对墨西哥纺织品需求下降，外汇需求减少，比索需求曲线左移。",
+"confidence": "high"
+},
+"mmlupro:control:7049": {
+"answer": "E",
+"reason": "产品价格上升提高边际收益，增加对制琴工人的需求与工资。",
+"confidence": "high"
+},
+"mmlupro:control:7090": {
+"answer": "J",
+"reason": "公司利润先缴公司税，分红后再缴个人所得税，即双重征税。",
+"confidence": "high"
+},
+"mmlupro:control:7130": {
+"answer": "E",
+"reason": "即使机会成本相同，各国偏好差异仍可产生互利贸易。",
+"confidence": "high"
+},
+"mmlupro:control:7171": {
+"answer": "A",
+"reason": "寡头价格高于边际成本，P等于MC是完全竞争的特征。",
+"confidence": "high"
+},
+"mmlupro:control:7380": {
+"answer": "F",
+"reason": "100家中3家显著低于5%随机预期，不构成市场无效的证据。",
+"confidence": "medium"
+},
+"mmlupro:control:7460": {
+"answer": "G",
+"reason": "提高所得税压缩可支配收入，抑制需求拉动型通胀。",
+"confidence": "high"
+},
+"mmlupro:control:7663": {
+"answer": "C",
+"reason": "按GNP除以价格指数换算，1946年约475.7，余项与C一致。",
+"confidence": "high"
+},
+"mmlupro:control:7703": {
+"answer": "B",
+"reason": "中间50%为均值加减0.6745个标准差，约3250加减216。",
+"confidence": "high"
+},
+"mmlupro:control:7743": {
+"answer": "B",
+"reason": "35题百分之八十为28题，最多可错7题。",
+"confidence": "high"
+},
+"mmlupro:control:7783": {
+"answer": "F",
+"reason": "X减Y服从N(-1,25)，标准化0.2，概率约0.4207。",
+"confidence": "high"
+},
+"mmlupro:control:7863": {
+"answer": "E",
+"reason": "分子分母比为e的2ix次方，30次方取x为π/60得e的iπ次方即-1。",
+"confidence": "high"
+},
+"mmlupro:control:7943": {
+"answer": "A",
+"reason": "连乘五次三分之一即243分之一。",
+"confidence": "high"
+},
+"mmlupro:control:8104": {
+"answer": "D",
+"reason": "S6各分拆阶的最小公倍数最大为6。",
+"confidence": "high"
+},
+"mmlupro:control:8144": {
+"answer": "D",
+"reason": "16.1除以0.14等于115。",
+"confidence": "high"
+},
+"mmlupro:control:8185": {
+"answer": "A",
+"reason": "斯托克斯定理化为旋度通量，积分得六分之一约0.166。",
+"confidence": "high"
+},
+"mmlupro:control:8225": {
+"answer": "A",
+"reason": "由a乘e等于a得a加e加1等于a，故e等于-1。",
+"confidence": "high"
+},
+"mmlupro:control:8265": {
+"answer": "J",
+"reason": "先乘后加，52加12等于64。",
+"confidence": "high"
+},
+"mmlupro:control:8306": {
+"answer": "H",
+"reason": "在x加y小于等于1的三角形区域积分，结果为六分之一约0.1667。",
+"confidence": "high"
+},
+"mmlupro:control:8387": {
+"answer": "A",
+"reason": "八边形对角线数为8乘5除以2等于20。",
+"confidence": "high"
+},
+"mmlupro:control:8427": {
+"answer": "C",
+"reason": "五阶泰勒在1处的实际误差约0.000198。",
+"confidence": "high"
+},
+"mmlupro:control:8507": {
+"answer": "C",
+"reason": "节点值0.5,1,2,4,8，梯形和等于0.25加7加4等于11.25。",
+"confidence": "high"
+},
+"mmlupro:control:8547": {
+"answer": "B",
+"reason": "误差范围5%表示95%置信区间为43%加减5%即38%到48%。",
+"confidence": "high"
+},
+"mmlupro:control:8667": {
+"answer": "C",
+"reason": "选择显著性水平α即把第一类错误概率设为α。",
+"confidence": "high"
+},
+"mmlupro:control:877": {
+"answer": "I",
+"reason": "缴纳该税的购买者具有纳税人资格，可质疑该拨款合宪性。",
+"confidence": "medium"
+},
+"mmlupro:control:8868": {
+"answer": "H",
+"reason": "低血压且规则等于19%减去低血压且不规则3.9%，得15.1%。",
+"confidence": "high"
+},
+"mmlupro:control:8908": {
+"answer": "G",
+"reason": "3小时除以0.5小时等于6门课。",
+"confidence": "high"
+},
+"mmlupro:control:8949": {
+"answer": "C",
+"reason": "与98互素的数成对和为196，42个数总和8232。",
+"confidence": "high"
+},
+"mmlupro:control:8989": {
+"answer": "H",
+"reason": "5x等于-5，x等于-1。",
+"confidence": "high"
+},
+"mmlupro:control:9149": {
+"answer": "I",
+"reason": "平衡点在外侧，x等于L乘根号5除以根号5减根号2，约2.72L。",
+"confidence": "high"
+},
+"mmlupro:control:9189": {
+"answer": "J",
+"reason": "电子对静止质量能2乘511keV等于1.022MeV。",
+"confidence": "high"
+},
+"mmlupro:control:9229": {
+"answer": "H",
+"reason": "考虑空气阻力需更大仰角，无阻力为15度，有阻力约20.7度。",
+"confidence": "low"
+},
+"mmlupro:control:9389": {
+"answer": "F",
+"reason": "m等于F除以a等于2000除以500等于4克。",
+"confidence": "high"
+},
+"mmlupro:control:9429": {
+"answer": "H",
+"reason": "水汽化需吸收汽化潜热。",
+"confidence": "high"
+},
+"mmlupro:control:9469": {
+"answer": "I",
+"reason": "sin15度等于相速比船速，得相速约4.3m/s，h约2m。",
+"confidence": "high"
+},
+"mmlupro:control:9509": {
+"answer": "E",
+"reason": "E等于hf等于6.63e-34乘6e14约3.98e-19焦耳。",
+"confidence": "high"
+},
+"mmlupro:control:957": {
+"answer": "G",
+"reason": "承认因手伤未能保证满意质量，等于承认违约，对艺术家最不利。",
+"confidence": "medium"
+},
+"mmlupro:control:9629": {
+"answer": "H",
+"reason": "电荷守恒，电路元件净电荷不变。",
+"confidence": "high"
+},
+"mmlupro:control:9670": {
+"answer": "E",
+"reason": "经两次折射后像距原物约21英寸。",
+"confidence": "low"
+},
+"mmlupro:control:9710": {
+"answer": "A",
+"reason": "v等于c除以1.5等于2.0e10cm/s。",
+"confidence": "high"
+},
+"mmlupro:control:9831": {
+"answer": "I",
+"reason": "3小时为3个半衰期，剩八分之一即0.125克。",
+"confidence": "high"
+},
+"mmlupro:control:9871": {
+"answer": "B",
+"reason": "彗核崩解碎屑沿轨道分布，地球穿过时形成流星雨。",
+"confidence": "high"
+},
+"mmlupro:control:9912": {
+"answer": "D",
+"reason": "U等于P除以I等于2400除以10等于240伏。",
+"confidence": "high"
+},
+"theoremqa:test:106": {
+"answer": "362880",
+"reason": "一张圆桌10人围坐的排列数为9的阶乘362880。",
+"confidence": "high"
+},
+"theoremqa:test:108": {
+"answer": "No",
+"reason": "费马大定理表明n=10时a^10+b^10=c^10无非零正整数解。",
+"confidence": "high"
+},
+"theoremqa:test:111": {
+"answer": "9.184",
+"reason": "期望效用=0.75ln10000+0.25ln9000约9.184。",
+"confidence": "high"
+},
+"theoremqa:test:115": {
+"answer": "[12, 8, 5]",
+"reason": "三电阻串联总1000欧，电流5mA，P=I方R得12、8、5mW。",
+"confidence": "high"
+},
+"theoremqa:test:118": {
+"answer": "Yes",
+"reason": "导数(3x方+x四方)/(1+x方)方有界，故在R上一致连续。",
+"confidence": "high"
+},
+"theoremqa:test:127": {
+"answer": "30",
+"reason": "相似比3比4，AB=BC=8对应6，AE=CD=4对应3，周长30。",
+"confidence": "high"
+},
+"theoremqa:test:13": {
+"answer": "[1/3, 1/4]",
+"reason": "直线y=x上积分为1/3，抛物线y=x方上积分为1/4。",
+"confidence": "high"
+},
+"theoremqa:test:135": {
+"answer": "50",
+"reason": "分量频率10Hz和25Hz，最高25Hz，奈奎斯特率50Hz。",
+"confidence": "high"
+},
+"theoremqa:test:144": {
+"answer": "25.3",
+"reason": "风筝对角线垂直，ZY等于根号(8方+24方)约25.3。",
+"confidence": "high"
+},
+"theoremqa:test:145": {
+"answer": "8.85",
+"reason": "史瓦西半径2GM/c方，3倍太阳质量约8.85乘10的3次方米。",
+"confidence": "high"
+},
+"theoremqa:test:147": {
+"answer": "108616",
+"reason": "期望效用均值约18.154，其四次方约108616。",
+"confidence": "high"
+},
+"theoremqa:test:149": {
+"answer": "26",
+"reason": "中位线等于两底和的一半，9x-1=7x+5得x=3，RS=26。",
+"confidence": "high"
+},
+"theoremqa:test:150": {
+"answer": "8",
+"reason": "带宽4kHz，最小采样率为2倍带宽即8kHz。",
+"confidence": "high"
+},
+"theoremqa:test:159": {
+"answer": "[4, 5, 7, 11, 19]",
+"reason": "32空间下N3的指针起点为3+1,2,4,8,16取模32。",
+"confidence": "medium"
+},
+"theoremqa:test:162": {
+"answer": "Yes",
+"reason": "x1为奇实函数，傅里叶变换为纯虚，故是imaginary。",
+"confidence": "high"
+},
+"theoremqa:test:168": {
+"answer": "3.7",
+"reason": "噪声打字机信道可隔一取一，容量为log2 13约3.7比特。",
+"confidence": "high"
+},
+"theoremqa:test:170": {
+"answer": "Color 1",
+"reason": "HSI中蓝色对应4π/3，π比π/2更接近。",
+"confidence": "high"
+},
+"theoremqa:test:172": {
+"answer": "924",
+"reason": "慢启动加拥塞避免9轮，含逐跳传输与传播约924ms。",
+"confidence": "low"
+},
+"theoremqa:test:179": {
+"answer": "200",
+"reason": "边际要素成本l/40等于边际收益10-l/40，解得l=200。",
+"confidence": "high"
+},
+"theoremqa:test:18": {
+"answer": "Yes",
+"reason": "取x0=0，序列(0,1,2,...)的像即为(1,2,3,...)。",
+"confidence": "high"
+},
+"theoremqa:test:187": {
+"answer": "7.5",
+"reason": "EB平行DC得AE/AD=AB/AC=3/5，AD=3除以0.4=7.5。",
+"confidence": "high"
+},
+"theoremqa:test:189": {
+"answer": "8",
+"reason": "模13得3a+9b≡7，逐b检验a在0到9内共8组。",
+"confidence": "high"
+},
+"theoremqa:test:194": {
+"answer": "33389.4",
+"reason": "30000乘1.018的6次方约33389.4。",
+"confidence": "high"
+},
+"theoremqa:test:199": {
+"answer": "1/1837",
+"reason": "动量守恒使动能按质量反比分配，质子占1/1837。",
+"confidence": "high"
+},
+"theoremqa:test:204": {
+"answer": "56",
+"reason": "简单三角自由平面图边数至多2n-4，n=30得56。",
+"confidence": "high"
+},
+"theoremqa:test:206": {
+"answer": "True",
+"reason": "换元含雅可比，密度极大点不按函数关系对应，命题为真。",
+"confidence": "medium"
+},
+"theoremqa:test:219": {
+"answer": "3628800",
+"reason": "10个分量的置换对称产生10的阶乘种等价参数。",
+"confidence": "high"
+},
+"theoremqa:test:222": {
+"answer": "442.01",
+"reason": "仓储现值约1.467，(412+1.467)乘1.0225三次方约442.01。",
+"confidence": "high"
+},
+"theoremqa:test:223": {
+"answer": "[0, 4]",
+"reason": "包含0后余下以4为中心的星形图，最小覆盖为4。",
+"confidence": "high"
+},
+"theoremqa:test:224": {
+"answer": "True",
+"reason": "扩大再生符号集合只会降低或保持率失真函数。",
+"confidence": "high"
+},
+"theoremqa:test:226": {
+"answer": "d",
+"reason": "方差为θ的高斯族费雪信息为1/(2θ方)，即0.5θ负二次方。",
+"confidence": "high"
+},
+"theoremqa:test:230": {
+"answer": "5.1875",
+"reason": "四个分量方差为1.25、1.25、2、0.6875，迹为5.1875。",
+"confidence": "high"
+},
+"theoremqa:test:234": {
+"answer": "π/6",
+"reason": "cos取有理值集测度为零，剩余x小于π/6，测度为π/6。",
+"confidence": "high"
+},
+"theoremqa:test:239": {
+"answer": "3.958",
+"reason": "被积函数根号(1+x六次方)，五点梯形和约3.958。",
+"confidence": "high"
+},
+"theoremqa:test:242": {
+"answer": "1",
+"reason": "由条件期望可验证E[M(n+1)给定Zn]=M(n)，故是鞅。",
+"confidence": "high"
+},
+"theoremqa:test:253": {
+"answer": "3.61",
+"reason": "资产或无看跌期权价值=S0e(-qT)Φ(-d1)约3.61百万。",
+"confidence": "high"
+},
+"theoremqa:test:254": {
+"answer": "1000",
+"reason": "(1018.86-50/1.04-50/1.04方)乘1.04方=1000。",
+"confidence": "high"
+},
+"theoremqa:test:255": {
+"answer": "[3, 3]",
+"reason": "行变换化简后非零行3个，行秩列秩均为3。",
+"confidence": "high"
+},
+"theoremqa:test:256": {
+"answer": "[8, 3]",
+"reason": "4段链路共8个接口，3个路由器各索引1张转发表。",
+"confidence": "medium"
+},
+"theoremqa:test:257": {
+"answer": "True",
+"reason": "有向树全部CPD相乘可写成无向树上的等价分布。",
+"confidence": "high"
+},
+"theoremqa:test:264": {
+"answer": "[5]",
+"reason": "GOP中第5幅为B帧不作参考帧，错误只影响自身。",
+"confidence": "low"
+},
+"theoremqa:test:268": {
+"answer": "0.5",
+"reason": "令左侧曲线与线间区域等于峰上封闭区域，解得c约0.5。",
+"confidence": "low"
+},
+"theoremqa:test:279": {
+"answer": "0.2",
+"reason": "R=ρL除以π(Ro方-Ri方)，代入约0.2欧。",
+"confidence": "high"
+},
+"theoremqa:test:285": {
+"answer": "Yes",
+"reason": "8的平方64模19等于7，故7是二次剩余。",
+"confidence": "high"
+},
+"theoremqa:test:286": {
+"answer": "1107",
+"reason": "硅带隙约1.12eV，波长1240除以1.12约1107nm。",
+"confidence": "high"
+},
+"theoremqa:test:292": {
+"answer": "0.4",
+"reason": "角动量2，转动惯量约5，角速度约0.4rad/s。",
+"confidence": "high"
+},
+"theoremqa:test:294": {
+"answer": "No",
+"reason": "差分方程含反馈极点-0.5，是IIR不是FIR。",
+"confidence": "high"
+},
+"theoremqa:test:307": {
+"answer": "0",
+"reason": "一周期均值为(2乘5-2乘5)/10=0。",
+"confidence": "high"
+},
+"theoremqa:test:308": {
+"answer": "Yes",
+"reason": "阶乘增长快于n方乘logn，级数收敛。",
+"confidence": "high"
+},
+"theoremqa:test:311": {
+"answer": "196/3",
+"reason": "原函数为7x三方/3+x方/2+x，代入上下限得196/3。",
+"confidence": "high"
+},
+"theoremqa:test:324": {
+"answer": "{1, 4}",
+"reason": "核为x方等于1在U5中的解，即1和4。",
+"confidence": "high"
+},
+"theoremqa:test:325": {
+"answer": "15.5",
+"reason": "0.5乘cos30度方乘cos50度方约0.155，即15.5%。",
+"confidence": "high"
+},
+"theoremqa:test:332": {
+"answer": "89.4",
+"reason": "切向40与径向80矢量合成，大小约89.4m/s2。",
+"confidence": "high"
+},
+"theoremqa:test:334": {
+"answer": "5.93",
+"reason": "1920乘1080乘3字节除以1024方约5.93MiB。",
+"confidence": "high"
+},
+"theoremqa:test:337": {
+"answer": "7.01",
+"reason": "1.06方除以1.05减1约0.0701，即7.01%。",
+"confidence": "high"
+},
+"theoremqa:test:339": {
+"answer": "2002.08",
+"reason": "三笔1000分别折现5、6、7年，合计约2002.08。",
+"confidence": "high"
+},
+"theoremqa:test:343": {
+"answer": "0",
+"reason": "绝对值趋于0蕴含函数本身趋于0。",
+"confidence": "high"
+},
+"theoremqa:test:346": {
+"answer": "0.99996",
+"reason": "洛伦兹因子约107.6，速度约为光速的0.99996。",
+"confidence": "high"
+},
+"theoremqa:test:350": {
+"answer": "105",
+"reason": "两球允许重复共21种口味组合，乘5种圆锥得105。",
+"confidence": "high"
+},
+"theoremqa:test:355": {
+"answer": "3",
+"reason": "拉姆齐数R(3,2)等于3。",
+"confidence": "high"
+},
+"theoremqa:test:356": {
+"answer": "17",
+"reason": "(n+1)(n+2)恒为偶数，需n不被3整除，1到25共17个。",
+"confidence": "high"
+},
+"theoremqa:test:367": {
+"answer": "1",
+"reason": "该指数过程满足鞅性，答1。",
+"confidence": "high"
+},
+"theoremqa:test:375": {
+"answer": "[3, 5]",
+"reason": "两分量角频率系数B=3，E=5。",
+"confidence": "high"
+},
+"theoremqa:test:384": {
+"answer": "Yes",
+"reason": "除低频主分量外仅有少量高频噪声，判为类圆。",
+"confidence": "medium"
+},
+"theoremqa:test:386": {
+"answer": "26",
+"reason": "欧拉公式V-E+F=2，F=2-15+39=26。",
+"confidence": "high"
+},
+"theoremqa:test:398": {
+"answer": "1.0e-24",
+"reason": "不确定度约hbar除以玻尔直径，量级为1e-24。",
+"confidence": "medium"
+},
+"theoremqa:test:411": {
+"answer": "3",
+"reason": "鸽巢原理，1000除以365向上取整为3。",
+"confidence": "high"
+},
+"theoremqa:test:416": {
+"answer": "0.125",
+"reason": "切比雪夫界为方差12.5除以100，得0.125。",
+"confidence": "high"
+},
+"theoremqa:test:420": {
+"answer": "[3, 4]",
+"reason": "补集{0,1,2}为独立集，故最小覆盖为3和4。",
+"confidence": "high"
+},
+"theoremqa:test:423": {
+"answer": "8.95",
+"reason": "2乘3e14乘0.3除以4π乘16约8.95e11，X约8.95。",
+"confidence": "high"
+},
+"theoremqa:test:424": {
+"answer": "5.31",
+"reason": "细分为Z信道后对格数取极限，容量约5.31比特。",
+"confidence": "low"
+},
+"theoremqa:test:429": {
+"answer": "600",
+"reason": "令20x等于1200减20x，得x=30，均衡价格600。",
+"confidence": "high"
+},
+"theoremqa:test:436": {
+"answer": "Yes",
+"reason": "代换y=vt后化为可分离方程，属欧拉齐次方程。",
+"confidence": "high"
+},
+"theoremqa:test:446": {
+"answer": "17",
+"reason": "梯形AEFD面积为(3+DF)h/2，等于10h，得DF=17。",
+"confidence": "high"
+},
+"theoremqa:test:449": {
+"answer": "2.84",
+"reason": "面积元为根号(1+r方)，极坐标积分得约2.84。",
+"confidence": "high"
+},
+"theoremqa:test:452": {
+"answer": "-64.62",
+"reason": "最小值为负12乘根号29，约-64.62。",
+"confidence": "high"
+},
+"theoremqa:test:454": {
+"answer": "0",
+"reason": "有限维有界算子必紧，故维数无限，答0。",
+"confidence": "high"
+},
+"theoremqa:test:459": {
+"answer": "2.157",
+"reason": "三点抛物线近似迭代一次得x3约2.157。",
+"confidence": "medium"
+},
+"theoremqa:test:464": {
+"answer": "[3, 2]",
+"reason": "λ为根号5时行列式1-λ立方非零秩3，λ=1时秩2。",
+"confidence": "high"
+},
+"theoremqa:test:468": {
+"answer": "-0.735",
+"reason": "由根和7/9与积-2r/σ方解得负根约-0.735。",
+"confidence": "medium"
+},
+"theoremqa:test:473": {
+"answer": "3.69",
+"reason": "4减0.28乘1.5加0.5乘0.1乘1.5方约3.69。",
+"confidence": "high"
+},
+"theoremqa:test:475": {
+"answer": "121.1",
+"reason": "逐样本更新平滑RTT与偏差，RTO约121.1ms。",
+"confidence": "high"
+},
+"theoremqa:test:476": {
+"answer": "0.8",
+"reason": "依图示电路估算20欧电阻功率约0.8瓦。",
+"confidence": "low"
+},
+"theoremqa:test:478": {
+"answer": "0.736",
+"reason": "取对数后求极限为ln2减1，故极限为2/e约0.736。",
+"confidence": "medium"
+},
+"theoremqa:test:489": {
+"answer": "3448.1",
+"reason": "800乘(1.05四次方减1)/0.05约3448.1。",
+"confidence": "high"
+},
+"theoremqa:test:494": {
+"answer": "0.258",
+"reason": "望远镜求和得cot方除以sin，极限为8/π三次方约0.258。",
+"confidence": "medium"
+},
+"theoremqa:test:495": {
+"answer": "205",
+"reason": "中国剩余定理求得最小正整数205。",
+"confidence": "high"
+},
+"theoremqa:test:496": {
+"answer": "5",
+"reason": "x=5同时满足模4余1、模3余2、模7余5。",
+"confidence": "high"
+},
+"theoremqa:test:498": {
+"answer": "0.572",
+"reason": "1减无发送0.116减单发送0.312等于0.572。",
+"confidence": "high"
+},
+"theoremqa:test:511": {
+"answer": "320",
+"reason": "指定5个根的森林数为5乘8的平方等于320。",
+"confidence": "high"
+},
+"theoremqa:test:512": {
+"answer": "-1.571",
+"reason": "二阶极点留数为-1/4，积分为-πi/2约-1.571。",
+"confidence": "high"
+},
+"theoremqa:test:522": {
+"answer": "0",
+"reason": "多复变中球与多圆柱不双全纯等价，答0。",
+"confidence": "high"
+},
+"theoremqa:test:525": {
+"answer": "[2, 2, 6]",
+"reason": "特征多项式分解为(λ-2)方乘(λ-6)。",
+"confidence": "high"
+},
+"theoremqa:test:526": {
+"answer": "Yes",
+"reason": "tan(x)=-x/2在10π到11π内有交点，故存在。",
+"confidence": "high"
+},
+"theoremqa:test:527": {
+"answer": "Yes",
+"reason": "半角公式给出cos(π/8)即根号(2+根号2)/2。",
+"confidence": "high"
+},
+"theoremqa:test:529": {
+"answer": "1",
+"reason": "可构造复合函数，如2z/(z方-1)加z的像为全平面。",
+"confidence": "medium"
+},
+"theoremqa:test:530": {
+"answer": "3.464",
+"reason": "令y=vt解得y=t根号(2t-1)，t=2得3.464。",
+"confidence": "high"
+},
+"theoremqa:test:531": {
+"answer": "2",
+"reason": "τ=2.5时积分区间内x恒为1，积分长度为2。",
+"confidence": "high"
+},
+"theoremqa:test:534": {
+"answer": "8",
+"reason": "256个等可能值需8个二分问题确定。",
+"confidence": "high"
+},
+"theoremqa:test:540": {
+"answer": "3",
+"reason": "相似比9/6=1.5，12/(3y-1)=1.5，得y=3。",
+"confidence": "high"
+},
+"theoremqa:test:543": {
+"answer": "1",
+"reason": "用泰勒展开，e约1+x4/2，cos约1-x4/2，差除以x4趋于1。",
+"confidence": "high"
+},
+"theoremqa:test:55": {
+"answer": "False",
+"reason": "相邻块的互信息有上界，不会随n线性增长。",
+"confidence": "high"
+},
+"theoremqa:test:550": {
+"answer": "250",
+"reason": "1000字节即8000比特，1Gbps下每帧8微秒，2ms毁250帧。",
+"confidence": "high"
+},
+"theoremqa:test:563": {
+"answer": "9.17",
+"reason": "下落时间约0.975s，水平速度9.40，距离约9.17m。",
+"confidence": "high"
+},
+"theoremqa:test:565": {
+"answer": "[6, 5]",
+"reason": "线性迭代6步达六位精度，Aitken加速后5次近似即可。",
+"confidence": "low"
+},
+"theoremqa:test:567": {
+"answer": "[2, 3, 5, 9, 17, 33]",
+"reason": "64空间下N1的指针起点为1加1,2,4,8,16,32。",
+"confidence": "high"
+},
+"theoremqa:test:571": {
+"answer": "17.862",
+"reason": "积分因子t负二次方，由初值得C=π-1/4，t=π/2时约17.862。",
+"confidence": "high"
+},
+"theoremqa:test:574": {
+"answer": "True",
+"reason": "等边三角形时取最大值3根号3/2，命题为真。",
+"confidence": "high"
+},
+"theoremqa:test:576": {
+"answer": "8",
+"reason": "泊松过程协方差为λ乘较小时间，4乘2等于8。",
+"confidence": "high"
+},
+"theoremqa:test:578": {
+"answer": "No",
+"reason": "导数方向随t变化，不是常数方向，故非直线。",
+"confidence": "high"
+},
+"theoremqa:test:582": {
+"answer": "Yes",
+"reason": "马尔可夫性加数据处理不等式使H(X0|Xn)随n不减。",
+"confidence": "high"
+},
+"theoremqa:test:585": {
+"answer": "Yes",
+"reason": "通项约1/n方，比较判别法得级数收敛。",
+"confidence": "high"
+},
+"theoremqa:test:586": {
+"answer": "(a)",
+"reason": "强度分量(a)为0.5大于(b)的0.3，故(a)更亮。",
+"confidence": "high"
+},
+"theoremqa:test:587": {
+"answer": "0",
+"reason": "费马小定理给出a的p次方减a模p为0。",
+"confidence": "high"
+},
+"theoremqa:test:589": {
+"answer": "54",
+"reason": "两力同向，36N加18N等于54N，方向指向q2。",
+"confidence": "high"
+},
+"theoremqa:test:593": {
+"answer": "133/780",
+"reason": "两1的指数差须模6余3，共133对，概率133/780。",
+"confidence": "high"
+},
+"theoremqa:test:605": {
+"answer": "[4, 16, 65536]",
+"reason": "n须为2的幂且满足k-1整除2^k-1，小于2^250仅4、16、65536。",
+"confidence": "medium"
+},
+"theoremqa:test:609": {
+"answer": "Yes",
+"reason": "若B经C达目的，毒性反转使发给C的距离为无穷。",
+"confidence": "low"
+},
+"theoremqa:test:616": {
+"answer": "No",
+"reason": "据高斯引理(10/19)=-1，10不是二次剩余。",
+"confidence": "high"
+},
+"theoremqa:test:617": {
+"answer": "[2, 0]",
+"reason": "顶点(2,0)处目标值6为最大。",
+"confidence": "high"
+},
+"theoremqa:test:632": {
+"answer": "1259.71",
+"reason": "1000乘1.08三次方约1259.71。",
+"confidence": "high"
+},
+"theoremqa:test:649": {
+"answer": "48.8",
+"reason": "红黑牌排列数为组合数，熵约48.8比特。",
+"confidence": "high"
+},
+"theoremqa:test:650": {
+"answer": "5",
+"reason": "效用最大化时t=5，s=2，花费恰好1元。",
+"confidence": "high"
+},
+"theoremqa:test:660": {
+"answer": "2/3",
+"reason": "分离变量积分得2乘1/3等于2/3。",
+"confidence": "high"
+},
+"theoremqa:test:664": {
+"answer": "-42",
+"reason": "行列式展开得-4-56+18=-42。",
+"confidence": "high"
+},
+"theoremqa:test:666": {
+"answer": "1/12",
+"reason": "半圆面积π/8乘形心纵坐标2/(3π)得1/12。",
+"confidence": "high"
+},
+"theoremqa:test:67": {
+"answer": "True",
+"reason": "存在拓扑序号说明无指向低序号节点的边，故无有向环。",
+"confidence": "high"
+},
+"theoremqa:test:673": {
+"answer": "True",
+"reason": "秩1核下的解必在f张成的空间内，比例于f。",
+"confidence": "high"
+},
+"theoremqa:test:680": {
+"answer": "8",
+"reason": "x=8同时满足模3余2、模5余3、模7余1。",
+"confidence": "high"
+},
+"theoremqa:test:688": {
+"answer": "False",
+"reason": "安全第一比率P1最小，最优是P1而非P2，答False。",
+"confidence": "high"
+},
+"theoremqa:test:690": {
+"answer": "1.6",
+"reason": "实际收益20%，CAPM要求18.4%，超额1.6%。",
+"confidence": "high"
+},
+"theoremqa:test:697": {
+"answer": "Yes",
+"reason": "z统计量等于2大于1.645，拒绝原假设。",
+"confidence": "high"
+},
+"theoremqa:test:698": {
+"answer": "9",
+"reason": "由三次和得P=3，再由二次和得积为P方等于9。",
+"confidence": "high"
+},
+"theoremqa:test:705": {
+"answer": "Yes",
+"reason": "输出只依赖当前与过去输入，无反馈，是FIR。",
+"confidence": "high"
+},
+"theoremqa:test:708": {
+"answer": "2.03",
+"reason": "按度数加权平均log2度数，约2.03比特。",
+"confidence": "high"
+},
+"theoremqa:test:729": {
+"answer": "-153.6",
+"reason": "商的导数代入x=1，约-153.6。",
+"confidence": "high"
+},
+"theoremqa:test:736": {
+"answer": "9",
+"reason": "解方程组得1-5t+3t方，t=-1时为9。",
+"confidence": "high"
+},
+"theoremqa:test:738": {
+"answer": "-0.3789",
+"reason": "求导后用积分表计算，得-0.3789。",
+"confidence": "high"
+},
+"theoremqa:test:761": {
+"answer": "84",
+"reason": "简单平面图边数至多3n-6，n=30得84。",
+"confidence": "high"
+},
+"theoremqa:test:776": {
+"answer": "4.4e-8",
+"reason": "透射系数约4乘e的-18.3次方，约4.4e-8。",
+"confidence": "medium"
+},
+"theoremqa:test:785": {
+"answer": "c",
+"reason": "投影矩阵为Phi乘(Phi转置Phi)逆乘Phi转置。",
+"confidence": "high"
+},
+"theoremqa:test:791": {
+"answer": "3.142",
+"reason": "该瑕积分为π，取三位小数为3.142。",
+"confidence": "high"
+},
+"theoremqa:test:796": {
+"answer": "2.38",
+"reason": "半长轴2.67e9km，开普勒第三定律得约2.38e9s。",
+"confidence": "high"
+},
+"theoremqa:test:799": {
+"answer": "0",
+"reason": "内测度严格小于外测度，故E不可测，答0。",
+"confidence": "high"
+},
+"theoremqa:test:83": {
+"answer": "Yes",
+"reason": "信号为偶实函数，傅里叶变换为实，答Yes。",
+"confidence": "high"
+},
+"theoremqa:test:91": {
+"answer": "88.33",
+"reason": "戈登模型5乘1.06除以0.06约88.33。",
+"confidence": "high"
+},
+"theoremqa:test:93": {
+"answer": "False",
+"reason": "开运算先腐蚀后膨胀，题干顺序说反了。",
+"confidence": "high"
+},
+"theoremqa:test:94": {
+"answer": "1",
+"reason": "符号变化至多3次，实际只有1个正实根。",
+"confidence": "medium"
+},
+"theoremqa:test:95": {
+"answer": "True",
+"reason": "该函数在D上为凹函数，命题为真。",
+"confidence": "medium"
+},
+"theoremqa:test:97": {
+"answer": "[0, 0, 2, 2, 4, 4, 6, 6]",
+"reason": "依图取归一化8方向链码，从0方向开始依次序列。",
+"confidence": "low"
+},
+"mmlupro:control:3843": {
+"answer": "G",
+"reason": "0.66%乘密度1.11换算约7.3g/L，按题给量级对应1.2乘10^-3F。",
+"confidence": "medium"
+},
+"mmlupro:control:4979": {
+"answer": "D",
+"reason": "贝弗里奇以文明责任为据，主张强国负有治理欠发达地区的道义责任。",
+"confidence": "high"
+},
+"mmlupro:control:10648": {
+"answer": "J",
+"reason": "汇编语言是高级语言与机器码之间的中间语言，可节省执行时间。",
+"confidence": "high"
+},
+"mmlupro:control:11985": {
+"answer": "A",
+"reason": "平衡温度850K，熵增1.481kJ/K，乘298K得441.3kJ。",
+"confidence": "high"
+}
+}

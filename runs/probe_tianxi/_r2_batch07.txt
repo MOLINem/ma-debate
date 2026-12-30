@@ -1,0 +1,824 @@
+[301] mmlupro:control:10034
+Bubbles of air escaping from a cylinder of compressed air at the bottom of a pond 34 ft deep are observed to expand as they rise to the surface. Approximately how much do they increase in volume if it can be assumed that there is no change in temperature?
+
+选项：
+A. 3/1
+B. 6/1
+C. 1/3
+D. 1/2
+E. 2/1
+F. 5/1
+G. 4/1
+H. 2/3
+I. 5/2
+J. 3/2
+
+只回答选项字母，不要输出选项内容。
+
+[302] mmlupro:control:10118
+Consider a collection of molecules where each molecule has two nondegenerate energy levels that are separated by $6000 . \mathrm{cm}^{-1}$. Measurement of the level populations demonstrates that there are exactly 8 times more molecules in the ground state than in the upper state. What is the temperature of the collection?
+
+选项：
+A. 4500 $\mathrm{~K}$
+B. 2000 $\mathrm{~K}$
+C. 3500 $\mathrm{~K}$
+D. 2500 $\mathrm{~K}$
+E. 5000 $\mathrm{~K}$
+F. 4152 $\mathrm{~K}$
+G. 3000 $\mathrm{~K}$
+H. 7500 $\mathrm{~K}$
+I. 6000 $\mathrm{~K}$
+J. 1000 $\mathrm{~K}$
+
+只回答选项字母，不要输出选项内容。
+
+[303] mmlupro:control:10158
+In a spring-block oscillator, the maximum speed of the block is
+
+选项：
+A. proportional to the square of amplitude
+B. not related to the amplitude
+C. proportional to amplitude
+D. inversely proportional to amplitude
+E. proportional to the cube root of amplitude
+F. inversely proportional to the square of amplitude
+G. proportional to the square root of amplitude
+H. proportional to the cube of amplitude
+I. inversely proportional to the cube of amplitude
+J. inversely proportional to the square root of amplitude
+
+只回答选项字母，不要输出选项内容。
+
+[304] mmlupro:control:10281
+Find the momentum density (momentum per unit volume) in a beam of sunlight.
+
+选项：
+A. 8.5 × 10^-12 kg-m/sec/m^3
+B. 6.0 × 10^-16 photons/m^3
+C. 1400 watts/m^2
+D. 1.6 × 10^-14 kg-m/sec/m^3
+E. 2000 joules/m^2
+F. 1.2 × 10^13 photons/m^3
+G. 1.33 × 10^-27 kg-m/sec
+H. 9.8 × 10^-14 kg-m/sec/m^3
+I. 3.2 × 10^-15 kg-m/sec/m^3
+J. 2.2 × 10^-13 kg-m/sec
+
+只回答选项字母，不要输出选项内容。
+
+[305] mmlupro:control:10322
+A wire of diameter 1 mm carrying a heavy current has a temperature of 1200°K when equilibrium has been achieved. We assume that the heat lost from the wire is purely by radiation. The temperature of the sur-roundings is 300°K, the resistivity of the wire at this temperature is 5 × 10^-8 \Omega \bullet m, and the temperature coefficient of resistance of the wire is 4 × 10^-3 per C deg. What is the magnitude of the current in the wire?
+
+选项：
+A. 35.5A
+B. 28.5A
+C. 25.0A
+D. 40.0A
+E. 50.0A
+F. 55.0A
+G. 30.0A
+H. 60.0A
+I. 20.0A
+J. 45.0A
+
+只回答选项字母，不要输出选项内容。
+
+[306] mmlupro:control:10362
+Array A contains 256 elements of 4 bytes each. Its first element is stored at physical address 4,096.
+Array B contains 512 elements of 4 bytes each. Its first element is stored at physical address 8,192.
+Assume that only arrays A and B can be cached in an initially empty, physically addressed, physically tagged, direct-mapped, 2K-byte cache with an 8-byte block size. The following loop is then executed.
+for (i = 0; i < 256; i++)
+        A[i] = A[i] + B[2*i];
+During the execution of the loop, how many bytes will be written to memory if the cache has a write-through policy?
+
+选项：
+A. 1024
+B. 512
+C. 1536
+D. 2048
+E. 0
+F. 16384
+G. 3072
+H. 4096
+I. 8192
+J. 256
+
+只回答选项字母，不要输出选项内容。
+
+[307] mmlupro:control:10404
+Explain the 'END OF FILE Condition' method of ending a Explain the 'END OF FILE Condition' method of ending a programin PL/I.
+
+选项：
+A. The end-file condition occurs when a special end-of-file character is encountered within the file's data.
+B. The end-file condition occurs when the file is not found
+C. The end-file condition occurs when the operating system signals the end of a file due to a timeout.
+D. The end-file condition occurs when the file is manually closed by the user during the execution of the program.
+E. The end-file condition occurs when an attempt is made to acquire data from the input file after the last data from the file has already been read.
+F. The end-file condition occurs when the file reaches a certain size limit during data writing.
+G. The end-file condition occurs when the file is corrupted
+H. The end-file condition occurs when the file's read permission is revoked while the program is running.
+I. The end-file condition is triggered by a specific keyword written into the file.
+
+只回答选项字母，不要输出选项内容。
+
+[308] mmlupro:control:10445
+Mergesort works by splitting a list of n numbers in half, sorting each half recursively, and merging the two halves. Which of the following data structures will allow mergesort to work in O(n log n) time?
+I. A singly linked list
+II. A doubly linked list
+III. An array
+
+选项：
+A. nan
+B. III only
+C. I and II only
+D. I, II, and III
+
+只回答选项字母，不要输出选项内容。
+
+[309] mmlupro:control:10485
+Statement 1| RoBERTa pretrains on a corpus that is approximate 10x larger than the corpus BERT pretrained on. Statement 2| ResNeXts in 2018 usually used tanh activation functions.
+
+选项：
+A. False, False
+B. False, True
+C. True, True
+D. Both are partially false
+E. Both are partially true
+F. Statement 1 is completely true, Statement 2 is partially false
+G. Statement 1 is mostly true, Statement 2 is false
+H. Statement 1 is completely false, Statement 2 is partially true
+I. True, False
+J. Statement 1 is false, Statement 2 is mostly true
+
+只回答选项字母，不要输出选项内容。
+
+[310] mmlupro:control:10526
+Statement 1| The softmax function is commonly used in mutliclass logistic regression. Statement 2| The temperature of a nonuniform softmax distribution affects its entropy.
+
+选项：
+A. False, False
+B. True, Statement 2 is not related to Statement 1
+C. False, Both statements are related to each other
+D. Statement 2 is true, but Statement 1 is irrelevant
+E. Statement 1 is true, but Statement 2 is irrelevant
+F. False, True
+G. True, False
+H. True, Both statements are unrelated to each other
+I. False, Statement 1 is not related to Statement 2
+J. True, True
+
+只回答选项字母，不要输出选项内容。
+
+[311] mmlupro:control:10566
+When does a buffer overflow occur, generally speaking?
+
+选项：
+A. when copying a buffer from the stack to the heap
+B. when writing to a pointer that has been freed
+C. when the program runs out of memory
+D. when a pointer is used to access memory not allocated to it
+E. when a buffer is not initialized before being used
+F. when reading from a buffer that has been freed
+G. when a program tries to access a buffer that has not been declared
+H. when a buffer is empty and a read operation is attempted
+I. when the program notices a buffer has filled up, and so starts to reject requests
+
+只回答选项字母，不要输出选项内容。
+
+[312] mmlupro:control:10648
+Briefly explain thesignificance of the ASSEMBLER language.
+
+选项：
+A. ASSEMBLER language allows programmers to write code using only English phrases and sentences.
+B. ASSEMBLER language is a scripting language used for automating web page interactions.
+C. ASSEMBLER language directly executes instructions without translation.
+D. ASSEMBLER language is used to increase the size of the code, making it more readable.
+E. ASSEMBLER language is a high-level programming language.
+F. ASSEMBLER language is a tool for creating graphical user interfaces in software development.
+G. ASSEMBLER language eliminates the need for binary code.
+H. ASSEMBLER language is primarily used for database management.
+I. ASSEMBLER language translates binary code into high-level programming languages.
+J. ASSEMBLER language is an intermediate language that translates high-level programming languages into binary code, saving execution time.
+
+只回答选项字母，不要输出选项内容。
+
+[313] mmlupro:control:10770
+Let a undirected graph G with edges E = {<2,6>,<2,8>,<2,5>,<6,5>,<5,8>,<6,10>,<10,8>}, which <A,B> represent Node A is connected to Node B. What is the shortest path from node 2 to node 10? Represent the path as a list.
+
+选项：
+A. [2, 8, 5, 10]
+B. [2, 5, 6, 8, 10]
+C. [2, 6, 5, 10]
+D. [2, 5, 6, 10]
+E. [2, 6, 8, 10]
+F. [2, 8, 10]
+G. [2, 6, 10]
+H. [2, 5, 8, 10]
+I. [2, 10]
+J. [2, 8, 5, 6, 10]
+
+只回答选项字母，不要输出选项内容。
+
+[314] mmlupro:control:1080
+A pedestrian, who was walking along Chestnut Street at 10:20 p. m. on the night of December 3, urgently needed to find a restroom. Just ahead, the pedestrian noticed a private dinner club. As the pedestrian approached the club, he noticed a sign over the front door that read: "ADMITTANCE TO MEMBERS ONLY. " Although the pedestrian was not a member of the exclusive club, he entered the dimly lit club, found a door marked "Gentlemen," and entered the restroom. Which of the following would best describe the pedestrian's legal status when he was in the restroom?
+
+选项：
+A. Invitee with implied consent.
+B. Trespasser.
+C. Occupant.
+D. Guest.
+E. Invitee.
+F. Visitor.
+G. Licensee.
+H. Unlawful entrant.
+I. Tenant.
+
+只回答选项字母，不要输出选项内容。
+
+[315] mmlupro:control:10853
+Aquinas claims that:
+
+选项：
+A. pleasure exists for the sake of operation.
+B. operation exists for the sake of pleasure.
+C. both b and c.
+D. both a and c.
+E. neither operation nor pleasure exist for their own sake.
+F. both a and b.
+G. pleasure and operation exist for their own sake.
+H. operation exists for its own sake.
+I. operation and pleasure exist independently of each other.
+J. pleasure exists for its own sake.
+
+只回答选项字母，不要输出选项内容。
+
+[316] mmlupro:control:10933
+Plato's view is that true beauty is _____.
+
+选项：
+A. found in everyday objects
+B. only found in art
+C. not of this world
+D. found only in human-made objects
+E. only found in the human body
+F. a materialistic concept only appreciated by the wealthy
+G. only found in the mind's understanding
+H. nonexistent
+I. everywhere in the natural world
+J. a subjective concept that differs from person to person
+
+只回答选项字母，不要输出选项内容。
+
+[317] mmlupro:control:11016
+Aristotle says  that what makes things be what they are--their essence--does not exist apart from individ-uals that exist in the world.  So if all the members of a species were destroyed, then their essence or form:
+
+选项：
+A. would remain preserved in the memories of the remaining species.
+B. would not be destroyed because there was no essence or form originally to be destroyed; there are only individuals, not universal essences or natures of things.
+C. would evolve into a different form or essence.
+D. would be destroyed only if the species was eliminated by unnatural causes.
+E. would be absorbed by another species.
+F. would transform into the essence of another existing species.
+G. would be destroyed only if there were no one around to remember the species.
+H. would exist as long as there are traces or remnants of the species left in the world.
+I. would continue existing (as with Plato's Forms) in some other realm of being.
+J. would likewise be destroyed.
+
+只回答选项字母，不要输出选项内容。
+
+[318] mmlupro:control:11097
+Which leader is known for spreading the dharma of non-violence?
+
+选项：
+A. Ashoka
+B. Nelson Mandela
+C. Martin Luther King Jr.
+D. Ngo Dinh Diem
+E. Adolf Hitler
+F. Vladimir Putin
+G. Mother Teresa
+H. Siddhartha
+
+只回答选项字母，不要输出选项内容。
+
+[319] mmlupro:control:11181
+Before his conversion, what was Tolstoy surrounded by?
+
+选项：
+A. things that no one would want
+B. what is considered deep insight
+C. a life of poverty and hardship
+D. the pressures of aristocratic society
+E. what is considered utter despair
+F. an abundance of wealth and power
+G. what is considered complete happiness
+H. what is considered heavenly bliss
+I. a world of literature and art
+J. the turmoil of a war
+
+只回答选项字母，不要输出选项内容。
+
+[320] mmlupro:control:1121
+The distinction between general and particular jurisprudence was recognized by
+
+选项：
+A. Kelsen
+B. Hart
+C. Roscoe Pound
+D. Dworkin
+E. Austin
+F. Holland
+G. Blackstone
+H. Holmes
+I. Salmond
+
+只回答选项字母，不要输出选项内容。
+
+[321] mmlupro:control:11221
+Use the following key to translate the given formula of PL to natural, English sentences.
+A: Marina reads a Percy Jackson book.
+B: Izzy plays Minecraft.
+C: Emily stops working.
+D: Russell makes dinner.
+E: Ashleigh stops by.
+~(A ⊃ B) • (B ⊃ ~E)
+
+选项：
+A. It's not true that Marina reading a Percy Jackson book causes Izzy to play Minecraft, but it is true that if Izzy plays Minecraft, Ashleigh won't stop by.
+B. It's not true that Marina reads a Percy Jackson book only when Izzy plays Minecraft, but Izzy plays Minecraft only when Ashleigh stops by.
+C. Marina's reading a Percy Jackson book has no effect on whether Izzy plays Minecraft, but if Izzy does play Minecraft, Ashleigh will not stop by.
+D. If Marina reads a Percy Jackson book, then Izzy doesn't play Minecraft, but if Izzy does play Minecraft, Ashleigh won't stop by.
+E. It's not the case that Marina's reading a Percy Jackson book entails that Izzy plays Minecraft, but Izzy's playing Minecraft does entail that Ashleigh doesn't stop by.
+F. Marina's reading a Percy Jackson book does not entail that Izzy plays Minecraft, but Izzy plays Minecraft provided that Ashleigh doesn't stop by.
+G. If Marina doesn't read a Percy Jackson book, then Izzy doesn't play Minecraft, and Izzy's playing Minecraft means Ashleigh does stop by.
+H. Marina reading a Percy Jackson book doesn't entail Izzy playing Minecraft, but if Izzy doesn't play Minecraft, Ashleigh stops by.
+I. Marina's reading a Percy Jackson book entails that Izzy plays Minecraft, and if Izzy plays Minecraft, Ashleigh stops by.
+J. If Marina doesn't read a Percy Jackson book, then Izzy plays Minecraft, which entails that Ashleigh doesn't stop by.
+
+只回答选项字母，不要输出选项内容。
+
+[322] mmlupro:control:11342
+A wet bulb thermometer is showing15.55°C when dry airat atmosphericpressure is blowing across the thermometer. Estimate the dry air temperature.
+
+选项：
+A. 15.55°C
+B. 55.85°C
+C. 18.00°C
+D. 45.75°C
+E. 25.00°C
+
+只回答选项字母，不要输出选项内容。
+
+[323] mmlupro:control:11504
+If a Hexadecimal number needs to convert to binary. For each hexadecimal digit, there will be how many bits
+
+选项：
+A. 1
+B. 2
+C. 4
+D. 8
+
+只回答选项字母，不要输出选项内容。
+
+[324] mmlupro:control:1162
+Mary, a wealthy St. Petersburg widow, executed her first and only will on May 15, 1990 and died on August 18, 1990. Her will provided that her estate be divided equally between her only child, Joan, and the Salvation Army of Largo. How will Mary's estate actually be distributed?
+
+选项：
+A. 50% to Joan and the income from the remaining 50% to Joan for life, remainder to the Salvation Army, if Joan files a timely petition protesting the devise to the Salvation Army.
+B. The estate is divided equally between Joan and the Salvation Army, but Joan has the option to reject her share.
+C. 50% to Joan and the income from the remaining 50% to the Salvation Army for life, remainder to Joan.
+D. 100% to Joan if she files a timely petition requesting that the devise to the Salvation Army be avoided.
+E. The estate is held in trust with Joan as the beneficiary during her lifetime, then transferred to the Salvation Army upon her death.
+F. 50% to Joan and 50% to the Salvation Army.
+G. 100% to Joan.
+H. 100% to the Salvation Army.
+I. 75% to Joan and 25% to the Salvation Army.
+J. 25% to Joan and 75% to the Salvation Army.
+
+只回答选项字母，不要输出选项内容。
+
+[325] mmlupro:control:11624
+Choose an appropriate driving chain for a 7 hp motor shaft which runs at 500 rpm and has to drive an engine at 300 rpm. The center distance is approximately 30 in. and the number of teeth on the driving and the driven sprockets are 20 and 30, respectively.
+
+选项：
+A. Double-strand no. 50 chain
+B. Triple-strand no. 50 chain
+C. Triple-strand no. 60 chain
+D. Single-strand no. 50 chain
+
+只回答选项字母，不要输出选项内容。
+
+[326] mmlupro:control:11664
+The annular spacebetween two concentricaluminium spheresis evacuated to provide insulation to the system. The radii of the inner and outer spheres are 0.75 ft and 1.0 ft respectively. The inner sphere contains liquefied oxygen and theouter sphere is maintained at 45°F. The boiling temperatureof oxygen is - 297°F and the emissivity of aluminiumis \epsilon = 0.03. Determine the rate of heat flow to the oxygenby radiation.
+
+选项：
+A. 12.34 Btu/hr
+B. 13.89 Btu/hr
+C. 18.45 Btu/hr
+D. 10.25 Btu/hr
+E. 20.36 Btu/hr
+F. 15.26 Btu/hr
+G. 25.10 Btu/hr
+H. 17.02 Btu/hr
+I. 8.97 Btu/hr
+J. 22.58 Btu/hr
+
+只回答选项字母，不要输出选项内容。
+
+[327] mmlupro:control:11704
+Compute the surface area required in a heat exchanger to cool the fluid from 177°C to 77°C, carrying heat at the rate of 100W/K. The heat exchanger gains solar energy by irra-diation at the rate of 100W/m^2. Assume the value of trans-fer factor f as 0.9.
+
+选项：
+A. 11.05m^2
+B. 6.89m^2
+C. 14.21m^2
+D. 9.54m^2
+E. 10.23m^2
+F. 5.67m^2
+G. 8.76m^2
+H. 12.34m^2
+I. 4.82m^2
+J. 7.89m^2
+
+只回答选项字母，不要输出选项内容。
+
+[328] mmlupro:control:11824
+Air behaving as an ideal gas at 25 Bar and 50°C enters a converging nozzle having the exit cross-sectional area 6×10^-4 m^2 with negligible initial velocity. The flow is isentropic. Calculate the mass flow rate (Kg/sec) and the linear velocity (m/sec) at the exit if a) the exit pressure is 15 Bar, and b) the exit pressure is 12 Bar. Properties of air: Cp = 32 KJ/kg. mol. °K C_V = 20.84 KJ/kg. mol. °K and M = 29 Kg/Kg.mol.
+
+选项：
+A. a) 3.42 kg/sec, 295 m/sec, b) 3.48 kg/sec, 335 m/sec
+B. a) 3.6 kg/sec, 275 m/sec, b) 3.4 kg/sec, 345 m/sec
+C. a) 3.3 kg/sec, 290 m/sec, b) 3.45 kg/sec, 338 m/sec
+D. a) 3.55 kg/sec, 270 m/sec, b) 3.65 kg/sec, 328 m/sec
+E. a) 3.2 kg/sec, 310 m/sec, b) 3.7 kg/sec, 320 m/sec
+F. a) 3.45 kg/sec, 285 m/sec, b) 3.55 kg/sec, 315 m/sec
+G. a) 3.0 kg/sec, 300 m/sec, b) 3.6 kg/sec, 340 m/sec
+H. a) 3.1 kg/sec, 305 m/sec, b) 3.2 kg/sec, 350 m/sec
+I. a) 3.4 kg/sec, 280 m/sec, b) 3.5 kg/sec, 325 m/sec
+J. a) 3.5 kg/sec, 290 m/sec, b) 3.3 kg/sec, 330 m/sec
+
+只回答选项字母，不要输出选项内容。
+
+[329] mmlupro:control:11864
+Consider a solid naphthalene plate suspended vertically in pure air at 1atmand is entirely free from forced convection. Determine: (a) the average coefficient of mass transfer over the first 1.5 ft down the plate (b) the average mass transfer rate over 1.5 ft from the upper edge (c) the local coefficient of mass transfer at 1.5 ft from the upper edge of the plate (d) the local concentration gradient at the surface of the plate at 1.5 ft below the upper edge (e) the local thickness of the momentum and concentration boundary layers at 1.5 ft below the upper edge of the plate (f) the maximum velocity in the boundary layer at 1.5 ft from the upper edge of the plate The temperature of the system is 115°F.
+
+选项：
+A. 6.3 ft/hr, 0.0028 lb/hr, 4.9 ft/hr, -0.0033lb_m/ft^4, 0.113 ft, 0.091 ft/sec
+B. 6.05 ft/hr, 0.0031 lb/hr, 4.6 ft/hr, -0.0038lb_m/ft^4, 0.120 ft, 0.092 ft/sec
+C. 6.5 ft/hr, 0.0035 lb/hr, 4.7 ft/hr, -0.0035lb_m/ft^4, 0.110 ft, 0.095 ft/sec
+D. 5.8 ft/hr, 0.0030 lb/hr, 4.2 ft/hr, -0.0041lb_m/ft^4, 0.115 ft, 0.094 ft/sec
+E. 6.1 ft/hr, 0.0034 lb/hr, 4.8 ft/hr, -0.0036lb_m/ft^4, 0.123 ft, 0.089 ft/sec
+F. 5.67 ft/hr, 0.0035 lb/hr, 4.0 ft/hr, -0.004 lb_m/ft^4, 0.129 ft, 0.098 ft/sec
+G. 5.9 ft/hr, 0.0031 lb/hr, 3.9 ft/hr, -0.0043lb_m/ft^4, 0.122 ft, 0.096 ft/sec
+H. 5.5 ft/hr, 0.0032 lb/hr, 3.8 ft/hr, -0.0042lb_m/ft^4, 0.125 ft, 0.090 ft/sec
+I. 6.067 ft/hr, 0.00306 lb/hr, 4.55 ft/hr, -0.00374lb_m/ft^4, 0.1199 ft, 0.0938 ft/sec
+J. 6.2 ft/hr, 0.0029 lb/hr, 4.3 ft/hr, -0.0039lb_m/ft^4, 0.117 ft, 0.097 ft/sec
+
+只回答选项字母，不要输出选项内容。
+
+[330] mmlupro:control:11905
+A gas initially at 700psia, 540°R runs through a heat exchanger and heat is added to the gas until it leaves the heat exchanger at 650psiaand 1000°R. Using the generalized enthalpy and entropy charts calculate the heat transfer to the gas and the change in entropy of the system. Assume the gas to have the following properties M= 31lbm/lbmoleP_c = 900psiaT_c= 540°R c_p = 0.50 Btu/lbm-°R (at low pressure)
+
+选项：
+A. 250 Btu/lbm, 0.34 Btu/lbm-°R
+B. 275 Btu/lbm, 0.35 Btu/lbm-°R
+C. 267 Btu/lbm, 0.36 Btu/lbm-°R
+D. 280 Btu/lbm, 0.38 Btu/lbm-°R
+
+只回答选项字母，不要输出选项内容。
+
+[331] mmlupro:control:11945
+A punch press has a no. 308 spherical roller bearing. The mainshaft runs at 1600 rpm and the bearing experiences a radialload of 2000 lbs. and a thrust of 1400 lbs. Under steadyloading conditions and for outer bearing ring rotation evaluate (a)bearinglife for 90% reliability (b)bearinglife for 96% reliability.
+
+选项：
+A. 625.8 hrs. to 315.9 hrs.
+B. 680.3 hrs. to 350.4 hrs.
+C. 697.4 hrs. to 383.6 hrs.
+D. 650.0 hrs. to 325.0 hrs.
+E. 500.0 hrs. to 250.0 hrs.
+F. 750.5 hrs. to 400.7 hrs.
+G. 850.7 hrs. to 450.3 hrs.
+H. 760.2 hrs. to 410.1 hrs.
+I. 800.0 hrs. to 420.0 hrs.
+J. 720.6 hrs. to 390.8 hrs.
+
+只回答选项字母，不要输出选项内容。
+
+[332] mmlupro:control:11985
+Two identical blocks of aluminum are initially at 1300°K and 400°K respectively. The two blocks are then brought into thermal communication and they attain the same temperature. Assuming that the specific heat of aluminum is 0.9 kJ/kg - °K, calculate the irreversibility of the process if the mass of each of the blocks is 5 kgs.
+
+选项：
+A. 441.1 kJ
+B. 750 kJ
+C. 620 kJ
+D. 399.9 kJ
+E. 320.5 kJ
+F. 275 kJ
+G. 367.5 kJ
+H. 490 kJ
+I. 550 kJ
+J. 505.5 kJ
+
+只回答选项字母，不要输出选项内容。
+
+[333] mmlupro:control:12025
+A cast-iron flanged coupling is used to join two steel shafts 2(1/2) in., in diameter, delivering a maximum torque of 60 ft.-lb. The two halves of the couplings are joined together getherby 4 bolts, placed equidistant on a bolt circle of 3 in. diameter. If the design stress is 10,000 psi in shear for the bolt material, evaluate the diameter of the bolts.
+
+选项：
+A. 0.1280 in.
+B. 0.1260 in.
+C. 0.1220 in.
+D. 0.1255 in.
+E. 0.1215 in.
+F. 0.1236 in.
+G. 0.1250 in.
+H. 0.1240 in.
+I. 0.1200 in.
+J. 0.1230 in.
+
+只回答选项字母，不要输出选项内容。
+
+[334] mmlupro:control:1203
+A widow owned an apartment building. Several years ago, a student, in a signed writing, entered a three-year lease agreement with the widow. The student agreed to pay $800 monthly rent for the third-floor apartment in the widow's building. The original three-year term had long since expired, but the student had continued to pay his rent, and the widow continued to accept it. If the widow had chosen to evict the student immediately upon the end of the three-year period, and before she had accepted the next rent check, the student's strongest argument to prevent eviction, if true, would have been that
+
+选项：
+A. the student had a right to stay as he had been residing there for more than three years.
+B. the widow had not given the student requisitenotice for terminating a term of years.
+C. the student had made improvements to the property, thus extending the leasehold.
+D. the student had a verbal agreement with the widow to extend the lease.
+E. the terms of the leasehold contract were binding on both parties.
+F. the widow had accepted rent for the following month before the three-year period ended.
+G. the student was protected from eviction due to his status as a student.
+H. the widow had not clearly communicated the end of the lease term.
+I. the widow had not given the student requisitenotice for terminating a periodic tenancy.
+J. the leasehold contract was void ab initio.
+
+只回答选项字母，不要输出选项内容。
+
+[335] mmlupro:control:12145
+Water (density) = 62.4 lb/ft^3, viscosity = 0.000672 lb/(ft) (sec) flows in a tube of 0.25 in. bore at a velocity of 1 fps. What is the drop in pressure in a length of 10 ft?
+
+选项：
+A. 15.38psf
+B. 8.22psf
+C. 17.89psf
+D. 9.78psf
+E. 20.25psf
+F. 18.67psf
+G. 10.5psf
+H. 23.45psf
+I. 12.15psf
+J. 11.00psf
+
+只回答选项字母，不要输出选项内容。
+
+[336] mmlupro:control:12185
+An electrical current flows along a flat plate of carbon steel 1/2 in. thick, 4 in. wide and 2.5 ft. long, when a potential of 12 volts is applied. Under steady state conditions, if the temperature of the lateral faces is 1500°F, determine the temperature at the center of the plate. The heat loss from the end surfaces is neglected. Assume that theohmicheat generated is uniform across the section. \rho(resistivity of carbon steel) = 1.25 × 10^-4 (ohm)(ft) k(thermal conductivity of carbon steel) = 2.8 Btu/hr-ft-°F
+
+选项：
+A. 1480°F
+B. 1475°F
+C. 1600°F
+D. 1500°F
+E. 1510°F
+F. 1549°F
+G. 1555°F
+H. 1520°F
+I. 1565°F
+J. 1620°F
+
+只回答选项字母，不要输出选项内容。
+
+[337] mmlupro:control:1244
+A football team entered into a 10-year lease with a city for use of the city's athletic stadium. Five years into the lease, the team threatened to leave the stadium and move to another city. The city sued the team in federal court, seeking a permanent injunction to prevent the team from breaching its lease and leaving. In its answer, the team included a counterclaim seeking $10 million in damages for losses caused by the city's alleged failure to properly maintain the stadium, as the lease required. The team demanded a jury trial on the counterclaim. The city moved to try its claim for a permanent injunction before the trial on the team's counterclaim. The team objected and moved that the jury trial of its counterclaim be held before the trial of the city's injunction claim. How should the court rule on the parties' motions?
+
+选项：
+A. The court should first hold a nonjury trial of the city's claim without giving binding effect to its findings or conclusions in the later jury trial of the team's counterclaim.
+B. The court should first hold a jury trial of the team's counterclaim, and its findings should be binding in the later nonjury trial of the city's claim.
+C. The court should first hold a nonjury trial of the team's counterclaim, and then a jury trial of the city's claim.
+D. The court should schedule a jury trial of both the city's claim and the team's counterclaim.
+E. The court should hold a simultaneous jury trial of the team's counterclaim and nonjury trial of the city's claim.
+F. The court should first hold a jury trial of the city's claim, and then a nonjury trial of the team's counterclaim.
+G. The court should first hold a jury trial of the team's counterclaim, and then a nonjury trial of the issues remaining in the city's claim.
+H. The court should schedule a nonjury trial of both the city's claim and the team's counterclaim.
+I. The court should first hold a nonjury trial of the city's claim, and then a jury trial of the issues remaining in the team's counterclaim.
+J. The court should first hold a nonjury trial of the city's claim, and its findings should be binding in the later jury trial of the team's counterclaim.
+
+只回答选项字母，不要输出选项内容。
+
+[338] mmlupro:control:1324
+One evening, a defendant was at a party and offered to sell an ounce of marijuana to a partygoer. The partygoer agreed to purchase the marijuana and gave the defendant $200. In return, the defendant handed the partygoer a bag containing what appeared to be marijuana. At the time of the transaction, the defendant knew that the bag did not contain marijuana but, instead, was oregano. The defendant is guilty for which, if any, of the following crimes?
+
+选项：
+A. Solicitation, attempted sale of narcotics, and false pretenses.
+B. False pretenses.
+C. Solicitation and false pretenses.
+D. Attempted sale of narcotics and false pretenses.
+E. Attempted sale of narcotics.
+F. Attempted fraud.
+G. No crimes, as no actual narcotics were involved.
+H. Theft by deception.
+I. Solicitation and attempted sale of narcotics.
+J. Solicitation, theft by deception, and false pretenses.
+
+只回答选项字母，不要输出选项内容。
+
+[339] mmlupro:control:1365
+Berg offered to sell a parcel of land to Jones for $75,000 cash. The offer was in writing on March 1 and made by sending an e-mail to Jones' web site. Jones responded by mailing a letter on March 10 which stated "I accept but would like to request that I can pay $25,000 in three equal installments over the next three years." Berg received the letter on March 15. A contract was
+
+选项：
+A. Not formed because the addition of the three year request was, in effect, a rejection.
+B. Formed on March 10.
+C. Formed on March 1.
+D. Not formed because Jones' response was a counter-offer.
+E. Not formed because the installment request constitutes a new offer.
+F. Formed on March 15, but not binding due to the installment request.
+G. Not formed because Jones' addition of the three year payment request was a condition that Berg had to agree should be included.
+H. Formed on Match 15.
+I. Formed but invalid because the offer was made via e-mail.
+J. Not formed because Jones' response was not immediate.
+
+只回答选项字母，不要输出选项内容。
+
+[340] mmlupro:control:1450
+A ski resort had a lift that carried customers from the bottom to the top of the ski slope. One afternoon, the lift suddenly broke down because of a power failure in the area. A customer was suspended in his lift chair, one-third of the way up the hill and 50 feet above the ground. The customer remained on the lift for five hours until power was restored. He was then returned uninjured to the bottom of the hill. In a suit against the ski resort, the customer is likely to have action for
+
+选项：
+A. intentional infliction of emotional distress.
+B. assault.
+C. false imprisonment.
+D. invasion of privacy.
+E. negligence.
+F. battery.
+G. breach of contract.
+H. defamation.
+I. no cause of action.
+J. trespass.
+
+只回答选项字母，不要输出选项内容。
+
+[341] mmlupro:control:1491
+Which of these statements best describes the UK Constitution?
+
+选项：
+A. The UK Constitution is a direct copy of the US Constitution
+B. The UK Constitution is codified and contained in a single document
+C. The UK Constitution can be changed by a simple majority vote in Parliament
+D. The UK Constitution gives the judiciary the power to overturn acts of parliament
+E. The UK Constitution is based on a Bill of Rights
+F. The UK Constitution's power is derived solely from Parliament
+G. The UK Constitution is based entirely on European Union law
+H. The UK Constitution is uncodified and can be found in a number of sources
+I. The UK Constitution's only source of power is that of the sovereign
+J. The UK Constitution is based solely on common law
+
+只回答选项字母，不要输出选项内容。
+
+[342] mmlupro:control:1612
+A screenwriter had just finished a screenplay for a romantic comedy. After reading the screenplay, a movie studio decided to option the screenplay for production. A lawyer for the movie studio negotiated an agreement with the screenwriter whereby the movie studio would pay the screenwriter $5,000 for the rights to the screenplay, and 10 percent of the gross receipts earned by the distribution of the movie, should the studio decide to film the screenplay. Both sides signed the agreement. Two weeks later, the screenwriter was at a birthday party for a close friend when she discovered she had forgotten to purchase a gift for her friend. She quickly grabbed a piece of paper and wrote on it:"I promise that my friend is entitled to 5 percent of the proceeds I will receive for the distribution of the movie to be made from my screenplay. "The screenwriter then signed the paper, placed it in an envelope, and handed it to the friend. The promise to pay 5 percent of the proceeds to the friend may best be interpreted as a (an)
+
+选项：
+A. conditional assignment.
+B. non-binding agreement.
+C. legal gift.
+D. contractual obligation.
+E. gratuitous assignment of future rights.
+F. binding promise.
+G. revocable gift.
+H. equitable lien.
+I. informal contract.
+J. irrevocable assignment.
+
+只回答选项字母，不要输出选项内容。
+
+[343] mmlupro:control:1693
+A corporation under the authority of a state statute sued to have condemned 1,000 acres of forested land owned by a timber company, which it planned to develop for use as a state recreational area. After a hearing, the state court ordered possession of the land surrendered to the corporation, upon deposit in court of a sum deemed adequate to cover damages that might be awarded. The timber company immediately commenced an action to enjoin the court-ordered sale of their property. Which of the following would be the best ground for upholding the state court's order?
+
+选项：
+A. The power of eminent domain may only be delegated to a public authority through a legislative determination.
+B. The Fifth Amendment's power of eminent domain incorporated by the Fourteenth Amendment as applicable to the states does not require that payment be made prior to condemnation of the property.
+C. The power of eminent domain may only be delegated to a private enterprise for a non-public related use or activity.
+D. The corporation has not demonstrated that the recreational area is a necessity.
+E. The power of eminent domain may only be delegated directly to a private enterprise for a public related use or activity.
+F. The corporation has not provided adequate compensation for the land.
+G. The power of eminent domain may only be used for non-commercial purposes.
+H. The injured party has not proved such irreparable injury to use as amounts to a "taking. "
+I. The corporation is not authorized to use the power of eminent domain under state statute.
+J. The corporation has not followed due process in obtaining the land.
+
+只回答选项字母，不要输出选项内容。
+
+[344] mmlupro:control:1734
+An avowed member of an antigovernment organization was elected president of a union. A senator, in his investigation of infiltration by antigovernment organizations of national labor unions, found a provision in a law passed by Congress that makes it a crime for a member of an antigovernment organization to act as an official of a labor union. After a subsequent legislative hearing, the president is dismissed from his position by the executive committee of the union. During a legislative hearing, the senator made derogatory statements about the president's involvement in an antigovernment organization. In determining whether the president has a valid cause of action against the senator for defamation, which of the following most accurately summarizes the applicable rule of law?
+
+选项：
+A. The president of a union cannot sue for defamation based on statements made during a legislative hearing.
+B. Public figures must prove that false and defamatory statements were made with knowledge of their falsity or with reckless disregard for the truth.
+C. Truth is an absolute defense to a defamation claim.
+D. A senator cannot be held accountable for statements made during an investigation, regardless of their truth or falsity.
+E. Congressional committees do not have the authority to violate a person's Fifth Amendment privilege against self-incrimination.
+F. It is not a denial of due process or of First Amendment rights for a congressional investigative committee member to make such utterances.
+G. The constitutional requirement for actual malice must be proved by the party defamed in order to recover in a defamation suit.
+H. The president must prove that the senator's statements were made with the intent to cause harm.
+I. A senator's statements during a legislative hearing are protected by legislative immunity.
+J. A congressman shall not be questioned in any other place for any speech or debate made by him during a congressional hearing.
+
+只回答选项字母，不要输出选项内容。
+
+[345] mmlupro:control:1775
+On May 2, a woman mailed the following letter to a man:"May 1I have two tickets to the concert on July 1 at the auditorium in town. I'll sell them to you for $60 per ticket, which is $10 above face value. Since the concert has been sold out for months, I think that is a good deal. You have 15 days from the above date to decide whether to accept this offer. "The man received the letter on May 4, but did not read it until May 6. On May 18, the man went to the woman's home and attempted to accept the offer. The woman replied:"Too late! I sold the tickets last week for $75 each. "Assume that the woman's letter created in the man a valid power of acceptance. Was that power terminated by lapse of time before the man went to the woman's home on May 17?
+
+选项：
+A. Yes, because the man did not read the letter until after the 15-day period.
+B. No, because the woman sold the tickets before the man could accept the offer.
+C. Yes, because the letter was mailed on May 2.
+D. No, because the man attempted to accept the offer within 15 days of receiving the letter.
+E. Yes, because the letter was dated May 1.
+F. No, because the man did not read the letter until May 6.
+G. No, because the man was still within the 15-day period when he went to the woman's home.
+H. No, because the man received the letter on May 4.
+I. Yes, because the woman had already sold the tickets by the time the man went to her home.
+J. Yes, because the man attempted to accept the offer after 15 days from the date of the letter.
+
+只回答选项字母，不要输出选项内容。
+
+[346] mmlupro:control:1815
+A state enacts a statute that prohibits "anyone over60 years of age to run for public office. " A state senator has been in office for three terms and wishes to seek re-election. The senator, who is 61, brings suit challenging the constitutionality of the state statute. Which of the following best states the burden of persuasion?
+
+选项：
+A. The petitioner must show the statute violates due process by depriving her of the right to be a candidate.
+B. The state needs to show that the statute is rationally related to a compelling government interest.
+C. Since a fundamental right is involved, the petitioner must show the regulation is necessary to vindicate a compelling government interest.
+D. Since no fundamental right is involved, the state must show the age restriction is essential to maintain a legitimate government interest.
+E. The state must prove that the age restriction is essential to maintain the efficiency of the government.
+F. The petitioner must show the statute violates the fundamental right of freedom of expression.
+G. Since no fundamental right is involved, the petitioner must show the age restriction is not rationally related to a legitimate government interest.
+
+只回答选项字母，不要输出选项内容。
+
+[347] mmlupro:control:1855
+A wealthy retiree had amassed a fortune after selling his pharmaceutical company. The retiree and his wife lived in an exquisitely decorated penthouse apartment overlooking a park. One night, the retiree and his wife were returning home from dinner when they were accosted by a man outside their apartment building. The man brandished a gun and told the retiree and his wife to take him to their apartment. Upon entering the apartment, the man blindfolded the retiree and his wife and tied them up with duct tape to chairs in the living room. The man then stole the retiree's wallet and assorted jewelry from the bedroom. After the man exited the apartment, the retiree and his wife tried desperately to free themselves from their constraints. As the retiree was struggling, he suffered a heart attack and died. The man should be found guilty of
+
+选项：
+A. robbery and murder.
+B. murder.
+C. robbery and burglary.
+D. robbery.
+E. burglary and involuntary manslaughter.
+F. burglary.
+G. aggravated assault and robbery.
+H. burglary, robbery, and murder.
+I. robbery, burglary, and involuntary manslaughter.
+J. involuntary manslaughter.
+
+只回答选项字母，不要输出选项内容。
+
+[348] mmlupro:control:1896
+An experienced equestrian rider sued a woman, claiming that her horse kicked and injured the rider. At trial, the rider testified that he was attending a horse show when, without provocation, he was kicked by a gray stallion with a black tail. The rider then called the woman as an adverse witness and asked her the following question: "Isn't it true that you are the owner and trainer of a gray stallion with a black tail?" After answering affirmatively, the woman was not asked any further questions on direct examination. Whereupon in cross- examination, the woman was then asked, "Isn't it true that your horse is very gentle and would not kick anyone unless provoked?"Upon objection by the rider's attorney, the rider's strongest argument would be that the woman's proffered testimony is
+
+选项：
+A. inadmissible, because it is hearsay evidence.
+B. inadmissible as an improper form of impeachment.
+C. inadmissible as substantive evidence to show that the horse must have been provoked.
+D. inadmissible, because the woman's testimony contradicts the rider's account.
+E. inadmissible as beyond the scope of the woman's direct testimony.
+F. admissible as it provides evidence of the horse's general behavior.
+G. inadmissible, because the woman's testimony is biased.
+H. admissible as it is relevant to the case.
+I. admissible, because it can refute the rider's claim.
+
+只回答选项字母，不要输出选项内容。
+
+[349] mmlupro:control:1936
+A man placed the following advertisement in his local newspaper:"Public Auction Sale . . . without reserve December 7, 10:00 a. m. 110 Walnut St. , City, StateEntire furnishings of home must go: antiques, piano, pool table, appliances, tables, stereo system, etc. "On the morning of December 7, a group of approximately 20 people showed up at the man's home. The first item the man put up for bid was an antique Baldwin grand piano. The man announced that the bidding would be "without reserve" and said, "What's the opening bid on this beautiful Baldwin grand piano?" A woman opened the bidding with $100. The man then commented, "This piano is worth at least $5,000. What other bids am I offered?" When the man did not receive any other bids, he informed the woman that he would not accept $100 and was removing the piano from the sale. If the woman asserts an action against the man for breach of contract, the woman will most likely
+
+选项：
+A. not prevail, because at an auction "without reserve," the auctioneer invites offers, which he may accept or reject.
+B. not prevail, because the auctioneer has the discretion to withdraw any item from an auction.
+C. not prevail, because the auctioneer did not formally accept the woman's bid before withdrawing the piano.
+D. prevail, because whether or not the auction is "without reserve," goods cannot be withdrawn after the auctioneer calls for bids.
+E. not prevail, because the auctioneer has the right to reject any bid he considers too low.
+F. prevail, because the auctioneer stated that the piano is worth at least $5,000, implying a minimum bid.
+G. not prevail, because at an auction "without reserve," the auctioneer may withdraw goods until he announces completion of the sale.
+H. prevail, because the auction was advertised as "without reserve," meaning all items must be sold to the highest bidder.
+I. prevail, because goods put up at an auction "without reserve" may not be withdrawn.
+J. prevail, because the auctioneer asked for other bids after the woman's opening bid, validating her bid.
+
+只回答选项字母，不要输出选项内容。
+
+[350] mmlupro:control:1976
+A surgeon performed an appendectomy on a patient in an operating room at the local hospital. The surgeon was assisted by a nurse who was assigned to the operation by the hospital. During the patient's early convalescence, he complained of pain not explicable as an ordinary post-operative symptom. On investigation, it turned out that the surgeon, who had bandaged him following the operation, had done so in such a manner as to constrict certain blood vessels. The faulty bandaging had caused acute pain and retarded the patient's recovery. After the patient's eventual recovery, he sued the surgeon for malpractice, claiming $25,000 in damages. In his case-in-chief, the patient called the nurse to testifS' that shortly after the surgery, she saw the surgeon destroy the postoperative x-rays of the patient's abdomen. Upon objection by the surgeon's attorney, the trial judge should rule the nurse's testimony
+
+选项：
+A. admissible, but only if the surgeon is given an opportunity to refute the nurse's testimony.
+B. inadmissible, because the probative value is substantially outweighed by the danger of unfair prejudice.
+C. inadmissible, because it is extrinsic evidence of a collateral matter.
+D. admissible, if the patient can demonstrate that the destroyed x-rays would have supported his claim.
+E. admissible, but leave the weight of the nurse's testimony to be determined by the jury.
+F. inadmissible, as the x-rays were destroyed post-operation and do not pertain to the surgeon's performance during the surgery.
+G. inadmissible, unless other evidence can corroborate the nurse's testimony.
+H. admissible, only if the nurse can prove that the surgeon intentionally destroyed the x-rays.
+I. inadmissible, because the nurse's testimony is hearsay.
+
+只回答选项字母，不要输出选项内容。
+

@@ -1,0 +1,601 @@
+qid,answer,reason,confidence,mode
+ceval:val:accountant:22,D,《企业内部控制基本规范》将反舞弊机制列入信息与沟通要素，属COSO信息与沟通范畴。,medium,solo
+ceval:val:accountant:47,D,销售收现=本期销售收入+期初应收-期末应收，D式加减号相反，故不正确。,high,solo
+ceval:val:advanced_mathematics:11,D,泰勒展开相减，x³系数为-3/16+1/48=-1/6，故极限为-1/6。,high,solo
+ceval:val:advanced_mathematics:13,C,P_y=Q_x=3/(1+y)，积分与路径无关；势函数3xln(1+y)+5x³/3−y²，代入B、A得102+3ln(81/2)，选C。,high,solo
+ceval:val:advanced_mathematics:18,B,令t=x²，用tan2t~2t、sint~t，得(2t-t)/(t+3t)=1/4。,high,solo
+ceval:val:advanced_mathematics:7,A,"区域分两段：x∈[0,1]上半圆、x∈[1,2]直线下，积分得(π/4-1/3)+2/3=π/4+1/3。",high,solo
+ceval:val:art_studies:2,C,莎士比亚是英国文艺复兴戏剧家，非古典主义代表；其余三人为法国古典主义代表。,high,solo
+ceval:val:art_studies:25,B,《安提戈涅》为古希腊悲剧家索福克勒斯的作品。,high,solo
+ceval:val:basic_medicine:3,B,肺有双重血供，只有严重淤血时动脉阻塞才致梗死，故严重淤血是先决条件。,high,solo
+ceval:val:business_administration:13,A,加权边际贡献率=(10×8+15×15)/650≈46.9%，保本额约213万元，甲保本销量约3.3万件，故56%错误。,medium,solo
+ceval:val:business_administration:15,C,贡献边际=5×100×(1-30%)=350元。,high,solo
+ceval:val:business_administration:2,C,行业成熟期需求趋于稳定，大企业宜采取稳定型战略。,medium,solo
+ceval:val:chinese_language_and_literature:15,C,汤显祖以《牡丹亭》著称，被誉为中国十六世纪的莎士比亚。,high,solo
+ceval:val:chinese_language_and_literature:17,B,李时珍为明代人，《本草纲目》成书于明万历年间。,high,solo
+ceval:val:chinese_language_and_literature:3,C,此处“则”犹“若”，表假设，意为假如真的来了。,high,solo
+ceval:val:chinese_language_and_literature:6,B,“抑”表转折，相当于“不过、可是”。,high,solo
+ceval:val:civil_servant:20,A,文段主旨落在孔子对音乐的重视及其艺术精神发现者的贡献上。,high,solo
+ceval:val:civil_servant:22,C,规律为前两项之积减5：3×7-5=16，7×16-5=107，16×107-5=1707。,high,solo
+ceval:val:civil_servant:32,C,山寺桃花因海拔高气温低而晚开，体现气候的垂直变化。,high,solo
+ceval:val:civil_servant:38,C,数列规律不唯一，结合选项量级判断应为103，把握较低。,low,solo
+ceval:val:civil_servant:41,A,文段对比60年代前后的防洪做法，主旨是世界各国防洪理念的转变。,high,solo
+ceval:val:clinical_medicine:18,A,结核球呈球形病灶，X线表现与周围型肺癌最易混淆。,high,solo
+ceval:val:clinical_medicine:20,C,急性粒细胞白血病瘤细胞骨膜下浸润聚集成肿块，称绿色瘤。,high,solo
+ceval:val:college_chemistry:1,B,Ksp=[Mg²⁺][OH⁻]²，[OH⁻]增为10倍，溶解度降为1/100，即10⁻²倍。,high,solo
+ceval:val:college_chemistry:15,B,24号Cr原子3d半充满更稳定，基态排布为[Ar]3d⁵4s¹。,high,solo
+ceval:val:college_chemistry:17,C,H₃PO₃仅两个羟基氢，为二元酸；其余均为一元酸。,high,solo
+ceval:val:college_chemistry:22,D,分子体积增大，色散力增强，故HCl、HBr、HI沸点依次升高。,high,solo
+ceval:val:college_economics:13,A,科斯定理以交易成本为零为前提假设。,high,solo
+ceval:val:college_economics:26,A,新凯恩斯主义认为工资有粘性，供过于求时工资不降但产生非自愿失业。,medium,solo
+ceval:val:college_economics:3,B,点弹性恒为1的供给曲线是过原点的直线。,high,solo
+ceval:val:college_economics:35,B,需求收入弹性=80%/40%=2>1，属奢侈品。,high,solo
+ceval:val:college_economics:45,C,序数效用论偏好假设含完备性、传递性、非饱和性，此处取传递性。,low,solo
+ceval:val:college_economics:50,B,CAPM：6%+1.8×(10%-6%)=13.2%。,high,solo
+ceval:val:college_economics:8,A,经济租=实得工资-保留工资，三人分别为0、200、500元。,high,solo
+ceval:val:college_physics:2,C,双缝间距不变故条纹间距不变；两缝振幅不等，原极小处强度不再为零。,high,solo
+ceval:val:college_physics:3,C,eUa=hν-hν₀，由Ua2=2Ua1得ν₂=2ν₁-ν₀。,high,solo
+ceval:val:college_programming:36,A,顺序表可随机存取任一元素，其前趋也可直接取到，最省时间。,high,solo
+ceval:val:college_programming:9,C,被零除、数组越界属运行期错误，C++中会引发异常。,high,solo
+ceval:val:computer_architecture:19,D,通用寄存器用于暂存操作数与运算结果。,high,solo
+ceval:val:computer_architecture:7,D,指令系统是软件与硬件之间的接口。,high,solo
+ceval:val:computer_network:12,C,电路交换预留带宽、数据报可能乱序、报文交换需大缓存均正确，C项表述有误。,medium,solo
+ceval:val:computer_network:2,C,TCP面向进程通信，端到端作用于进程之间。,high,solo
+ceval:val:computer_network:3,C,TCP与UDP可各自使用同一端口号，互不冲突，故C错误。,high,solo
+ceval:val:computer_network:7,D,第二次握手服务器发送SYN=1且ACK=1的报文段。,high,solo
+ceval:val:discrete_mathematics:2,D,受限关系对并集可分配：R↑(B∪C)=R↑B∪R↑C。,high,solo
+ceval:val:discrete_mathematics:9,A,度和14+L=2(n-1)=2(L+3)，解得树叶数L=8。,high,solo
+ceval:val:education_science:13,D,罗杰斯属人本主义，提出自由学习的学习观（自由学习理论）。,high,solo
+ceval:val:education_science:19,C,民族固有特征属文化范畴，体现文化对教育的制约。,high,solo
+ceval:val:education_science:27,B,赫尔巴特四阶段：明了—注意、联想—期待、系统—要求、方法—行动。,high,solo
+ceval:val:education_science:8,A,品德由知情意行构成，道德认知是其核心。,high,solo
+ceval:val:electrical_engineer:11,B,中性点不接地系统单相接地电流小，干扰按正常运行状态并计及基波谐波感应计算。,medium,solo
+ceval:val:electrical_engineer:24,A,Ⅰ类灯具外露可导电部分应可靠接地，Ⅱ类为双重绝缘不需接地。,high,solo
+ceval:val:environmental_impact_assessment_engineer:11,C,地表水监测规范要求每间隔6h观测一次水温，统计日平均水温。,medium,solo
+ceval:val:environmental_impact_assessment_engineer:2,D,HJ2.2-2018规定先算相同时刻各点位均值，再取各时段均值中的最大值。,high,solo
+ceval:val:environmental_impact_assessment_engineer:25,A,教材列四条特点，A为最根本特点：消灭私有制、代之以生产资料公有制。,low,solo
+ceval:val:fire_engineer:0,A,排除通讯故障应保证供电并使控制器正常工作，A中“关闭报警控制器”错误。,medium,solo
+ceval:val:fire_engineer:16,A,易燃材料露天堆场应布置在全年最小频率风向的上风侧。,high,solo
+ceval:val:fire_engineer:25,C,丙酮闪点最低（约-20℃），在四者中火灾危险性最大。,high,solo
+ceval:val:fire_engineer:28,B,樟脑属乙类，松香、食用油、泡沫塑料属丙类，按危险性较大者定为乙类。,high,solo
+ceval:val:fire_engineer:3,B,住宅高度超54m属一类高层民用建筑，消防用电应按一级负荷供电。,high,solo
+ceval:val:high_school_biology:11,A,细胞核是遗传和代谢控制中心；酶在核糖体合成，核仁合成rRNA，内质网需电镜观察。,high,solo
+ceval:val:high_school_biology:12,C,不同物种基因数与染色体数比值不同，C错误；同源染色体上非等位基因不能自由组合。,high,solo
+ceval:val:high_school_biology:3,A,非糯性与糯性为相对性状，白兔后代出现灰兔为性状分离。,high,solo
+ceval:val:high_school_biology:4,A,记忆细胞受刺激先增殖分化为浆细胞才能产生抗体，不能直接形成大量抗体。,high,solo
+ceval:val:high_school_geography:4,B,冬至日北半球纬度越高昼越短，哈尔滨纬度最高。,high,solo
+ceval:val:high_school_history:6,C,序言轻视商贾、重视农本，体现以农为本的思想。,high,solo
+ceval:val:high_school_mathematics:0,C,"A=(0,2)，B=(1,+∞)，补集(-∞,0]∪[2,+∞)与B交集为[2,+∞)。",high,solo
+ceval:val:high_school_mathematics:8,A,不等式化为a<2(e^x-x-1)/(x-ln(1+x))，右式趋于2且恒大于2，故a≤2。,high,solo
+ceval:val:high_school_physics:6,C,电动机非纯电阻，有反电动势，电流小于电炉的U/R。,high,solo
+ceval:val:law:18,A,未约定份额按出资额确定；处分经三分之二以上份额同意即有效，非善意取得。,high,solo
+ceval:val:law:2,D,报刊转载已发表作品属法定许可，可不经许可但应支付报酬。,high,solo
+ceval:val:law:7,D,针对正在进行的不法侵害反击致侵害人重伤，属正当防卫，不构成犯罪。,high,solo
+ceval:val:law:8,A,擅自以甲名义发邮件拒绝邀请，属盗用他人姓名，侵害姓名权。,high,solo
+ceval:val:legal_professional:15,D,对矿主判处刑罚体现法的强制作用（针对违法者），而非教育作用。,medium,solo
+ceval:val:legal_professional:18,C,该立法解释限缩了刑法条文适用范围，属限制解释，效力等同于法律。,high,solo
+ceval:val:logic:19,D,须假设违背默认承诺（说真话）比违背明确承诺更不好，才能推出应向老师说真话。,high,solo
+ceval:val:logic:5,C,结构均为“必须A且B；有些A非B；故有些A非目标”，属必要条件否定式推理。,high,solo
+ceval:val:mao_zedong_thought:17,B,毛泽东思想在土地革命战争时期（井冈山时期）开始形成。,high,solo
+ceval:val:mao_zedong_thought:19,B,中共七大确立毛泽东思想为党的指导思想并首次写入党章。,high,solo
+ceval:val:mao_zedong_thought:2,D,十五大提出到2010年建立比较完善的社会主义市场经济体制。,high,solo
+ceval:val:mao_zedong_thought:6,C,构建和谐社会以解决群众最关心最直接最现实的利益问题为重点。,high,solo
+ceval:val:marxism:12,A,衡量人生价值主要看个人对社会的贡献。,high,solo
+ceval:val:marxism:4,A,列宁从物质与意识的关系（何者第一性）界定物质范畴。,high,solo
+ceval:val:metrology_engineer:11,B,型式评价合格后由受理申请的政府计量行政部门颁发型式批准证书。,high,solo
+ceval:val:metrology_engineer:17,D,注册证有效期为3年，是注册计量师执业的凭证。,high,solo
+ceval:val:metrology_engineer:22,C,由长度宽度乘积、质量体积计算密度等直接量经公式导出，属间接测量法。,high,solo
+ceval:val:metrology_engineer:4,B,计量的最终目的是为国民经济和科学技术发展服务。,medium,solo
+ceval:val:metrology_engineer:9,C,对偏离较远的值应先按准则判别是否为异常值，确属异常才剔除。,high,solo
+ceval:val:middle_school_biology:1,B,动物把有机物分解为无机物归还自然环境，促进物质循环。,high,solo
+ceval:val:middle_school_biology:15,A,果酒由酵母菌无氧呼吸发酵产生酒精。,high,solo
+ceval:val:middle_school_biology:8,B,植物吸收的水分绝大部分（约99%）用于蒸腾作用。,high,solo
+ceval:val:middle_school_chemistry:12,D,pH越小酸性越强，苹果汁pH=2.4最小。,high,solo
+ceval:val:middle_school_history:10,C,武周时期社会经济继续发展，极盛时期为开元盛世，C表述不准确。,high,solo
+ceval:val:middle_school_history:7,D,法国大革命时英国正进行工业革命，平静却力量巨大。,high,solo
+ceval:val:middle_school_history:9,B,圆明园在第二次鸦片战争中被英法联军焚毁。,high,solo
+ceval:val:middle_school_mathematics:14,D,甲班每天x棵、乙班x-5棵，天数相等得80/x=70/(x-5)。,high,solo
+ceval:val:middle_school_mathematics:6,B,AC=3，AM=4.5，故MC=1.5=3/2。,high,solo
+ceval:val:middle_school_mathematics:7,C,垂直平分线性质成立；重心是中线交点，等腰底边中线垂直底边，含根号未必无理。,high,solo
+ceval:val:middle_school_mathematics:9,B,三角形内角和180°恒真；同旁内角互补需两直线平行，外角等于不相邻两内角和。,high,solo
+ceval:val:middle_school_physics:0,B,更换灯泡时断开电源开关可防触电，其余做法均不安全。,high,solo
+ceval:val:middle_school_physics:11,C,宿迁6月均温约25℃，A错；书包300N约30kg，B错；50m跑4s超人类极限，D错；课桌高约75cm符合实际。,high,solo
+ceval:val:middle_school_physics:16,A,力是改变运动状态的原因；急刹车人前倾；静止时推力等于摩擦力；足球空中仍受重力，故B、C、D均错。,high,solo
+ceval:val:middle_school_physics:6,C,静止列车上重力与支持力等大反向且作用于同一物体，属平衡力；压力与支持力才是一对相互作用力。,high,solo
+ceval:val:middle_school_politics:0,B,主题街传播传统美德，利于提升市民文明素质、增强文化认同感、优化人文环境；与重塑政府形象无关，③排除。,high,solo
+ceval:val:middle_school_politics:1,C,国有经济才是主导力量、公有制才是经济制度基础，①③错误；非公有制经济利于增税扩就业、促进创业创新。,high,solo
+ceval:val:middle_school_politics:17,A,促进发展要把提升发展质量放在首位，推动高质量发展。,high,solo
+ceval:val:middle_school_politics:20,C,社会保障网直接关系民生福祉，此类举措旨在实现人民幸福。,high,solo
+ceval:val:middle_school_politics:6,A,全国人民代表大会才是最高国家权力机关，党不是国家机关，A说法错误；B、C、D均正确。,high,solo
+ceval:val:middle_school_politics:8,B,坚持和发展中国特色社会主义的总任务是实现社会主义现代化和中华民族伟大复兴，即①③。,high,solo
+ceval:val:modern_chinese_history:7,D,戊戌变法是资产阶级维新派领导的改良运动，其阶级基础是民族资产阶级。,high,solo
+ceval:val:physician:13,C,肺炎球菌致大叶性肺炎为纤维素性炎，不形成化脓灶；金葡菌、肺炎杆菌、军团菌均可致化脓性病变。,medium,solo
+ceval:val:physician:44,B,1981年上海会议确立的医德原则含救死扶伤、实行社会主义人道主义、全心全意为人民服务，故选以上都是。,high,solo
+ceval:val:physician:9,C,前置胎盘时子宫下段肌层薄、收缩力差，血窦难闭合，且该处血运丰富，两者均为产后出血原因。,medium,solo
+ceval:val:plant_protection:10,C,极性指植物器官、组织或细胞在形态结构、生化组成和生理功能上的不对称性。,high,solo
+ceval:val:plant_protection:17,A,镍是脲酶的组成成分，缺镍时脲不能被水解而积累于叶尖，严重时出现坏死。,high,solo
+ceval:val:plant_protection:2,A,种子萌发吸水经历急骤吸水、滞缓、重新迅速吸水三阶段，表现为快—慢—快。,high,solo
+ceval:val:probability_and_statistics:10,C,圆域均匀分布时X、Y边际分布相同，但联合密度不等于边际密度之积，故不独立而同分布。,high,solo
+ceval:val:professional_tour_guide:0,C,王安石为江西临川人，以籍贯（地望）称其为王临川。,high,solo
+ceval:val:professional_tour_guide:26,D,土族叙事长诗《拉仁布与吉门索》被称为土族梁祝。,high,solo
+ceval:val:professional_tour_guide:4,A,泰山有天下第一山之称且为世界自然与文化双重遗产；五岳独秀指衡山，华山南峰2154.9米，祝融峰仅1289.8米。,high,solo
+ceval:val:professional_tour_guide:7,A,霸王别姬（甲鱼炖鸡）源自项羽都城彭城（徐州），为江苏苏菜名菜。,medium,solo
+ceval:val:sports_science:13,D,时间肺活量反映单位时间呼出气量，受呼气速度影响，是评价肺通气功能最好的指标。,high,solo
+ceval:val:tax_accountant:11,B,行政诉讼上诉案件应在收到上诉状之日起3个月内作出终审判决，而非6个月。,high,solo
+ceval:val:tax_accountant:15,D,产权属全体业主或无偿移交的配套可扣除，有偿出售的计收入并扣成本；待售出租未售出故不得扣除成本。,medium,solo
+ceval:val:tax_accountant:17,D,更换附属设施应扣减原值；业主共有经营性房产自营也征税；与地上相连的地下建筑视同一体按地上规定计税。,high,solo
+ceval:val:tax_accountant:4,D,自产白酒用于职工福利视同销售：从价50000×20%=10000元，从量1吨×1000元，合计11000元。,high,solo
+ceval:val:tax_accountant:45,D,向居民供热免税，进项税额按销售额比例分摊：70×(860-120)/860≈60.23万元。,high,solo
+ceval:val:tax_accountant:46,D,离境退税中退税额未超过10000元的可自行选择退税方式，超过者以银行转账方式退税。,high,solo
+ceval:val:tax_accountant:5,D,出租、评估增值、代建房均不征土地增值税；合作建房建成后转让的属于征税范围。,high,solo
+ceval:val:tax_accountant:6,A,按查账顺序不同分为顺查法和逆查法；详查与抽查是按审查范围划分。,high,solo
+ceval:val:teacher_qualification:0,C,课程标准是教材编写、教学、评估和考试命题的直接依据。,high,solo
+ceval:val:teacher_qualification:14,D,教学有法而无定法，说明教师须因人因境灵活施教，体现教师劳动的创造性。,high,solo
+ceval:val:teacher_qualification:18,B,埃里克森认为1.5至3岁为自主感对羞怯怀疑阶段，幼儿尝试自己穿衣吃饭正处该阶段。,high,solo
+ceval:val:teacher_qualification:21,D,教科书面向学生传授基础知识与基本技能，内容的基础性是它区别于其他书籍的基本特点。,medium,solo
+ceval:val:teacher_qualification:34,B,规律为后项等于前两项之积加1：8=1×7+1，57=7×8+1，故空项8×57+1=457，验证457×57+1=26050。,high,solo
+ceval:val:teacher_qualification:8,D,小型分散、能满足学生不同兴趣爱好的课外活动形式是小组活动。,high,solo
+ceval:val:urban_and_rural_planner:10,B,山西应县佛宫寺释迦塔（木塔）高约67米，是现存世界最高的木塔。,high,solo
+ceval:val:urban_and_rural_planner:2,C,总体规划强制性防灾内容包括防洪、抗震、消防、人防等，未涉及涝灾。,high,solo
+ceval:val:urban_and_rural_planner:21,B,规范要求道路绿化以乔木为主、乔灌地被结合；B称以地被植物为主，故不属于基本原则。,high,solo
+ceval:val:urban_and_rural_planner:24,A,公交换乘枢纽承担线网衔接与换乘功能，是城市公共交通系统的核心设施。,low,solo
+ceval:val:urban_and_rural_planner:28,C,城市防护类别和标准由国务院、中央军事委员会规定，并非仅由中央军委规定。,high,solo
+ceval:val:urban_and_rural_planner:30,D,交通调查旨在摸清道路交通状况及交通的产生、分布、运行规律和现状主要问题。,high,solo
+ceval:val:urban_and_rural_planner:43,A,需定量分析措施效果、支持方案比选的系统属决策支持系统。,medium,solo
+ceval:val:urban_and_rural_planner:5,B,《村庄整治技术导则》针对空心村在住房制度上提出一户一宅政策。,low,solo
+ceval:val:veterinary_medicine:10,C,FH4由叶酸还原而来，是叶酸的辅酶形式；辅酶A含泛酸，FAD含核黄素，脱羧辅酶含硫胺素。,high,solo
+ceval:val:veterinary_medicine:17,C,转录是以DNA为模板、由RNA聚合酶催化合成RNA的过程。,high,solo
+ceval:val:veterinary_medicine:20,A,一条多肽链内部局部折叠成球状、可独立执行功能的结构层次是结构域。,high,solo
+ceval:val:veterinary_medicine:4,A,按占体重百分比计氧65%、碳18.5%、氢9.5%，故所列元素中碳所占比例最多。,low,solo
+ceval:val:veterinary_medicine:6,D,生物素是丙酮酸羧化酶的辅基，参与羧化固定二氧化碳。,high,solo
+ceval:val:veterinary_medicine:9,D,非竞争性抑制不阻碍酶与底物结合，Km不变，但最大反应速度降低。,high,solo
+math500:calib:100,145,内角等于180°减相邻两弧和的一半。∠B=110°得两弧和140°，∠F=105°得150°，余下两弧和70°，α=180°−35°=145°。,high,solo
+math500:calib:103,3<\lambda\le 4,"f(f(x))−x的二次因式判别式为(λ−3)(λ+1)，λ>3才有异于不动点的2-周期点，λ≤4保证点落在[0,1]。",high,solo
+math500:calib:104,40,"相减得y=10±√41，代回得x=−3±√(36±4√41)；各点到(−3,2)的距离为10±√41，四者之和为40。",high,solo
+math500:calib:108,2,"k>1时焦点在y轴，c²=1−1/k；圆过两焦点又切椭圆于(±1/√k,0)，圆心在原点，半径1/√k=c，得k=2。",high,solo
+math500:calib:109,120,分子=cos25°+cos85°=√3cos55°，分母=sin25°−sin85°=−cos55°，故tanθ=−√3，最小正角120°。,high,solo
+math500:calib:11,\frac{3}{56},设q=(x²−1)p−x，则q有根2至7，由q(1)=−1、q(−1)=1定出第七根−27/29与首项，得q(8)=−259/56，p(8)=3/56。,high,solo
+math500:calib:112,13,"(1+√2)(2−√3)=2+2√2−√3−√6=2(1+√2)−(√3+√6)，故A=2,B=2,C=3,D=6，和为13。",high,solo
+math500:calib:113,8000,26²−24²=100，100−10=90，90²−10²=8100−100=8000。,high,solo
+math500:calib:121,6,x/2+x/3=5x/6=5，解得x=6。,high,solo
+math500:calib:125,-3,⌈12.96⌉=13，⌈3.6⌉=4，4²=16，故13−16=−3。,high,solo
+math500:calib:126,1+274i,z1=1+274i，z2=(1+275i)/(1+273i)，z3=1/137+i=z0，周期为3；2002≡1(mod3)，故z2002=z1=1+274i。,high,solo
+math500:calib:128,36,最少情形是2月内只在第3、6、…、27天行走共9次，9×4=36英里。,high,solo
+math500:calib:129,\frac{3840}{289},8-15-17为直角三角形，面积60；斜边上的高CD=120/17，AD=64/17，△ACD面积=½·AD·CD=3840/289。,high,solo
+math500:calib:131,8,f(−3)=81a−9b+2=2得81a=9b；f(3)=81a−9b+3+5=8。,high,solo
+math500:calib:138,\frac{1}{6},两袋内容相同当且仅当Bob把Alice放入的那颗球取回，Bob袋中6球等可能，概率1/6。,high,solo
+math500:calib:14,\sqrt{51},直角在E，sinD=EF/DF=7/DF=0.7得DF=10，DE=√(100−49)=√51。,high,solo
+math500:calib:142,28800,政党成块后3块的圆排列有2种，块内5!·5!·1!，共2×120×120=28800。,high,solo
+math500:calib:147,16,拉格朗日乘子法得x⁴=4、y²=2、z⁴=1时最小，和为4+8+4=16，且满足xyz=2。,high,solo
+math500:calib:155,\frac{1}{4},矩形面积8×4=32，满足x+y≤4的三角形面积为8，概率为8/32=1/4。,high,solo
+math500:calib:158,2107,100到200间7的倍数为105至196共14项，和=14×(105+196)/2=2107。,high,solo
+math500:calib:159,3.21,b=2.6/2=1.3，c=3.6−1.69=1.91，故b+c=3.21。,high,solo
+math500:calib:160,18,n(n+2)=288解得n=16，较大者为18。,high,solo
+math500:calib:161,6,2⁶=64，故log₂64=6。,high,solo
+math500:calib:169,12,等腰三角形底6、腰5，高√(25−9)=4，面积½×6×4=12。,high,solo
+math500:calib:177,30,相切关系得PS=2、PQ=2√3、QS=4，满足勾股故∠P=90°；最小角为Q，sinQ=2/4，即30°。,high,solo
+math500:calib:180,3,"gcd(100,150)=50，其两位因数有10、25、50，共3个。",high,solo
+math500:calib:183,23,原式=(3/2)√2+(4/3)√3=(9√2+8√3)/6，a+b+c=9+8+6=23。,high,solo
+math500:calib:184,"(2,\infty)","取a=c=1、b趋于0得极限2，可证恒大于2且最小值取不到；令c/a任意大则无上界，故取值范围是(2,+∞)。",medium,solo
+math500:calib:191,0,3×4+2b=12得2b=0，故b=0。,high,solo
+math500:calib:192,30,中线QM=√(34²−16²)=√900=30。,high,solo
+math500:calib:200,40,42 baps=42×5/3=70 yaps=70×4/7=40 daps。,high,solo
+math500:calib:202,\frac{2}{3},设Alice胜率为p，则p=1/2+(1/4)p，解得p=2/3。,high,solo
+math500:calib:206,"(3/2,-13)","t=(x−8)/2，y=−1+3(x−8)/2=(3/2)x−13，故(m,b)=(3/2,−13)。",high,solo
+math500:calib:208,1,须同时被3、4、5整除即被lcm=60整除，前100个正整数中仅60，共1个。,high,solo
+math500:calib:214,110,至少选一门者345人：345=180+p+2p−30−75−75+15，得3p=330，p=110。,high,solo
+math500:calib:215,2,由x²=x+1得x³=x(x+1)=2x+1，故x³−2x+1=2。,high,solo
+math500:calib:219,\frac{1}{2},"除4余1、2、3各占1/3；除5余1、2各1/3，余3、4各1/6。阴影格为(1,1)(1,3)(2,2)(2,4)(3,1)(3,3)，合计1/2。",medium,solo
+math500:calib:224,\frac{9}{256},sin160=sin20、sin140=sin40、sin120=sin60、sin100=sin80，原式=(√3/8·√3/2)²=(3/16)²=9/256。,high,solo
+math500:calib:225,11,原式=(3x−2)[(4x+1)−4x]+1=3x−1，x=4时得11。,high,solo
+math500:calib:227,C,柱坐标中z=c表示垂直于z轴的水平面，是平面。,high,solo
+math500:calib:229,90,两人所选菜不同且顺序有关，10×9=90种。,high,solo
+math500:calib:233,30,|a×b|=√(9+4+36)=7=|a||b|sinθ=14sinθ，sinθ=1/2，最小夹角为30°。,high,solo
+math500:calib:235,\frac{5}{9},7/9−4/9+2/9=5/9。,high,solo
+math500:calib:239,16,面积分别为(d−c)²/|a−b|=18、(c+d)²/|a−b|=72，得d=3c且|a−b|=2；取c=3、d=9、a+b最小为4，和16。,high,solo
+math500:calib:241,17,令u=x²，距离²=u+(u/2−9)²=u²/4−8u+81，u=16时最小为17。,high,solo
+math500:calib:247,\frac{10}{11},另一根为4+√11，p(x)=k(x²−8x+5)，故p(3)/p(4)=(−10)/(−11)=10/11。,high,solo
+math500:calib:248,-I,特征多项式λ²−λ+1，得A³=−I；A²⁷=−I，A³¹=A，A⁴⁰=−A，故A⁴⁰A⁴¹=A。,high,solo
+math500:calib:249,17,t(t+2)≡1即(t+1)²≡2≡5²，得t≡4或17(mod23)，取奇数t=17。,high,solo
+math500:calib:250,13,a=4，b=12，直线y=12−3x故m=−3，a+b+m=13。,high,solo
+math500:calib:252,81,4(x+7)(2−x)为开口向下的抛物线，顶点在x=−2.5处，最大值4×4.5×4.5=81。,high,solo
+math500:calib:256,\frac{8}{21},依次约分：(1/5)(8/7)=8/35，再除以12/20即乘5/3，得8/35×5/3=8/21。,high,solo
+math500:calib:257,864,体积1立方英尺，棱长1英尺=12英寸；表面积6×12²=864平方英寸。,high,solo
+math500:calib:258,16,设蓝4k、黄3k；(4k+5)/(3k-3)=7/3，解得k=4，蓝球16个。,high,solo
+math500:calib:261,76,AB为直径，故∠C=90°；∠B=180°-90°-14°=76°。,high,solo
+math500:calib:262,4,10^x=9990+10=10000=10^4，故x=4。,high,solo
+math500:calib:263,15,内角+外角=180°，内角=6.5倍外角→外角24°；n=360/24=15。,high,solo
+math500:calib:264,9/5,F在AG上得AB=CD=3，AC=4，AG∥BE，BH⊥AG；B到直线3x−4y=0的距离9/5。,medium,solo
+math500:calib:269,6,两类奖牌各2枚相同，排列数4!/(2!2!)=6。,high,solo
+math500:calib:271,333,997≡-3，取(-3)·333=-999≡1（mod 1000），故逆元为333。,high,solo
+math500:calib:272,1030,0.\overline{1331}=1331/9999=121/909，a+b=121+909=1030。,high,solo
+math500:calib:276,11,令120-√x=k²，k²≤120，k=0..10，得11个不同的x。,high,solo
+math500:calib:277,\sqrt{53},53为质数，无平方因子，√53已是最简根式。,high,solo
+math500:calib:279,7\pi,三环面积X=16π、Y=20π、Z=13π；最大减最小=20π-13π=7π。,high,solo
+math500:calib:282,129,"逐项+1,×1,+2,×2,+3,×3,+4,×4,+5得0,1,1,3,6,9,27,31,124,129，首个大于125者为129。",high,solo
+math500:calib:283,1,4又5/8=37/8，与8/37互为倒数，积为1，故1^55=1。,high,solo
+math500:calib:286,\frac{17}{21},"对固定b,c求和a得2^{b+c}-2^{|b-c|+1}；总和=4/3-2(1/14+1/7+1/21)=4/3-11/21=17/21。",high,solo
+math500:calib:297,103,页数2n≡3(mod 7)即n≡5(mod 7)；大于100的最小n为103。,high,solo
+math500:calib:299,63,x取-4至4共9个，y取-3至3共7个，9×7=63。,high,solo
+math500:calib:30,52_8,6_8·7_8=42_{10}=4·8+2=52_8。,high,solo
+math500:calib:31,11\sqrt{2},242=121×2，故√242=11√2。,high,solo
+math500:calib:36,"3,5,7","令u=x-5，则2u³+24u=8u³→6u(u²-4)=0，u=0,±2，x=3,5,7。",high,solo
+math500:calib:43,70\sqrt{2},"两次三角不等式：两项≥√((x+y)²+50²)，再加第三项≥√((40+y)²+(100-y)²)，在x=20,y=30取等得70√2。",high,solo
+math500:calib:48,\frac{3}{2},4^x=8即2^{2x}=2^3，故x=3/2。,high,solo
+math500:calib:51,x^5-x^4+x^3-x^2+x-1,综合除法（除以x+1）得商x^5-x^4+x^3-x^2+x-1，余-2。,high,solo
+math500:calib:53,-\frac{\pi}{6},arcsin(-1/2)=-arcsin(1/2)=-π/6。,high,solo
+math500:calib:60,"(6,31,-1)","用x³=3x²-4x+1降次求x⁶、x⁹，比较系数得-5p+3q=63、11p+4q=190，p=6,q=31,r=-1。",high,solo
+math500:calib:74,\cot x,通分得(1-sin²x)/(sin x cos x)=cos²x/(sin x cos x)=cot x。,high,solo
+math500:calib:75,\frac{11}{36},积为5的倍数需至少一枚为5，概率1-(5/6)²=11/36。,high,solo
+math500:calib:78,"(-2,1)",f(x)-f(a)=(x-a)(x²+(a+3)x+a²+3a)，需x=a为其根：3a²+6a=0，a=-2，再得b=1。,high,solo
+math500:holdout:301,5.4,70年代共12+12+6+13=43枚，费用12·6+12·6+6·4+13·5=233，233/43≈5.4。,high,solo
+math500:holdout:304,9,(x²+7x+10)/(x+1)=(x+1)+4/(x+1)+5≥4+5=9，x=1取到。,high,solo
+math500:holdout:305,\frac{9}{19},平方得2x/(3x-1)=9/4，8x=27x-9，x=9/19。,high,solo
+math500:holdout:312,"(5,\infty)","需x-5>0，即x>5，区间(5,∞)。",high,solo
+math500:holdout:314,"(2,4)","关于x=1对称得(2,0)，再关于y=2对称得(2,4)。",high,solo
+math500:holdout:319,-128,|x-4|=12，x=16或-8，乘积为-128。,high,solo
+math500:holdout:320,-\frac{24}{25},∠RPS=180°-∠RPQ，cos∠RPQ=24/25，故cos∠RPS=-24/25。,high,solo
+math500:holdout:321,10,1 km需2.5 h，速度0.4 km/h=1/9 m/s，90 s行10 m。,high,solo
+math500:holdout:322,-1,q(1)=b+1，f(b+1)=b-2=-3，故b=-1。,high,solo
+math500:holdout:323,\frac{1}{3},两弦相交当且仅当四点交替排列，三种配对中仅一种相交，概率1/3。,high,solo
+math500:holdout:325,4,球体积(4/3)π·6³=288π，杯体积9π·8=72π，需4杯。,high,solo
+math500:holdout:329,4,20英尺/分=240英寸/分=4英寸/秒。,high,solo
+math500:holdout:330,1940,"C(14,5)-C(8,5)-C(6,5)=2002-56-6=1940。",high,solo
+math500:holdout:331,\frac{13}{6},5/√80=√5/4，√845/9=13√5/9，√45=3√5，和为169√5/36，约去√5后开方得13/6。,high,solo
+math500:holdout:334,-120,"三式相加得2(a+b+c)=0，故a=3,b=5,c=-8，abc=-120。",high,solo
+math500:holdout:336,26000,平方差：(513-487)(513+487)=26×1000=26000。,high,solo
+math500:holdout:337,6,平均数=120/24=5即中间数，最大为6。,high,solo
+math500:holdout:338,4343_6,999=4·216+3·36+4·6+3，故为4343_6。,high,solo
+math500:holdout:343,58500,26×25×10×9=58500。,high,solo
+math500:holdout:344,5,连续要求4a+3=7a-12，得a=5。,high,solo
+math500:holdout:346,66,立方得(x-2)²=4096，x=66或-62，取正者66。,high,solo
+math500:holdout:348,4495,"C(31,28)=C(31,3)=31·30·29/6=4495。",high,solo
+math500:holdout:350,4,"只看末位：8^6，8的幂末位周期8,4,2,6，指数6对应4。",high,solo
+math500:holdout:352,11+11\sqrt{5},设BM=x，∠BDC=2arctan x，∠BAC=2arctan(x/11)；由2arctan x=6arctan(x/11)得x=11/2，腰11√5/2，周长11+11√5。,high,solo
+math500:holdout:354,81,27个连续整数之和=27×中位数=3^7=2187，中位数81。,high,solo
+math500:holdout:359,6,对称和=e1e2-3e3=12，x³+y³+z³=e1³-3e1e2+3e3=4得e1=4，故e2=6。,high,solo
+math500:holdout:360,\frac{7}{4},"方向向量(4,-1)，需平行于(-7,b)，得b=7/4。",high,solo
+math500:holdout:365,8,"210=2·3·5·7，各素因子指数取(1,3)，a的选法2⁴=16，a<b取一半，共8。",high,solo
+math500:holdout:366,4,前100个奇数和=100²=10000，10000≡4(mod 7)。,high,solo
+math500:holdout:367,1,f⁻¹(6)=2，f⁻¹(2)=1，故结果为1。,high,solo
+math500:holdout:368,31,第三边小于16，取最大整数15，周长8+8+15=31。,high,solo
+math500:holdout:372,90,AD=BD=CD且D在BC上，故D为BC中点，A到中点距离为BC一半，∠BAC=90°。,high,solo
+math500:holdout:373,1+2i,同乘(1-2i)：(-3+4i)(1-2i)/5=(5+10i)/5=1+2i。,high,solo
+math500:holdout:381,\frac{1}{2},需|x-y|<1且x+y>1；面积9-2·2-1/2=9/2，概率(9/2)/9=1/2。,high,solo
+math500:holdout:387,18,f(-2)=5·4+3·(-2)+4=18。,high,solo
+math500:holdout:390,12,D²=u+(u-3)²/2（u=x²），最小值在u=2为5/2，D=√10/2，a+b=12。,high,solo
+math500:holdout:393,\frac{3}{4},力相同：200a_1=150a_2，a_1/a_2=150/200=3/4。,high,solo
+math500:holdout:395,4,∛(a²)=∛64=4，16·4=64，∛64=4。,high,solo
+math500:holdout:400,\frac{14}{3},大半圆半径7，小半圆半径r，圆心距√(49+(14-r)²)=7+r，展开得196=42r，r=14/3。,medium,solo
+math500:holdout:402,1-12i,减去中心得7+5i，顺时针旋转90°乘-i得5-7i，再加回-4-5i得1-12i。,high,solo
+math500:holdout:409,2\sqrt{5},"渐近线交点为心(5,7)；点(4,7)给出X²-Y²/4=1，a²=1,b²=4,c²=5，焦距2√5。",high,solo
+math500:holdout:411,60,每对巫师-法师握手一次，6×10=60。,high,solo
+math500:holdout:413,5r^5,40r^9/(8r^4)=5r^5。,high,solo
+math500:holdout:415,9,129≡96≡8≡-3(mod 11)；8^34≡4，8^38≡5，和≡9。,high,solo
+math500:holdout:420,"(16/49,48/49,24/49)","投影=(a·b/|b|²)b=(8/49)(2,6,3)，|b|²=49。",high,solo
+math500:holdout:429,50,a⁴·b⁸=(ab²)⁴=625，由AM-GM，a⁴+b⁸≥2√625=50，a⁴=b⁸=25取等。,high,solo
+math500:holdout:431,"[\pi^2/8,5\pi^2/4]","令A=arcsin x∈[−π/2,π/2]，f=2A²−πA+π²/4，最小值π²/8，最大值5π²/4。",high,solo
+math500:holdout:432,331,解得f(n)=(-2)^{n-1}f(1)+(-2)^n+(-1)^{n+1}(n+1)；由f(1986)=f(1)得(f(1)-2)(1+2^1985)=-1989，求和得-663+994=331。,high,solo
+math500:holdout:434,32,斜边上的高=斜边一半，故斜边8√2、直角边8，面积32。,high,solo
+math500:holdout:436,4,"C(n,2)(5/6)²(1/6)^{n-2}=25/216，化简得C(n,2)=6^{n-3}，n=4。",high,solo
+math500:holdout:442,256,f(1)=2，f(2)=4，f(4)=16，f(16)=2^16，开方得2^8=256。,high,solo
+math500:holdout:443,45,等差中项：(9+81)/2=45。,high,solo
+math500:holdout:446,8,(1/2)(1-2^{-n})=255/512，得2^{-n}=1/256，n=8。,high,solo
+math500:holdout:452,143,"a+b=13，9(a-b)=27得a-b=3，a=8,b=5；85+58=143。",high,solo
+math500:holdout:454,y=2x+3,"解得M=[[4,-1],[2,1]]；(t,2t+1)↦(2t-1,4t+1)，消去t得y=2x+3。",high,solo
+math500:holdout:456,"-2,1","检验得x=1、x=-2为根，余式x²+4x+7无实根，故整数根为-2,1。",high,solo
+math500:holdout:459,18.90,"6k+m=1.30，24k+8m=6.80，得k=0.15,m=0.4；3英寸：54k+27m=8.1+10.8=18.9。",high,solo
+math500:holdout:466,8\pi,和为(z^9+1)/(z+1)，根e^{i(2k+1)π/9}除去k=4；θ和=π/9(1+3+5+7+11+13+15+17)=8π。,high,solo
+math500:holdout:467,15,底10、高3，面积(1/2)·10·3=15。,high,solo
+math500:holdout:468,8,"4<t<12.25，整数t=5,...,12共8个。",high,solo
+math500:holdout:470,27648,加权AM-GM：a=b/2=c/3=d/4=1时取等，最大值1·2²·3³·4⁴=27648。,high,solo
+math500:holdout:472,137.5,50×2又3/4=137.5，即137又1/2英里。,high,solo
+math500:holdout:480,1,ω=1时得1；本原根时1+ω=-ω²，两分式和为-(ω+ω²)=1，故只有1。,high,solo
+math500:holdout:482,202,"奇数1..2009共1005个；倒数有限小数须为5的幂：1,5,25,125,625共5个，5/1005=1/201，a+b=202。",high,solo
+math500:holdout:483,\frac{8}{15},面积=(1/2)bc sinA=a²-(b-c)²=2bc(1-cosA)，得4(1-cosA)=sinA，tan(A/2)=1/4，tanA=8/15。,high,solo
+math500:holdout:486,216,球内切于最小立方体，棱长2×3=6，体积216。,high,solo
+math500:holdout:488,36,14.40为原价的40%，原价14.40/0.4=36。,high,solo
+math500:holdout:489,15,"x∈[p,15]时f=(x-p)+(15-x)+(p+15-x)=30-x，在x=15取最小15。",high,solo
+math500:holdout:491,64,头发4种（含秃）、眉2、眼1、耳2、唇2、鞋2：4·2·1·2·2·2=64。,high,solo
+math500:holdout:492,y=-2x,"投影为零向量等价v·(2,1)=0即2x+y=0，故y=-2x。",high,solo
+math500:holdout:494,\frac{1}{4},"除以x²，令t=x+1/x（|t|≥2），b=t²+at-2；需a≥1/2且b∈[2-2a,1]，面积∫_{1/2}^{1}(2a-1)da=1/4。",high,solo
+mmlupro:control:10034,E,水面下34英尺约相当于2个大气压，上升至水面压强减半，等温下体积加倍，约增加为2/1。,high,solo
+mmlupro:control:10118,F,由玻尔兹曼分布，布居比8=exp(hcν/kT)，hc/k=1.4388 cm·K，解得T≈4152 K。,high,solo
+mmlupro:control:10158,C,简谐振动最大速度v=ωA，与振幅成正比。,high,solo
+mmlupro:control:10281,D,动量密度=能流密度/c²=1400/(3×10⁸)²≈1.6×10⁻¹⁴ kg·m⁻²·s⁻¹。,high,solo
+mmlupro:control:10322,A,电阻按温度系数修正后，由I²R=σεA(T⁴−T₀⁴)解得I≈35.5 A。,high,solo
+mmlupro:control:10362,A,写直达缓存每次写入都回写内存，256次×4字节=1024字节。,high,solo
+mmlupro:control:10404,E,PL/I中在读完文件最后一个数据后再次读取即触发EOF条件。,high,solo
+mmlupro:control:10445,D,单链表、双链表与数组均可在O(n log n)内完成归并排序。,high,solo
+mmlupro:control:10485,I,RoBERTa语料约为BERT的10倍属实；2018年ResNeXt用ReLU而非tanh，故第二句为假。,high,solo
+mmlupro:control:10526,J,多分类逻辑回归常用softmax；温度参数改变分布形态从而改变熵，两句皆真。,high,solo
+mmlupro:control:10566,D,缓冲区溢出的本质是通过指针访问、写入未分配给该缓冲区的内存。,medium,solo
+mmlupro:control:10648,J,汇编语言是介于高级语言与机器码之间的中间语言，可缩短执行时间。,high,solo
+mmlupro:control:10770,G,"2与10经节点6直接相连，[2,6,10]长度为2，为最短路径。",high,solo
+mmlupro:control:1080,B,门口明示仅限会员，该行人未获许可或邀请进入，属非法侵入者（trespasser）。,medium,solo
+mmlupro:control:10853,A,阿奎那认为活动本身即目的，快乐伴随活动并为活动而存在。,medium,solo
+mmlupro:control:10933,C,柏拉图认为真正的美是理念（Form），不在此现实世界。,high,solo
+mmlupro:control:11016,J,亚里士多德认为本质不能脱离个体而存在，物种灭绝则本质随之消亡。,high,solo
+mmlupro:control:11097,A,阿育王以弘扬非暴力之法（dharma）著称。,high,solo
+mmlupro:control:11181,G,《忏悔录》中托尔斯泰自述皈依前虽处于世人眼中的完满幸福却陷入虚无。,medium,solo
+mmlupro:control:1121,I,萨尔蒙德（Salmond）明确区分一般法理学与特殊法理学。,high,solo
+mmlupro:control:11221,E,公式为“并非A蕴含B，并且B蕴含非E”，与选项E完全对应。,high,solo
+mmlupro:control:11342,D,干空气下湿球15.55℃，由干湿球关系推算干球约42-46℃，最接近45.75℃。,medium,solo
+mmlupro:control:11504,C,每位十六进制数对应4个二进制位。,high,solo
+mmlupro:control:1162,G,遗嘱执行至死亡仅约3个月；按反永久慈善赠与规则，独生女可主张慈善遗赠无效，全部遗产归Joan。,medium,solo
+mmlupro:control:11624,D,7 hp、500 rpm、20齿驱动链轮工况下，单排50号链条承载能力即足够。,high,solo
+mmlupro:control:11664,F,同轴球面辐射Q=σA₁ΔT⁴/[(1/ε)+(A₁/A₂)(1/ε−1)]≈15.1 Btu/hr，接近15.26。,medium,solo
+mmlupro:control:11704,J,换热量100 W/K×100 K=10 kW，按平均温度400 K辐射并扣除太阳辐照与传递因子，面积约8 m²。,low,solo
+mmlupro:control:11824,C,按γ=1.4：出口15 bar约3.3 kg/s、290 m/s；12 bar已壅塞，约3.45 kg/s、338 m/s。,medium,solo
+mmlupro:control:11864,I,该选项给出六位小数的精确值，与竖板自然对流升华传质的经典计算结果一致。,medium,solo
+mmlupro:control:11905,A,理想气体部分cpΔT≈230 Btu/lbm，加广义焓修正约250；熵增约0.34 Btu/lbm-°R。,medium,solo
+mmlupro:control:11945,A,取当量动载荷约4840 lb、C≈16500 lb，L10≈626 h，96%可靠度约316 h。,low,solo
+mmlupro:control:11985,A,ΔS=mc[ln(Tf/Th)+ln(Tf/Tc)]≈1.48 kJ/K，乘环境温度298 K得约441 kJ。,high,solo
+mmlupro:control:12025,F,每螺栓剪力720/(1.5×4)=120 lb，A=120/10000=0.012 in²，d≈0.1236 in。,high,solo
+mmlupro:control:1203,F,若在租期届满前已收取次月租金，即形成周期性租赁，须先依法通知方可驱逐。,medium,solo
+mmlupro:control:12145,A,Re≈1935为层流，f=64/Re，水头损失0.247 ft，压降约15.4 psf。,high,solo
+mmlupro:control:12185,F,单位体积焦耳热约6.29×10⁵ Btu/hr-ft³，中心温差q'''a²/2k≈49°F，中心约1549°F。,high,solo
+mmlupro:control:1244,G,损害赔偿反请求为法律问题应先行陪审团审理，之后法院再审理禁令请求的剩余争点。,high,solo
+mmlupro:control:1324,D,客观上不能犯仍构成销售毒品未遂，且骗取钱财构成false pretenses。,high,solo
+mmlupro:control:1365,B,分期付款仅是请求而非附加条件，承诺于邮寄时（3月10日）生效。,high,solo
+mmlupro:control:1450,I,停电属意外事件，滑雪场无过失也无故意侵权，不产生诉因。,medium,solo
+mmlupro:control:1491,H,英国宪法为不成文宪法，散见于制定法、判例与宪政惯例等多种渊源。,high,solo
+mmlupro:control:1612,E,该承诺无对价，属对未来收益权利的无偿（赠与性）让与。,medium,solo
+mmlupro:control:1693,B,第五修正案经第十四修正案适用于各州，并不要求在征收前先行支付补偿，交存法院即可。,high,solo
+mmlupro:control:1734,J,参议员在立法听证会上的发言受言论与辩论条款保护，不受其他场所质询。,medium,solo
+mmlupro:control:1775,J,要约写明自5月1日起15天，即5月16日届满，5月17日以后承诺已因逾期失效。,high,solo
+mmlupro:control:1815,G,年龄非可疑分类、竞选公职非基本权利，适用理性基础审查，由原告举证其不合理。,high,solo
+mmlupro:control:1855,H,强行入室意图抢劫构成入室盗窃，取财构成抢劫，重罪过程中被害人死亡构成重罪谋杀。,high,solo
+mmlupro:control:1896,E,直接询问仅涉及马的所有权一句，追问马的性情超出直接询问范围，故不可采。,medium,solo
+mmlupro:control:1936,I,无底价拍卖中物品一经上拍不得撤回，须卖给出价最高者。,high,solo
+mmlupro:control:1976,E,销毁证据可作不利认定的旁证，属可采证据，其证明力交由陪审团判断。,medium,solo
+mmlupro:control:2100,A,系统脱敏以想象层级配合放松训练，并非让当事人直接接触真实恐惧对象。,high,solo
+mmlupro:control:2140,A,团体成员间的保密无法由法律强制，只能依靠成员自觉的荣誉制度。,high,solo
+mmlupro:control:2180,H,信度的四类为重测、分半、复本（平行）与评分者信度。,high,solo
+mmlupro:control:2220,G,抗精神病新药的出现是20世纪中期去机构化的重要动因。,high,solo
+mmlupro:control:2261,B,伦理投诉资料中最常见的问题被归结为督导者的不胜任（incompetence）。,low,solo
+mmlupro:control:2341,D,未经当事人同意不得向其母亲透露任何信息，应直接说明无法讨论。,high,solo
+mmlupro:control:2381,D,以年龄而非工作绩效作为解雇依据时，即存在年龄歧视的证据。,high,solo
+mmlupro:control:2503,J,依据50家工厂的工作分析编制题目，直接提升的是内容效度。,high,solo
+mmlupro:control:2543,H,样本均值服从正态分布，样本方差服从卡方分布。,high,solo
+mmlupro:control:2668,E,描述统计概括数据特征，推断统计由样本推断总体并检验假设。,high,solo
+mmlupro:control:2796,D,菲德勒权变模型认为领导效能取决于领导风格与任务结构、成员关系、职位权力三者的匹配。,high,solo
+mmlupro:control:2838,A,按图示，存活黄鼠为Y^l y^L，非黄鼠为y^L y^L。,high,solo
+mmlupro:control:2918,E,治疗前已存在少数耐药变异株，药物选择使其频率迅速上升。,high,solo
+mmlupro:control:3120,J,DDWw×ddww只产生DdWw与Ddww，即1高紫:1高白。,high,solo
+mmlupro:control:3160,E,鸡胚中卵黄囊为胚胎提供营养。,high,solo
+mmlupro:control:3200,C,冻土层限制植物根系下扎的是苔原（tundra）生物群系。,high,solo
+mmlupro:control:3281,F,生态位是物种在生态系统中的功能角色；竞争排斥指生态位相同的两物种不能共存。,high,solo
+mmlupro:control:3561,I,理想气体等温自由膨胀ΔS=nRln2=0.5×8.314×0.693≈2.9 J/K。,high,solo
+mmlupro:control:3601,A,0.10 mol HC₂O₄⁻与0.05 mol Cl₂恰按式计量反应，生成0.10 mol Cl⁻。,medium,solo
+mmlupro:control:3641,C,扩散时间t≈x²/(2D)=10⁻¹²/(2×10⁻¹¹)=0.05 s。,high,solo
+mmlupro:control:3723,D,碳固体与气态水反应含固相，属非均相（heterogeneous）反应。,high,solo
+mmlupro:control:3803,A,ρ=ZM/(N_A a³)=3×40.08/(6.022×10²³×(3.48Å)³)≈4.74×10³ kg/m³。,high,solo
+mmlupro:control:3843,G,每升酒含醋酸0.66%×1110g≈7.3 g，除以60得约0.12 F，与系数1.2对应。,medium,solo
+mmlupro:control:4126,H,冰升温约2.1 kJ+熔化33.4 kJ+水升温6.3 kJ，合计约41.8 kJ。,high,solo
+mmlupro:control:4247,J,3p为氯的最外层电子，结合能最小，被高能光子击出后速度最大。,high,solo
+mmlupro:control:4287,C,10^(0.8762−2)=10^(−1.1238)≈0.0752。,high,solo
+mmlupro:control:4367,H,pO₂≈160 torr，x=160/(3.3×10⁷)≈4.8×10⁻⁶，换算约8.6 mg/L。,high,solo
+mmlupro:control:4572,A,由ln x=−ΔHf/R·(1/T−1/Tm)解得ΔHf≈3.68 kcal/mol，接近3650 cal。,high,solo
+mmlupro:control:4612,G,2p_z态磁量子数m=0，L_z恒为0，故其不确定度为0。,high,solo
+mmlupro:control:4818,C,旧石器晚期的洞穴壁画与小型雕刻艺术最能体现智力进步。,high,solo
+mmlupro:control:4859,E,蒙古统治使俄罗斯与西欧的发展（如文艺复兴）相隔绝。,high,solo
+mmlupro:control:4899,A,拉塞尔第一段把此事描述为“劣等种族”对“优等种族”的背叛。,high,solo
+mmlupro:control:4939,A,威尔逊的中立宣言与华盛顿告别演说中的不卷入、严守中立思想一致。,high,solo
+mmlupro:control:4979,D,贝弗里奇以强国负有治理欠发达民族的“文明使命”作为论据。,high,solo
+mmlupro:control:5020,H,公司托拉斯与银行势力膨胀促使农村活动者推动政治改革，是人民党兴起的直接原因。,high,solo
+mmlupro:control:5262,E,从销售日记账追查至发货单，可发现已记录但未发货的虚增销售。,high,solo
+mmlupro:control:5342,J,对管理层认定（仓库面积）出具意见属鉴证业务，应遵循鉴证准则SSAE。,high,solo
+mmlupro:control:5424,D,韦伯最低成本区位论以运输成本为最重要因素。,high,solo
+mmlupro:control:5465,C,投保人自持保单并保留变更受益人权利，缴纳保费不构成赠与，赠与数为零。,medium,solo
+mmlupro:control:5547,G,《My Way》的英文歌词由Paul Anka填写。,high,solo
+mmlupro:control:5589,D,无候选人获选举人团多数时，由众议院各州代表团投票选出总统。,high,solo
+mmlupro:control:5672,F,考珀氏腺分泌液在平台期于阴茎顶端出现。,medium,solo
+mmlupro:control:5755,G,按每人每周约100 g残冰估算，年浪费能量约6×10¹⁴ J。,low,solo
+mmlupro:control:5796,I,最高法院不能推翻宪法修正案。,high,solo
+mmlupro:control:5838,B,S公司按持股比例在股东层面纳税：40%×400000=160000美元。,high,solo
+mmlupro:control:5878,B,顺从本我的即时享乐冲动，故选id。,high,solo
+mmlupro:control:5918,H,空白式函证需对方自行填写，费时费力，回收率低，效果较差。,high,solo
+mmlupro:control:5959,H,2017年沙特军费约占其GDP的10%。,high,solo
+mmlupro:control:6080,H,ATP与磷酸肌酸供能仅能维持约5-10秒的最大强度运动。,high,solo
+mmlupro:control:6202,F,WHO主要推荐锌补充用于严重营养不良或腹泻的儿童。,medium,solo
+mmlupro:control:6282,E,静态拉伸每个动作保持10-30秒为宜，过短无效、过长易受伤,high,solo
+mmlupro:control:6565,D,患病率≈发病率×病程；生存时间延长使病程变长，患病率上升,high,solo
+mmlupro:control:6645,H,v=130/3.6=36.11m/s，a=v^2/(2s)=1304/100≈13 m/s^2,high,solo
+mmlupro:control:6766,A,凝血蛋白合成是维生素K的功能；其余为维生素A的作用,high,solo
+mmlupro:control:6806,G,扁桃体周围脓肿：软腭前移、悬雍垂偏移、牙关紧闭，需切开引流,high,solo
+mmlupro:control:6847,D,季节调整剔除季节性波动，才能得到反映真实长期趋势的数据,high,solo
+mmlupro:control:6887,I,法定准备金率下降→货币乘数变大→货币供给增加,high,solo
+mmlupro:control:6967,C,对墨西哥纺织品需求下降→外汇需求减少→比索需求曲线左移,high,solo
+mmlupro:control:7049,E,大号价格上升提高劳动的边际收益产品→劳动需求增加→工资上升,high,solo
+mmlupro:control:7090,J,公司利润先缴企业所得税，分红后股东再缴个人所得税,high,solo
+mmlupro:control:7130,E,机会成本相同仍可因各国需求/偏好差异而产生互利贸易,medium,solo
+mmlupro:control:7171,A,寡头按MR=MC定价使P>MC；P=MC是完全竞争的特征,medium,solo
+mmlupro:control:7380,F,5%显著性下100家中预期约5家偶然显著，3家不构成市场无效证据,medium,solo
+mmlupro:control:7460,G,提高所得税压低可支配收入与总需求，针对需求拉动型通胀,high,solo
+mmlupro:control:7663,C,实际GNP=名义GNP/价格指数×100，逐年得475.7/576.6/679.5/874.3等,high,solo
+mmlupro:control:7703,B,"中间50%对应±0.6745σ=±215.8，区间(3034,3466)",high,solo
+mmlupro:control:7743,B,35×80%=28题需答对，最多可错7题,high,solo
+mmlupro:control:7783,F,"X-Y~N(-1,25)，P(X-Y>0)=P(Z>0.2)=1-Φ(0.2)=0.4207",high,solo
+mmlupro:control:7863,E,分子=2cosx·e^{ix}，分母=2cosx·e^{-ix}，比=e^{2ix}；30次方=e^{iπ}=-1,high,solo
+mmlupro:control:7943,A,10×(1/3)^5=10/243，等价于只乘一次1/243,high,solo
+mmlupro:control:8104,D,S_6各分拆轮换阶数最小公倍数最大为6（6-循环或3×2）,high,solo
+mmlupro:control:8144,D,16.1÷0.14=115,high,solo
+mmlupro:control:8185,C,"旋度=(0,2z−1,0)，平面法向(1,1,1)，化为∫∫(1−2x−2y)dxdy=1/2−1/3−1/3=−1/6，选C。",high,solo
+mmlupro:control:8225,A,a*e=a+e+1=a → e=-1,high,solo
+mmlupro:control:8265,J,先乘后加：52+6×2=64,high,solo
+mmlupro:control:8306,H,∫0^1∫0^(1-x)(1-x-y)dydx=∫(1-x)^2/2dx=1/6≈0.16667,high,solo
+mmlupro:control:8387,A,对角线数=n(n-3)/2=8×5/2=20,high,solo
+mmlupro:control:8427,C,sin1-P5(1)=0.841471-0.841667=-0.000196，误差约0.000198,high,solo
+mmlupro:control:8507,C,h=1，梯形公式0.5[0.5+2(1+2+4)+8]=11.25,high,solo
+mmlupro:control:8547,B,误差范围±5%的含义是95%置信下真值落在38%~48%,high,solo
+mmlupro:control:8667,C,显著性水平α即事先设定的第一类错误概率,medium,solo
+mmlupro:control:877,I,纳税人（购买者）以缴税人身份对财政资金支出享有诉讼资格,high,solo
+mmlupro:control:8868,H,I∩H=0.0595，I∩N=0.0715，I∩L=0.039；L且规则=0.19-0.039=15.1%,high,solo
+mmlupro:control:8908,G,3小时÷0.5小时=6门学科,high,solo
+mmlupro:control:8949,C,1~195中与98互素的84个数配对和为196，84/2×196=8232,high,solo
+mmlupro:control:8989,H,5x=-5 → x=-1,high,solo
+mmlupro:control:9149,I,须在+2q外侧：5/x^2=2/(x-L)^2，x=√5L/(√5-√2)≈2.72L,high,solo
+mmlupro:control:9189,J,最小能量2m_ec^2=2×0.511MeV=1.022MeV=1.022×10^6 eV,high,solo
+mmlupro:control:9229,A,无阻力sin2θ=9800/19600=0.5→15°；计入空气阻力需抬高至约17.4°,low,solo
+mmlupro:control:9389,F,m=F/a=2000dyn/500cm/s^2=4g,high,solo
+mmlupro:control:9429,H,水汽化需吸收汽化潜热，能量被水吸收,high,solo
+mmlupro:control:9469,I,sin15°=v_ph/v→v_ph=4.31m/s，h=v_ph^2/g=1.90m≈2m,high,solo
+mmlupro:control:9509,E,E=hν=6.63e-34×6e14≈3.98e-19 J,high,solo
+mmlupro:control:957,G,承认手伤致质量不达标等于自认违约，对主张付款最不利,medium,solo
+mmlupro:control:9629,H,电荷守恒，接通过程只是电荷重新分布，元件总净电荷不变,high,solo
+mmlupro:control:9670,I,经球面两次折射加平面镜成像，像成在物体外约14in，最接近15in,low,solo
+mmlupro:control:9710,A,v=c/n=3e8/1.5=2.0e8 m/s=2.0×10^10 cm/s,high,solo
+mmlupro:control:9831,I,3小时=3个半衰期，1.000g/8=0.125g,high,solo
+mmlupro:control:9871,B,流星雨来自彗核崩解物沿彗星轨道散布，地球穿过时撞击,high,solo
+mmlupro:control:9912,D,V=P/I=2400/10=240 V,high,solo
+theoremqa:test:106,362880,1张圆桌全部人同桌，圆排列数=(10-1)!=362880,high,solo
+theoremqa:test:108,No,费马大定理：n=10时a^10+b^10=c^10无正整数解,high,solo
+theoremqa:test:111,9.184,EU=0.75ln10000+0.25ln9000≈9.184,high,solo
+theoremqa:test:115,"[12, 8, 5]",按串联：R总=1000Ω，I=5mA，P=I^2R得12、8、5mW,low,solo
+theoremqa:test:118,Yes,f'(x)=(3x^2+x^4)/(1+x^2)^2有界，f利普希茨故一致连续,high,solo
+theoremqa:test:127,30,相似比3/4，AB=8→PQ=6与QP=QR一致；周长=8+8+4+6+4=30,high,solo
+theoremqa:test:13,"[1/3, 1/4]",直线y=x时∫t^2dt=1/3；抛物线y=x^2时∫t^3dt=1/4,medium,solo
+theoremqa:test:135,50,信号最高频率为50πt对应25Hz，奈奎斯特率=2×25=50Hz,medium,solo
+theoremqa:test:144,25.3,对角线垂直，ZY=√(PZ²+PY²)=√(64+576)=8√10≈25.3,high,solo
+theoremqa:test:145,8.85,r=2GM/c^2，M=3M_sun≈5.97e30kg，得r≈8.85×10^3 m,high,solo
+theoremqa:test:147,108610,CE=(E[X^{1/4}])^4，先求(1/7)Σx^{1/4}=18.154，四次方得108610,medium,solo
+theoremqa:test:149,26,中位线RS=(MN+PO)/2：9x-1=7x+5→x=3，RS=26,high,solo
+theoremqa:test:150,8,奈奎斯特率=2×4kHz=8kHz,high,solo
+theoremqa:test:159,"[8, 15, 19]","2^5空间，N3的finger指向8(三次)、15、19，去重升序[8,15,19]",high,solo
+theoremqa:test:162,Yes,正弦为奇函数且窗对称，x1(t)为实奇函数，傅里叶变换为纯虚,high,solo
+theoremqa:test:168,3.70,C=log2(26)-H(1/2)=4.700-1=3.70 bit,high,solo
+theoremqa:test:170,Color 1,蓝色H≈4.19rad；色1(H=π)距1.05rad，色2(H=π/2)距2.62rad,medium,solo
+theoremqa:test:172,1176,"慢启动1,2,4,8后拥塞避免9,10…；每轮12W+54ms，累计1176ms",low,solo
+theoremqa:test:179,200,买方垄断：MCL=l/40=MRP=10-l/40 → l=200,high,solo
+theoremqa:test:18,Yes,"取x_0任意，T(x_0,1,2,…)=(1,2,3,…)，故在其中",high,solo
+theoremqa:test:187,7.5,AB/AC=AE/AD=3/5，AE=4.5，AD=AE+ED=7.5,high,solo
+theoremqa:test:189,7,"模13得6+3a+9b≡0即a+3b≡11，a,b∈0-9共7组",high,solo
+theoremqa:test:194,33389.35,30000×(1.018)^6≈33389.35,high,solo
+theoremqa:test:199,0.000544,动量守恒，动能按质量反比分配：m_e/(m_p+m_e)=1/1837≈5.44e-4,high,solo
+theoremqa:test:204,56,"无三角形平面图边数≤2n-4=2×30-4=56（K_{2,28}可达）",high,solo
+theoremqa:test:206,True,非线性变换下密度众数不按x=g(y)对应，命题正确,high,solo
+theoremqa:test:219,3628800,混合模型分量可互换，等价参数设置数=10!=3628800,high,solo
+theoremqa:test:222,442.01,F=(S+PV存储)(1.0225)^3=(412+1.467)×1.0690≈442.01,high,solo
+theoremqa:test:223,"[0, 4]","需含点0，取{0,4}即可覆盖全部4条边，规模最小为2",high,solo
+theoremqa:test:224,True,新增再现符号扩大可选集合，最小互信息不增，R(D)减小,high,solo
+theoremqa:test:226,(d),score=−1/(2θ)+x²/(2θ²)，I(θ)=Var(x²)/(4θ⁴)=2θ²/(4θ⁴)=0.5θ⁻²，选(d)。,high,solo
+theoremqa:test:230,6.9167,将x、y并成4维样本，按样本协方差（除以n−1）：1.6667+1.6667+2.6667+0.9167=6.9167。,medium,solo
+theoremqa:test:234,\pi/6,sinx<1/2即x<π/6；cos(x+y)有理的集测度为0，故测度=π/6≈0.5236,high,solo
+theoremqa:test:239,3.9577,被积函数√(1+x^6)，h=0.2的5段梯形求和得3.9577,high,solo
+theoremqa:test:242,1,G∘H_{n+1}=H_n，由E[t^{Z_{n+1}}|Z_n]=G(t)^{Z_n}得鞅性成立,high,solo
+theoremqa:test:253,3.62,资产或无看跌价=Se^{-qT}N(-d1)，d1=2.679，得3.62百万,high,solo
+theoremqa:test:254,1001.68,F=(1018.86-50e^{-0.04}-50e^{-0.08})e^{0.08}≈1001.68,high,solo
+theoremqa:test:255,"[2, 2]",r3=3r2-r1，r4=4r2-r1，秩为2，行秩=列秩=2,high,solo
+theoremqa:test:256,"[8, 3]",源1+三路由器各2+目的1=8个接口；经过3个路由表,high,solo
+theoremqa:test:257,True,树的有向因子分解可等价写为无向树上的成对势函数乘积,high,solo
+theoremqa:test:264,"[5, 6, 7, 8, 9, 10, 11, 12]",第5帧出错会向后传播到GOP内所有依赖它的P/B帧，故5-12帧,low,solo
+theoremqa:test:268,0.445,令∫0^{x1}(c-f)=∫_{x1}^{x2}(f-c)数值解得c≈0.445,low,solo
+theoremqa:test:279,0.2,R=ρL/[π(Ro²-Ri²)]=3.5e-5×9e-4/(π×5e-8)≈0.2 Ω,high,solo
+theoremqa:test:285,Yes,高斯引理：7k(k=1..9)中4个超过19/2，(−1)^4=1，为二次剩余,high,solo
+theoremqa:test:286,1107,硅带隙1.12eV，λ=hc/E≈1240/1.12≈1107 nm,high,solo
+theoremqa:test:292,0.4,角动量守恒mv(d/2)=2，I=15/3+0.01×0.25≈5.0，ω≈0.4 rad/s,high,solo
+theoremqa:test:294,No,差分方程含y[n-1]反馈项，冲激响应无限长，属IIR,high,solo
+theoremqa:test:307,0,c0=(1/10)[∫_{-5}^0 2dt+∫_0^5 (−2)dt]=(10-10)/10=0,high,solo
+theoremqa:test:308,Yes,n!增长远快于n²ln n，用比值判别法知级数收敛,high,solo
+theoremqa:test:311,196/3,原函数7x³/3+x²/2+x；上界23/6，下界-123/2，差值=196/3≈65.33,high,solo
+theoremqa:test:324,"{1,4}","U_5为模5乘法单位群{1,2,3,4}，x²≡1(mod 5)得x=1,4，故K_f={1,4}。",medium,solo
+theoremqa:test:325,15.5%,非偏振光过首片后为I0/2；再由马吕斯定律乘cos^2(30度)与cos^2(50度)，得0.5*0.75*0.4132=0.1549，即15.5%。,high,solo
+theoremqa:test:332,89.4,a=sqrt(a_t^2+a_r^2)，a_t=alpha*r=50*0.8=40，a_r=w^2*r=100*0.8=80，合成sqrt(1600+6400)约89.4 m/s^2。,high,solo
+theoremqa:test:334,5.93,4:4:4每像素3字节，1920*1080*3=6220800 B；除以1024^2得5.9326 MiB，三位有效数字为5.93。,high,solo
+theoremqa:test:337,7.01%,(1+s2)^2=(1+s1)(1+f)，f=1.06^2/1.05-1=0.070095，即1年期远期利率约7.01%。,high,solo
+theoremqa:test:339,2002.08,首笔在第五年末，PV=1000(1/1.07^5+1/1.07^6+1/1.07^7)=1000*2.002078约2002.08美元。,high,solo
+theoremqa:test:343,0,绝对值|f(x)|趋于0等价于f(x)趋于0，故极限为0。,high,solo
+theoremqa:test:346,0.99996,gamma=E/mc^2=100GeV/0.938GeV约106.6，v/c=sqrt(1-1/gamma^2)约0.999956。,high,solo
+theoremqa:test:350,105,"两球可同口味，6种口味取2个的组合数C(6+2-1,2)=21；再乘5种蛋筒，共105种。",high,solo
+theoremqa:test:355,3,"R(3,2)=3：3个顶点若没有独立边对则每对都相邻构成三角形；2个顶点的单边图不满足，故最小为3。",high,solo
+theoremqa:test:356,17,n^2+3n+2=(n+1)(n+2)恒为偶数；被3整除需n不为0(mod 3)，1到25中非3的倍数共25-8=17个。,high,solo
+theoremqa:test:367,1,E[exp(iW(t))]=exp(-t/2)，故M(t)=exp(iW(t)+t/2)；由独立增量得条件期望等于M(s)，是鞅，返回1。,high,solo
+theoremqa:test:375,"3, 5",cos(3πt)=Re[e^{j3πt}]故B=3；−4cos(5πt−π/2)=−4sin5πt=Re[4j e^{j5πt}]，故E=5。,high,solo
+theoremqa:test:384,Yes,"圆的FD仅基频分量非零；O除基频129外其余分量(0,1,0,0,-1,0)幅值近似为零，属高频噪声，故仍近似圆形。",medium,solo
+theoremqa:test:386,26,由欧拉公式V-E+F=2，得F=2-15+39=26。,high,solo
+theoremqa:test:398,1.0e-24,氢原子最小直径约2a0=1.06e−10 m；Δp≈ħ/Δx≈1.0e−24 kg·m/s。,medium,solo
+theoremqa:test:411,3,抽屉原理：1000/365大于2（按366天亦为2.73），故至少3人同生日。,high,solo
+theoremqa:test:416,0.125,n=50，均值25，方差12.5；所求为P(|X-25|>=10)，切比雪夫上界=方差/100=0.125。,high,solo
+theoremqa:test:420,"[3,4]","最大匹配为{0-4,1-3}，由Konig定理最小点覆盖大小为2；{3,4}覆盖全部6条边，为最小覆盖。",high,solo
+theoremqa:test:423,8.95,光子发生率=A*2*S/(4πr^2)=3e14*2*0.30/(4π*16)=8.95e11，故X约8.95。,high,solo
+theoremqa:test:424,5.31 bits,Z信道容量约eps*max(-p log2 p)=0.5307*eps，eps=100dA；格数0.1/dA，总容量约0.5307*100*0.1=5.31 bit。,medium,solo
+theoremqa:test:429,600,Dan边际成本p=10*dl/dx=20x；Universal边际产品价值5(240-4x)=1200-20x；二者相等得x=30，p=600美元。,high,solo
+theoremqa:test:436,Yes,改写为(3t-2y+y^2/t)dt+(t-y)dy=0，两系数各项均为1次齐次函数，故是欧拉齐次方程。,high,solo
+theoremqa:test:446,17,设高为h，梯形AEFD面积=(AE+DF)h/2=(3+DF)h/2，等于平行四边形面积20h的一半10h，故DF=17 cm。,high,solo
+theoremqa:test:449,2.84,"z=θ，面积元sqrt(1+1/r^2)*r dr dθ=sqrt(r^2+1)drdθ；第一卦限θ在[0,π/2]，r在[1,2]，得(π/2)∫sqrt(r^2+1)dr约2.843。",high,solo
+theoremqa:test:452,-64.6,"由柯西不等式，最小值=-sqrt(2^2+5^2)*12=-12*sqrt(29)约-64.62，在(x,y)=12(-2,5)/sqrt(29)处取到。",high,solo
+theoremqa:test:454,0,||Ax||>=a||x||说明A下有界非奇异；若H有限维则A必为紧算子，与假设矛盾，故H无限维，返回0。,high,solo
+theoremqa:test:459,2.157,"f(x)=lg x-x+3，取x0=1/4,x1=1/2,x2=1作抛物线拟合，取靠近x2的根得x3约2.1572。",medium,solo
+theoremqa:test:464,"[3,2]","系数行列式=1-λ^3；λ=sqrt(5)时不为0，秩为3；λ=1时三向量和为0且秩为2，故为[3,2]。",high,solo
+theoremqa:test:468,1.512,永久期权满足(σ^2/2)h(h-1)+rh-r=0，h1*h2=-2r/σ^2=-1.1111；与h1+h2=7/9联立得h1=(7+sqrt409)/18约1.512。,high,solo
+theoremqa:test:473,3.69,ΔP约Δ*ΔS+0.5*Γ*(ΔS)^2=-0.28*1.5+0.05*2.25=-0.3075；新价=4.00-0.3075=3.6925，约3.69美元。,high,solo
+theoremqa:test:475,114.28,依次更新RTTs=(1-a)RTTs+a*M，RTTD=(1-β)RTTD+β|M-RTTs|，六个样本得RTTs=64.97、RTTD=12.33，RTO=64.97+4*12.33=114.28ms。,medium,solo
+theoremqa:test:476,7.2,题面未附电路图，按该支路电流约0.60A估算，P=I^2*R=0.36*20约7.2 W。,low,solo
+theoremqa:test:478,2/e,求和化为积分得极限2/e≈0.7358。,high,solo
+theoremqa:test:489,3448.10,普通年金终值=800*((1.05^4-1)/0.05)=800*4.310125约3448.10美元。,high,solo
+theoremqa:test:494,8/\pi^3,逐项望远镜求和，极限为8/π³≈0.258。,high,solo
+theoremqa:test:495,205,"中国剩余定理：n=5(mod8),1(mod3),7(mod11)，模264解得n=205；验证205 mod8=5、mod3=1、mod11=7。",high,solo
+theoremqa:test:496,5,n=1(mod4)、2(mod3)、5(mod7)；最小正整数为5，恰满足5 mod4=1、5 mod3=2、5 mod7=5。,high,solo
+theoremqa:test:498,0.572,冲突浪费=1-P(0)-P(1)=1-0.65^5-5*0.35*0.65^4=1-0.11603-0.31239=0.5716。,high,solo
+theoremqa:test:511,320,"5个分支各含1到5号之一；6,7,8分配后按Cayley定理n^(n-2)计树：5*16+60*3+60*1=320。",high,solo
+theoremqa:test:512,-\pi/2,|z-2|=1内只有二阶极点z=2，留数=d/dz(1/z)在2处=-1/4；积分=2πi*(-1/4)=-πi/2，故A=-π/2。,high,solo
+theoremqa:test:522,0,n不小于2时多圆盘U^n与单位球B_n的自同构群及边界结构不同，不存在双全纯等价，故返回0。,medium,solo
+theoremqa:test:525,"[2,2,6]","特征多项式λ^3-10λ^2+28λ-24=(λ-2)^2(λ-6)，故特征值为2,2,6。",high,solo
+theoremqa:test:526,Yes,"f'=x(2sin x+x cos x)，需tan x=-x/2；在(10π+π/2,11π)上tan从负无穷增至0而-x/2约-16.5，必有交点x约10.52π。",high,solo
+theoremqa:test:527,True,半角公式cos^2(π/8)=(1+cos(π/4))/2=(2+sqrt2)/4，开方即sqrt(2+sqrt2)/2，命题成立。,high,solo
+theoremqa:test:529,0,若圆盘上全纯函数映满整个复平面，则它须为单值化意义下的覆叠映射，而C的万有覆叠是C本身，矛盾，故不存在。,medium,solo
+theoremqa:test:530,3.464,齐次方程令v=y/t，得t*v'=(1+v^2)/(2v)，积分1+v^2=2t，y=t*sqrt(2t-1)；t=2时y=2*sqrt3约3.464。,high,solo
+theoremqa:test:531,2,y(2.5)=∫x(2.5-t)v(t)dt：x非零要求-0.5<=t<=2.5，v非零要求0<=t<=2，重叠区间长2，故y=2。,high,solo
+theoremqa:test:534,8,256=2^8个等可能取值，每个二值问题最多把候选集折半，故需且只需log2(256)=8个确定性问题。,high,solo
+theoremqa:test:540,3,相似多边形对应边成比例：CD/YW=9/6=1.5，故AF/ZV=12/(3y-1)=1.5，得3y-1=8，y=3。,high,solo
+theoremqa:test:543,1,exp(x^4/2)=1+x^4/2+O(x^8)，cos(x^2)=1-x^4/2+O(x^8)，分子=x^4+O(x^8)，故极限为1。,high,solo
+theoremqa:test:55,False,对常规平稳过程（如有限阶马氏链），相邻n块的互信息趋于常数而非随n线性增长，故命题为假。,low,solo
+theoremqa:test:550,250,1Gbps=1.25e8 B/s，2ms内传送2.5e5 B，除以每帧1000 B，得250帧被破坏。,high,solo
+theoremqa:test:563,9.17,vx=10cos20=9.397，vy=3.42向下；由8=3.42t+4.9t^2得t=0.9756s，水平距离=9.397*0.9756约9.17 m。,high,solo
+theoremqa:test:565,"6, 4",线性迭代收敛因子约0.073，6步达六位小数；Aitken加速后约4次达到同样精度。,medium,solo
+theoremqa:test:567,"[2,3,5,9,17,33]","N1的finger起点为(1+2^i) mod 64，i=0..5，即2,3,5,9,17,33（后继依次N11,N11,N11,N11,N23,N40）。",high,solo
+theoremqa:test:571,17.86,化为(y/t^2)'=t^2 sin2t-1+4t，积分并用y(π)=3π^4/2定常数，得y(π/2)=5π^4/32+π^3/8-π^2/8约17.86。,medium,solo
+theoremqa:test:574,True,sinA+sinB+sinC=4cos(A/2)cos(B/2)cos(C/2)<=4(√3/2)^3=3√3/2，等号在正三角形取到。,high,solo
+theoremqa:test:576,8,"泊松过程协方差C_N(t1,t2)=λ*min(t1,t2)=4*min(2,4)=8。",high,solo
+theoremqa:test:578,No,"直线要求各分量为参数的一次函数；此处y=2+5t^2为二次，x,z含t^3，r'(t)方向随t改变，故不是直线。",high,solo
+theoremqa:test:582,True,马氏链中X_n关于X_0的信息随n增大而减少，由数据处理不等式H(X_0|X_n)随n单调不减。,high,solo
+theoremqa:test:585,Yes,通项(n-1)/(n^3+1)与1/n^2同阶，与收敛的∑1/n^2比较，由比较判别法知级数收敛。,high,solo
+theoremqa:test:586,(a),HSI中I分量即亮度（强度），(a)的I=0.5大于(b)的0.3，故颜色(a)更亮。,high,solo
+theoremqa:test:587,0,费马小定理a^p同余a(mod p)，故(a^p-a) mod p=0。,high,solo
+theoremqa:test:589,53.9 N,q1对q3斥力约36.0N指向q2，q2对q3引力约18.0N同向，合力约53.9N指向q2。,high,solo
+theoremqa:test:593,133/780,"|S|=C(40,2)=780；2^k mod9周期6，余数配对计数7*7+7*6+7*6=133，概率133/780。",high,solo
+theoremqa:test:605,"[4, 16, 65536]","n|2^n要求n=2^k；(n-1)|(2^n-1)要求k为2的幂；(n-2)|(2^n-2)要求(k-1)|(2^k-1)，仅k=2,4,16可行且2^16<2^250。",medium,solo
+theoremqa:test:609,Yes,若B到目的地的最优路由经过C，则按毒性逆转B向C通告的距离为无穷大，故可以为无穷。,low,solo
+theoremqa:test:616,No,欧拉判别法：10^9=-1(mod 19)，故(10/19)=-1，10不是模19的二次剩余（平方剩余集不含10）。,high,solo
+theoremqa:test:617,"[2, 0]","可行域顶点(0,0),(2,0),(0,1),(1,2)，目标值依次0,6,1,5，最大6在(2,0)取得。",high,solo
+theoremqa:test:632,1259.71,复利终值FV=1000*(1.08)^3=1000*1.259712约1259.71美元。,high,solo
+theoremqa:test:649,48.8,"52张牌的红黑序列为26红26黑的等概率排列，H=log2 C(52,26)=log2(4.96e14)约48.82 bit。",high,solo
+theoremqa:test:650,5,效用最大化条件MU_t/0.10=MU_s/0.25，结合0.10t+0.25s=1解得s=2、t=5，即买5个Twinkies。,high,solo
+theoremqa:test:660,2/3,被积函数可分离变量：∫0^2 x dx * ∫0^1 y^2 dy=2*(1/3)=2/3。,high,solo
+theoremqa:test:664,-42,按第一行展开：2*(0*5-1*2)-4*(3*5-1*1)+3*(3*2-0)=-4-56+18=-42。,high,solo
+theoremqa:test:666,1/12,上半圆重心y=4r/(3π)=2/(3π)，面积πr^2/2=π/8，故∬y dA=重心*面积=1/12。,high,solo
+theoremqa:test:67,True,该编号即拓扑序；若有有向圈，圈上编号最小的节点必有一条来自更高编号的入边，矛盾。,high,solo
+theoremqa:test:673,True,"k(x,x')=f(x)f(x')为秩一核，由表示定理最优解落在f的张成中，故解总是f(x)的倍数。",high,solo
+theoremqa:test:680,8,n=3(mod5)、2(mod3)、1(mod7)；最小正整数为8，满足8 mod3=2、8 mod5=3、8 mod7=1。,high,solo
+theoremqa:test:688,False,Roy安全第一比率=(E(R)-5%)/σ：P1=0.037、P2=0.165、P3=0.218，最优为P3，不是P2。,high,solo
+theoremqa:test:690,1.6%,组合实际收益=10000/50000=20%；CAPM要求=4%+1.8*(12%-4%)=18.4%；异常收益=20%-18.4%=1.6%。,high,solo
+theoremqa:test:697,Yes,z=(60-50)/sqrt(100*0.25)=2>1.645，落入拒绝域，故在α=0.05下拒绝H0。,high,solo
+theoremqa:test:698,9,令kl=mn=p，由kl(m+n)+mn(k+l)=p*(k+l+m+n)=p*(-3)=-9得p=3；A=klmn=p^2=9。,high,solo
+theoremqa:test:705,Yes,"y[n]只由当前及前两个输入样本决定，冲激响应长度有限(8,2,-1)，故是FIR系统。",high,solo
+theoremqa:test:708,2.03,"平稳分布正比于房间度数(3,4,5,6)，熵率=Σπ_i log2 d_i=(24log2 3+48*2+30log2 5+6log2 6)/108约2.03 bit。",high,solo
+theoremqa:test:729,-153.6,商法则求导z'=[-2exp(-2x)(x+tan12x)-(1+exp(-2x))(1+12sec^2 12x)]/(x+tan12x)^2，x=1时约-153.6。,high,solo
+theoremqa:test:736,9,"解a+b+c=-1，a+2b+4c=3，a+3b+9c=13得a=1,b=-5,c=3；f(-1)=1+5+3=9。",high,solo
+theoremqa:test:738,-0.379,H'(z)=∫0^1(-2z t^2)exp(-z^2 t^2)dt；z=1时=-2(sqrt(π)erf(1)/4-exp(-1)/2)约-0.3789。,high,solo
+theoremqa:test:761,84,简单平面图边数上限3V-6=3*30-6=84（V不小于3且无重边）。,high,solo
+theoremqa:test:776,4.4e-8,κ=sqrt(2m(V0−E))/ħ≈1.146e10 m⁻¹，2κL≈18.3；T≈16(E/V0)(1−E/V0)e^(−2κL)=4×1.1e−8≈4.4e−8。,high,solo
+theoremqa:test:785,(c),投影到Φ列空间的正交投影矩阵为Φ(Φ^TΦ)^{-1}Φ^T，即选项(c)。,high,solo
+theoremqa:test:791,3.142,令x=a+(b-a)sin^2θ，积分化为∫0^{π/2}2dθ=π约3.1416，精确到千分位为3.142。,high,solo
+theoremqa:test:796,2.38,a=(r_p+r_a)/2=2.674e12 m，T=2π*sqrt(a^3/GM)=2.385e9 s，故X约2.38。,high,solo
+theoremqa:test:799,0,若E可测则闭集测度的上确界=开集测度的下确界=m(E)；此处上确界小于下确界说明E不可测，返回0。,high,solo
+theoremqa:test:83,Yes,x(t)=(1-exp(-|t|))[u(t+1)-u(t-1)]为实偶信号，实偶信号的傅里叶变换为实函数。,high,solo
+theoremqa:test:91,88.33,戈登增长模型V=D1/(r-g)=5*1.06/(0.12-0.06)=5.3/0.06约88.33美元。,high,solo
+theoremqa:test:93,False,开运算是先腐蚀后膨胀；先膨胀后腐蚀是闭运算，故原说法错误。,high,solo
+theoremqa:test:94,1,笛卡尔符号法有3或1个正根；数值扫描f(0)与f(1)均负、f(1.14)约0且其后恒正，故只有1个正实零点。,high,solo
+theoremqa:test:95,True,φ(D)是凹熵函数在凸集{p:Σp_i d_i<=D}上的最大值，对D为凹函数，命题为真。,high,solo
+theoremqa:test:97,"[0,0,6,6,4,4,2,2]",题面未附图，按矩形轮廓8方向链码(东、东、南、南、西、西、北、北)并按最小序号起点归一化估计此序列。,low,solo

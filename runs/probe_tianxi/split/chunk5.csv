@@ -1,0 +1,101 @@
+qid,answer,reason,confidence
+mmlupro:control:6282,E,静态拉伸每个动作保持10-30秒为宜，过短无效、过长易受伤,high
+mmlupro:control:6565,D,患病率≈发病率×病程；生存时间延长使病程变长，患病率上升,high
+mmlupro:control:6645,H,v=130/3.6=36.11m/s，a=v^2/(2s)=1304/100≈13 m/s^2,high
+mmlupro:control:6766,A,凝血蛋白合成是维生素K的功能；其余为维生素A的作用,high
+mmlupro:control:6806,G,扁桃体周围脓肿：软腭前移、悬雍垂偏移、牙关紧闭，需切开引流,high
+mmlupro:control:6847,D,季节调整剔除季节性波动，才能得到反映真实长期趋势的数据,high
+mmlupro:control:6887,I,法定准备金率下降→货币乘数变大→货币供给增加,high
+mmlupro:control:6967,C,对墨西哥纺织品需求下降→外汇需求减少→比索需求曲线左移,high
+mmlupro:control:7049,E,大号价格上升提高劳动的边际收益产品→劳动需求增加→工资上升,high
+mmlupro:control:7090,J,公司利润先缴企业所得税，分红后股东再缴个人所得税,high
+mmlupro:control:7130,E,机会成本相同仍可因各国需求/偏好差异而产生互利贸易,medium
+mmlupro:control:7171,A,寡头按MR=MC定价使P>MC；P=MC是完全竞争的特征,medium
+mmlupro:control:7380,F,5%显著性下100家中预期约5家偶然显著，3家不构成市场无效证据,medium
+mmlupro:control:7460,G,提高所得税压低可支配收入与总需求，针对需求拉动型通胀,high
+mmlupro:control:7663,C,实际GNP=名义GNP/价格指数×100，逐年得475.7/576.6/679.5/874.3等,high
+mmlupro:control:7703,B,"中间50%对应±0.6745σ=±215.8，区间(3034,3466)",high
+mmlupro:control:7743,B,35×80%=28题需答对，最多可错7题,high
+mmlupro:control:7783,F,"X-Y~N(-1,25)，P(X-Y>0)=P(Z>0.2)=1-Φ(0.2)=0.4207",high
+mmlupro:control:7863,E,分子=2cosx·e^{ix}，分母=2cosx·e^{-ix}，比=e^{2ix}；30次方=e^{iπ}=-1,high
+mmlupro:control:7943,A,10×(1/3)^5=10/243，等价于只乘一次1/243,high
+mmlupro:control:8104,D,S_6各分拆轮换阶数最小公倍数最大为6（6-循环或3×2）,high
+mmlupro:control:8144,D,16.1÷0.14=115,high
+mmlupro:control:8185,A,"旋度(0,2z-1,2y)，面积分∫∫(1-2x)dA=1/6≈0.166",high
+mmlupro:control:8225,A,a*e=a+e+1=a → e=-1,high
+mmlupro:control:8265,J,先乘后加：52+6×2=64,high
+mmlupro:control:8306,H,∫0^1∫0^(1-x)(1-x-y)dydx=∫(1-x)^2/2dx=1/6≈0.16667,high
+mmlupro:control:8387,A,对角线数=n(n-3)/2=8×5/2=20,high
+mmlupro:control:8427,C,sin1-P5(1)=0.841471-0.841667=-0.000196，误差约0.000198,high
+mmlupro:control:8507,C,h=1，梯形公式0.5[0.5+2(1+2+4)+8]=11.25,high
+mmlupro:control:8547,B,误差范围±5%的含义是95%置信下真值落在38%~48%,high
+mmlupro:control:8667,C,显著性水平α即事先设定的第一类错误概率,medium
+mmlupro:control:877,I,纳税人（购买者）以缴税人身份对财政资金支出享有诉讼资格,high
+mmlupro:control:8868,H,I∩H=0.0595，I∩N=0.0715，I∩L=0.039；L且规则=0.19-0.039=15.1%,high
+mmlupro:control:8908,G,3小时÷0.5小时=6门学科,high
+mmlupro:control:8949,C,1~195中与98互素的84个数配对和为196，84/2×196=8232,high
+mmlupro:control:8989,H,5x=-5 → x=-1,high
+mmlupro:control:9149,I,须在+2q外侧：5/x^2=2/(x-L)^2，x=√5L/(√5-√2)≈2.72L,high
+mmlupro:control:9189,J,最小能量2m_ec^2=2×0.511MeV=1.022MeV=1.022×10^6 eV,high
+mmlupro:control:9229,A,无阻力sin2θ=9800/19600=0.5→15°；计入空气阻力需抬高至约17.4°,low
+mmlupro:control:9389,F,m=F/a=2000dyn/500cm/s^2=4g,high
+mmlupro:control:9429,H,水汽化需吸收汽化潜热，能量被水吸收,high
+mmlupro:control:9469,I,sin15°=v_ph/v→v_ph=4.31m/s，h=v_ph^2/g=1.90m≈2m,high
+mmlupro:control:9509,E,E=hν=6.63e-34×6e14≈3.98e-19 J,high
+mmlupro:control:957,G,承认手伤致质量不达标等于自认违约，对主张付款最不利,medium
+mmlupro:control:9629,H,电荷守恒，接通过程只是电荷重新分布，元件总净电荷不变,high
+mmlupro:control:9670,I,经球面两次折射加平面镜成像，像成在物体外约14in，最接近15in,low
+mmlupro:control:9710,A,v=c/n=3e8/1.5=2.0e8 m/s=2.0×10^10 cm/s,high
+mmlupro:control:9831,I,3小时=3个半衰期，1.000g/8=0.125g,high
+mmlupro:control:9871,B,流星雨来自彗核崩解物沿彗星轨道散布，地球穿过时撞击,high
+mmlupro:control:9912,D,V=P/I=2400/10=240 V,high
+theoremqa:test:106,362880,1张圆桌全部人同桌，圆排列数=(10-1)!=362880,high
+theoremqa:test:108,No,费马大定理：n=10时a^10+b^10=c^10无正整数解,high
+theoremqa:test:111,9.184,EU=0.75ln10000+0.25ln9000≈9.184,high
+theoremqa:test:115,"[12, 8, 5]",按串联：R总=1000Ω，I=5mA，P=I^2R得12、8、5mW,low
+theoremqa:test:118,Yes,f'(x)=(3x^2+x^4)/(1+x^2)^2有界，f利普希茨故一致连续,high
+theoremqa:test:127,30,相似比3/4，AB=8→PQ=6与QP=QR一致；周长=8+8+4+6+4=30,high
+theoremqa:test:13,"[1/3, 1/4]",直线y=x时∫t^2dt=1/3；抛物线y=x^2时∫t^3dt=1/4,medium
+theoremqa:test:135,50,信号最高频率为50πt对应25Hz，奈奎斯特率=2×25=50Hz,medium
+theoremqa:test:144,25.3,对角线垂直，ZY=√(PZ²+PY²)=√(64+576)=8√10≈25.3,high
+theoremqa:test:145,8.85,r=2GM/c^2，M=3M_sun≈5.97e30kg，得r≈8.85×10^3 m,high
+theoremqa:test:147,108610,CE=(E[X^{1/4}])^4，先求(1/7)Σx^{1/4}=18.154，四次方得108610,medium
+theoremqa:test:149,26,中位线RS=(MN+PO)/2：9x-1=7x+5→x=3，RS=26,high
+theoremqa:test:150,8,奈奎斯特率=2×4kHz=8kHz,high
+theoremqa:test:159,"[8, 15, 19]","2^5空间，N3的finger指向8(三次)、15、19，去重升序[8,15,19]",high
+theoremqa:test:162,Yes,正弦为奇函数且窗对称，x1(t)为实奇函数，傅里叶变换为纯虚,high
+theoremqa:test:168,3.70,C=log2(26)-H(1/2)=4.700-1=3.70 bit,high
+theoremqa:test:170,Color 1,蓝色H≈4.19rad；色1(H=π)距1.05rad，色2(H=π/2)距2.62rad,medium
+theoremqa:test:172,1176,"慢启动1,2,4,8后拥塞避免9,10…；每轮12W+54ms，累计1176ms",low
+theoremqa:test:179,200,买方垄断：MCL=l/40=MRP=10-l/40 → l=200,high
+theoremqa:test:18,Yes,"取x_0任意，T(x_0,1,2,…)=(1,2,3,…)，故在其中",high
+theoremqa:test:187,7.5,AB/AC=AE/AD=3/5，AE=4.5，AD=AE+ED=7.5,high
+theoremqa:test:189,7,"模13得6+3a+9b≡0即a+3b≡11，a,b∈0-9共7组",high
+theoremqa:test:194,33389.35,30000×(1.018)^6≈33389.35,high
+theoremqa:test:199,0.000544,动量守恒，动能按质量反比分配：m_e/(m_p+m_e)=1/1837≈5.44e-4,high
+theoremqa:test:204,56,"无三角形平面图边数≤2n-4=2×30-4=56（K_{2,28}可达）",high
+theoremqa:test:206,True,非线性变换下密度众数不按x=g(y)对应，命题正确,high
+theoremqa:test:219,3628800,混合模型分量可互换，等价参数设置数=10!=3628800,high
+theoremqa:test:222,442.01,F=(S+PV存储)(1.0225)^3=(412+1.467)×1.0690≈442.01,high
+theoremqa:test:223,"[0, 4]","需含点0，取{0,4}即可覆盖全部4条边，规模最小为2",high
+theoremqa:test:224,True,新增再现符号扩大可选集合，最小互信息不增，R(D)减小,high
+theoremqa:test:226,(d) 0.5\theta^{-2},score=-1/(2θ)+x²/(2θ²)，I(θ)=Var(x²)/(4θ⁴)=1/(2θ²)，故取(d),high
+theoremqa:test:230,2.5,两分量样本方差均为1.25（除以n），迹=1.25+1.25=2.5,low
+theoremqa:test:234,\pi/6,sinx<1/2即x<π/6；cos(x+y)有理的集测度为0，故测度=π/6≈0.5236,high
+theoremqa:test:239,3.9577,被积函数√(1+x^6)，h=0.2的5段梯形求和得3.9577,high
+theoremqa:test:242,1,G∘H_{n+1}=H_n，由E[t^{Z_{n+1}}|Z_n]=G(t)^{Z_n}得鞅性成立,high
+theoremqa:test:253,3.62,资产或无看跌价=Se^{-qT}N(-d1)，d1=2.679，得3.62百万,high
+theoremqa:test:254,1001.68,F=(1018.86-50e^{-0.04}-50e^{-0.08})e^{0.08}≈1001.68,high
+theoremqa:test:255,"[2, 2]",r3=3r2-r1，r4=4r2-r1，秩为2，行秩=列秩=2,high
+theoremqa:test:256,"[8, 3]",源1+三路由器各2+目的1=8个接口；经过3个路由表,high
+theoremqa:test:257,True,树的有向因子分解可等价写为无向树上的成对势函数乘积,high
+theoremqa:test:264,"[5, 6, 7, 8, 9, 10, 11, 12]",第5帧出错会向后传播到GOP内所有依赖它的P/B帧，故5-12帧,low
+theoremqa:test:268,0.445,令∫0^{x1}(c-f)=∫_{x1}^{x2}(f-c)数值解得c≈0.445,low
+theoremqa:test:279,0.2,R=ρL/[π(Ro²-Ri²)]=3.5e-5×9e-4/(π×5e-8)≈0.2 Ω,high
+theoremqa:test:285,Yes,高斯引理：7k(k=1..9)中4个超过19/2，(−1)^4=1，为二次剩余,high
+theoremqa:test:286,1107,硅带隙1.12eV，λ=hc/E≈1240/1.12≈1107 nm,high
+theoremqa:test:292,0.4,角动量守恒mv(d/2)=2，I=15/3+0.01×0.25≈5.0，ω≈0.4 rad/s,high
+theoremqa:test:294,No,差分方程含y[n-1]反馈项，冲激响应无限长，属IIR,high
+theoremqa:test:307,0,c0=(1/10)[∫_{-5}^0 2dt+∫_0^5 (−2)dt]=(10-10)/10=0,high
+theoremqa:test:308,Yes,n!增长远快于n²ln n，用比值判别法知级数收敛,high
+theoremqa:test:311,196/3,原函数7x³/3+x²/2+x；上界23/6，下界-123/2，差值=196/3≈65.33,high

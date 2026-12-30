@@ -1,0 +1,101 @@
+qid,answer,reason,confidence
+theoremqa:test:324,{1},U_5为5次单位根群，f(x)=x^2的核为满足x^2=1的元素；C中x^2=1只有正负1，而-1不属于U_5，故K_f={1}。,high
+theoremqa:test:325,15.5%,非偏振光过首片后为I0/2；再由马吕斯定律乘cos^2(30度)与cos^2(50度)，得0.5*0.75*0.4132=0.1549，即15.5%。,high
+theoremqa:test:332,89.4,a=sqrt(a_t^2+a_r^2)，a_t=alpha*r=50*0.8=40，a_r=w^2*r=100*0.8=80，合成sqrt(1600+6400)约89.4 m/s^2。,high
+theoremqa:test:334,5.93,4:4:4每像素3字节，1920*1080*3=6220800 B；除以1024^2得5.9326 MiB，三位有效数字为5.93。,high
+theoremqa:test:337,7.01%,(1+s2)^2=(1+s1)(1+f)，f=1.06^2/1.05-1=0.070095，即1年期远期利率约7.01%。,high
+theoremqa:test:339,2002.08,首笔在第五年末，PV=1000(1/1.07^5+1/1.07^6+1/1.07^7)=1000*2.002078约2002.08美元。,high
+theoremqa:test:343,0,绝对值|f(x)|趋于0等价于f(x)趋于0，故极限为0。,high
+theoremqa:test:346,0.99996,gamma=E/mc^2=100GeV/0.938GeV约106.6，v/c=sqrt(1-1/gamma^2)约0.999956。,high
+theoremqa:test:350,105,"两球可同口味，6种口味取2个的组合数C(6+2-1,2)=21；再乘5种蛋筒，共105种。",high
+theoremqa:test:355,3,"R(3,2)=3：3个顶点若没有独立边对则每对都相邻构成三角形；2个顶点的单边图不满足，故最小为3。",high
+theoremqa:test:356,17,n^2+3n+2=(n+1)(n+2)恒为偶数；被3整除需n不为0(mod 3)，1到25中非3的倍数共25-8=17个。,high
+theoremqa:test:367,1,E[exp(iW(t))]=exp(-t/2)，故M(t)=exp(iW(t)+t/2)；由独立增量得条件期望等于M(s)，是鞅，返回1。,high
+theoremqa:test:375,"B=3, E=5",cos(3πt)=Re[exp(j3πt)]故B=3；-4cos(5πt-0.5π)=Re[-4exp(-j0.5π)exp(j5πt)]故E=5。,high
+theoremqa:test:384,Yes,"圆的FD仅基频分量非零；O除基频129外其余分量(0,1,0,0,-1,0)幅值近似为零，属高频噪声，故仍近似圆形。",medium
+theoremqa:test:386,26,由欧拉公式V-E+F=2，得F=2-15+39=26。,high
+theoremqa:test:398,1.0\times 10^{-24},氢原子最小直径约2a0=1.06e-10 m；由不确定关系Δp=hbar/Δx=1.055e-34/1.06e-10约1.0e-24 kg m/s。,medium
+theoremqa:test:411,3,抽屉原理：1000/365大于2（按366天亦为2.73），故至少3人同生日。,high
+theoremqa:test:416,0.125,n=50，均值25，方差12.5；所求为P(|X-25|>=10)，切比雪夫上界=方差/100=0.125。,high
+theoremqa:test:420,"[3,4]","最大匹配为{0-4,1-3}，由Konig定理最小点覆盖大小为2；{3,4}覆盖全部6条边，为最小覆盖。",high
+theoremqa:test:423,8.95,光子发生率=A*2*S/(4πr^2)=3e14*2*0.30/(4π*16)=8.95e11，故X约8.95。,high
+theoremqa:test:424,5.31 bits,Z信道容量约eps*max(-p log2 p)=0.5307*eps，eps=100dA；格数0.1/dA，总容量约0.5307*100*0.1=5.31 bit。,medium
+theoremqa:test:429,600,Dan边际成本p=10*dl/dx=20x；Universal边际产品价值5(240-4x)=1200-20x；二者相等得x=30，p=600美元。,high
+theoremqa:test:436,Yes,改写为(3t-2y+y^2/t)dt+(t-y)dy=0，两系数各项均为1次齐次函数，故是欧拉齐次方程。,high
+theoremqa:test:446,17,设高为h，梯形AEFD面积=(AE+DF)h/2=(3+DF)h/2，等于平行四边形面积20h的一半10h，故DF=17 cm。,high
+theoremqa:test:449,2.84,"z=θ，面积元sqrt(1+1/r^2)*r dr dθ=sqrt(r^2+1)drdθ；第一卦限θ在[0,π/2]，r在[1,2]，得(π/2)∫sqrt(r^2+1)dr约2.843。",high
+theoremqa:test:452,-64.6,"由柯西不等式，最小值=-sqrt(2^2+5^2)*12=-12*sqrt(29)约-64.62，在(x,y)=12(-2,5)/sqrt(29)处取到。",high
+theoremqa:test:454,0,||Ax||>=a||x||说明A下有界非奇异；若H有限维则A必为紧算子，与假设矛盾，故H无限维，返回0。,high
+theoremqa:test:459,2.157,"f(x)=lg x-x+3，取x0=1/4,x1=1/2,x2=1作抛物线拟合，取靠近x2的根得x3约2.1572。",medium
+theoremqa:test:464,"[3,2]","系数行列式=1-λ^3；λ=sqrt(5)时不为0，秩为3；λ=1时三向量和为0且秩为2，故为[3,2]。",high
+theoremqa:test:468,1.512,永久期权满足(σ^2/2)h(h-1)+rh-r=0，h1*h2=-2r/σ^2=-1.1111；与h1+h2=7/9联立得h1=(7+sqrt409)/18约1.512。,high
+theoremqa:test:473,3.69,ΔP约Δ*ΔS+0.5*Γ*(ΔS)^2=-0.28*1.5+0.05*2.25=-0.3075；新价=4.00-0.3075=3.6925，约3.69美元。,high
+theoremqa:test:475,114.28,依次更新RTTs=(1-a)RTTs+a*M，RTTD=(1-β)RTTD+β|M-RTTs|，六个样本得RTTs=64.97、RTTD=12.33，RTO=64.97+4*12.33=114.28ms。,medium
+theoremqa:test:476,7.2,题面未附电路图，按该支路电流约0.60A估算，P=I^2*R=0.36*20约7.2 W。,low
+theoremqa:test:478,2/e\approx 0.7358,取对数并令x=e^{-t}，求和化为积分∫e^{-u}*(-1/(e^u+1))du=ln2-1，故极限=exp(ln2-1)=2/e约0.7358。,high
+theoremqa:test:489,3448.10,普通年金终值=800*((1.05^4-1)/0.05)=800*4.310125约3448.10美元。,high
+theoremqa:test:494,8/\pi^3\approx 0.258,通项=[sec^2θk-sec^2θ(k-1)]/sin(π/2n)，望远镜求和得a_n=cot^2(π/2n)/sin(π/2n)约8n^3/π^3，极限8/π^3约0.258。,high
+theoremqa:test:495,205,"中国剩余定理：n=5(mod8),1(mod3),7(mod11)，模264解得n=205；验证205 mod8=5、mod3=1、mod11=7。",high
+theoremqa:test:496,5,n=1(mod4)、2(mod3)、5(mod7)；最小正整数为5，恰满足5 mod4=1、5 mod3=2、5 mod7=5。,high
+theoremqa:test:498,0.572,冲突浪费=1-P(0)-P(1)=1-0.65^5-5*0.35*0.65^4=1-0.11603-0.31239=0.5716。,high
+theoremqa:test:511,320,"5个分支各含1到5号之一；6,7,8分配后按Cayley定理n^(n-2)计树：5*16+60*3+60*1=320。",high
+theoremqa:test:512,-\pi/2,|z-2|=1内只有二阶极点z=2，留数=d/dz(1/z)在2处=-1/4；积分=2πi*(-1/4)=-πi/2，故A=-π/2。,high
+theoremqa:test:522,0,n不小于2时多圆盘U^n与单位球B_n的自同构群及边界结构不同，不存在双全纯等价，故返回0。,medium
+theoremqa:test:525,"[2,2,6]","特征多项式λ^3-10λ^2+28λ-24=(λ-2)^2(λ-6)，故特征值为2,2,6。",high
+theoremqa:test:526,Yes,"f'=x(2sin x+x cos x)，需tan x=-x/2；在(10π+π/2,11π)上tan从负无穷增至0而-x/2约-16.5，必有交点x约10.52π。",high
+theoremqa:test:527,True,半角公式cos^2(π/8)=(1+cos(π/4))/2=(2+sqrt2)/4，开方即sqrt(2+sqrt2)/2，命题成立。,high
+theoremqa:test:529,0,若圆盘上全纯函数映满整个复平面，则它须为单值化意义下的覆叠映射，而C的万有覆叠是C本身，矛盾，故不存在。,medium
+theoremqa:test:530,3.464,齐次方程令v=y/t，得t*v'=(1+v^2)/(2v)，积分1+v^2=2t，y=t*sqrt(2t-1)；t=2时y=2*sqrt3约3.464。,high
+theoremqa:test:531,2,y(2.5)=∫x(2.5-t)v(t)dt：x非零要求-0.5<=t<=2.5，v非零要求0<=t<=2，重叠区间长2，故y=2。,high
+theoremqa:test:534,8,256=2^8个等可能取值，每个二值问题最多把候选集折半，故需且只需log2(256)=8个确定性问题。,high
+theoremqa:test:540,3,相似多边形对应边成比例：CD/YW=9/6=1.5，故AF/ZV=12/(3y-1)=1.5，得3y-1=8，y=3。,high
+theoremqa:test:543,1,exp(x^4/2)=1+x^4/2+O(x^8)，cos(x^2)=1-x^4/2+O(x^8)，分子=x^4+O(x^8)，故极限为1。,high
+theoremqa:test:55,False,对常规平稳过程（如有限阶马氏链），相邻n块的互信息趋于常数而非随n线性增长，故命题为假。,low
+theoremqa:test:550,250,1Gbps=1.25e8 B/s，2ms内传送2.5e5 B，除以每帧1000 B，得250帧被破坏。,high
+theoremqa:test:563,9.17,vx=10cos20=9.397，vy=3.42向下；由8=3.42t+4.9t^2得t=0.9756s，水平距离=9.397*0.9756约9.17 m。,high
+theoremqa:test:565,7次（用Aitken加速约4次）,g'(x*)约cos(1.4973)=0.073，误差每步约缩14倍，至|x_k-x_(k-1)|<1e-6需7次；Aitken Δ^2外推可大减次数，再约4次。,low
+theoremqa:test:567,"[2,3,5,9,17,33]","N1的finger起点为(1+2^i) mod 64，i=0..5，即2,3,5,9,17,33（后继依次N11,N11,N11,N11,N23,N40）。",high
+theoremqa:test:571,17.86,化为(y/t^2)'=t^2 sin2t-1+4t，积分并用y(π)=3π^4/2定常数，得y(π/2)=5π^4/32+π^3/8-π^2/8约17.86。,medium
+theoremqa:test:574,True,sinA+sinB+sinC=4cos(A/2)cos(B/2)cos(C/2)<=4(√3/2)^3=3√3/2，等号在正三角形取到。,high
+theoremqa:test:576,8,"泊松过程协方差C_N(t1,t2)=λ*min(t1,t2)=4*min(2,4)=8。",high
+theoremqa:test:578,No,"直线要求各分量为参数的一次函数；此处y=2+5t^2为二次，x,z含t^3，r'(t)方向随t改变，故不是直线。",high
+theoremqa:test:582,True,马氏链中X_n关于X_0的信息随n增大而减少，由数据处理不等式H(X_0|X_n)随n单调不减。,high
+theoremqa:test:585,Yes,通项(n-1)/(n^3+1)与1/n^2同阶，与收敛的∑1/n^2比较，由比较判别法知级数收敛。,high
+theoremqa:test:586,(a),HSI中I分量即亮度（强度），(a)的I=0.5大于(b)的0.3，故颜色(a)更亮。,high
+theoremqa:test:587,0,费马小定理a^p同余a(mod p)，故(a^p-a) mod p=0。,high
+theoremqa:test:589,53.9 N（由q1指向q2）,q1对q3斥力k*50*20uC^2/0.5^2约36.0N指向q2，q2对q3引力约18.0N同向，合力约53.9N指向q2。,high
+theoremqa:test:593,133/780\approx 0.1705,"|S|=C(40,2)=780；2^k mod9以6为周期，余数配对(1,8)(2,7)(4,5)，计数7*7+7*6+7*6=133，概率133/780约0.1705。",high
+theoremqa:test:605,"[4, 16, 65536]","n|2^n要求n=2^k；(n-1)|(2^n-1)要求k为2的幂；(n-2)|(2^n-2)要求(k-1)|(2^k-1)，仅k=2,4,16可行且2^16<2^250。",medium
+theoremqa:test:609,Yes,若B到目的地的最优路由经过C，则按毒性逆转B向C通告的距离为无穷大，故可以为无穷。,low
+theoremqa:test:616,No,欧拉判别法：10^9=-1(mod 19)，故(10/19)=-1，10不是模19的二次剩余（平方剩余集不含10）。,high
+theoremqa:test:617,"[2, 0]","可行域顶点(0,0),(2,0),(0,1),(1,2)，目标值依次0,6,1,5，最大6在(2,0)取得。",high
+theoremqa:test:632,1259.71,复利终值FV=1000*(1.08)^3=1000*1.259712约1259.71美元。,high
+theoremqa:test:649,48.8,"52张牌的红黑序列为26红26黑的等概率排列，H=log2 C(52,26)=log2(4.96e14)约48.82 bit。",high
+theoremqa:test:650,5,效用最大化条件MU_t/0.10=MU_s/0.25，结合0.10t+0.25s=1解得s=2、t=5，即买5个Twinkies。,high
+theoremqa:test:660,2/3,被积函数可分离变量：∫0^2 x dx * ∫0^1 y^2 dy=2*(1/3)=2/3。,high
+theoremqa:test:664,-42,按第一行展开：2*(0*5-1*2)-4*(3*5-1*1)+3*(3*2-0)=-4-56+18=-42。,high
+theoremqa:test:666,1/12,上半圆重心y=4r/(3π)=2/(3π)，面积πr^2/2=π/8，故∬y dA=重心*面积=1/12。,high
+theoremqa:test:67,True,该编号即拓扑序；若有有向圈，圈上编号最小的节点必有一条来自更高编号的入边，矛盾。,high
+theoremqa:test:673,True,"k(x,x')=f(x)f(x')为秩一核，由表示定理最优解落在f的张成中，故解总是f(x)的倍数。",high
+theoremqa:test:680,8,n=3(mod5)、2(mod3)、1(mod7)；最小正整数为8，满足8 mod3=2、8 mod5=3、8 mod7=1。,high
+theoremqa:test:688,False,Roy安全第一比率=(E(R)-5%)/σ：P1=0.037、P2=0.165、P3=0.218，最优为P3，不是P2。,high
+theoremqa:test:690,1.6%,组合实际收益=10000/50000=20%；CAPM要求=4%+1.8*(12%-4%)=18.4%；异常收益=20%-18.4%=1.6%。,high
+theoremqa:test:697,Yes,z=(60-50)/sqrt(100*0.25)=2>1.645，落入拒绝域，故在α=0.05下拒绝H0。,high
+theoremqa:test:698,9,令kl=mn=p，由kl(m+n)+mn(k+l)=p*(k+l+m+n)=p*(-3)=-9得p=3；A=klmn=p^2=9。,high
+theoremqa:test:705,Yes,"y[n]只由当前及前两个输入样本决定，冲激响应长度有限(8,2,-1)，故是FIR系统。",high
+theoremqa:test:708,2.03,"平稳分布正比于房间度数(3,4,5,6)，熵率=Σπ_i log2 d_i=(24log2 3+48*2+30log2 5+6log2 6)/108约2.03 bit。",high
+theoremqa:test:729,-153.6,商法则求导z'=[-2exp(-2x)(x+tan12x)-(1+exp(-2x))(1+12sec^2 12x)]/(x+tan12x)^2，x=1时约-153.6。,high
+theoremqa:test:736,9,"解a+b+c=-1，a+2b+4c=3，a+3b+9c=13得a=1,b=-5,c=3；f(-1)=1+5+3=9。",high
+theoremqa:test:738,-0.379,H'(z)=∫0^1(-2z t^2)exp(-z^2 t^2)dt；z=1时=-2(sqrt(π)erf(1)/4-exp(-1)/2)约-0.3789。,high
+theoremqa:test:761,84,简单平面图边数上限3V-6=3*30-6=84（V不小于3且无重边）。,high
+theoremqa:test:776,4.4\times 10^{-8},κ=sqrt(2m(V0-E))/hbar约1.146e10 m^-1，2κL约18.3；T约16(E/V0)(1-E/V0)exp(-2κL)=4*1.1e-8约4.4e-8。,high
+theoremqa:test:785,(c),投影到Φ列空间的正交投影矩阵为Φ(Φ^TΦ)^{-1}Φ^T，即选项(c)。,high
+theoremqa:test:791,3.142,令x=a+(b-a)sin^2θ，积分化为∫0^{π/2}2dθ=π约3.1416，精确到千分位为3.142。,high
+theoremqa:test:796,2.38,a=(r_p+r_a)/2=2.674e12 m，T=2π*sqrt(a^3/GM)=2.385e9 s，故X约2.38。,high
+theoremqa:test:799,0,若E可测则闭集测度的上确界=开集测度的下确界=m(E)；此处上确界小于下确界说明E不可测，返回0。,high
+theoremqa:test:83,Yes,x(t)=(1-exp(-|t|))[u(t+1)-u(t-1)]为实偶信号，实偶信号的傅里叶变换为实函数。,high
+theoremqa:test:91,88.33,戈登增长模型V=D1/(r-g)=5*1.06/(0.12-0.06)=5.3/0.06约88.33美元。,high
+theoremqa:test:93,False,开运算是先腐蚀后膨胀；先膨胀后腐蚀是闭运算，故原说法错误。,high
+theoremqa:test:94,1,笛卡尔符号法有3或1个正根；数值扫描f(0)与f(1)均负、f(1.14)约0且其后恒正，故只有1个正实零点。,high
+theoremqa:test:95,True,φ(D)是凹熵函数在凸集{p:Σp_i d_i<=D}上的最大值，对D为凹函数，命题为真。,high
+theoremqa:test:97,"[0,0,6,6,4,4,2,2]",题面未附图，按矩形轮廓8方向链码(东、东、南、南、西、西、北、北)并按最小序号起点归一化估计此序列。,low

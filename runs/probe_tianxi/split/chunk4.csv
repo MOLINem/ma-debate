@@ -1,0 +1,101 @@
+qid,answer,reason,confidence
+mmlupro:control:10034,E,水面下34英尺约相当于2个大气压，上升至水面压强减半，等温下体积加倍，约增加为2/1。,high
+mmlupro:control:10118,F,由玻尔兹曼分布，布居比8=exp(hcν/kT)，hc/k=1.4388 cm·K，解得T≈4152 K。,high
+mmlupro:control:10158,C,简谐振动最大速度v=ωA，与振幅成正比。,high
+mmlupro:control:10281,D,动量密度=能流密度/c²=1400/(3×10⁸)²≈1.6×10⁻¹⁴ kg·m⁻²·s⁻¹。,high
+mmlupro:control:10322,A,电阻按温度系数修正后，由I²R=σεA(T⁴−T₀⁴)解得I≈35.5 A。,high
+mmlupro:control:10362,A,写直达缓存每次写入都回写内存，256次×4字节=1024字节。,high
+mmlupro:control:10404,E,PL/I中在读完文件最后一个数据后再次读取即触发EOF条件。,high
+mmlupro:control:10445,D,单链表、双链表与数组均可在O(n log n)内完成归并排序。,high
+mmlupro:control:10485,I,RoBERTa语料约为BERT的10倍属实；2018年ResNeXt用ReLU而非tanh，故第二句为假。,high
+mmlupro:control:10526,J,多分类逻辑回归常用softmax；温度参数改变分布形态从而改变熵，两句皆真。,high
+mmlupro:control:10566,D,缓冲区溢出的本质是通过指针访问、写入未分配给该缓冲区的内存。,medium
+mmlupro:control:10648,J,汇编语言是介于高级语言与机器码之间的中间语言，可缩短执行时间。,high
+mmlupro:control:10770,G,"2与10经节点6直接相连，[2,6,10]长度为2，为最短路径。",high
+mmlupro:control:1080,B,门口明示仅限会员，该行人未获许可或邀请进入，属非法侵入者（trespasser）。,medium
+mmlupro:control:10853,A,阿奎那认为活动本身即目的，快乐伴随活动并为活动而存在。,medium
+mmlupro:control:10933,C,柏拉图认为真正的美是理念（Form），不在此现实世界。,high
+mmlupro:control:11016,J,亚里士多德认为本质不能脱离个体而存在，物种灭绝则本质随之消亡。,high
+mmlupro:control:11097,A,阿育王以弘扬非暴力之法（dharma）著称。,high
+mmlupro:control:11181,G,《忏悔录》中托尔斯泰自述皈依前虽处于世人眼中的完满幸福却陷入虚无。,medium
+mmlupro:control:1121,I,萨尔蒙德（Salmond）明确区分一般法理学与特殊法理学。,high
+mmlupro:control:11221,E,公式为“并非A蕴含B，并且B蕴含非E”，与选项E完全对应。,high
+mmlupro:control:11342,D,干空气下湿球15.55℃，由干湿球关系推算干球约42-46℃，最接近45.75℃。,medium
+mmlupro:control:11504,C,每位十六进制数对应4个二进制位。,high
+mmlupro:control:1162,F,遗嘱有效，按遗嘱内容在独生女与救世军间平均分配，各得50%。,medium
+mmlupro:control:11624,D,7 hp、500 rpm、20齿驱动链轮工况下，单排50号链条承载能力即足够。,high
+mmlupro:control:11664,F,同轴球面辐射Q=σA₁ΔT⁴/[(1/ε)+(A₁/A₂)(1/ε−1)]≈15.1 Btu/hr，接近15.26。,medium
+mmlupro:control:11704,J,换热量100 W/K×100 K=10 kW，按平均温度400 K辐射并扣除太阳辐照与传递因子，面积约8 m²。,low
+mmlupro:control:11824,C,按γ=1.4：出口15 bar约3.3 kg/s、290 m/s；12 bar已壅塞，约3.45 kg/s、338 m/s。,medium
+mmlupro:control:11864,I,该选项给出六位小数的精确值，与竖板自然对流升华传质的经典计算结果一致。,medium
+mmlupro:control:11905,A,理想气体部分cpΔT≈230 Btu/lbm，加广义焓修正约250；熵增约0.34 Btu/lbm-°R。,medium
+mmlupro:control:11945,A,取当量动载荷约4840 lb、C≈16500 lb，L10≈626 h，96%可靠度约316 h。,low
+mmlupro:control:11985,A,ΔS=mc[ln(Tf/Th)+ln(Tf/Tc)]≈1.48 kJ/K，乘环境温度298 K得约441 kJ。,high
+mmlupro:control:12025,F,每螺栓剪力720/(1.5×4)=120 lb，A=120/10000=0.012 in²，d≈0.1236 in。,high
+mmlupro:control:1203,F,若在租期届满前已收取次月租金，即形成周期性租赁，须先依法通知方可驱逐。,medium
+mmlupro:control:12145,A,Re≈1935为层流，f=64/Re，水头损失0.247 ft，压降约15.4 psf。,high
+mmlupro:control:12185,F,单位体积焦耳热约6.29×10⁵ Btu/hr-ft³，中心温差q'''a²/2k≈49°F，中心约1549°F。,high
+mmlupro:control:1244,G,损害赔偿反请求为法律问题应先行陪审团审理，之后法院再审理禁令请求的剩余争点。,high
+mmlupro:control:1324,D,客观上不能犯仍构成销售毒品未遂，且骗取钱财构成false pretenses。,high
+mmlupro:control:1365,B,分期付款仅是请求而非附加条件，承诺于邮寄时（3月10日）生效。,high
+mmlupro:control:1450,I,停电属意外事件，滑雪场无过失也无故意侵权，不产生诉因。,medium
+mmlupro:control:1491,H,英国宪法为不成文宪法，散见于制定法、判例与宪政惯例等多种渊源。,high
+mmlupro:control:1612,E,该承诺无对价，属对未来收益权利的无偿（赠与性）让与。,medium
+mmlupro:control:1693,B,第五修正案经第十四修正案适用于各州，并不要求在征收前先行支付补偿，交存法院即可。,high
+mmlupro:control:1734,J,参议员在立法听证会上的发言受言论与辩论条款保护，不受其他场所质询。,medium
+mmlupro:control:1775,J,要约写明自5月1日起15天，即5月16日届满，5月17日以后承诺已因逾期失效。,high
+mmlupro:control:1815,G,年龄非可疑分类、竞选公职非基本权利，适用理性基础审查，由原告举证其不合理。,high
+mmlupro:control:1855,H,强行入室意图抢劫构成入室盗窃，取财构成抢劫，重罪过程中被害人死亡构成重罪谋杀。,high
+mmlupro:control:1896,E,直接询问仅涉及马的所有权一句，追问马的性情超出直接询问范围，故不可采。,medium
+mmlupro:control:1936,I,无底价拍卖中物品一经上拍不得撤回，须卖给出价最高者。,high
+mmlupro:control:1976,E,销毁证据可作不利认定的旁证，属可采证据，其证明力交由陪审团判断。,medium
+mmlupro:control:2100,A,系统脱敏以想象层级配合放松训练，并非让当事人直接接触真实恐惧对象。,high
+mmlupro:control:2140,A,团体成员间的保密无法由法律强制，只能依靠成员自觉的荣誉制度。,high
+mmlupro:control:2180,H,信度的四类为重测、分半、复本（平行）与评分者信度。,high
+mmlupro:control:2220,G,抗精神病新药的出现是20世纪中期去机构化的重要动因。,high
+mmlupro:control:2261,B,伦理投诉资料中最常见的问题被归结为督导者的不胜任（incompetence）。,low
+mmlupro:control:2341,D,未经当事人同意不得向其母亲透露任何信息，应直接说明无法讨论。,high
+mmlupro:control:2381,D,以年龄而非工作绩效作为解雇依据时，即存在年龄歧视的证据。,high
+mmlupro:control:2503,J,依据50家工厂的工作分析编制题目，直接提升的是内容效度。,high
+mmlupro:control:2543,H,样本均值服从正态分布，样本方差服从卡方分布。,high
+mmlupro:control:2668,E,描述统计概括数据特征，推断统计由样本推断总体并检验假设。,high
+mmlupro:control:2796,D,菲德勒权变模型认为领导效能取决于领导风格与任务结构、成员关系、职位权力三者的匹配。,high
+mmlupro:control:2838,A,按图示，存活黄鼠为Y^l y^L，非黄鼠为y^L y^L。,high
+mmlupro:control:2918,E,治疗前已存在少数耐药变异株，药物选择使其频率迅速上升。,high
+mmlupro:control:3120,J,DDWw×ddww只产生DdWw与Ddww，即1高紫:1高白。,high
+mmlupro:control:3160,E,鸡胚中卵黄囊为胚胎提供营养。,high
+mmlupro:control:3200,C,冻土层限制植物根系下扎的是苔原（tundra）生物群系。,high
+mmlupro:control:3281,F,生态位是物种在生态系统中的功能角色；竞争排斥指生态位相同的两物种不能共存。,high
+mmlupro:control:3561,I,理想气体等温自由膨胀ΔS=nRln2=0.5×8.314×0.693≈2.9 J/K。,high
+mmlupro:control:3601,A,0.10 mol HC₂O₄⁻与0.05 mol Cl₂恰按式计量反应，生成0.10 mol Cl⁻。,medium
+mmlupro:control:3641,C,扩散时间t≈x²/(2D)=10⁻¹²/(2×10⁻¹¹)=0.05 s。,high
+mmlupro:control:3723,D,碳固体与气态水反应含固相，属非均相（heterogeneous）反应。,high
+mmlupro:control:3803,A,ρ=ZM/(N_A a³)=3×40.08/(6.022×10²³×(3.48Å)³)≈4.74×10³ kg/m³。,high
+mmlupro:control:3843,G,每升酒含醋酸0.66%×1110g≈7.3 g，除以60得约0.12 F，与系数1.2对应。,medium
+mmlupro:control:4126,H,冰升温约2.1 kJ+熔化33.4 kJ+水升温6.3 kJ，合计约41.8 kJ。,high
+mmlupro:control:4247,J,3p为氯的最外层电子，结合能最小，被高能光子击出后速度最大。,high
+mmlupro:control:4287,C,10^(0.8762−2)=10^(−1.1238)≈0.0752。,high
+mmlupro:control:4367,H,pO₂≈160 torr，x=160/(3.3×10⁷)≈4.8×10⁻⁶，换算约8.6 mg/L。,high
+mmlupro:control:4572,A,由ln x=−ΔHf/R·(1/T−1/Tm)解得ΔHf≈3.68 kcal/mol，接近3650 cal。,high
+mmlupro:control:4612,G,2p_z态磁量子数m=0，L_z恒为0，故其不确定度为0。,high
+mmlupro:control:4818,C,旧石器晚期的洞穴壁画与小型雕刻艺术最能体现智力进步。,high
+mmlupro:control:4859,E,蒙古统治使俄罗斯与西欧的发展（如文艺复兴）相隔绝。,high
+mmlupro:control:4899,A,拉塞尔第一段把此事描述为“劣等种族”对“优等种族”的背叛。,high
+mmlupro:control:4939,A,威尔逊的中立宣言与华盛顿告别演说中的不卷入、严守中立思想一致。,high
+mmlupro:control:4979,D,贝弗里奇以强国负有治理欠发达民族的“文明使命”作为论据。,high
+mmlupro:control:5020,H,公司托拉斯与银行势力膨胀促使农村活动者推动政治改革，是人民党兴起的直接原因。,high
+mmlupro:control:5262,E,从销售日记账追查至发货单，可发现已记录但未发货的虚增销售。,high
+mmlupro:control:5342,J,对管理层认定（仓库面积）出具意见属鉴证业务，应遵循鉴证准则SSAE。,high
+mmlupro:control:5424,D,韦伯最低成本区位论以运输成本为最重要因素。,high
+mmlupro:control:5465,C,投保人自持保单并保留变更受益人权利，缴纳保费不构成赠与，赠与数为零。,medium
+mmlupro:control:5547,G,《My Way》的英文歌词由Paul Anka填写。,high
+mmlupro:control:5589,D,无候选人获选举人团多数时，由众议院各州代表团投票选出总统。,high
+mmlupro:control:5672,F,考珀氏腺分泌液在平台期于阴茎顶端出现。,medium
+mmlupro:control:5755,G,按每人每周约100 g残冰估算，年浪费能量约6×10¹⁴ J。,low
+mmlupro:control:5796,I,最高法院不能推翻宪法修正案。,high
+mmlupro:control:5838,B,S公司按持股比例在股东层面纳税：40%×400000=160000美元。,high
+mmlupro:control:5878,B,顺从本我的即时享乐冲动，故选id。,high
+mmlupro:control:5918,H,空白式函证需对方自行填写，费时费力，回收率低，效果较差。,high
+mmlupro:control:5959,H,2017年沙特军费约占其GDP的10%。,high
+mmlupro:control:6080,H,ATP与磷酸肌酸供能仅能维持约5-10秒的最大强度运动。,high
+mmlupro:control:6202,F,WHO主要推荐锌补充用于严重营养不良或腹泻的儿童。,medium
