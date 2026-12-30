@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:veterinary_medicine:10",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "水溶性维生素常是辅酶或辅基的组成部分，如____。",
+ "choices": [
+  "辅酶A含尼克酰胺",
+  "FAD含有吡哆醛",
+  "$FH_4$ 含有叶酸",
+  "脱羧辅酶含生物素"
+ ],
+ "gold": "C",
+ "surface_domain": "veterinary_medicine",
+ "rendered_prompt": "水溶性维生素常是辅酶或辅基的组成部分，如____。\n\n选项：\nA. 辅酶A含尼克酰胺\nB. FAD含有吡哆醛\nC. $FH_4$ 含有叶酸\nD. 脱羧辅酶含生物素\n\n只回答选项字母，不要输出选项内容。"
+}

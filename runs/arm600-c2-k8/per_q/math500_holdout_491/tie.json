@@ -1,0 +1,39 @@
+{
+ "qid": "math500:holdout:491",
+ "arm": "c2",
+ "k": 2,
+ "tie": true,
+ "tie_type": "T3",
+ "counts": [
+  {
+   "rep": "64",
+   "n": 2,
+   "idxs": [
+    0,
+    3
+   ]
+  },
+  {
+   "rep": "48",
+   "n": 2,
+   "idxs": [
+    1,
+    2
+   ]
+  }
+ ],
+ "equiv_merges": [
+  [
+   "48",
+   "48"
+  ],
+  [
+   "64",
+   "64"
+  ]
+ ],
+ "chosen": "64",
+ "earliest_idx": 0,
+ "gold": "64",
+ "tie_contains_correct": true
+}

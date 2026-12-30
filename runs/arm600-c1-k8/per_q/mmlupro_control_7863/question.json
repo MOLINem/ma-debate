@@ -1,0 +1,21 @@
+{
+ "qid": "mmlupro:control:7863",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "What is $(\\frac{1 + cos(2x) + i*sin(2x)}{1 + cos(2x) - i*sin(2x)})^30$ with $x = \\pi / 60$?",
+ "choices": [
+  "-2.0",
+  "0.0",
+  "2i",
+  "i",
+  "-1.0",
+  "0.5",
+  "-i",
+  "2.0",
+  "1.0",
+  "-0.5"
+ ],
+ "gold": "E",
+ "surface_domain": "math",
+ "rendered_prompt": "What is $(\\frac{1 + cos(2x) + i*sin(2x)}{1 + cos(2x) - i*sin(2x)})^30$ with $x = \\pi / 60$?\n\n选项：\nA. -2.0\nB. 0.0\nC. 2i\nD. i\nE. -1.0\nF. 0.5\nG. -i\nH. 2.0\nI. 1.0\nJ. -0.5\n\n只回答选项字母，不要输出选项内容。"
+}

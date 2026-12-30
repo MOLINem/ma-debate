@@ -1,0 +1,21 @@
+{
+ "qid": "mmlupro:control:12185",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "An electrical current flows along a flat plate of carbon steel 1/2 in. thick, 4 in. wide and 2.5 ft. long, when a potential of 12 volts is applied. Under steady state conditions, if the temperature of the lateral faces is 1500°F, determine the temperature at the center of the plate. The heat loss from the end surfaces is neglected. Assume that theohmicheat generated is uniform across the section. \\rho(resistivity of carbon steel) = 1.25 × 10^-4 (ohm)(ft) k(thermal conductivity of carbon steel) = 2.8 Btu/hr-ft-°F",
+ "choices": [
+  "1480°F",
+  "1475°F",
+  "1600°F",
+  "1500°F",
+  "1510°F",
+  "1549°F",
+  "1555°F",
+  "1520°F",
+  "1565°F",
+  "1620°F"
+ ],
+ "gold": "F",
+ "surface_domain": "engineering",
+ "rendered_prompt": "An electrical current flows along a flat plate of carbon steel 1/2 in. thick, 4 in. wide and 2.5 ft. long, when a potential of 12 volts is applied. Under steady state conditions, if the temperature of the lateral faces is 1500°F, determine the temperature at the center of the plate. The heat loss from the end surfaces is neglected. Assume that theohmicheat generated is uniform across the section. \\rho(resistivity of carbon steel) = 1.25 × 10^-4 (ohm)(ft) k(thermal conductivity of carbon steel) = 2.8 Btu/hr-ft-°F\n\n选项：\nA. 1480°F\nB. 1475°F\nC. 1600°F\nD. 1500°F\nE. 1510°F\nF. 1549°F\nG. 1555°F\nH. 1520°F\nI. 1565°F\nJ. 1620°F\n\n只回答选项字母，不要输出选项内容。"
+}

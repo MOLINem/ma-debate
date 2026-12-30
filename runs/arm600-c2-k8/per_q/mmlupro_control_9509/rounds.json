@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "mmlupro:control:9509",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "E",
+    "stance_label": "E"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "E",
+    "stance_label": "E"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "E",
+    "stance_label": "E"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "E",
+    "stance_label": "E"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "mmlupro:control:9509",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：E\n\n理由：E=hf=(6.63×10^-34)(6×10^14)≈3.98×10^-19 J，与选项E一致。",
+    "stance_label": "E"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：E\n理由：E = hν = 6.63×10⁻³⁴ × 6×10¹⁴ ≈ 3.98×10⁻¹⁹ 焦耳，对应选项 E。",
+    "stance_label": "E"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：E\n理由：光子能量 E=hf，h≈6.63×10⁻³⁴ J·s，f=6×10¹⁴ Hz，E≈3.98×10⁻¹⁹ J。",
+    "stance_label": "E"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：E\n\n理由：E = hf = 6.63×10^-34 × 6×10^14 ≈ 3.98×10^-19 J，与选项E一致。",
+    "stance_label": "E"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

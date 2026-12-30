@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:urban_and_rural_planner:24",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "城市公共交通系统的核心设施是____。",
+ "choices": [
+  "公交换乘枢纽",
+  "城市各级公共中心",
+  "市级公交干线",
+  "城市对外客运交通枢纽"
+ ],
+ "gold": "A",
+ "surface_domain": "urban_and_rural_planner",
+ "rendered_prompt": "城市公共交通系统的核心设施是____。\n\n选项：\nA. 公交换乘枢纽\nB. 城市各级公共中心\nC. 市级公交干线\nD. 城市对外客运交通枢纽\n\n只回答选项字母，不要输出选项内容。"
+}

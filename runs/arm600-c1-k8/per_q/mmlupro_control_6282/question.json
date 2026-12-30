@@ -1,0 +1,21 @@
+{
+ "qid": "mmlupro:control:6282",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "What is the minimum time a stretch should be held for?",
+ "choices": [
+  "2-3 minutes.",
+  "30-50 seconds.",
+  "0-10 seconds.",
+  "1-2 minutes.",
+  "10-30 seconds.",
+  "60 seconds.",
+  "80-90 seconds.",
+  "50-60 seconds.",
+  "Less than a second.",
+  "3-4 minutes."
+ ],
+ "gold": "E",
+ "surface_domain": "health",
+ "rendered_prompt": "What is the minimum time a stretch should be held for?\n\n选项：\nA. 2-3 minutes.\nB. 30-50 seconds.\nC. 0-10 seconds.\nD. 1-2 minutes.\nE. 10-30 seconds.\nF. 60 seconds.\nG. 80-90 seconds.\nH. 50-60 seconds.\nI. Less than a second.\nJ. 3-4 minutes.\n\n只回答选项字母，不要输出选项内容。"
+}

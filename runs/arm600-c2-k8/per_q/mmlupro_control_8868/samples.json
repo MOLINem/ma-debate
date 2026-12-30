@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:8868",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：J\n\n高=16%，低=19%，故正常=65%。正常且不规则=65%×11%=7.15%。不规则总数=17%，其中高且不规则=17%×35%=5.95%，故低且不规则=17%−5.95%−7.15%=3.9%。低且规则=19%−3.9%=15.1%？计算有误，应为15.1%，对应H。重新核对：17-5.95-7.15=3.9，19-3.9=15.1。答案：H",
+  "extracted": "J",
+  "extract": "answer_line",
+  "wtok": 535.0
+ },
+ {
+  "qid": "mmlupro:control:8868",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：B\n\n设总人数为100。高=16，低=19，则正常=65。不规则=17；不规则且高=17×35%=5.95；正常中不规则=65×11%=7.15。故低且不规则=17−5.95−7.15=3.9。低且规则=19−3.9=15.1？等等，15.1%对应H。\n\n重新核对：17−5.95−7.15=3.9，19−3.9=15.1。答案应为H。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 527.0
+ },
+ {
+  "qid": "mmlupro:control:8868",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：J\n\n高=16%，低=19%，正常=65%。不规则=17%，其中高且不规则=17%×35%=5.95%。正常中不规则=65%×11%=7.15%。故低且不规则=17%−5.95%−7.15%=3.9%。低且规则=19%−3.9%=15.1%？等等，15.1%对应H。但选项J为13.8%。重新核对：低且规则=19−3.9=15.1%，应选H。",
+  "extracted": "J",
+  "extract": "answer_line",
+  "wtok": 523.0
+ },
+ {
+  "qid": "mmlupro:control:8868",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：J\n\n高=16%，低=19%，正常=65%。不规则=17%，其中高且不规则=17%×35%=5.95%。正常中不规则=65%×11%=7.15%，故低且不规则=17%−5.95%−7.15%=3.9%。低且规则=19%−3.9%=15.1%……与选项J的13.8%不符，按计算应选H。更正：答案为H。",
+  "extracted": "J",
+  "extract": "answer_line",
+  "wtok": 489.0
+ },
+ {
+  "qid": "mmlupro:control:8868",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "J",
+  "extracted": "J",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:8868",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:8868",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:8868",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

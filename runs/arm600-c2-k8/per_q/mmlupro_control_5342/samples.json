@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:5342",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：J\n\n理由：对管理层关于仓库面积（150,000平方英尺）的认定发表意见，属于鉴证业务，应遵循《鉴证业务准则》（SSAE）。",
+  "extracted": "J",
+  "extract": "answer_line",
+  "wtok": 305.0
+ },
+ {
+  "qid": "mmlupro:control:5342",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：J\n\n理由：对管理层关于仓库面积认定的意见属于鉴证业务，应遵循《鉴证业务准则》（SSAE），而非审计、审阅、咨询或专项服务准则。",
+  "extracted": "J",
+  "extract": "answer_line",
+  "wtok": 309.0
+ },
+ {
+  "qid": "mmlupro:control:5342",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：J\n\n理由：对管理层关于仓库面积（150,000平方英尺）的认定发表意见，属于对非财务信息的鉴证业务，应参照《鉴证业务准则》（SSAE）。",
+  "extracted": "J",
+  "extract": "answer_line",
+  "wtok": 313.0
+ },
+ {
+  "qid": "mmlupro:control:5342",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：J\n该业务是对管理层关于仓库面积认定的鉴证业务，应遵循鉴证业务准则（SSAE），而非审计、审阅、咨询或评估等其他准则。",
+  "extracted": "J",
+  "extract": "answer_line",
+  "wtok": 303.0
+ },
+ {
+  "qid": "mmlupro:control:5342",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "J",
+  "extracted": "J",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:5342",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "J",
+  "extracted": "J",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:5342",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "J",
+  "extracted": "J",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:5342",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "J",
+  "extracted": "J",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

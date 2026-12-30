@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:urban_and_rural_planner:21",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：B\n理由：《城市道路绿化规划与设计规范》规定道路绿化应以乔木为主，乔木、灌木、地被植物相结合，而非以地被植物为主；其余三项均属基本原则。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 276.0
+ },
+ {
+  "qid": "ceval:val:urban_and_rural_planner:21",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：B\n理由：《城市道路绿化规划与设计规范》要求道路绿化以乔木为主，乔木、灌木、地被植物相结合，而非以地被植物为主，故B不属于基本原则。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 274.0
+ },
+ {
+  "qid": "ceval:val:urban_and_rural_planner:21",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：B\n\n《城市道路绿化规划与设计规范》规定道路绿化应以乔木为主，乔木、灌木、地被植物相结合，而非以地被植物为主，故B不属于基本原则。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 272.0
+ },
+ {
+  "qid": "ceval:val:urban_and_rural_planner:21",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：B\n理由：规范规定城市道路绿化应以乔木为主，乔木、灌木、地被植物相结合，而非以地被植物为主。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 252.0
+ },
+ {
+  "qid": "ceval:val:urban_and_rural_planner:21",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:urban_and_rural_planner:21",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:urban_and_rural_planner:21",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:urban_and_rural_planner:21",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

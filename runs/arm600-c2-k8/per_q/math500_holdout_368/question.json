@@ -1,0 +1,10 @@
+{
+ "qid": "math500:holdout:368",
+ "source": "math500",
+ "answer_type": "numeric",
+ "question": "Two sides of a triangle are each $8$ units long. If the third side has a whole number length, what is the greatest possible perimeter, in units, for the triangle?",
+ "choices": null,
+ "gold": "31",
+ "surface_domain": "geometry",
+ "rendered_prompt": "Two sides of a triangle are each $8$ units long. If the third side has a whole number length, what is the greatest possible perimeter, in units, for the triangle?"
+}

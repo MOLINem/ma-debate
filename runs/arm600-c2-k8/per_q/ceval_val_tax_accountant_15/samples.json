@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:tax_accountant:15",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：C\n理由：土地增值税清算中，建成后有偿出售的停车场属于可售开发产品，其成本费用可以扣除；无偿移交派出所、产权归全体业主的会所等公共配套设施成本可扣除。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 237.0
+ },
+ {
+  "qid": "ceval:val:tax_accountant:15",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：D\n理由：待售出租的商业用房未发生所有权转移，其成本费用不得在土地增值税清算中扣除；A、B属公共配套可扣除，C有偿出售应计入扣除项目。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 231.0
+ },
+ {
+  "qid": "ceval:val:tax_accountant:15",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：D\n\n理由：待售出租的商业用房产权未转移、未发生销售，其成本不得在土地增值税清算中扣除；A、B属公共配套或无偿移交可扣除，C有偿出售应计入扣除项目。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 241.0
+ },
+ {
+  "qid": "ceval:val:tax_accountant:15",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：D\n\n建成后待售出租的商业用房属于可售开发产品，其成本费用应归集到开发成本中，出租未售仍属存货，不能作为公共配套或移交项目扣除；A、B属产权归全体业主或无偿移交的公共配套，C有偿出售应计入可售面积分摊扣除。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 283.0
+ },
+ {
+  "qid": "ceval:val:tax_accountant:15",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:tax_accountant:15",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:tax_accountant:15",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:tax_accountant:15",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

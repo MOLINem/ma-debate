@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "mmlupro:control:3160",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "E",
+    "stance_label": "E"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "E",
+    "stance_label": "E"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "E",
+    "stance_label": "E"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "E",
+    "stance_label": "E"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "mmlupro:control:3160",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：E\n\n理由：鸡胚的卵黄囊富含卵黄，通过卵黄囊血管为胚胎提供营养，是鸡胚主要的营养性胚外膜。",
+    "stance_label": "E"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：E\n\n理由：鸡胚的卵黄囊富含卵黄，通过卵黄囊血管为胚胎提供营养，是鸡胚主要的营养性胚外膜；羊膜主要提供液体环境保护，绒毛膜参与气体交换，尿囊储存代谢废物并参与呼吸。",
+    "stance_label": "E"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：E\n卵黄囊富含卵黄，通过卵黄囊血管为鸡胚提供营养。",
+    "stance_label": "E"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：E\n\n卵黄囊富含卵黄，通过卵黄血管为鸡胚提供营养；尿囊主要参与气体交换和排泄。",
+    "stance_label": "E"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

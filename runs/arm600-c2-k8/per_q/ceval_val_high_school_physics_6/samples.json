@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:high_school_physics:6",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：C\n\n并联电压相同。电炉为纯电阻，I炉=U/R；电动机正常工作时含反电动势，等效电阻大于线圈电阻R，故I机<U/R=I炉。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 246.0
+ },
+ {
+  "qid": "ceval:val:high_school_physics:6",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：C\n\n并联电压相同，电炉为纯电阻，电流 \\(I_R=U/R\\)。电动机正常工作时除发热外还输出机械能，\\(U>IR\\)，故 \\(I_M<U/R=I_R\\)。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 262.0
+ },
+ {
+  "qid": "ceval:val:high_school_physics:6",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：C\n并联电压相同，电炉为纯电阻，电流 I炉=U/R；电动机正常工作时除线圈发热外还输出机械功，故 U>I机R，即 I机<U/R=I炉。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 258.0
+ },
+ {
+  "qid": "ceval:val:high_school_physics:6",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：C\n\n并联电压相同，电阻也相同。电炉是纯电阻，I炉=U/R；电动机正常工作时因反电动势，I电=(U-E)/R<U/R，故电动机电流小于电炉电流。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 260.0
+ },
+ {
+  "qid": "ceval:val:high_school_physics:6",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:high_school_physics:6",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:high_school_physics:6",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:high_school_physics:6",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

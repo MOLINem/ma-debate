@@ -1,0 +1,15 @@
+{
+ "qid": "mmlupro:control:11905",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "A gas initially at 700psia, 540°R runs through a heat exchanger and heat is added to the gas until it leaves the heat exchanger at 650psiaand 1000°R. Using the generalized enthalpy and entropy charts calculate the heat transfer to the gas and the change in entropy of the system. Assume the gas to have the following properties M= 31lbm/lbmoleP_c = 900psiaT_c= 540°R c_p = 0.50 Btu/lbm-°R (at low pressure)",
+ "choices": [
+  "250 Btu/lbm, 0.34 Btu/lbm-°R",
+  "275 Btu/lbm, 0.35 Btu/lbm-°R",
+  "267 Btu/lbm, 0.36 Btu/lbm-°R",
+  "280 Btu/lbm, 0.38 Btu/lbm-°R"
+ ],
+ "gold": "C",
+ "surface_domain": "engineering",
+ "rendered_prompt": "A gas initially at 700psia, 540°R runs through a heat exchanger and heat is added to the gas until it leaves the heat exchanger at 650psiaand 1000°R. Using the generalized enthalpy and entropy charts calculate the heat transfer to the gas and the change in entropy of the system. Assume the gas to have the following properties M= 31lbm/lbmoleP_c = 900psiaT_c= 540°R c_p = 0.50 Btu/lbm-°R (at low pressure)\n\n选项：\nA. 250 Btu/lbm, 0.34 Btu/lbm-°R\nB. 275 Btu/lbm, 0.35 Btu/lbm-°R\nC. 267 Btu/lbm, 0.36 Btu/lbm-°R\nD. 280 Btu/lbm, 0.38 Btu/lbm-°R\n\n只回答选项字母，不要输出选项内容。"
+}

@@ -1,0 +1,10 @@
+{
+ "qid": "math500:holdout:434",
+ "source": "math500",
+ "answer_type": "numeric",
+ "question": "In a certain isosceles right triangle, the altitude to the hypotenuse has length $4\\sqrt{2}$.  What is the area of the triangle?",
+ "choices": null,
+ "gold": "32",
+ "surface_domain": "prealgebra",
+ "rendered_prompt": "In a certain isosceles right triangle, the altitude to the hypotenuse has length $4\\sqrt{2}$.  What is the area of the triangle?"
+}

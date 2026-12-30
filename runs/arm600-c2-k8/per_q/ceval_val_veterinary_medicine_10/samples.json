@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:veterinary_medicine:10",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：C\n理由：FH₄（四氢叶酸）是叶酸的活性形式，属水溶性维生素衍生的辅酶；A中辅酶A含泛酸而非尼克酰胺，B中FAD含核黄素而非吡哆醛，D脱羧辅酶多含硫胺素焦磷酸而非生物素。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 281.0
+ },
+ {
+  "qid": "ceval:val:veterinary_medicine:10",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：C\n理由：四氢叶酸（FH₄）由叶酸衍生，属水溶性维生素B族参与形成的辅酶；A中辅酶A含泛酸而非尼克酰胺，B中FAD含核黄素而非吡哆醛，D脱羧辅酶多为TPP。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 269.0
+ },
+ {
+  "qid": "ceval:val:veterinary_medicine:10",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：C\n理由：辅酶A含泛酸，FAD含核黄素，脱羧辅酶多含硫胺素焦磷酸；FH₄即四氢叶酸，属叶酸衍生物，符合水溶性维生素构成辅酶。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 249.0
+ },
+ {
+  "qid": "ceval:val:veterinary_medicine:10",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：C\n四氢叶酸（FH₄）由叶酸衍生，是水溶性维生素叶酸的辅酶形式；A中辅酶A含泛酸而非尼克酰胺，B中FAD含核黄素而非吡哆醛，D脱羧辅酶多含硫胺素焦磷酸。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 271.0
+ },
+ {
+  "qid": "ceval:val:veterinary_medicine:10",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:veterinary_medicine:10",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:veterinary_medicine:10",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:veterinary_medicine:10",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

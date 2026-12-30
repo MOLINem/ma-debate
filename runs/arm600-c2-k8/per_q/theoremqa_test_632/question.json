@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:632",
+ "source": "theoremqa",
+ "answer_type": "numeric",
+ "question": "For a $1,000 investment, what is the future value of the investment if the interest rate is 8% compounded annually for 3 years?",
+ "choices": null,
+ "gold": "1259.71",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "For a $1,000 investment, what is the future value of the investment if the interest rate is 8% compounded annually for 3 years?"
+}

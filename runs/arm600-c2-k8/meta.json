@@ -1,0 +1,60 @@
+{
+ "run_id": "arm600-c2-k8",
+ "arm": "c2",
+ "struct": "light",
+ "budget_k": 8,
+ "wref": 440.0,
+ "B": 3520.0,
+ "schema_version": "1.5.0",
+ "judge_version": "3.7.0",
+ "set": "arm600",
+ "qids_sha256": "1f71ecac7f7d872b9ddddf576e28fd580e4ba6d4ba03efd02204b4c6095a69c8",
+ "slots": [
+  [
+   "claude",
+   0.6
+  ],
+  [
+   "chatgpt",
+   0.7
+  ],
+  [
+   "gemini",
+   0.8
+  ],
+  [
+   "qwen",
+   0.9
+  ],
+  [
+   "llama",
+   0.6
+  ],
+  [
+   "mistral",
+   0.7
+  ],
+  [
+   "deepseek",
+   0.8
+  ],
+  [
+   "grok",
+   0.9
+  ]
+ ],
+ "models_by_slot": [
+  "deepseek-flash",
+  "deepseek-flash",
+  "deepseek-flash",
+  "deepseek-flash",
+  "deepseek-flash",
+  "deepseek-flash",
+  "deepseek-flash",
+  "deepseek-flash"
+ ],
+ "model": "deepseek-flash",
+ "heterogeneous": false,
+ "match_from": null,
+ "dry_run": false
+}

@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "math500:calib:129",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：\\(\\dfrac{3840}{289}\\)\n\n理由：由三边得 \\(\\cos A=\\dfrac{17^2+8^2-15^2}{2\\cdot17\\cdot8}=\\dfrac{8}{17}\\)，故 \\(\\sin A=\\dfrac{15}{17}\\)。  \n\\(AD=AC\\cos A=\\dfrac{64}{17}\\)，\\(CD=AC\\sin A=\\dfrac{120}{17}\\)，面积 \\(=\\frac12\\cdot AD\\cdot CD=\\dfrac{3840}{289}\\)。",
+  "extracted": "\\(\\dfrac{3840}{289}\\)",
+  "extract": "answer_line",
+  "wtok": 360.0
+ },
+ {
+  "qid": "math500:calib:129",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：\\(\\dfrac{3840}{289}\\)\n\n理由：由 \\(17^2=8^2+15^2\\)，知 \\(\\angle ACB=90^\\circ\\)。设 \\(AD=x\\)，则 \\(CD^2=8^2-x^2\\)，且 \\(BD=17-x\\)，由 \\(CD^2+BD^2=15^2\\) 得 \\(x=\\frac{64}{17}\\)。故 \\(CD=\\frac{120}{17}\\)，面积 \\(=\\frac12\\cdot\\frac{64}{17}\\cdot\\frac{120}{17}=\\frac{3840}{289}\\)。",
+  "extracted": "\\(\\dfrac{3840}{289}\\)",
+  "extract": "answer_line",
+  "wtok": 408.0
+ },
+ {
+  "qid": "math500:calib:129",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：\\(\\dfrac{3840}{289}\\)\n\n理由：由 \\(8^2+15^2=17^2\\)，知 \\(\\angle C=90^\\circ\\)，面积 \\(=60\\)。斜边上的高 \\(CD=\\frac{8\\cdot15}{17}=\\frac{120}{17}\\)。又 \\(AD=\\frac{AC^2}{AB}=\\frac{64}{17}\\)，故 \\([ACD]=\\frac12\\cdot\\frac{64}{17}\\cdot\\frac{120}{17}=\\frac{3840}{289}\\)。",
+  "extracted": "\\(\\dfrac{3840}{289}\\)",
+  "extract": "answer_line",
+  "wtok": 376.0
+ },
+ {
+  "qid": "math500:calib:129",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：\\(\\dfrac{3840}{289}\\)\n\n理由：由 \\(8^2+15^2=17^2\\)，知 \\(\\angle ACB=90^\\circ\\)。面积 \\(S_{ABC}=\\frac12\\cdot8\\cdot15=60\\)。又 \\(CD=\\frac{8\\cdot15}{17}=\\frac{120}{17}\\)，\\(AD=\\frac{AC^2}{AB}=\\frac{64}{17}\\)，故 \\(S_{ACD}=\\frac12\\cdot\\frac{64}{17}\\cdot\\frac{120}{17}=\\frac{3840}{289}\\)。",
+  "extracted": "\\(\\dfrac{3840}{289}\\)",
+  "extract": "answer_line",
+  "wtok": 384.0
+ },
+ {
+  "qid": "math500:calib:129",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "We are given:\n\n- \\( AB = 17 \\)\n- \\( AC = 8 \\)\n- \\( BC = 15 \\)\n\n---\n\n**Step 1: Check triangle type**\n\nFirst, notice \\(8^2 + 15^2 = 64 + 225 = 289 = 17^2\\).  \nSo triangle \\(ABC\\) is right-angled at \\(C\\) (since \\(AB\\) is the hypotenuse).\n\n---\n\n**Step 2: Find area of \\(ABC\\)**\n\nSince it's right-angled at \\(C\\):\n\n\\[\n\\text{Area}_{ABC} = \\frac12 \\cdot AC \\cdot BC = \\frac12 \\cdot 8 \\cdot 15 = 60.\n\\]\n\n---\n\n**Step 3: Find altitude from \\(C\\) to \\(AB\\)**\n\nLet \\(h\\) be the length of altitude from \\(C\\) to \\(AB\\). Then:\n\n\\[\n\\text{Area}_{ABC} = \\frac12 \\cdot AB \\cdot h\n\\]\n\\[\n60 = \\frac12 \\cdot 17 \\cdot h\n\\]\n\\[\nh = \\frac{120}{17}.\n\\]\n\nThis \\(h\\) is \\(CD\\).\n\n---\n\n**Step 4: Find \\(AD\\)**\n\nIn right triangle \\(ACD\\), \\(AC = 8\\) is the hypotenuse, \\(CD = h = \\frac{120}{17}\\) is one leg.\n\nUse Pythagorean theorem:\n\n\\[\nAD^2 = AC^2 - CD^2 = 64 - \\left(\\frac{120}{17}\\right)^2\n\\]\n\\[\n= 64 - \\frac{14400}{289}.\n\\]\nConvert 64 to /289: \\(64 = \\frac{18496}{289}\\).\n\n\\[\nAD^2 = \\frac{18496 - 14400}{289} = \\frac{4096}{289}.\n\\]\nSo:\n\\[\nAD = \\frac{64}{17}.\n\\]\n\n---\n\n**Step 5: Area of triangle \\(ACD\\)**\n\nTriangle \\(ACD\\) is right-angled at \\(D\\), legs \\(AD\\) and \\(CD\\).\n\n\\[\n\\text{Area}_{ACD} = \\frac12 \\cdot AD \\cdot CD\n= \\frac12 \\cdot \\frac{64}{17} \\cdot \\frac{120}{17}.\n\\]\n\\[\n= \\frac12 \\cdot \\frac{7680}{289} = \\frac{3840}{289}.\n\\]\n\n---\n\n\\[\n\\boxed{\\frac{3840}{289}}\n\\]",
+  "extracted": "\\frac{3840}{289}",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:calib:129",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "We are given:\n\n- \\( AB = 17 \\)\n- \\( AC = 8 \\)\n- \\( BC = 15 \\)\n- \\( D \\) is the foot of the altitude from \\( C \\) to \\( AB \\).\n\n---\n\n**Step 1 – Check the type of triangle**\n\nWe see \\( 8, 15, 17 \\) — this is a Pythagorean triple (\\(8^2 + 15^2 = 64 + 225 = 289 = 17^2\\)).\n\nSo triangle \\(ABC\\) is right-angled at \\(C\\), because \\(AC^2 + BC^2 = AB^2\\).\n\nHowever, the altitude from \\(C\\) to \\(AB\\) is being considered. That means \\(AB\\) is the hypotenuse. In a right triangle, the altitude from the right angle to the hypotenuse has a known relationship.\n\n---\n\n**Step 2 – Identify triangle \\(ACD\\)**\n\n\\(D\\) is on \\(AB\\), with \\(CD \\perp AB\\).  \nPoint \\(D\\) is between \\(A\\) and \\(B\\), but closer to \\(A\\) since \\(AC < BC\\).\n\nWe want the area of triangle \\(ACD\\).  \nTriangle \\(ACD\\) is right-angled at \\(D\\) (\\(CD\\) is perpendicular to \\(AD\\)).\n\nSo:\n\n\\[\n\\text{Area}(ACD) = \\frac12 \\cdot AD \\cdot CD\n\\]\n\n---\n\n**Step 3 – Find \\(AD\\) and \\(CD\\)**\n\nFrom the right triangle \\(ABC\\), with right angle at \\(C\\), and hypotenuse \\(AB = 17\\), the altitude \\(CD\\) to hypotenuse is:\n\n\\[\nCD = \\frac{AC \\cdot BC}{AB} = \\frac{8 \\cdot 15}{17} = \\frac{120}{17}\n\\]\n\nThe projection of \\(AC\\) onto \\(AB\\) is \\(AD\\). In right triangle \\(ABC\\), the projection of leg \\(AC\\) onto hypotenuse is:\n\n\\[\nAD = \\frac{AC^2}{AB} = \\frac{64}{17}\n\\]\n\n---\n\n**Step 4 – Area of \\(ACD\\)**\n\n\\[\n\\text{Area} = \\frac12 \\cdot AD \\cdot CD\n= \\frac12 \\cdot \\frac{64}{17} \\cdot \\frac{120}{17}\n\\]\n\nFirst multiply numerators:\n\n\\[\n64 \\cdot 120 = 7680\n\\]\n\nDivide by \\(17^2 = 289\\):\n\n\\[\n\\frac{7680}{289}\n\\]\n\nThen multiply by \\(1/2\\):\n\n\\[\n\\frac{3840}{289}\n\\]\n\n---\n\n**Step 5 – Check if simplification possible**\n\n\\(3840\\) and \\(289\\) share no common factors (289 = \\(17^2\\), and 3840 is not divisible by 17). So that's the exact area.\n\n---\n\n\\[\n\\boxed{\\frac{3840}{289}}\n\\]",
+  "extracted": "\\frac{3840}{289}",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:calib:129",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "We’re told \\(AB = 17\\), \\(AC = 8\\), \\(BC = 15\\).\n\n---\n\n**Step 1 – Check if triangle ABC is right-angled**  \nThe sides are 8, 15, 17.  \n\\(8^2 + 15^2 = 64 + 225 = 289 = 17^2\\).  \nSo triangle ABC is right-angled at \\(C\\) (since \\(AB = 17\\) is the hypotenuse).\n\n---\n\n**Step 2 – Identify D**  \nThe problem says: D is the foot of the altitude from \\(C\\) to \\(AB\\).  \nIn a right triangle, if \\(C\\) is the right angle, the altitude from \\(C\\) to hypotenuse \\(AB\\) is well-defined.\n\nLet’s find the area of ABC first:  \nArea \\(= \\frac{1}{2} \\times AC \\times BC = \\frac{1}{2} \\times 8 \\times 15 = 60\\).\n\n---\n\n**Step 3 – Find lengths on AB**  \nThe altitude \\(CD\\) splits AB into AD and DB.\n\nIn right triangle ABC with right angle at C,  \n\\(AC^2 = AD \\times AB\\) (geometric mean theorem).  \nSo \\(8^2 = 64 = AD \\times 17\\).  \nThus \\(AD = 64/17\\).\n\nSimilarly, \\(BC^2 = BD \\times AB\\) gives \\(225 = BD \\times 17\\), so \\(BD = 225/17\\).  \nCheck: \\(AD + BD = 64/17 + 225/17 = 289/17 = 17\\). Good.\n\n---\n\n**Step 4 – Find area of triangle ACD**  \nTriangle ACD is right-angled at D (since CD is perpendicular to AB).\n\nWe know AC = 8, AD = 64/17.  \nWe can compute CD from the big triangle’s area:  \nArea ABC = \\( \\frac12 \\times AB \\times CD = 60\\).  \nSo \\( \\frac12 \\times 17 \\times CD = 60 \\implies CD = 120/17\\).\n\nArea of triangle ACD = \\( \\frac12 \\times AD \\times CD\\)  \n= \\( \\frac12 \\times \\frac{64}{17} \\times \\frac{120}{17}\\)  \n= \\( \\frac12 \\times \\frac{7680}{289}\\)  \n= \\( \\frac{3840}{289}\\).\n\n---\n\n**Step 5 – Check if simplification possible**  \n3840 and 289 share no common factor (289 = 17²; 3840 not divisible by 17). So it remains as is.\n\nAlternatively, maybe easier: Triangle ACD is similar to ABC? No, but we can see:  \nArea ACD / Area ABC = (AC²?)? Better to check ratio of areas directly:  \nArea ACD = \\( \\frac12 \\times AC \\times \\) something? No — easier via similarity.\n\nTriangles ACD and ABC: both right-angled, share angle A, so they are similar.  \nAC in ACD corresponds to AB in ABC (hypotenuses? Wait: in ACD, hypotenuse is AC=8; in ABC, hypotenuse is AB=17). So the ratio of similarity is \\(8/17\\).\n\nThus area ratio = \\((8/17)^2 = 64/289\\).  \nArea ABC = 60, so Area ACD = \\(60 \\times 64/289 = 3840/289\\). Same as before.\n\n---\n\n\\[\n\\boxed{\\frac{3840}{289}}\n\\]",
+  "extracted": "\\frac{3840}{289}",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:calib:129",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "Let's go step-by-step.\n\n---\n\nWe have triangle \\(ABC\\) with  \n\\(AB = 17\\), \\(AC = 8\\), \\(BC = 15\\).\n\n**Step 1 – Check if it's a right triangle.**  \nThe side lengths are \\(8, 15, 17\\). Note that \\(8^2 + 15^2 = 64 + 225 = 289 = 17^2\\).  \nSo \\(ABC\\) is a right triangle with right angle at \\(C\\) (since \\(AB\\) is the hypotenuse).\n\n---\n\n**Step 2 – Place coordinates.**  \nLet's place \\(C\\) at the origin \\((0,0)\\),  \n\\(A\\) on the x-axis such that \\(AC = 8\\), so \\(A=(8,0)\\),  \n\\(B\\) such that \\(BC = 15\\) and \\(AB = 17\\).\n\nSince \\(AB\\) is the hypotenuse, \\(B\\) must be along the y-axis from \\(C\\) because \\(AC\\) is along x-axis and angle at \\(C\\) is \\(90^\\circ\\). Let \\(B=(0,15)\\).\n\nCheck \\(AB\\): distance from \\((8,0)\\) to \\((0,15)\\) is \\(\\sqrt{8^2 + 15^2} = 17\\), good.\n\n---\n\n**Step 3 – Find \\(D\\).**  \n\\(D\\) is the foot of the perpendicular from \\(C\\) to \\(AB\\).\n\nLine \\(AB\\): from \\(A=(8,0)\\) to \\(B=(0,15)\\):\n\nSlope \\(m = \\frac{15 - 0}{0 - 8} = \\frac{15}{-8} = -\\frac{15}{8}\\).\n\nEquation: \\(y - 0 = -\\frac{15}{8}(x - 8)\\)  \n\\(\\Rightarrow y = -\\frac{15}{8}x + 15\\).\n\n---\n\n**Step 4 – Foot of perpendicular from \\(C=(0,0)\\) to AB.**  \nSlope of AB is \\(-15/8\\), so perpendicular slope is \\(8/15\\).\n\nLine through \\(C\\) with slope \\(8/15\\): \\(y = \\frac{8}{15}x\\).\n\nIntersection with AB:\n\n\\(\\frac{8}{15}x = -\\frac{15}{8}x + 15\\).\n\nMultiply through by 120:  \n\\(64x = -225x + 1800\\)  \n\\(64x + 225x = 1800\\)  \n\\(289x = 1800\\)  \n\\(x = \\frac{1800}{289}\\).\n\n\\(y = \\frac{8}{15} \\cdot \\frac{1800}{289} = \\frac{8 \\cdot 120}{289} = \\frac{960}{289}\\).\n\nSo \\(D = \\left(\\frac{1800}{289}, \\frac{960}{289}\\right)\\).\n\n---\n\n**Step 5 – Area of triangle \\(ACD\\).**  \nWe know \\(A=(8,0)\\), \\(C=(0,0)\\), \\(D\\) as above.\n\nArea = \\(\\frac12 | \\text{det}(\\vec{AC}, \\vec{AD}) |\\).\n\nAlternatively, since \\(AC\\) is along x-axis with length 8, area = \\(\\frac12 \\times AC \\times (\\text{height from }D \\text{ to } AC)\\).  \nHeight from \\(D\\) to \\(AC\\) (x-axis) is just the y-coordinate of \\(D\\): \\(\\frac{960}{289}\\).\n\nArea = \\(\\frac12 \\times 8 \\times \\frac{960}{289} = 4 \\times \\frac{960}{289} = \\frac{3840}{289}\\).\n\n---\n\n**Step 6 – Simplify if possible.**  \n289 = \\(17^2\\), 3840 divisible by 17? \\(17 \\times 226 = 3842\\) (no, 3840 not divisible by 17). So fraction doesn't simplify.\n\nSo area = \\(\\frac{3840}{289}\\).\n\n---\n\nBut let's check if there’s a simpler geometric way.\n\n---\n\n**Alternate approach**:  \nTriangle \\(ABC\\) right-angled at \\(C\\), so \\(AC=8\\), \\(BC=15\\), area of ABC = \\(\\frac12 \\times 8 \\times 15 = 60\\).\n\n\\(D\\) is foot from \\(C\\) to hypotenuse \\(AB\\).  \nIn a right triangle, the altitude to hypotenuse \\(h = \\frac{AC \\cdot BC}{AB} = \\frac{8 \\cdot 15}{17} = \\frac{120}{17}\\).  \nThis \\(CD\\) is altitude of ABC.\n\nNow \\(ACD\\) is a smaller right triangle (right angle at \\(D\\))?  \nWait, is \\(ACD\\) right-angled? Yes: \\(D\\) is on AB, CD perpendicular to AB, so \\(\\angle ADC=90^\\circ\\), and \\(\\angle CAD\\) is same as \\(\\angle CAB\\) in original triangle.\n\n",
+  "extracted": null,
+  "extract": "no_answer_line",
+  "wtok": 0.0
+ }
+]

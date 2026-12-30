@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:8989",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：H\n\n解方程：5x − 5 = −10，两边加5得5x = −5，除以5得x = −1，对应选项H。",
+  "extracted": "H",
+  "extract": "answer_line",
+  "wtok": 227.0
+ },
+ {
+  "qid": "mmlupro:control:8989",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：H\n\n理由：5x−5=−10，移项得5x=−5，所以x=−1，对应选项H。",
+  "extracted": "H",
+  "extract": "answer_line",
+  "wtok": 211.0
+ },
+ {
+  "qid": "mmlupro:control:8989",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：H\n\n理由：5x − 5 = −10，两边加5得5x = −5，x = −1，对应选项H。",
+  "extracted": "H",
+  "extract": "answer_line",
+  "wtok": 219.0
+ },
+ {
+  "qid": "mmlupro:control:8989",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：H\n解方程：5x−5=−10，移项得5x=−5，所以x=−1，对应选项H。",
+  "extracted": "H",
+  "extract": "answer_line",
+  "wtok": 213.0
+ },
+ {
+  "qid": "mmlupro:control:8989",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "H",
+  "extracted": "H",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:8989",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "H",
+  "extracted": "H",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:8989",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "H",
+  "extracted": "H",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:8989",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "H",
+  "extracted": "H",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

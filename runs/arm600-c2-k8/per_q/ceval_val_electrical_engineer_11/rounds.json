@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "ceval:val:electrical_engineer:11",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "B",
+    "stance_label": "B"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "A",
+    "stance_label": "A"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "B",
+    "stance_label": "B"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "B",
+    "stance_label": "B"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "ceval:val:electrical_engineer:11",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：B\n\n中性点不直接接地系统单相接地时故障电流小，对音频双线电话的干扰主要按正常运行状态计算，并考虑基波和谐波电压的感应影响；A、C、D均不符合该规定。",
+    "stance_label": "B"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：B\n\n中性点不直接接地系统单相接地故障电流小，对音频双线电话干扰按正常运行状态计算，并考虑基波、谐波电压感应影响。",
+    "stance_label": "B"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：B\n理由：中性点不直接接地系统单相接地故障电流小，对音频双线电话干扰按正常运行状态计算，并计及基波、谐波电压感应影响。",
+    "stance_label": "B"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：D\n理由：中性点不直接接地系统单相接地故障时，故障电流小但在故障点附近产生较强电磁影响；线-地电报回路应按单相接地短路故障状态计算，并考虑基波电流、电压的感应影响。",
+    "stance_label": "D"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

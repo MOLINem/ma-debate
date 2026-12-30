@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:middle_school_mathematics:7",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：C\n理由：A错，重心是三条中线交点；B错，等腰三角形底边中线垂直底边；D错，如√4=2是有理数；C是线段垂直平分线的性质，正确。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 234.0
+ },
+ {
+  "qid": "ceval:val:middle_school_mathematics:7",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：C\n理由：重心是三条中线的交点，非高线交点；等腰三角形底边上的中线垂直底边；垂直平分线上的点到两端距离相等，正确；含根号的数如√4=2是有理数。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 238.0
+ },
+ {
+  "qid": "ceval:val:middle_school_mathematics:7",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：C\n理由：重心是中线交点，非高线交点，A错；等腰三角形底边中线垂直底边，B错；垂直平分线上的点到两端距离相等，C对；如√4=2是有理数，D错。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 244.0
+ },
+ {
+  "qid": "ceval:val:middle_school_mathematics:7",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：C\n\n理由：重心是中线交点，A错；等腰三角形底边中线垂直底边，B错；线段垂直平分线上的点到两端距离相等，C对；含根号的数未必是无理数，如√4=2，D错。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 248.0
+ },
+ {
+  "qid": "ceval:val:middle_school_mathematics:7",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:middle_school_mathematics:7",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:middle_school_mathematics:7",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:middle_school_mathematics:7",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

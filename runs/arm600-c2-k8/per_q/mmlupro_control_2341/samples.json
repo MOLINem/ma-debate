@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:2341",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：D\n\n理由：来访者已31岁，属成年人；未经其同意向母亲透露任何治疗信息或进展均违反保密原则。即使母亲出于关心，也只能在未获授权时拒绝讨论，最多建议她直接与儿子沟通或鼓励儿子授权。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 407.0
+ },
+ {
+  "qid": "mmlupro:control:2341",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：D\n\n理由：来访者已31岁，属成年人；未经其同意向母亲透露任何治疗信息均违反保密原则。即使只是“一般性建议”，也可能间接确认其接受治疗，故应直接说明无法讨论。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 393.0
+ },
+ {
+  "qid": "mmlupro:control:2341",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：D\n来访者31岁且已成年，未经其同意向母亲透露治疗信息或讨论其状况，违反保密原则与知情同意；也不能借“一般性建议”变相披露，故应婉拒并说明可鼓励儿子直接沟通。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 403.0
+ },
+ {
+  "qid": "mmlupro:control:2341",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：D\n理由：来访者已31岁，属成年人；未经其书面同意，不能向母亲透露其病情或治疗进展。即使母亲出于关心，也只能在保密框架外提供一般性支持建议，不能讨论个案。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 393.0
+ },
+ {
+  "qid": "mmlupro:control:2341",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:2341",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:2341",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:2341",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

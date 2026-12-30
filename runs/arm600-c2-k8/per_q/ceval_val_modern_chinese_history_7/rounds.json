@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "ceval:val:modern_chinese_history:7",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "D",
+    "stance_label": "D"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "D",
+    "stance_label": "D"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "D",
+    "stance_label": "D"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "D",
+    "stance_label": "D"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "ceval:val:modern_chinese_history:7",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：D\n\n戊戌变法由康有为、梁启超等维新派推动，其阶级基础是新兴的民族资产阶级，反映其政治经济诉求；农民阶级、开明地主、爱国知识分子均非其阶级基础。",
+    "stance_label": "D"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：D\n戊戌变法由康有为、梁启超等维新派推动，其社会基础主要是正在形成中的民族资产阶级及与之相联系的开明士绅、知识分子，故阶级基础选民族资产阶级。",
+    "stance_label": "D"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：D\n戊戌变法由康有为、梁启超等维新派推动，反映民族资产阶级和开明士绅的利益诉求，但维新派自身力量薄弱，缺乏群众基础，最终失败。",
+    "stance_label": "D"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：D\n戊戌变法由康有为、梁启超等维新派推动，反映民族资产阶级和开明地主中维新力量的政治诉求，其阶级基础通常表述为民族资产阶级。",
+    "stance_label": "D"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "math500:calib:131",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：8\n\n理由：设 $g(x)=ax^4-bx^2+5$ 为偶函数，则 $f(x)=g(x)+x$。由 $f(-3)=g(3)-3=2$ 得 $g(3)=5$，故 $f(3)=g(3)+3=8$。",
+  "extracted": "8",
+  "extract": "answer_line",
+  "wtok": 257.0
+ },
+ {
+  "qid": "math500:calib:131",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：8\n\n理由：设 \\(g(x)=ax^4-bx^2+5\\) 为偶函数，则 \\(f(x)=g(x)+x\\)。由 \\(f(-3)=g(3)-3=2\\) 得 \\(g(3)=5\\)，所以 \\(f(3)=g(3)+3=5+3=8\\)。",
+  "extracted": "8",
+  "extract": "answer_line",
+  "wtok": 265.0
+ },
+ {
+  "qid": "math500:calib:131",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：8\n\n由 \\(f(-3)=81a-9b-3+5=2\\)，得 \\(81a-9b=0\\)。而 \\(f(3)=81a-9b+3+5=0+8=8\\)。",
+  "extracted": "8",
+  "extract": "answer_line",
+  "wtok": 219.0
+ },
+ {
+  "qid": "math500:calib:131",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：8\n\n理由：设奇函数部分 \\(g(x)=ax^4-bx^2+5\\) 为偶函数，\\(f(x)=g(x)+x\\)。由 \\(f(-3)=g(3)-3=2\\)，得 \\(g(3)=5\\)，故 \\(f(3)=g(3)+3=8\\)。",
+  "extracted": "8",
+  "extract": "answer_line",
+  "wtok": 261.0
+ },
+ {
+  "qid": "math500:calib:131",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "Alright, let's go step-by-step.\n\nWe have:\n\n\\[\nf(x) = a x^4 - b x^2 + x + 5\n\\]\nand \\( f(-3) = 2 \\).\n\n---\n\n**Step 1: Write \\( f(-3) \\) in terms of \\( a \\) and \\( b \\).**\n\nSince \\( (-3)^4 = 81 \\) and \\( (-3)^2 = 9 \\):\n\n\\[\nf(-3) = a(81) - b(9) + (-3) + 5\n\\]\n\\[\n= 81a - 9b - 3 + 5\n\\]\n\\[\n= 81a - 9b + 2\n\\]\n\nWe’re told \\( f(-3) = 2 \\), so:\n\n\\[\n81a - 9b + 2 = 2\n\\]\n\\[\n81a - 9b = 0\n\\]\n\\[\n9(9a - b) = 0\n\\]\n\\[\n9a - b = 0\n\\]\n\\[\nb = 9a\n\\]\n\n---\n\n**Step 2: Find \\( f(3) \\).**\n\n\\( 3^4 = 81, 3^2 = 9 \\):\n\n\\[\nf(3) = a(81) - b(9) + 3 + 5\n\\]\n\\[\n= 81a - 9b + 8\n\\]\n\nBut from \\( b = 9a \\), we get \\( 9b = 81a \\).\n\nSo:\n\n\\[\n81a - 9b = 81a - 81a = 0\n\\]\nThus:\n\\[\nf(3) = 0 + 8 = 8\n\\]\n\n---\n\n\\[\n\\boxed{8}\n\\]",
+  "extracted": "8",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:calib:131",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "Let's go step-by-step.\n\nWe have:\n\n\\[\nf(x) = a x^4 - b x^2 + x + 5\n\\]\nand \\( f(-3) = 2 \\).\n\n---\n\n**Step 1: Plug \\( x = -3 \\) into \\( f(x) \\)**\n\n\\[\nf(-3) = a(-3)^4 - b(-3)^2 + (-3) + 5\n\\]\n\\[\n= a(81) - b(9) - 3 + 5\n\\]\n\\[\n= 81a - 9b + 2\n\\]\n\nWe're told \\( f(-3) = 2 \\), so:\n\n\\[\n81a - 9b + 2 = 2\n\\]\n\\[\n81a - 9b = 0\n\\]\n\\[\n9(9a - b) = 0\n\\]\n\\[\n9a - b = 0\n\\]\nThus:\n\\[\nb = 9a\n\\]\n\n---\n\n**Step 2: Find \\( f(3) \\)**\n\n\\[\nf(3) = a(3)^4 - b(3)^2 + 3 + 5\n\\]\n\\[\n= 81a - 9b + 8\n\\]\nUsing \\( b = 9a \\):\n\n\\[\n81a - 9(9a) + 8 = 81a - 81a + 8 = 8\n\\]\n\n---\n\n**Step 3: Conclusion**\n\n\\[\n\\boxed{8}\n\\]",
+  "extracted": "8",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:calib:131",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "Let's go step-by-step.\n\nWe are given:\n\n\\[\nf(x) = a x^4 - b x^2 + x + 5\n\\]\nand\n\\[\nf(-3) = 2\n\\]\n\n---\n\n**Step 1 – Write the equation for \\( f(-3) \\)**  \nSubstitute \\( x = -3 \\):\n\n\\[\nf(-3) = a(-3)^4 - b(-3)^2 + (-3) + 5\n\\]\n\\[\n= a \\cdot 81 - b \\cdot 9 - 3 + 5\n\\]\n\\[\n= 81a - 9b + 2\n\\]\n\nWe are told \\( f(-3) = 2 \\), so:\n\n\\[\n81a - 9b + 2 = 2\n\\]\n\\[\n81a - 9b = 0\n\\]\n\\[\n9(9a - b) = 0\n\\]\n\\[\n9a - b = 0\n\\]\n\\[\nb = 9a\n\\]\n\n---\n\n**Step 2 – Find \\( f(3) \\)**  \nNow substitute \\( x = 3 \\):\n\n\\[\nf(3) = a(3)^4 - b(3)^2 + 3 + 5\n\\]\n\\[\n= 81a - 9b + 8\n\\]\n\nBut from above \\( b = 9a \\), so \\( 81a - 9b = 81a - 9(9a) = 81a - 81a = 0 \\).  \n\nThus:\n\n\\[\nf(3) = 0 + 8 = 8\n\\]\n\n---\n\n**Step 3 – Conclusion**\n\n\\[\n\\boxed{8}\n\\]",
+  "extracted": "8",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:calib:131",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "Alright, let's go step-by-step.\n\nWe have the function:\n\n\\[\nf(x) = a x^4 - b x^2 + x + 5\n\\]\n\nWe are given \\( f(-3) = 2 \\).\n\n---\n\n### Step 1: Plug in \\( x = -3 \\) into \\( f(x) \\)\n\nFirst, note:\n\n- \\( (-3)^4 = 81 \\), so \\( a x^4\\) term becomes \\( 81a \\)\n- \\( (-3)^2 = 9 \\), so \\( -b x^2 \\) term becomes \\( -9b \\)\n- The \\( + x \\) term becomes \\( -3 \\)\n- Constant term \\( +5 \\) stays.\n\nSo:\n\n\\[\nf(-3) = 81a - 9b - 3 + 5\n\\]\n\nSimplify:\n\n\\[\nf(-3) = 81a - 9b + 2\n\\]\n\nWe are told this equals 2:\n\n\\[\n81a - 9b + 2 = 2\n\\]\n\n---\n\n### Step 2: Solve for \\( 81a - 9b \\)\n\nSubtract 2 from both sides:\n\n\\[\n81a - 9b = 0\n\\]\n\nSo:\n\n\\[\n81a = 9b\n\\]\n\\[\n9a = b\n\\]\n\n---\n\n### Step 3: Find \\( f(3) \\)\n\nFor \\( x = 3 \\):\n\n- \\( x^4 = 81 \\), so \\( 81a \\)\n- \\( x^2 = 9 \\), so \\( -9b \\)\n- The \\( +x \\) term becomes \\( +3 \\)\n- Constant \\( +5 \\).\n\nSo:\n\n\\[\nf(3) = 81a - 9b + 3 + 5\n\\]\n\\[\nf(3) = 81a - 9b + 8\n\\]\n\n---\n\n### Step 4: Use \\( 81a - 9b = 0 \\) from earlier\n\nFrom Step 2: \\( 81a - 9b = 0 \\).\n\nThus:\n\n\\[\nf(3) = 0 + 8 = 8\n\\]\n\n---\n\n\\[\n\\boxed{8}\n\\]",
+  "extracted": "8",
+  "extract": "boxed",
+  "wtok": 0.0
+ }
+]

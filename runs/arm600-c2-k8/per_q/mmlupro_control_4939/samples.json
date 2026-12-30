@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:4939",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：A\n\n理由：威尔逊1914年声明强调美国应保持严格中立、不卷入欧洲战争，这与华盛顿《告别演说》中避免卷入外国纷争、保持中立的外交主张最为一致。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 516.0
+ },
+ {
+  "qid": "mmlupro:control:4939",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：A\n\n威尔逊1914年中立宣言强调不卷入欧洲战争、保持严格中立，与华盛顿《告别演说》告诫避免与外国结盟、保持中立的主张最为一致。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 506.0
+ },
+ {
+  "qid": "mmlupro:control:4939",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：A\n\n理由：威尔逊1914年声明强调严守中立、不卷入欧洲战争，与华盛顿《告别演说》中避免结盟、保持中立的告诫一致。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 502.0
+ },
+ {
+  "qid": "mmlupro:control:4939",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：A\n\n理由：威尔逊1914年宣言强调美国在欧战中保持严格中立、不卷入他国战争，与华盛顿《告别演说》主张避免与外国结盟、保持中立与孤立的外交思想最为一致。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 526.0
+ },
+ {
+  "qid": "mmlupro:control:4939",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:4939",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:4939",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:4939",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

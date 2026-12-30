@@ -1,0 +1,10 @@
+{
+ "qid": "math500:calib:299",
+ "source": "math500",
+ "answer_type": "numeric",
+ "question": "Consider the rectangle with vertices at $(5,4),$ $(5,-4),$ $(-5,4),$ $(-5,-4)$. How many integer coordinates will be strictly inside the rectangular region?",
+ "choices": null,
+ "gold": "63",
+ "surface_domain": "geometry",
+ "rendered_prompt": "Consider the rectangle with vertices at $(5,4),$ $(5,-4),$ $(-5,4),$ $(-5,-4)$. How many integer coordinates will be strictly inside the rectangular region?"
+}

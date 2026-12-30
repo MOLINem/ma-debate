@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "mmlupro:control:10034",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "E",
+    "stance_label": "E"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "E",
+    "stance_label": "E"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "E",
+    "stance_label": "E"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "E",
+    "stance_label": "E"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "mmlupro:control:10034",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：E\n\n理由：34 ft 水深约增加 1 atm，底部绝对压力约 2 atm，水面约 1 atm。等温下体积与压力成反比，V₂/V₁=2/1，即增加约 2 倍。",
+    "stance_label": "E"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：E\n\n理由：34 ft 水深约增加 1 atm，底部绝对压力约 2 atm，水面约 1 atm。等温下体积与压力成反比，故体积约变为原来的 2 倍，即增加约 2/1。",
+    "stance_label": "E"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：E\n\n理由：水面压力约1 atm，34 ft水深约增加1 atm，故底部压力约2 atm。等温下体积与压力成反比，V表/V底=2/1，即体积约增至2倍。",
+    "stance_label": "E"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：A\n\n理由：水面下34 ft约为1个大气压对应的水柱高度（约10.3 m≈34 ft），故底部绝对压强约2 atm，水面约1 atm。等温下体积与压强成反比，V₂/V₁=2/1，即体积约增大到2倍，增加量约为原体积的1倍（增加比约1/1，选项中最接近A“3/1”？）——需核对：题问“increase in volume”常指V₂/V₁比值，则为2/1，选E。",
+    "stance_label": "A"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

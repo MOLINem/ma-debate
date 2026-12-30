@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "ceval:val:college_chemistry:17",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "A",
+    "stance_label": "A"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "A",
+    "stance_label": "A"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "A",
+    "stance_label": "A"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "A",
+    "stance_label": "A"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "ceval:val:college_chemistry:17",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：D  \n理由：一元酸指每个分子最多电离出一个H⁺。H₃BO₃为一元弱酸（结合OH⁻），HNO₂为一元酸，H₃PO₃为一元酸（仅一个羟基H可电离）；H[Ag(CN)₂]为配位酸，其酸性来自配离子，不属于简单一元酸分类。",
+    "stance_label": "D"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：A  \n理由：$H_3BO_3$ 在水溶液中结合一个 $OH^-$ 生成 $[B(OH)_4]^-$，只表现一元酸；$HNO_2$、$H_3PO_3$、$H[Ag(CN)_2]$ 均为一元酸。",
+    "stance_label": "A"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：A\n\n理由：$H_3BO_3$ 在水中结合 $OH^-$ 生成 $[B(OH)_4]^-$，只给出一个 $H^+$，是一元酸；$HNO_2$ 一元酸，$H_3PO_3$ 为二元酸（两个羟基氢），$H[Ag(CN)_2]$ 中只有一个可电离氢，为一元酸。故不是一元酸的是 A。",
+    "stance_label": "A"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：C\n\n理由：$H_3PO_3$（亚磷酸）是二元酸，其分子中只有两个羟基氢可电离；$H_3BO_3$ 为一元酸（结合 $OH^-$），$HNO_2$ 为一元酸，$H[Ag(CN)_2]$ 也为一元酸。",
+    "stance_label": "C"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

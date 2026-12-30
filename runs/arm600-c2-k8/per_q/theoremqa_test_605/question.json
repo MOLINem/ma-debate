@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:605",
+ "source": "theoremqa",
+ "answer_type": "symbolic",
+ "question": "Find all positive integers $n<2^{250}$ for which simultaneously $n$ divides $2^n$, $n-1$ divides $2^n-1$, and $n-2$ divides $2^n - 2$. Return all positive integers as an ascending list.",
+ "choices": null,
+ "gold": "[4, 16, 65536]",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "Find all positive integers $n<2^{250}$ for which simultaneously $n$ divides $2^n$, $n-1$ divides $2^n-1$, and $n-2$ divides $2^n - 2$. Return all positive integers as an ascending list."
+}

@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:plant_protection:2",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "种子的萌发过程对水分的吸收速度有所不同，一般表现为____。",
+ "choices": [
+  "快—慢—快",
+  "慢—快—慢",
+  "快—慢",
+  "慢—快"
+ ],
+ "gold": "A",
+ "surface_domain": "plant_protection",
+ "rendered_prompt": "种子的萌发过程对水分的吸收速度有所不同，一般表现为____。\n\n选项：\nA. 快—慢—快\nB. 慢—快—慢\nC. 快—慢\nD. 慢—快\n\n只回答选项字母，不要输出选项内容。"
+}

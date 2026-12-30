@@ -1,0 +1,21 @@
+{
+ "qid": "mmlupro:control:7783",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "5.4-21. Let $X$ and $Y$ be independent with distributions $N(5,16)$ and $N(6,9)$, respectively. Evaluate $P(X>Y)=$ $P(X-Y>0)$.\n",
+ "choices": [
+  "$0.5873$",
+  "$0.5124$",
+  "$0.6915$",
+  "$0.4758$",
+  "$0.2431$",
+  "$0.4207$",
+  "$0.3256$",
+  "$0.3591$",
+  "$0.5389$",
+  "$0.2769$"
+ ],
+ "gold": "F",
+ "surface_domain": "math",
+ "rendered_prompt": "5.4-21. Let $X$ and $Y$ be independent with distributions $N(5,16)$ and $N(6,9)$, respectively. Evaluate $P(X>Y)=$ $P(X-Y>0)$.\n\n选项：\nA. $0.5873$\nB. $0.5124$\nC. $0.6915$\nD. $0.4758$\nE. $0.2431$\nF. $0.4207$\nG. $0.3256$\nH. $0.3591$\nI. $0.5389$\nJ. $0.2769$\n\n只回答选项字母，不要输出选项内容。"
+}

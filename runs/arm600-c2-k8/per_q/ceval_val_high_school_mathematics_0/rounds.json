@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "ceval:val:high_school_mathematics:0",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "C",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "C",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "D",
+    "stance_label": "D"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "C",
+    "stance_label": "C"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "ceval:val:high_school_mathematics:0",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：C\n\n\\(A=\\{x|0<x<2\\}\\)，故\\(\\complement_R A=(-\\infty,0]\\cup[2,+\\infty)\\)；\\(B=\\{x|x>1\\}\\)。交集为\\([2,+\\infty)\\)，选C。",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：C\n\n\\(A=(0,2)\\)，故\\(\\complement_R A=(-\\infty,0]\\cup[2,+\\infty)\\)；\\(B=(1,+\\infty)\\)。交集为\\([2,+\\infty)\\)，选C。",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：C\n\n由 \\(x^2-2x<0\\) 得 \\(A=(0,2)\\)，故 \\(\\complement_R A=(-\\infty,0]\\cup[2,+\\infty)\\)。由 \\(\\log_2 x>0\\) 得 \\(B=(1,+\\infty)\\)。两者交集为 \\([2,+\\infty)\\)，选 C。",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：C  \n由 \\(x^2-2x<0\\) 得 \\(0<x<2\\)，故 \\(\\complement_R A=(-\\infty,0]\\cup[2,+\\infty)\\)；由 \\(\\log_2 x>0\\) 得 \\(x>1\\)，即 \\(B=(1,+\\infty)\\)。两者交集为 \\([2,+\\infty)\\)。",
+    "stance_label": "C"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

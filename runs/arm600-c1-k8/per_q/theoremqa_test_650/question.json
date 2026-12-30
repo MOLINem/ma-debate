@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:650",
+ "source": "theoremqa",
+ "answer_type": "numeric",
+ "question": "Each day Paul, who is in third grade, eats lunch at school. He likes only Twinkies (t) and soda (s), and these provide him a utility of utility = U(t,s) = \\sqrt{ts}. If Twinkies cost $0.10 each and soda costs $0.25 per cup, Paul's mom gives him $1, how many Twinkies should Paul buy to maximize utility?",
+ "choices": null,
+ "gold": "5",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "Each day Paul, who is in third grade, eats lunch at school. He likes only Twinkies (t) and soda (s), and these provide him a utility of utility = U(t,s) = \\sqrt{ts}. If Twinkies cost $0.10 each and soda costs $0.25 per cup, Paul's mom gives him $1, how many Twinkies should Paul buy to maximize utility?"
+}

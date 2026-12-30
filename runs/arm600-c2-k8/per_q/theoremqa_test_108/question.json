@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:108",
+ "source": "theoremqa",
+ "answer_type": "choice",
+ "question": "For an integer a > 0 and an integer b > 0, is there any other number c > 0 such that a^10 + b^10 = c^10?",
+ "choices": null,
+ "gold": "False",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "For an integer a > 0 and an integer b > 0, is there any other number c > 0 such that a^10 + b^10 = c^10?"
+}

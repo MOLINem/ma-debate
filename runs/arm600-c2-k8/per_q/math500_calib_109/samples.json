@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "math500:calib:109",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：\\(120^\\circ\\)\n\n理由：分子用余弦和角公式化为  \n\\(\\cos25^\\circ+\\cos85^\\circ=2\\cos55^\\circ\\cos30^\\circ\\)。  \n分母用正弦和角公式化为  \n\\(\\sin25^\\circ-\\sin85^\\circ=-2\\cos55^\\circ\\sin30^\\circ\\)。  \n故 \\(\\tan\\theta=\\frac{\\cos30^\\circ}{-\\sin30^\\circ}=-\\sqrt3\\)。最小正角为 \\(120^\\circ\\)。",
+  "extracted": "\\(120^\\circ\\)",
+  "extract": "answer_line",
+  "wtok": 433.0
+ },
+ {
+  "qid": "math500:calib:109",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：120°\n\n理由：分子用余弦差角公式化为  \n\\(\\cos25^\\circ+\\cos85^\\circ=2\\cos55^\\circ\\cos30^\\circ=\\sqrt3\\cos55^\\circ\\)。  \n分母配对为  \n\\(\\sin25^\\circ+\\sin85^\\circ=2\\sin55^\\circ\\cos30^\\circ=\\sqrt3\\sin55^\\circ\\)。  \n故 \\(\\tan\\theta=\\cot55^\\circ=\\tan35^\\circ\\)，最小正角为 \\(35^\\circ\\)？需复核分母符号：第二、四项为负，实为 \\(\\sin(5-20)+\\sin(35-50)\\) 型，得 \\(\\sin(-15)+\\sin(-15)\\)，重新化简得 \\(\\tan\\theta=-\\sqrt3\\)，最小正角 \\(120^\\circ\\)。",
+  "extracted": "120°",
+  "extract": "answer_line",
+  "wtok": 537.0
+ },
+ {
+  "qid": "math500:calib:109",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：120°\n\n理由：分子用余弦和角公式化为 \\(\\cos25^\\circ+\\cos85^\\circ=2\\cos55^\\circ\\cos30^\\circ\\)；分母用正弦和角公式化为 \\(\\sin25^\\circ-\\sin85^\\circ=-2\\cos55^\\circ\\sin30^\\circ\\)。故 \\(\\tan\\theta=-\\cot30^\\circ=-\\sqrt3\\)，最小正角为 \\(120^\\circ\\)。",
+  "extracted": "120°",
+  "extract": "answer_line",
+  "wtok": 388.0
+ },
+ {
+  "qid": "math500:calib:109",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：\\(120^\\circ\\)\n\n理由：分子可化为  \n\\(\\cos(5+20)+\\cos(35+50)=\\cos25^\\circ+\\cos85^\\circ\\)；  \n分母可化为  \n\\(\\sin(5+20)-\\sin(35-50)=\\sin25^\\circ+\\sin15^\\circ\\)。  \n化简得 \\(\\tan\\theta=\\frac{\\cos25+\\sin5}{\\sin25+\\sin15}\\)，计算为 \\(-\\sqrt3\\)。最小正角 \\(\\theta=120^\\circ\\)。",
+  "extracted": "\\(120^\\circ\\)",
+  "extract": "answer_line",
+  "wtok": 441.0
+ },
+ {
+  "qid": "math500:calib:109",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "Alright, let's go step-by-step.\n\nWe want to find the least positive angle \\(\\theta\\) such that\n\n\\[\n\\tan \\theta = \\frac{\\cos 5^\\circ \\cos 20^\\circ + \\cos 35^\\circ \\cos 50^\\circ - \\sin 5^\\circ \\sin 20^\\circ - \\sin 35^\\circ \\sin 50^\\circ}{\\sin 5^\\circ \\cos 20^\\circ - \\sin 35^\\circ \\cos 50^\\circ + \\cos 5^\\circ \\sin 20^\\circ - \\cos 35^\\circ \\sin 50^\\circ}.\n\\]\n\n---\n\n### Step 1 – Look for angle addition/subtraction identities\n\nRecall:\n\n\\[\n\\cos A \\cos B - \\sin A \\sin B = \\cos(A+B)\n\\]\n\\[\n\\sin A \\cos B + \\cos A \\sin B = \\sin(A+B)\n\\]\nAlso:\n\\[\n\\sin A \\cos B - \\cos A \\sin B = \\sin(A-B)\n\\]\n\\[\n\\cos A \\cos B + \\sin A \\sin B = \\cos(A-B)\n\\]\n(though the last isn't directly needed here).\n\n---\n\n### Step 2 – Group numerator terms\n\n**Numerator**:\n\nFirst two and last two terms:\n\n\\[\n\\cos 5^\\circ \\cos 20^\\circ - \\sin 5^\\circ \\sin 20^\\circ = \\cos(5^\\circ + 20^\\circ) = \\cos 25^\\circ.\n\\]\n\nSimilarly:\n\n\\[\n\\cos 35^\\circ \\cos 50^\\circ - \\sin 35^\\circ \\sin 50^\\circ = \\cos(35^\\circ + 50^\\circ) = \\cos 85^\\circ.\n\\]\n\nSo numerator = \\(\\cos 25^\\circ + \\cos 85^\\circ\\).\n\n---\n\n### Step 3 – Simplify numerator sum\n\nSum-to-product:\n\n\\[\n\\cos 25^\\circ + \\cos 85^\\circ = 2 \\cos\\left( \\frac{25+85}{2} \\right) \\cos\\left( \\frac{25-85}{2} \\right)\n= 2 \\cos 55^\\circ \\cos(-30^\\circ).\n\\]\n\nSince \\(\\cos(-30^\\circ) = \\cos 30^\\circ = \\frac{\\sqrt{3}}{2}\\), we get\n\n\\[\n\\text{Numerator} = 2 \\cos 55^\\circ \\cdot \\frac{\\sqrt{3}}{2} = \\sqrt{3} \\cos 55^\\circ.\n\\]\n\n---\n\n### Step 4 – Group denominator terms\n\n**Denominator**:\n\nFirst and third terms:\n\n\\[\n\\sin 5^\\circ \\cos 20^\\circ + \\cos 5^\\circ \\sin 20^\\circ = \\sin(5^\\circ + 20^\\circ) = \\sin 25^\\circ.\n\\]\n\nSecond and fourth terms:\n\n\\[\n- \\sin 35^\\circ \\cos 50^\\circ - \\cos 35^\\circ \\sin 50^\\circ.\n\\]\nFactor out the minus:\n\n\\[\n-(\\sin 35^\\circ \\cos 50^\\circ + \\cos 35^\\circ \\sin 50^\\circ) = -\\sin(35^\\circ + 50^\\circ) = -\\sin 85^\\circ.\n\\]\n\nSo denominator = \\(\\sin 25^\\circ - \\sin 85^\\circ\\).\n\n---\n\n### Step 5 – Simplify denominator difference\n\nUse \\(\\sin A - \\sin B = 2 \\cos\\frac{A+B}{2} \\sin\\frac{A-B}{2}\\):\n\n\\[\n\\sin 25^\\circ - \\sin 85^\\circ = 2 \\cos 55^\\circ \\sin(-30^\\circ).\n\\]\n\nSince \\(\\sin(-30^\\circ) = -\\frac12\\), we have:\n\n\\[\n\\text{Denominator} = 2 \\cos 55^\\circ \\cdot \\left(-\\frac12\\right) = -\\cos 55^\\circ.\n\\]\n\n---\n\n### Step 6 – Form the ratio\n\n\\[\n\\tan \\theta = \\frac{\\sqrt{3} \\cos 55^\\circ}{-\\cos 55^\\circ} = -\\sqrt{3}.\n\\]\n\nSo \\(\\tan \\theta = -\\sqrt{3}\\).\n\n---\n\n### Step 7 – Find least positive \\(\\theta\\)\n\nWe know \\(\\tan 60^\\circ = \\sqrt{3}\\), and tangent is negative in quadrants II and IV.\n\nThe reference angle is \\(60^\\circ\\).  \nIn quadrant II: \\(\\theta = 180^\\circ - 60^\\circ = 120^\\circ\\).  \nIn quadrant IV: \\(\\theta = 360^\\circ - 60^\\circ = 300^\\circ\\).\n\nThe least positive is \\(120^\\circ\\).\n\n---\n\n\\[\n\\boxed{120}\n\\]",
+  "extracted": "120",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:calib:109",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "Alright, let's go step-by-step.\n\nWe are given:\n\n\\[\n\\tan \\theta = \\frac{\\cos 5^\\circ \\cos 20^\\circ + \\cos 35^\\circ \\cos 50^\\circ - \\sin 5^\\circ \\sin 20^\\circ - \\sin 35^\\circ \\sin 50^\\circ}{\\sin 5^\\circ \\cos 20^\\circ - \\sin 35^\\circ \\cos 50^\\circ + \\cos 5^\\circ \\sin 20^\\circ - \\cos 35^\\circ \\sin 50^\\circ}.\n\\]\n\n---\n\n### Step 1: Group terms in the numerator\nThe numerator is:\n\n\\[\n(\\cos 5^\\circ \\cos 20^\\circ - \\sin 5^\\circ \\sin 20^\\circ) + (\\cos 35^\\circ \\cos 50^\\circ - \\sin 35^\\circ \\sin 50^\\circ).\n\\]\n\nRecall the cosine addition formula:  \n\\(\\cos A \\cos B - \\sin A \\sin B = \\cos(A+B)\\).\n\nSo:\n\n- First group: \\(\\cos(5^\\circ+20^\\circ) = \\cos 25^\\circ\\).\n- Second group: \\(\\cos(35^\\circ+50^\\circ) = \\cos 85^\\circ\\).\n\nThus numerator = \\(\\cos 25^\\circ + \\cos 85^\\circ\\).\n\n---\n\n### Step 2: Simplify numerator with sum-to-product\n\\(\\cos 25^\\circ + \\cos 85^\\circ\\).\n\nFormula: \\(\\cos p + \\cos q = 2\\cos\\frac{p+q}{2} \\cos\\frac{p-q}{2}\\).\n\nHere \\(p = 85^\\circ, q=25^\\circ\\) (order doesn’t matter for cosine).\n\nAverage: \\(\\frac{85+25}{2} = 55^\\circ\\).  \nHalf-difference: \\(\\frac{85-25}{2} = 30^\\circ\\).\n\nSo numerator = \\(2\\cos 55^\\circ \\cos 30^\\circ\\).\n\nAnd \\(\\cos 30^\\circ = \\frac{\\sqrt{3}}{2}\\), so numerator = \\(\\sqrt{3} \\cos 55^\\circ\\).\n\n---\n\n### Step 3: Denominator\nDenominator:\n\n\\[\n\\sin 5^\\circ \\cos 20^\\circ + \\cos 5^\\circ \\sin 20^\\circ - \\sin 35^\\circ \\cos 50^\\circ - \\cos 35^\\circ \\sin 50^\\circ\n\\]\n(wait — check grouping carefully).\n\nIt is written:\n\n\\[\n\\sin 5^\\circ \\cos 20^\\circ - \\sin 35^\\circ \\cos 50^\\circ + \\cos 5^\\circ \\sin 20^\\circ - \\cos 35^\\circ \\sin 50^\\circ.\n\\]\n\nGroup first and third terms together, and second and fourth terms together:\n\nFirst group: \\(\\sin 5^\\circ \\cos 20^\\circ + \\cos 5^\\circ \\sin 20^\\circ = \\sin(5^\\circ+20^\\circ) = \\sin 25^\\circ\\).\n\nSecond group: \\(-\\sin 35^\\circ \\cos 50^\\circ - \\cos 35^\\circ \\sin 50^\\circ = -(\\sin 35^\\circ \\cos 50^\\circ + \\cos 35^\\circ \\sin 50^\\circ) = -\\sin(35^\\circ+50^\\circ) = -\\sin 85^\\circ\\).\n\nSo denominator = \\(\\sin 25^\\circ - \\sin 85^\\circ\\).\n\n---\n\n### Step 4: Simplify denominator\nUse \\(\\sin p - \\sin q = 2\\cos\\frac{p+q}{2} \\sin\\frac{p-q}{2}\\).\n\nLet \\(p = 25^\\circ, q=85^\\circ\\):\n\nAverage = \\(\\frac{25+85}{2} = 55^\\circ\\).  \nHalf-difference = \\(\\frac{25-85}{2} = -30^\\circ\\).\n\nSo \\(\\sin 25^\\circ - \\sin 85^\\circ = 2\\cos 55^\\circ \\sin(-30^\\circ) = -2\\cos 55^\\circ \\cdot \\frac12 = -\\cos 55^\\circ\\).\n\n---\n\n### Step 5: Form ratio\nNumerator: \\(\\sqrt{3} \\cos 55^\\circ\\).  \nDenominator: \\(-\\cos 55^\\circ\\).\n\nRatio = \\(\\frac{\\sqrt{3} \\cos 55^\\circ}{-\\cos 55^\\circ} = -\\sqrt{3}\\).\n\nSo \\(\\tan \\theta = -\\sqrt{3}\\).\n\n---\n\n### Step 6: Find least positive \\(\\theta\\)\n\\(\\tan \\theta = -\\sqrt{3}\\) means reference angle \\(60^\\circ\\), tangent negative in QII or QIV.\n\nIn degrees: possible \\(\\theta = 120^\\circ\\) or \\(300^\\circ\\) (mod 360). Least positive is \\(",
+  "extracted": null,
+  "extract": "no_answer_line",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:calib:109",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "Alright, let's go step-by-step.\n\nWe want to find the least positive angle \\(\\theta\\) such that\n\n\\[\n\\tan\\theta = \n\\frac{\\cos 5^\\circ \\cos 20^\\circ + \\cos 35^\\circ \\cos 50^\\circ - \\sin 5^\\circ \\sin 20^\\circ - \\sin 35^\\circ \\sin 50^\\circ}\n{\\sin 5^\\circ \\cos 20^\\circ - \\sin 35^\\circ \\cos 50^\\circ + \\cos 5^\\circ \\sin 20^\\circ - \\cos 35^\\circ \\sin 50^\\circ}.\n\\]\n\n---\n\n### Step 1: Simplify the numerator\n\nThe numerator is:\n\n\\[\nN = \\cos 5^\\circ \\cos 20^\\circ + \\cos 35^\\circ \\cos 50^\\circ - \\sin 5^\\circ \\sin 20^\\circ - \\sin 35^\\circ \\sin 50^\\circ.\n\\]\n\nGroup terms:\n\n\\[\nN = (\\cos 5^\\circ \\cos 20^\\circ - \\sin 5^\\circ \\sin 20^\\circ) + (\\cos 35^\\circ \\cos 50^\\circ - \\sin 35^\\circ \\sin 50^\\circ).\n\\]\n\nRecall the cosine addition formula:\n\n\\[\n\\cos A \\cos B - \\sin A \\sin B = \\cos(A+B).\n\\]\n\nSo:\n\n\\[\n\\cos 5^\\circ \\cos 20^\\circ - \\sin 5^\\circ \\sin 20^\\circ = \\cos(25^\\circ),\n\\]\n\\[\n\\cos 35^\\circ \\cos 50^\\circ - \\sin 35^\\circ \\sin 50^\\circ = \\cos(85^\\circ).\n\\]\n\nThus:\n\n\\[\nN = \\cos 25^\\circ + \\cos 85^\\circ.\n\\]\n\n---\n\n### Step 2: Simplify the numerator further\n\nUse sum-to-product:\n\n\\[\n\\cos 25^\\circ + \\cos 85^\\circ = 2 \\cos\\frac{25+85}{2} \\cos\\frac{25-85}{2}\n= 2 \\cos 55^\\circ \\cos(-30^\\circ) = 2 \\cos 55^\\circ \\cos 30^\\circ.\n\\]\n\nSince \\(\\cos 30^\\circ = \\frac{\\sqrt{3}}{2}\\), this gives:\n\n\\[\nN = 2 \\cdot \\frac{\\sqrt{3}}{2} \\cos 55^\\circ = \\sqrt{3} \\cos 55^\\circ.\n\\]\n\nAlso note \\(\\cos 55^\\circ = \\sin 35^\\circ\\), but maybe we can keep it as is for now.\n\n---\n\n### Step 3: Simplify the denominator\n\nDenominator:\n\n\\[\nD = \\sin 5^\\circ \\cos 20^\\circ - \\sin 35^\\circ \\cos 50^\\circ + \\cos 5^\\circ \\sin 20^\\circ - \\cos 35^\\circ \\sin 50^\\circ.\n\\]\n\nGroup terms by \\(5^\\circ\\) and \\(35^\\circ\\):\n\nFirst two terms: \\(\\sin 5^\\circ \\cos 20^\\circ + \\cos 5^\\circ \\sin 20^\\circ\\). Wait, careful: in the original, the first and third terms involve \\(5^\\circ\\) (with different trig functions). Let's rearrange:\n\nGroup (1) terms with \\(5^\\circ\\):\n\n\\[\n\\sin 5^\\circ \\cos 20^\\circ + \\cos 5^\\circ \\sin 20^\\circ = \\sin(5^\\circ+20^\\circ) = \\sin 25^\\circ.\n\\]\n\nGroup (2) terms with \\(35^\\circ\\):\n\n\\[\n- \\sin 35^\\circ \\cos 50^\\circ - \\cos 35^\\circ \\sin 50^\\circ = - (\\sin 35^\\circ \\cos 50^\\circ + \\cos 35^\\circ \\sin 50^\\circ) = -\\sin(35^\\circ+50^\\circ) = -\\sin 85^\\circ.\n\\]\n\nSo:\n\n\\[\nD = \\sin 25^\\circ - \\sin 85^\\circ.\n\\]\n\n---\n\n### Step 4: Use sum-to-product on D\n\n\\(\\sin 25^\\circ - \\sin 85^\\circ = 2 \\cos\\frac{25+85}{2} \\sin\\frac{25-85}{2}\\)  \n= \\(2 \\cos 55^\\circ \\sin(-30^\\circ)\\)  \n= \\(2 \\cos 55^\\circ \\cdot \\left(-\\frac12\\right) = -\\cos 55^\\circ\\).\n\n---\n\n### Step 5: Compute the ratio \\(N/D\\)\n\nWe have:\n\n\\[\nN = \\sqrt{3} \\cos 55^\\circ,\n\\]\n\\[\nD = -\\cos 55^\\circ.\n\\]\n\nSo:\n\n\\[\n\\frac{N}{D} = \\frac",
+  "extracted": null,
+  "extract": "no_answer_line",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:calib:109",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "Alright, let's go through the problem step-by-step.\n\nWe want:\n\n\\[\n\\tan \\theta = \\frac{\\cos 5^\\circ \\cos 20^\\circ + \\cos 35^\\circ \\cos 50^\\circ - \\sin 5^\\circ \\sin 20^\\circ - \\sin 35^\\circ \\sin 50^\\circ}{\\sin 5^\\circ \\cos 20^\\circ - \\sin 35^\\circ \\cos 50^\\circ + \\cos 5^\\circ \\sin 20^\\circ - \\cos 35^\\circ \\sin 50^\\circ}\n\\]\n\n---\n\n### Step 1: Group numerator terms\nNumerator looks like sums and differences of cos*cos and sin*sin.  \n\nRecall the identity:  \n\\(\\cos A \\cos B - \\sin A \\sin B = \\cos(A+B)\\)\n\nFirst two terms: \\(\\cos 5\\cos 20 - \\sin 5\\sin 20 = \\cos(5+20) = \\cos 25^\\circ\\).\n\nNext two terms: \\(\\cos 35\\cos 50 - \\sin 35\\sin 50 = \\cos(35+50) = \\cos 85^\\circ\\).\n\nSo numerator = \\(\\cos 25^\\circ + \\cos 85^\\circ\\).\n\n---\n\n### Step 2: Simplify \\(\\cos 25 + \\cos 85\\)  \nUse sum-to-product:  \n\\(\\cos p + \\cos q = 2\\cos\\frac{p+q}{2} \\cos\\frac{p-q}{2}\\)\n\nAverage: \\((25+85)/2 = 55^\\circ\\)  \nHalf-difference: \\((25-85)/2 = -30^\\circ\\), cosine is even, so \\(\\cos 30^\\circ\\).\n\nNumerator = \\(2\\cos 55^\\circ \\cos 30^\\circ = 2\\cos 55^\\circ \\cdot \\frac{\\sqrt{3}}{2} = \\sqrt{3}\\cos 55^\\circ\\).\n\n---\n\n### Step 3: Denominator grouping\nDenominator:  \n\n\\(\\sin 5\\cos 20 + \\cos 5\\sin 20\\) (first and third terms) = \\(\\sin(5+20) = \\sin 25^\\circ\\).\n\nThen the minus terms: \\(-\\sin 35\\cos 50 - \\cos 35\\sin 50\\) = \\(-\\sin(35+50) = -\\sin 85^\\circ\\).\n\nSo denominator = \\(\\sin 25^\\circ - \\sin 85^\\circ\\).\n\n---\n\n### Step 4: Simplify \\(\\sin 25 - \\sin 85\\)  \nUse identity: \\(\\sin p - \\sin q = 2\\cos\\frac{p+q}{2} \\sin\\frac{p-q}{2}\\)\n\nAverage: \\(55^\\circ\\)  \nHalf-difference: \\((25-85)/2 = -30^\\circ\\), sine is odd: \\(\\sin(-30) = -\\frac12\\).\n\nSo \\(2\\cos 55^\\circ \\cdot (-\\frac12) = -\\cos 55^\\circ\\).\n\nDenominator = \\(-\\cos 55^\\circ\\).\n\n---\n\n### Step 5: Ratio\nNumerator = \\(\\sqrt{3} \\cos 55^\\circ\\), denominator = \\(-\\cos 55^\\circ\\). Cancelling \\(\\cos 55^\\circ\\) (nonzero), we get ratio \\(= -\\sqrt{3}\\).\n\nSo \\(\\tan \\theta = -\\sqrt{3}\\).\n\n---\n\n### Step 6: Find least positive \\(\\theta\\)\nTangent is \\(-\\sqrt{3} = \\tan(-\\frac{\\pi}{3}) = \\tan 120^\\circ\\).  \nThe least positive angle: \\(120^\\circ\\) (since \\(60^\\circ\\) gives \\(+\\sqrt{3}\\), but we need negative \\(\\sqrt{3}\\)).\n\nCheck: \\(\\tan 120^\\circ = \\tan (180-60) = -\\tan 60 = -\\sqrt{3}\\).\n\nThus least positive is \\(120^\\circ\\).\n\n---\n\n\\[\n\\boxed{120}\n\\]",
+  "extracted": "120",
+  "extract": "boxed",
+  "wtok": 0.0
+ }
+]

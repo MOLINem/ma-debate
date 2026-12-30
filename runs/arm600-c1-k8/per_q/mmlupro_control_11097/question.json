@@ -1,0 +1,19 @@
+{
+ "qid": "mmlupro:control:11097",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": " Which leader is known for spreading the dharma of non-violence?",
+ "choices": [
+  "Ashoka",
+  "Nelson Mandela",
+  "Martin Luther King Jr.",
+  "Ngo Dinh Diem",
+  "Adolf Hitler",
+  "Vladimir Putin",
+  "Mother Teresa",
+  "Siddhartha"
+ ],
+ "gold": "A",
+ "surface_domain": "philosophy",
+ "rendered_prompt": "Which leader is known for spreading the dharma of non-violence?\n\n选项：\nA. Ashoka\nB. Nelson Mandela\nC. Martin Luther King Jr.\nD. Ngo Dinh Diem\nE. Adolf Hitler\nF. Vladimir Putin\nG. Mother Teresa\nH. Siddhartha\n\n只回答选项字母，不要输出选项内容。"
+}

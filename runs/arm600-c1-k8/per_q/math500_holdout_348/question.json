@@ -1,0 +1,10 @@
+{
+ "qid": "math500:holdout:348",
+ "source": "math500",
+ "answer_type": "numeric",
+ "question": "Compute $\\dbinom{31}{28}$.",
+ "choices": null,
+ "gold": "4495",
+ "surface_domain": "counting_&_probability",
+ "rendered_prompt": "Compute $\\dbinom{31}{28}$."
+}

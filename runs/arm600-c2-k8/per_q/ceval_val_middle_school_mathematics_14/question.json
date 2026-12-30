@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:middle_school_mathematics:14",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "甲、乙两班学生参加植树造林，已知甲班每天比乙班多植5棵树，甲班植80棵树所用的天数与乙班植70棵树所用的天数相等．若设甲班每天植树x棵，则根据题意得出的方程是____",
+ "choices": [
+  "$\\frac{80}{x-5}=\\frac{70}{x}$",
+  "$\\frac{80}{x}=\\frac{70}{x+5}$",
+  "$\\frac{80}{x+5}=\\frac{70}{x}$",
+  "$\\frac{80}{x}=\\frac{70}{x-5}$"
+ ],
+ "gold": "D",
+ "surface_domain": "middle_school_mathematics",
+ "rendered_prompt": "甲、乙两班学生参加植树造林，已知甲班每天比乙班多植5棵树，甲班植80棵树所用的天数与乙班植70棵树所用的天数相等．若设甲班每天植树x棵，则根据题意得出的方程是____\n\n选项：\nA. $\\frac{80}{x-5}=\\frac{70}{x}$\nB. $\\frac{80}{x}=\\frac{70}{x+5}$\nC. $\\frac{80}{x+5}=\\frac{70}{x}$\nD. $\\frac{80}{x}=\\frac{70}{x-5}$\n\n只回答选项字母，不要输出选项内容。"
+}

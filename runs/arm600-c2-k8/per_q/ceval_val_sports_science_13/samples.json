@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:sports_science:13",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：D\n时间肺活量（用力呼气量）反映呼气速度与气道通畅程度，是评价肺通气功能最常用的动态指标；肺活量等静态指标不能反映通气阻力变化。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 207.0
+ },
+ {
+  "qid": "ceval:val:sports_science:13",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：D\n时间肺活量（用力呼气量）反映气道阻力和肺弹性，能动态评价肺通气功能，优于静态肺活量等指标。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 191.0
+ },
+ {
+  "qid": "ceval:val:sports_science:13",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：D\n时间肺活量（用力呼气量）能反映肺通气功能及气道阻力，是评价肺通气功能最好的指标；肺活量仅反映一次最大通气能力，不能反映通气速度与气道阻塞情况。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 219.0
+ },
+ {
+  "qid": "ceval:val:sports_science:13",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：D\n时间肺活量（用力呼气量）反映呼吸阻力和肺弹性，能动态评价肺通气功能，优于静态的肺活量等指标。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 193.0
+ },
+ {
+  "qid": "ceval:val:sports_science:13",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:sports_science:13",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:sports_science:13",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:sports_science:13",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

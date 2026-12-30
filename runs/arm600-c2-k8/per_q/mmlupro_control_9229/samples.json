@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:9229",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：F\n\n按图2-3的阻力曲线（弹道系数约0.9、阻力随速度变化），需迭代求解射程1000 m的仰角；无阻力时约为15.6°，有阻力时需更大仰角，约18.6°，对应F。",
+  "extracted": "F",
+  "extract": "answer_line",
+  "wtok": 394.0
+ },
+ {
+  "qid": "mmlupro:control:9229",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：F\n\n按含空气阻力的弹道曲线（图2-3）反查，射程1000 m、初速140 m/s对应仰角约18.6°，与无阻力时约17.4°相比略大，故选F。",
+  "extracted": "F",
+  "extract": "answer_line",
+  "wtok": 382.0
+ },
+ {
+  "qid": "mmlupro:control:9229",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：F\n\n阻力使射程缩短，需比无阻力时更高的仰角。无阻力时由 \\(R=v^2\\sin2\\theta/g\\) 得 \\(\\theta\\approx17.4^\\circ\\)，计入曲线所示阻力后约需 \\(18.6^\\circ\\)。",
+  "extracted": "F",
+  "extract": "answer_line",
+  "wtok": 392.0
+ },
+ {
+  "qid": "mmlupro:control:9229",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：F\n\n依据阻力曲线计算，质量10 kg、初速140 m/s、射程1000 m时，所需仰角约为18.6°，对应选项F。",
+  "extracted": "F",
+  "extract": "answer_line",
+  "wtok": 346.0
+ },
+ {
+  "qid": "mmlupro:control:9229",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "F",
+  "extracted": "F",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:9229",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "F",
+  "extracted": "F",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:9229",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "F",
+  "extracted": "F",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:9229",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "F",
+  "extracted": "F",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

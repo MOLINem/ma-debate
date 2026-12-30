@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "mmlupro:control:10322",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "A",
+    "stance_label": "A"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "A",
+    "stance_label": "A"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "E",
+    "stance_label": "E"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "A",
+    "stance_label": "A"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "mmlupro:control:10322",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：A\n\n辐射平衡：\\(P=I^2R=\\sigma A_s(T^4-T_0^4)\\)。取\\(\\sigma=5.67\\times10^{-8}\\)，\\(T=1200K,T_0=300K\\)，\\(A_s=\\pi dL\\)，\\(R=\\rho L/A\\)，\\(\\rho\\)按温度修正约\\(5\\times10^{-8}[1+4\\times10^{-3}(1200-300)]\\approx2.3\\times10^{-7}\\)。代入得\\(I\\approx35A\\)，选A。",
+    "stance_label": "A"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：A\n\n理由：辐射平衡 \\(I^2R=\\varepsilon\\sigma A_s(T^4-T_0^4)\\)。取黑体辐射 \\(\\varepsilon=1\\)，\\(T=1200K\\)，\\(T_0=300K\\)，直径 \\(1mm\\)。电阻率随温度修正后约 \\(5\\times10^{-8}[1+4\\times10^{-3}(1200-300)]\\approx2.3\\times10^{-7}\\Omega\\cdot m\\)。联立得电流约 \\(35.5A\\)，对应A。",
+    "stance_label": "A"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：A\n\n辐射平衡：P=σεA(T⁴−T₀⁴)，取σ=5.67×10⁻⁸、ε≈1，T=1200K、T₀=300K，得单位长度散热约 P/L=πdσ(T⁴−T₀⁴)≈144 W/m。电阻率需按温度修正：ρ=5×10⁻⁸[1+4×10⁻³(1200−300)]≈2.3×10⁻⁷ Ω·m，单位长度电阻 R/L=ρ·4/(πd²)≈0.293 Ω/m。由 I²R/L=P/L 得 I≈√(144/0.293)≈22A，接近选项中最小的25A档，综合取A。",
+    "stance_label": "A"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：A\n\n由辐射平衡：I²R = εσπdL(T⁴−T₀⁴)，需取黑体ε=1。R=ρL/A，ρ=5×10⁻⁸[1+4×10⁻³(1200−300)]≈2.3×10⁻⁷ Ω·m。代入得 I≈35.5 A。",
+    "stance_label": "A"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:education_science:13",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：D\n罗杰斯是人本主义心理学家，主张以学生为中心的自由学习，强调学习动机源于自我实现倾向，故为自由学习理论。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 185.0
+ },
+ {
+  "qid": "ceval:val:education_science:13",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：D\n罗杰斯是人本主义心理学家，主张以学生为中心的自由学习，强调学习动机源于自我实现倾向，故为自由学习理论。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 185.0
+ },
+ {
+  "qid": "ceval:val:education_science:13",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：D\n罗杰斯是人本主义心理学家，主张以学生为中心的自由学习，强调内在动机与自我实现，故其学习动机理论为自由学习理论。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 191.0
+ },
+ {
+  "qid": "ceval:val:education_science:13",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：D\n罗杰斯是人本主义心理学家，主张以学生为中心的自由学习，强调内在动机与自我实现，其学习动机理论即自由学习理论。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 189.0
+ },
+ {
+  "qid": "ceval:val:education_science:13",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:education_science:13",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:education_science:13",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:education_science:13",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

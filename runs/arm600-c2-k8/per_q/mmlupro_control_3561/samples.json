@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:3561",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：I\n\n理由：氮气 \\(n=14/28=0.5\\) mol。等温自由膨胀（\\(p_{\\mathrm{ex}}=0\\)）中 \\(\\Delta U=0\\)，环境不吸放热，\\(\\Delta S_{\\text{sur}}=0\\)；系统熵变 \\(\\Delta S=nR\\ln(V_2/V_1)=0.5\\times8.314\\times\\ln2\\approx2.9\\ \\mathrm{J\\,K^{-1}}\\)。",
+  "extracted": "I",
+  "extract": "answer_line",
+  "wtok": 528.0
+ },
+ {
+  "qid": "mmlupro:control:3561",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：I\n\n氮气 \\(14\\ \\mathrm g\\) 即 \\(0.5\\ \\mathrm{mol}\\)，等温不可逆向真空膨胀至体积加倍，\\(\\Delta S=nR\\ln(V_2/V_1)=0.5\\times8.314\\times\\ln2\\approx2.88\\ \\mathrm{J\\,K^{-1}}\\)，约 \\(+2.9\\ \\mathrm{J\\,K^{-1}}\\)。",
+  "extracted": "I",
+  "extract": "answer_line",
+  "wtok": 504.0
+ },
+ {
+  "qid": "mmlupro:control:3561",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：D\n\n氮气为理想气体，等温膨胀熵变 \\(\\Delta S=nR\\ln(V_2/V_1)\\)。\\(n=14/28=0.5\\ \\mathrm{mol}\\)，体积加倍，故 \\(\\Delta S=0.5\\times8.314\\times\\ln2\\approx2.9\\ \\mathrm{J\\,K^{-1}}\\)。但题问“总熵变”，环境熵变为0（\\(p_{\\mathrm{ex}}=0\\)），体系熵变即总熵变，应为I。等等——选项I为+2.9。正确答案是I。\n\n答案：I",
+  "extracted": "I",
+  "extract": "answer_line",
+  "wtok": 584.0
+ },
+ {
+  "qid": "mmlupro:control:3561",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：D\n\n氮气为理想气体，等温膨胀且向真空（\\(p_{\\mathrm{ex}}=0\\)）不做功，故 \\(\\Delta U=0\\)、\\(q=0\\)，系统熵变仅由状态决定：\\(\\Delta S=nR\\ln(V_2/V_1)\\)。\\(n=14/28=0.5\\ \\mathrm{mol}\\)，故 \\(\\Delta S=0.5\\times8.314\\times\\ln2\\approx2.9\\ \\mathrm{J\\,K^{-1}}\\)。环境无热交换，\\(\\Delta S_{\\text{sur}}=0\\)，总熵变约 \\(2.9\\ \\mathrm{J\\,K^{-1}}\\)，对应 I。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 624.0
+ },
+ {
+  "qid": "mmlupro:control:3561",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:3561",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:3561",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "I",
+  "extracted": "I",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:3561",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "I",
+  "extracted": "I",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

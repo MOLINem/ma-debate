@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "mmlupro:control:11824",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "A",
+    "stance_label": "A"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "A",
+    "stance_label": "A"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "A",
+    "stance_label": "A"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "A",
+    "stance_label": "A"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "mmlupro:control:11824",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：A\n\n理由：空气 k=Cp/Cv≈1.536，R≈1.103 kJ/(kg·K)。等熵关系算得临界压比约0.58，故15 bar未壅塞、12 bar已壅塞。由连续方程与能量方程得 a) ṁ≈3.42 kg/s、V≈295 m/s；b) 壅塞 ṁ≈3.48 kg/s、V≈335 m/s，与A吻合。",
+    "stance_label": "A"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：A\n\n理由：按等熵关系及临界压力比约0.528判断，15 Bar、12 Bar均高于临界出口压力，喷嘴出口压力等于背压；由能量方程求出口速度，再用连续方程求质量流量，结果约为a) 3.42 kg/s、295 m/s；b) 3.48 kg/s、335 m/s。",
+    "stance_label": "A"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：A\n\nCp=32 kJ/(kmol·K)÷29≈1.103 kJ/(kg·K)，R≈0.287，γ≈1.354。按等熵关系求各压比下温度与音速，出口速度v=√(2Cp(T0−T))，密度由ρ=p/(RT)得，ṁ=ρAv。p_e=15 Bar得约3.42 kg/s、295 m/s；p_e=12 Bar得约3.48 kg/s、335 m/s，与A相符。",
+    "stance_label": "A"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：A\n\n理由：按等熵关系与能量方程计算，出口压力15 Bar时约得3.42 kg/s、295 m/s；12 Bar时约得3.48 kg/s、335 m/s，与A一致。",
+    "stance_label": "A"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

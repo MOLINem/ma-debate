@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:576",
+ "source": "theoremqa",
+ "answer_type": "numeric",
+ "question": "Let {N(t), t \\in [0, \\infty)} be a Poisson process with rate of $\\lambda = 4$. Find it covariance function $C_N(t1, t2) for t1, t2 \\in [0, \\infy)$. What is C_N(2, 4)?",
+ "choices": null,
+ "gold": "8",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "Let {N(t), t \\in [0, \\infty)} be a Poisson process with rate of $\\lambda = 4$. Find it covariance function $C_N(t1, t2) for t1, t2 \\in [0, \\infy)$. What is C_N(2, 4)?"
+}

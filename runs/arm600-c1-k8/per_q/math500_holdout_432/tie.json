@@ -1,0 +1,70 @@
+{
+ "qid": "math500:holdout:432",
+ "arm": "c1",
+ "k": 8,
+ "tie": true,
+ "tie_type": "T2",
+ "counts": [
+  {
+   "rep": "a - (-2)^{",
+   "n": 1,
+   "idxs": [
+    0
+   ]
+  },
+  {
+   "rep": null,
+   "n": 1,
+   "idxs": [
+    1
+   ]
+  },
+  {
+   "rep": null,
+   "n": 1,
+   "idxs": [
+    2
+   ]
+  },
+  {
+   "rep": null,
+   "n": 1,
+   "idxs": [
+    3
+   ]
+  },
+  {
+   "rep": null,
+   "n": 1,
+   "idxs": [
+    4
+   ]
+  },
+  {
+   "rep": null,
+   "n": 1,
+   "idxs": [
+    5
+   ]
+  },
+  {
+   "rep": null,
+   "n": 1,
+   "idxs": [
+    6
+   ]
+  },
+  {
+   "rep": null,
+   "n": 1,
+   "idxs": [
+    7
+   ]
+  }
+ ],
+ "equiv_merges": [],
+ "chosen": "a - (-2)^{",
+ "earliest_idx": 0,
+ "gold": "331",
+ "tie_contains_correct": false
+}

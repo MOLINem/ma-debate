@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:tax_accountant:17",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：D\n更换附属设施应扣减原值；共有经营性房产自营也征房产税；与地上相连的地下建筑应合并计算，不分别计税。出租地下建筑按出租地上房屋规定计征，D正确。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 286.0
+ },
+ {
+  "qid": "ceval:val:tax_accountant:17",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：D\n出租地下建筑按出租地上房屋规定计征房产税，符合规定；A更新价值应扣减原值，B共有经营性房产自营也应征税，C相连地下建筑应合并计算。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 278.0
+ },
+ {
+  "qid": "ceval:val:tax_accountant:17",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：D\n\n更换附属设施应扣减原值；共有经营性房产自营应征房产税；与地上相连的地下建筑应合并按地上规定计征，故仅D正确。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 268.0
+ },
+ {
+  "qid": "ceval:val:tax_accountant:17",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：D\n\n出租的地下建筑，按出租地上房屋建筑的规定计征房产税，符合规定。A错在应扣减原值；B共有经营性房产自营也应征；C应合并按地上房屋规定计征。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 286.0
+ },
+ {
+  "qid": "ceval:val:tax_accountant:17",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:tax_accountant:17",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:tax_accountant:17",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:tax_accountant:17",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

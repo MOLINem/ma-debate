@@ -1,0 +1,8 @@
+{"qid": "ceval:val:accountant:22", "arm": "c2", "slot": 0, "round": 2, "persona": "claude", "temp": 0.6, "raw": "答案：C\n反舞弊机制包括举报热线、舞弊调查与整改跟踪，属于对内部控制运行情况的监督评价，归入监控要素。", "extracted": "C", "extract": "answer_line", "wtok": 179.0}
+{"qid": "ceval:val:accountant:22", "arm": "c2", "slot": 1, "round": 2, "persona": "chatgpt", "temp": 0.7, "raw": "答案：C\n反舞弊机制包括舞弊风险识别、举报与调查、监督整改等，属于对内部控制运行持续监督评价的范畴，对应COSO的监控要素。", "extracted": "C", "extract": "answer_line", "wtok": 193.0}
+{"qid": "ceval:val:accountant:22", "arm": "c2", "slot": 2, "round": 2, "persona": "gemini", "temp": 0.8, "raw": "答案：D\n反舞弊机制需要举报热线、信息传递与沟通渠道，属于信息与沟通要素；COSO将其置于信息与沟通之下，而非监控或控制活动。", "extracted": "D", "extract": "answer_line", "wtok": 195.0}
+{"qid": "ceval:val:accountant:22", "arm": "c2", "slot": 3, "round": 2, "persona": "qwen", "temp": 0.9, "raw": "答案：D  \n反舞弊机制包括举报热线、信息传递与沟通渠道，属于信息与沟通要素，用于确保舞弊信息及时传达并处理。", "extracted": "D", "extract": "answer_line", "wtok": 183.0}
+{"qid": "ceval:val:accountant:22", "arm": "c2", "slot": 0, "round": 1, "persona": "claude", "temp": 0.6, "raw": "C", "extracted": "C", "extract": "generic", "wtok": 0.0}
+{"qid": "ceval:val:accountant:22", "arm": "c2", "slot": 1, "round": 1, "persona": "chatgpt", "temp": 0.7, "raw": "D", "extracted": "D", "extract": "generic", "wtok": 0.0}
+{"qid": "ceval:val:accountant:22", "arm": "c2", "slot": 2, "round": 1, "persona": "gemini", "temp": 0.8, "raw": "A", "extracted": "A", "extract": "generic", "wtok": 0.0}
+{"qid": "ceval:val:accountant:22", "arm": "c2", "slot": 3, "round": 1, "persona": "qwen", "temp": 0.9, "raw": "C", "extracted": "C", "extract": "generic", "wtok": 0.0}

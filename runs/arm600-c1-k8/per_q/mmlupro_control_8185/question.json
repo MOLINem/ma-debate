@@ -1,0 +1,21 @@
+{
+ "qid": "mmlupro:control:8185",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "Use Stoke's Theorem to evaluate $\\int_C \\vec{F} \\cdot d \\vec{r}$ where $\\vec{F} = z^2 \\vec{i} + y^2 \\vec{j} + x \\vec{k}$ and $C$ is the triangle with vertices (1,0,0), (0,1,0) and (0,0,1) with counter-clockwise rotation.",
+ "choices": [
+  "0.166",
+  "-1.000",
+  "-0.166",
+  "0.333",
+  "0.500",
+  "0.666",
+  "-0.333",
+  "-0.500",
+  "-0.666",
+  "1.000"
+ ],
+ "gold": "C",
+ "surface_domain": "math",
+ "rendered_prompt": "Use Stoke's Theorem to evaluate $\\int_C \\vec{F} \\cdot d \\vec{r}$ where $\\vec{F} = z^2 \\vec{i} + y^2 \\vec{j} + x \\vec{k}$ and $C$ is the triangle with vertices (1,0,0), (0,1,0) and (0,0,1) with counter-clockwise rotation.\n\n选项：\nA. 0.166\nB. -1.000\nC. -0.166\nD. 0.333\nE. 0.500\nF. 0.666\nG. -0.333\nH. -0.500\nI. -0.666\nJ. 1.000\n\n只回答选项字母，不要输出选项内容。"
+}

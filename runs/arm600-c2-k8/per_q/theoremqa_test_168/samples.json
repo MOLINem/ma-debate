@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "theoremqa:test:168",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：\\(\\log_2 13\\) 比特。\n\n理由：输入 \\(X\\) 均匀分布时，输出 \\(Y\\) 也均匀；且 \\(H(Y\\mid X)=1\\) 比特，故互信息为 \\(\\log_2 26-1=\\log_2 13\\)。该值达到容量上界 \\(H(Y)\\le\\log_2 26\\) 减去噪声熵 1，因此是容量。",
+  "extracted": "\\(\\log_2 13\\) 比特。",
+  "extract": "answer_line",
+  "wtok": 324.0
+ },
+ {
+  "qid": "theoremqa:test:168",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：\\(\\log_2 26-1\\) 比特。\n\n理由：该信道是循环对称的，输入均匀时输出也均匀；每个输出对应两个等概率输入，故后验熵为 1 比特。容量 \\(=\\log_2 26-1\\)。",
+  "extracted": "\\(\\log_2 26-1\\) 比特。",
+  "extract": "answer_line",
+  "wtok": 265.0
+ },
+ {
+  "qid": "theoremqa:test:168",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：\\(\\log_2 13\\) 比特。\n\n理由：这是26输入、26输出的循环对称信道，每输入等概率地映射到相邻两字母之一。输出均匀时可达容量；对每个输出 \\(y\\)，仅有 \\(y\\) 和前一字母两个等概率前驱，故后验不确定度为1比特，容量为 \\(\\log_2 26-1=\\log_2 13\\)。",
+  "extracted": "\\(\\log_2 13\\) 比特。",
+  "extract": "answer_line",
+  "wtok": 320.0
+ },
+ {
+  "qid": "theoremqa:test:168",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：\\(\\log_2 26-1\\)（约 3.700 比特）。\n\n理由：输出是输入与该周期移位噪声（0 或 1）的模 26 和；噪声熵为 1 比特，且输出均匀时输入与输出互信息为 \\(\\log_2 26-1\\)，可达容量。",
+  "extracted": "\\(\\log_2 26-1\\)（约 3.700 比特）。",
+  "extract": "answer_line",
+  "wtok": 290.0
+ },
+ {
+  "qid": "theoremqa:test:168",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "Alright, let's go through this carefully.\n\n---\n\nWe have a 26-key typewriter, each key corresponds to a letter \\(A, B, \\dots, Z\\).\n\nWhen a key is pressed:\n\n- With probability \\(1/2\\) it prints the intended letter.\n- With probability \\(1/2\\) it prints the *next* letter in the alphabet (wrapping around from Z to A).\n\nSo for example, pressing \"A\" outputs \"A\" or \"B\" with equal probability. Pressing \"Z\" outputs \"Z\" or \"A\" with equal probability.\n\nWe want the **channel capacity** in bits.\n\n---\n\n### Step 1 – Channel model\n\nThis is a discrete memoryless channel with:\n\n- Input alphabet: \\(X \\in \\{A, B, ..., Z\\}\\), size = 26\n- Output alphabet: \\(Y \\in \\{A, B, ..., Z\\}\\), size = 26\n\nFor each input \\(x_i\\), the output is either \\(x_i\\) or \\(x_{i+1}\\) (mod 26), each with probability 0.5.\n\nThe transition matrix \\(P(Y|X)\\) is circulant: each row has two 0.5 entries, the diagonal and the superdiagonal (with wrap-around).\n\n---\n\n### Step 2 – Symmetry\n\nThis channel is **symmetric** in the sense that all inputs have the same output distribution shape (just shifted). The capacity of a symmetric channel can be found when the input distribution achieving capacity is uniform.\n\nThe channel is also **weakly symmetric**: rows are permutations of each other, and columns are permutations of each other (each column sum = 1 since each output can come from two inputs with prob 0.5 each). Actually, let's check:\n\nColumn sums: For a given \\(y\\), it can come from \\(x = y\\) (prob 0.5) or \\(x = y-1\\) (prob 0.5). So each column sum = 1. Yes.\n\nFor weakly symmetric channels, capacity is:\n\n\\[\nC = \\log_2 |Y| - \\log_2(\\text{?}) \n\\]\nWait—better to recall: For symmetric channels (where rows are permutations and column sums are equal), capacity is achieved by uniform input, and:\n\n\\[\nC = \\log_2 |Y| - H(\\text{row distribution})\n\\]\nwhere \\(H\\) is entropy of the conditional output distribution given any input.\n\n---\n\n### Step 3 – Row entropy\n\nFor a given input, the output distribution is: two outcomes, each with probability 0.5. Entropy:\n\n\\[\nH(\\text{row}) = -\\left( \\frac12 \\log_2 \\frac12 + \\frac12 \\log_2 \\frac12 \\right) = 1 \\text{ bit}.\n\\]\n\n---\n\n### Step 4 – Capacity formula\n\nFor symmetric channel:\n\n\\[\nC = \\log_2 26 - 1.\n\\]\n\nSince \\(\\log_2 26 \\approx 4.70044\\),\n\n\\[\nC \\approx 4.70044 - 1 = 3.70044 \\text{ bits}.\n\\]\n\n---\n\n### Step 5 – Check reasoning\n\nUniform input over 26 letters gives output distribution uniform over 26 letters? Let’s check:\n\nIf \\(X\\) uniform, \\(P(Y=y) = 0.5 \\cdot P(X=y) + 0.5 \\cdot P(X=y-1) = 0.5\\cdot(1/26) + 0.5\\cdot(1/26) = 1/26\\). Yes, uniform.\n\nSo \\(H(Y) = \\log_2 26\\).\n\n\\(H(Y|X) = 1\\) bit for any \\(X\\).\n\nThus mutual information:\n\n\\[\nI(X;Y) = H(Y) - H(Y|X) = \\log_2 26 - 1.\n\\]\n\nThis is achievable with uniform input, and by symmetry it’s the maximum.\n\n---\n\n**Final answer**:\n\n\\[\n\\boxed{\\log_2 26 - 1}\n\\]\nThat’s approximately \\(3.70\\) bits.",
+  "extracted": "\\log_2 26 - 1",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:168",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "Alright, let’s carefully work through this problem step by step.\n\n---\n\nWe have a **26-key typewriter** where pressing a key prints:\n\n- The intended letter with probability \\( \\frac12 \\)\n- The *next* letter in the alphabet (cyclically) with probability \\( \\frac12 \\)\n\nSo, if the intended letter is \\( X \\), the output is either \\( X \\) or \\( X+1 \\) (mod 26).\n\nWe want the **capacity** of this channel in **bits**.\n\n---\n\n## Step 1 – Understanding the channel\n\nThis is a **discrete memoryless channel** with input alphabet size 26, output alphabet size 26.\n\nFor each input \\( i \\), the output is either \\( i \\) or \\( i+1 \\) (mod 26), each with probability 0.5.\n\nLet’s define:\n\nInput: \\( X \\in \\{0, 1, ..., 25\\} \\)  \nOutput: \\( Y \\in \\{0, 1, ..., 25\\} \\)\n\nThe transition probabilities:\n\n\\[\nP(Y = j | X = i) = \n\\begin{cases}\n0.5 & \\text{if } j = i \\\\\n0.5 & \\text{if } j = (i+1) \\bmod 26 \\\\\n0 & \\text{otherwise}\n\\end{cases}\n\\]\n\n---\n\n## Step 2 – Check for symmetry\n\nThis channel is **symmetric** in the sense that each input has the same output distribution structure (just shifted). Also, the channel is **weakly symmetric** (each row is a permutation of the same set of probabilities).\n\nIn such symmetric channels, the **capacity-achieving input distribution** is uniform.\n\nSo \\( P(X = i) = \\frac{1}{26} \\) for all \\( i \\).\n\n---\n\n## Step 3 – Compute mutual information for uniform input\n\nCapacity \\( C = \\max_{p(x)} I(X;Y) \\). With uniform input, \\( H(X) = \\log_2 26 \\).\n\nWe need \\( H(Y|X) \\) and \\( H(Y) \\).\n\n---\n\n### Step 3.1 – \\( H(Y|X) \\)\n\nGiven \\( X \\), \\( Y \\) has two possible values each with probability 0.5.\n\nSo:\n\\[\nH(Y|X=i) = 1 \\text{ bit}\n\\]\nfor every \\( i \\).\n\nThus:\n\\[\nH(Y|X) = 1 \\text{ bit}.\n\\]\n\n---\n\n### Step 3.2 – \\( H(Y) \\)\n\nWith uniform input, the distribution of \\( Y \\):\n\nFor a given \\( j \\), \\( Y = j \\) can happen if:\n\n- \\( X = j \\) (prob 0.5 given \\( X=j \\))\n- \\( X = j-1 \\) (prob 0.5 given \\( X=j-1 \\))\n\nSince \\( X \\) is uniform (prob \\( 1/26 \\) each), we have:\n\n\\[\nP(Y = j) = \\frac12 \\cdot \\frac{1}{26} + \\frac12 \\cdot \\frac{1}{26} = \\frac{1}{26}.\n\\]\n\nSo \\( Y \\) is also uniform over 26 symbols.\n\nThus:\n\\[\nH(Y) = \\log_2 26.\n\\]\n\n---\n\n### Step 3.3 – Mutual information\n\n\\[\nI(X;Y) = H(Y) - H(Y|X) = \\log_2 26 - 1.\n\\]\n\nNumerically:\n\\[\n\\log_2 26 \\approx 4.70044\n\\]\nSo:\n\\[\nI \\approx 4.70044 - 1 = 3.70044 \\text{ bits}.\n\\]\n\n---\n\n## Step 4 – Verify capacity is achieved by uniform input\n\nBecause the channel is symmetric, uniform input is optimal, so capacity is indeed:\n\n\\[\nC = \\log_2 26 - 1 \\ \\text{bits}.\n\\]\n\nWe can also note:\n\\[\n\\log_2 26 - 1 = \\log_2 26 - \\log_2 2 = \\log_2 13.\n\\]\nIndeed:\n\\[\n\\log_2 13 \\approx 3.70044.\n\\]\n\n---\n\n## Step 5 – Final answer\n\n\\[\n\\boxed{\\log_2 13}\n\\]\nThat’s the capacity in bits.",
+  "extracted": "\\log_2 13",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:168",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "Alright, let's go step-by-step.\n\n---\n\nWe have a channel with **26 input symbols** (A–Z).\n\nWhen you press a key for a certain letter, the output is either:\n- that same letter, or\n- the next letter in the alphabet (cyclically: Z → A),\n\neach with probability \\( \\frac12 \\).\n\nSo, for input \\( X \\), the output \\( Y \\) is either \\( X \\) or \\( X+1 \\pmod{26} \\) (where we treat letters as 0–25 for convenience), each with probability \\( 1/2 \\).\n\n---\n\n### Step 1 – Recognize the channel type\nThis is a **discrete memoryless channel** with 26 inputs and 26 outputs. For each input, there are only 2 possible outputs, equally likely.\n\nThe channel is symmetric in a certain sense: each input has the same uncertainty pattern, but the outputs are not fully symmetric in the sense of a completely symmetric channel matrix—still, it’s **weakly symmetric** (each row is a permutation of the same set of probabilities, and each column is too).\n\nLet’s check: Each row has two probabilities \\(1/2\\) and the rest 0. Each column also has two \\(1/2\\) entries and rest 0 (because \\(Y\\) can come from \\(X=Y\\) or \\(X=Y-1\\) mod 26). Yes, it is symmetric in the sense that each row is a permutation of any other, and each column is a permutation of any other.\n\n---\n\n### Step 2 – Capacity formula for weakly symmetric channels\nFor a weakly symmetric channel, the capacity is:\n\n\\[\nC = \\log_2 |Y| - H(\\text{row distribution})\n\\]\n\nHere, \\(|Y| = 26\\), and the row distribution is \\((\\frac12, \\frac12)\\), which has entropy \\(H = 1\\) bit.\n\nSo:\n\n\\[\nC = \\log_2 26 - 1\n\\]\n\n---\n\n### Step 3 – Compute the value\n\\(\\log_2 26 \\approx 4.70044\\).\n\nSo:\n\n\\[\nC \\approx 4.70044 - 1 = 3.70044 \\ \\text{bits}.\n\\]\n\n---\n\n### Step 4 – Interpretation\nThe capacity comes out to \\(\\log_2 26 - 1\\) bits per channel use. That makes sense: the output alphabet size is 26 (max entropy \\(\\log_2 26\\)), but the noise reduces it by exactly 1 bit because each input leads to 2 equally likely outputs.\n\n---\n\n\\[\n\\boxed{\\log_2 26 - 1}\n\\]",
+  "extracted": "\\log_2 26 - 1",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:168",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "Let’s go through it step by step.\n\n---\n\nWe have a **26-key typewriter** where each key press for a letter can produce:\n\n- That letter itself\n- Or the *next* letter in the alphabet (with wrap-around: Z → A)\n\nEach occurs with probability \\(1/2\\).\n\nSo this is a **discrete memoryless channel** with:\n\n- Input alphabet: \\(X \\in \\{A, B, ..., Z\\}\\) (size 26)\n- Output alphabet: \\(Y \\in \\{A, B, ..., Z\\}\\) (size 26)\n- Transition probabilities: \\(P(Y = x | X = x) = 0.5\\), \\(P(Y = x+1 | X = x) = 0.5\\) (mod 26)\n\nWe want the **channel capacity** in bits.\n\n---\n\n## 1. Recognizing the channel type\n\nThis is a **cyclically symmetric channel** — for each input, the output is either the input or its immediate successor with equal probability.\n\nIt is also a **unifilar** channel with deterministic + noise structure. Given output and input relationship, one can think of it as:\n\nFrom input \\(X\\), we can go to output \\(Y = X\\) or \\(Y = X+1\\). Because of cyclic symmetry, there’s no difference between letters, so capacity achieving input distribution should be uniform.\n\n---\n\n## 2. Check if uniform input is optimal\n\nFor symmetric channels (under a group action that is transitive on inputs and outputs), **uniform input** is capacity-achieving. This channel has a cyclic symmetry — shifting both input and output letters by the same amount leaves the channel unchanged. That means the capacity-achieving distribution is uniform over inputs.\n\nSo let \\(X\\) be uniform over 26 letters.\n\n---\n\n## 3. Compute mutual information for uniform \\(X\\)\n\nLet’s compute \\(H(Y)\\) and \\(H(Y|X)\\):\n\n- Given \\(X = x\\), \\(Y\\) is equally likely \\(x\\) or \\(x+1\\), so \\(H(Y|X) = 1\\) bit (since it’s a fair binary choice).\n- With \\(X\\) uniform, \\(Y\\) is also uniform (by symmetry): each output is equally likely, probability 1/26.\n\nThus \\(H(Y) = \\log_2 26\\) bits.\n\nMutual information:\n\n\\[\nI(X;Y) = H(Y) - H(Y|X) = \\log_2 26 - 1\n\\]\n\n---\n\n## 4. Numerical value\n\n\\(\\log_2 26 \\approx 4.70044\\).\n\nSo:\n\n\\[\nI \\approx 4.70044 - 1 = 3.70044 \\text{ bits}.\n\\]\n\n---\n\n## 5. Check if capacity could be higher with non-uniform input\n\nSince the channel is symmetric and the uniform distribution achieves the maximum for symmetric channels, we can conclude:\n\n\\[\nC = \\log_2 26 - 1 \\ \\text{bits}.\n\\]\n\nThat’s exact.\n\n---\n\n\\[\n\\boxed{\\log_2 26 - 1}\n\\]",
+  "extracted": "\\log_2 26 - 1",
+  "extract": "boxed",
+  "wtok": 0.0
+ }
+]

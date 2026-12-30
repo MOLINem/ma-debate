@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:1976",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：E\n\n护士目睹外科医生销毁术后X光片，属于与案件相关的间接证据（可能显示对己不利证据的销毁意识），具有相关性。其证明力大小应由陪审团判断，而非由法官预先排除。",
+  "extracted": "E",
+  "extract": "answer_line",
+  "wtok": 536.0
+ },
+ {
+  "qid": "mmlupro:control:1976",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：E\n\n护士亲眼目睹外科医生销毁术后X光片，属相关性证据（涉及可能的不利证据销毁，可支持过失与损害赔偿主张），并非传闻或附带事项。其证明力与偏见之权衡不致使证据被排除，应由陪审团评定其证明分量。",
+  "extracted": "E",
+  "extract": "answer_line",
+  "wtok": 558.0
+ },
+ {
+  "qid": "mmlupro:control:1976",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：E\n\n证据相关性：故意销毁术后X光片可推断该证据对其不利，与过失争议相关；属间接证据，可采，证明力由陪审团衡量。",
+  "extracted": "E",
+  "extract": "answer_line",
+  "wtok": 516.0
+ },
+ {
+  "qid": "mmlupro:control:1976",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：E\n\n证据显示一方故意毁坏与争点相关的证据，可作不利推定，具有相关性；是否故意及证明力大小属陪审团判断，故可采纳，由陪审团衡量其分量。",
+  "extracted": "E",
+  "extract": "answer_line",
+  "wtok": 530.0
+ },
+ {
+  "qid": "mmlupro:control:1976",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "E",
+  "extracted": "E",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:1976",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "E",
+  "extracted": "E",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:1976",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "E",
+  "extracted": "E",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:1976",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "E",
+  "extracted": "E",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

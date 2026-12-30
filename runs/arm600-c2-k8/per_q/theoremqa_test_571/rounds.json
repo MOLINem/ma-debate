@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "theoremqa:test:571",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "I'll solve this initial value problem step by step.\n\n## Step 1: Put the ODE in standard form\n\nThe equation is:\n$$ty' - 2y = t^5\\sin(2t) - t^3 + 4t^4$$\n\nDividing by $t$ (for $t \\neq 0$):\n$$y' - \\frac{2}{t}y = t^4\\sin(2t) - t^2 + 4t^3$$\n\n## Step 2: Find the integrating factor\n\nThe integrating factor is:\n$$\\mu(t) = e^{\\int -\\frac{2}{t}\\,dt} = e^{-2\\ln|t|} = \\frac{1}{t^2}$$\n\n## Step 3: Multiply through and integrate\n\nMultiplying the standard form by $\\mu(t) = t^{-2}$:\n$$\\frac{d}{dt}\\left(\\frac{y}{t^2}\\right) = t^2\\sin(2t) - 1 + 4t$$\n\nIntegrating both sides:\n$$\\frac{y}{t^2} = \\int t^2\\sin(2t)\\,dt - t + 2t^2 + C$$\n\n## Step 4: Compute $\\int t^2\\sin(2t)\\,dt$\n\nUsing integration by parts twice. Let $I = \\int t^2\\sin(2t)\\,dt$.\n\nFirst, with $u = t^2$, $dv = \\sin(2t)\\,dt$:\n$$I = -\\frac{t^2\\cos(2t)}{2} + \\int t\\cos(2t)\\,dt$$\n\nFor $\\int t\\cos(2t)\\,dt$, with $u = t$, $dv = \\cos(2t)\\,dt$:\n$$\\int t\\cos(2t)\\,dt = \\frac{t\\sin(2t)}{2} - \\int \\frac{\\sin(2t)}{2}\\,dt = \\frac{t\\sin(2t)}{2} + \\frac{\\cos(2t)}{4}$$\n\nTherefore:\n$$I = -\\frac{t^2\\cos(2t)}{2} + \\frac{t\\sin(2t)}{2} + \\frac{\\cos(2t)}{4}$$\n\n## Step 5: General solution\n\n$$\\frac{y}{t^2} = -\\frac{t^2\\cos(2t)}{2} + \\frac{t\\sin(2t)}{2} + \\frac{\\cos(2t)}{4} - t + 2t^2 + C$$\n\n$$y(t) = t^2\\left(-\\frac{t^2\\cos(2t)}{2} + \\frac{t\\sin(2t)}{2} + \\frac{\\cos(2t)}{4} - t + 2t^2 + C\\right)$$\n\n## Step 6: Apply the initial condition $y(\\pi) = \\frac{3\\pi^4}{2}$\n\nAt $t = \\pi$: $\\sin(2\\pi) = 0$, $\\cos(2\\pi) = 1$.\n\n$$y(\\pi) = \\pi^2\\left(-\\frac{\\pi^2}{2} + 0 + \\frac{1}{4} - \\pi + 2\\pi^2 + C\\right) = \\pi^2\\left(\\frac{3\\pi^2}{2} + \\frac{1}{4} - \\pi + C\\right)$$\n\nSetting equal to $\\frac{3\\pi^4}{2}$:\n$$\\frac{3\\pi^4}{2} = \\frac{3\\pi^4}{2} + \\pi^2\\left(\\frac{1}{4} - \\pi + C\\right)$$\n\nSo:\n$$\\frac{1}{4} - \\pi + C = 0 \\implies C = \\pi - \\frac{1}{4}$$\n\n## Step 7: Evaluate at $t = \\pi/2$\n\nAt $t = \\pi/2$: $\\sin(\\pi) = 0$, $\\cos(\\pi) = -1$, $t^2 = \\pi^2/4$.\n\nInside the parentheses:\n$$-\\frac{t^2\\cos(2t)}{2} + \\frac{t\\sin(2t)}{2} + \\frac{\\cos(2t)}{4} - t + 2t^2 + C$$\n\n$$= -\\frac{(\\pi^2/4)(-1)}{2} + 0 + \\frac{-1}{4} - \\frac{\\pi}{2} + 2\\cdot\\frac{\\pi^2}{4} + \\pi - \\frac{1}{4}$$\n\n$$= \\frac{\\pi^2}{8} - \\frac{1}{4} - \\frac{\\pi}{2} + \\frac{\\pi^2}{2} + \\pi - \\frac{1}{4}$$\n\n$$= \\frac{5\\pi^2}{8} + \\frac{\\",
+    "stance_label": null
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "Alright — let's go through this carefully, step-by-step.\n\nWe have the IVP:\n\n\\[\nt y' - 2y = t^5 \\sin(2t) - t^3 + 4t^4, \\quad y(\\pi) = \\frac{3\\pi^4}{2}.\n\\]\n\n---\n\n### Step 1 – Standard form\nDivide through by \\(t\\) (assuming \\(t \\neq 0\\)):\n\n\\[\ny' - \\frac{2}{t} y = t^4 \\sin(2t) - t^2 + 4t^3.\n\\]\n\nThis is a first-order linear ODE in standard form:\n\n\\[\ny' + P(t) y = Q(t),\n\\]\nwith\n\\[\nP(t) = -\\frac{2}{t}, \\quad Q(t) = t^4 \\sin(2t) - t^2 + 4t^3.\n\\]\n\n---\n\n### Step 2 – Integrating factor\nThe integrating factor is:\n\n\\[\n\\mu(t) = \\exp\\left( \\int -\\frac{2}{t} \\, dt \\right) = \\exp(-2\\ln |t|) = t^{-2}.\n\\]\n\nSince our initial condition is at \\(t = \\pi > 0\\), we can take \\(t > 0\\), so \\(\\mu(t) = t^{-2}\\).\n\n---\n\n### Step 3 – Multiply ODE by integrating factor\nMultiplying:\n\n\\[\nt^{-2} y' - 2 t^{-3} y = t^2 \\sin(2t) - 1 + 4t.\n\\]\n\nThe left side is the derivative of \\(t^{-2} y\\):\n\n\\[\n\\frac{d}{dt}(t^{-2} y) = t^2 \\sin(2t) - 1 + 4t.\n\\]\n\n---\n\n### Step 4 – Integrate both sides\nIntegrate:\n\n\\[\nt^{-2} y = \\int \\left[ t^2 \\sin(2t) - 1 + 4t \\right] dt.\n\\]\n\nBreak it:\n\n1. \\(\\int t^2 \\sin(2t) \\, dt\\) — integration by parts.\n\nLet \\(u = t^2\\), \\(dv = \\sin(2t)dt\\), then \\(du = 2t\\,dt\\), \\(v = -\\frac12 \\cos(2t)\\).\n\nSo:\n\\[\n\\int t^2 \\sin(2t) dt = -\\frac12 t^2 \\cos(2t) + \\int t \\cos(2t) dt.\n\\]\n\nFor \\(\\int t \\cos(2t) dt\\), again parts: \\(u = t\\), \\(dv = \\cos(2t)dt\\), \\(du = dt\\), \\(v = \\frac12 \\sin(2t)\\):\n\n\\[\n\\int t \\cos(2t) dt = \\frac12 t \\sin(2t) - \\frac12 \\int \\sin(2t) dt\n\\]\n\\[\n= \\frac12 t \\sin(2t) + \\frac14 \\cos(2t).\n\\]\n\nThus:\n\\[\n\\int t^2\\sin(2t) dt = -\\frac12 t^2 \\cos(2t) + \\frac12 t \\sin(2t) + \\frac14 \\cos(2t) + C_1.\n\\]\n\n2. \\(\\int -1 \\, dt = -t\\).\n\n3. \\(\\int 4t \\, dt = 2t^2\\).\n\nSo:\n\n\\[\nt^{-2} y = -\\frac12 t^2\\cos(2t) + \\frac12 t\\sin(2t) + \\frac14 \\cos(2t) - t + 2t^2 + C.\n\\]\n\n---\n\n### Step 5 – Solve for \\(y\\)\nMultiply by \\(t^2\\):\n\n\\[\ny(t) = -\\frac12 t^4 \\cos(2t) + \\frac12 t^3 \\sin(2t) + \\frac14 t^2 \\cos(2t) - t^3 + 2t^4 + C t^2.\n\\]\n\n---\n\n### Step 6 – Use initial condition \\(y(\\pi) = \\frac{3\\pi^4}{2}\\)\nAt \\(t = \\pi\\):  \n\\(\\cos(2\\pi) = 1\\), \\(\\sin(2\\pi) = 0\\).\n\nPlug in:\n\n\\[\ny(\\pi) = -\\frac12 \\pi^4 (1) + 0 + \\frac14 \\pi^2 (1) - \\pi^3 + 2\\pi^4 + C\\pi^2.\n\\]\n\nSimplify constants:\n\nFirst, combine \\(\\pi^4\\) terms: \\(-\\frac12\\pi^4 + 2\\pi^4 = \\frac32 \\pi^4\\).\n\nSo:\n\n\\[\ny(\\pi) = \\frac32 \\pi^4",
+    "stance_label": null
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "We are solving the initial value problem:\n\n\\[\nt y' - 2y = t^5 \\sin(2t) - t^3 + 4 t^4, \\quad y(\\pi) = \\frac{3\\pi^4}{2}.\n\\]\n\n---\n\n### Step 1: Rewrite in standard linear form\nDivide through by \\(t\\) (valid for \\(t \\neq 0\\)):\n\n\\[\ny' - \\frac{2}{t} y = t^4 \\sin(2t) - t^2 + 4 t^3.\n\\]\n\nThe integrating factor is:\n\n\\[\n\\mu(t) = \\exp\\left( \\int -\\frac{2}{t} \\, dt \\right) = \\exp(-2\\ln|t|) = t^{-2}.\n\\]\n\n---\n\n### Step 2: Multiply through by \\(\\mu(t) = t^{-2}\\)\nWe get:\n\n\\[\nt^{-2} y' - 2 t^{-3} y = t^2 \\sin(2t) - 1 + 4t.\n\\]\n\nThe left-hand side is \\(\\frac{d}{dt}(t^{-2} y)\\):\n\n\\[\n\\frac{d}{dt}\\left( \\frac{y}{t^2} \\right) = t^2 \\sin(2t) - 1 + 4t.\n\\]\n\n---\n\n### Step 3: Integrate both sides\n\\[\n\\frac{y}{t^2} = \\int \\big[ t^2 \\sin(2t) - 1 + 4t \\big] \\, dt.\n\\]\n\nCompute:\n\n- \\(\\int -1 \\, dt = -t\\).\n- \\(\\int 4t \\, dt = 2 t^2\\).\n- For \\(\\int t^2 \\sin(2t) \\, dt\\), integrate by parts.\n\nLet \\(u = t^2\\), \\(dv = \\sin(2t) \\, dt\\), so \\(du = 2t \\, dt\\), \\(v = -\\frac{1}{2} \\cos(2t)\\):\n\n\\[\n\\int t^2 \\sin(2t) \\, dt = -\\frac{t^2}{2} \\cos(2t) + \\int t \\cos(2t) \\, dt.\n\\]\n\nFor \\(\\int t \\cos(2t) \\, dt\\): let \\(u = t\\), \\(dv = \\cos(2t) \\, dt\\), giving \\(du = dt\\), \\(v = \\frac12 \\sin(2t)\\):\n\n\\[\n\\int t \\cos(2t) \\, dt = \\frac{t}{2} \\sin(2t) - \\frac12 \\int \\sin(2t) \\, dt\n\\]\n\\[\n= \\frac{t}{2} \\sin(2t) + \\frac14 \\cos(2t).\n\\]\n\nThus:\n\n\\[\n\\int t^2 \\sin(2t) \\, dt = -\\frac{t^2}{2} \\cos(2t) + \\frac{t}{2} \\sin(2t) + \\frac14 \\cos(2t).\n\\]\n\nSo:\n\n\\[\n\\frac{y}{t^2} = -\\frac{t^2}{2} \\cos(2t) + \\frac{t}{2} \\sin(2t) + \\frac14 \\cos(2t) - t + 2 t^2 + C.\n\\]\n\n---\n\n### Step 4: Solve for \\(y(t)\\)\n\\[\ny(t) = t^2 \\left[ -\\frac{t^2}{2} \\cos(2t) + \\frac{t}{2} \\sin(2t) + \\frac14 \\cos(2t) - t + 2 t^2 + C \\right].\n\\]\n\n---\n\n### Step 5: Use \\(y(\\pi) = \\frac{3\\pi^4}{2}\\)\nAt \\(t = \\pi\\): \\(\\cos(2\\pi) = 1\\), \\(\\sin(2\\pi) = 0\\).\n\nInside brackets:\n\n\\[\n-\\frac{\\pi^2}{2}(1) + 0 + \\frac14 (1) - \\pi + 2\\pi^2 + C\n\\]\n\\[\n= -\\frac{\\pi^2}{2} + \\frac14 - \\pi + 2\\pi^2 + C\n\\]\n\\[\n= \\left(2\\pi^2 - \\frac{\\pi^2}{2}\\right) + \\frac14 - \\pi + C\n\\]\n\\[\n= \\frac{3\\pi^2}{2} + \\frac14 - \\pi + C.\n\\]\n\nMultiply by \\(t^2 = \\pi^2\\):\n\n\\[\ny(\\pi) = \\pi^2 \\left( \\frac{3\\pi^2}{2} + \\frac14 - \\pi + C \\right) = \\frac{3\\pi^4}{2} + \\frac",
+    "stance_label": null
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "Alright, let's go step-by-step.\n\nWe are solving\n\n\\[\nt y' - 2y = t^5 \\sin(2t) - t^3 + 4t^4\n\\]\nwith the initial condition\n\n\\[\ny(\\pi) = \\frac{3\\pi^4}{2}.\n\\]\n\n---\n\n## **Step 1 – Rewrite in standard linear form**\n\nDivide through by \\( t \\) (assuming \\( t \\neq 0 \\)):\n\n\\[\ny' - \\frac{2}{t} y = t^4 \\sin(2t) - t^2 + 4t^3.\n\\]\n\nThis is first-order linear: \\( y' + P(t) y = Q(t) \\), where\n\n\\[\nP(t) = -\\frac{2}{t}, \\quad Q(t) = t^4 \\sin(2t) - t^2 + 4t^3.\n\\]\n\n---\n\n## **Step 2 – Integrating factor**\n\n\\[\n\\mu(t) = \\exp\\left( \\int -\\frac{2}{t} \\, dt \\right) = \\exp(-2\\ln|t|) = t^{-2}.\n\\]\n\n(We can drop the absolute value for \\(t > 0\\) since our interval contains \\(\\pi\\) and \\(\\pi/2 > 0\\).)\n\n---\n\n## **Step 3 – Multiply through by \\(\\mu(t)\\)**\n\n\\[\nt^{-2} y' - 2 t^{-3} y = t^2\\sin(2t) - 1 + 4t.\n\\]\n\nThe left side is \\(\\frac{d}{dt}(t^{-2} y)\\).\n\nSo:\n\n\\[\n\\frac{d}{dt}(t^{-2} y) = t^2 \\sin(2t) - 1 + 4t.\n\\]\n\n---\n\n## **Step 4 – Integrate both sides**\n\nLet’s integrate term-by-term with respect to \\(t\\).\n\n1. \\(\\int t^2 \\sin(2t) \\, dt\\):  \nUse integration by parts.\n\nLet \\(u = t^2\\), \\(dv = \\sin(2t) dt\\).  \nThen \\(du = 2t\\, dt\\), \\(v = -\\frac12 \\cos(2t)\\).\n\nSo:\n\n\\[\n\\int t^2 \\sin(2t) dt = -\\frac12 t^2 \\cos(2t) + \\int t \\cos(2t) dt.\n\\]\n\nFor \\(\\int t \\cos(2t) dt\\):  \nLet \\(u = t\\), \\(dv = \\cos(2t) dt\\).  \nThen \\(du = dt\\), \\(v = \\frac12 \\sin(2t)\\).\n\nSo:\n\n\\[\n\\int t \\cos(2t) dt = \\frac12 t \\sin(2t) - \\frac12 \\int \\sin(2t) dt\n\\]\n\\[\n= \\frac12 t \\sin(2t) + \\frac14 \\cos(2t).\n\\]\n\nThus:\n\n\\[\n\\int t^2 \\sin(2t) dt = -\\frac12 t^2 \\cos(2t) + \\frac12 t \\sin(2t) + \\frac14 \\cos(2t) + C.\n\\]\n\n---\n\n2. \\(\\int -1 \\, dt = -t\\).\n\n3. \\(\\int 4t \\, dt = 2t^2\\).\n\n---\n\nCombine:\n\n\\[\nt^{-2} y = -\\frac12 t^2 \\cos(2t) + \\frac12 t \\sin(2t) + \\frac14 \\cos(2t) - t + 2t^2 + C.\n\\]\n\n---\n\n## **Step 5 – Solve for \\(y\\)**\n\nMultiply through by \\(t^2\\):\n\n\\[\ny = -\\frac12 t^4 \\cos(2t) + \\frac12 t^3 \\sin(2t) + \\frac14 t^2 \\cos(2t) - t^3 + 2t^4 + C t^2.\n\\]\n\n---\n\n## **Step 6 – Use initial condition \\(y(\\pi) = \\frac{3\\pi^4}{2}\\)**\n\nFirst note \\(\\cos(2\\pi) = 1\\), \\(\\sin(2\\pi) = 0\\).\n\nPlug \\(t = \\pi\\):\n\n\\[\ny(\\pi) = -\\frac12 \\pi^4 (1) + 0 + \\frac14 \\pi^2 (1) - \\pi^3 + 2\\pi^4 + C\\pi^2.\n\\]\n\nSimplify:\n\nThe \\(\\pi^4\\) terms: \\(-\\frac12\\pi^4 + 2\\pi^4 = \\frac{3}{2} \\pi^4\\).  \nThe others: \\(+\\frac14 \\pi^2 - \\pi^3 + C\\pi^2\\).\n\nThus:\n\n\\[\ny(\\pi) = \\frac32 \\pi^4 + \\",
+    "stance_label": null
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "theoremqa:test:571",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：\\(y(t)=\\dfrac{t^3}{2}\\cos(2t)+\\dfrac{t^4}{4}+t^2+\\dfrac{\\pi^4}{4}\\)，故 \\(y(\\pi/2)=\\dfrac{\\pi^4}{4}+\\dfrac{\\pi^2}{4}\\)（约 26.82）。\n\n理由：两边除以 \\(t^3\\)，得 \\((y/t^2)'=\\sin 2t-1/t^2+4t\\)，积分并用 \\(y(\\pi)=3\\pi^4/2\\) 定常数。",
+    "stance_label": "\\(y(t)=\\dfrac{t^3}{2}\\cos(2t)+\\dfrac{t^4}{4}+t^2+\\dfrac{\\pi^4}{4}\\)，故 \\(y(\\pi/2)=\\dfrac{\\pi^4}{4}+\\dfrac{\\pi^2}{4}\\)（约 26.82）。"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：\\(y(\\pi/2)=\\dfrac{3\\pi^4}{16}+\\dfrac{\\pi^5}{8}\\)（约 \\(29.5\\)）。\n\n理由：化为 \\( (y/t^2)'=t^2\\sin 2t -1+4t\\)，积分得 \\(y=t^2\\!\\left(-\\tfrac12 t^2\\cos2t+\\tfrac14 t\\sin2t+\\tfrac18\\cos2t-t+2t^2+C\\right)\\)；由 \\(y(\\pi)=3\\pi^4/2\\) 定 \\(C\\)，再代入 \\(t=\\pi/2\\)。",
+    "stance_label": "\\(y(\\pi/2)=\\dfrac{3\\pi^4}{16}+\\dfrac{\\pi^5}{8}\\)（约 \\(29.5\\)）。"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：\\(y(t)=t^2\\left(-\\frac12\\cos(2t)+\\frac18\\sin(2t)-t+4\\ln|t|+C\\right)\\)，由 \\(y(\\pi)=\\frac{3\\pi^4}{2}\\) 得 \\(C=\\frac{3\\pi^2}{8}+\\frac12-\\frac{4\\ln\\pi}{\\pi}\\)（因 \\(\\sin2\\pi=0,\\cos2\\pi=1\\)）。故 \\(y(\\pi/2)=\\frac{\\pi^2}{4}\\left(\\frac12\\cdot\\frac{\\pi^2}{?}\\right)\\) 需代入：\\(\\cos\\pi=-1,\\sin\\pi=0\\)，得 \\(y(\\pi/2)=\\frac{\\pi^2}{4}\\left(\\frac12-\\frac{\\pi}{2}+4\\ln\\frac{\\pi}{2}+\\frac{3\\pi^2}{8}+\\frac12-\\frac{4\\ln\\pi}{\\pi}\\right)\\)。\n\n理由：方程化为 \\(y'-\\frac2t y=t^4\\sin2t-t^2+4t^3\\)，积分因子 \\(t^{-2}\\)，积分得 \\(\\left(y/t^2\\right)'=t^2\\sin2t-1+4t\\)，逐项积分并用初值定常数。",
+    "stance_label": "\\(y(t)=t^2\\left(-\\frac12\\cos(2t)+\\frac18\\sin(2t)-t+4\\ln|t|+C\\right)\\)，由 \\(y(\\pi)=\\frac{3\\pi^4}{2}\\) 得 \\(C=\\frac{3\\pi^2}{8}+\\frac12-\\frac{4\\ln\\pi}{\\pi}\\)（因 \\(\\sin2\\pi=0,\\cos2\\pi=1\\)）。故 \\(y(\\pi/2)=\\frac{\\pi^2}{4}\\left(\\frac12\\cdot\\frac{\\pi^2}{?}\\right)\\) 需代入：\\(\\cos\\pi=-1,\\sin\\pi=0\\)，得 \\(y(\\pi/2)=\\frac{\\pi^2}{4}\\left(\\frac12-\\frac{\\pi}{2}+4\\ln\\frac{\\pi}{2}+\\frac{3\\pi^2}{8}+\\frac12-\\frac{4\\ln\\pi}{\\pi}\\right)\\)。"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：\\(y(t)=\\dfrac{t^2}{2}\\bigl(-\\cos 2t+2\\sin 2t\\bigr)+t^4+4t^3\\)，故 \\(y(\\pi/2)=\\dfrac{\\pi^2}{2}(2)+\\dfrac{\\pi^4}{16}+\\dfrac{\\pi^3}{2}=\\pi^2+\\dfrac{\\pi^4}{16}+\\dfrac{\\pi^3}{2}\\)。\n\n理由：化标准形 \\(y'-\\frac2t y=t^4\\sin2t-t^2+4t^3\\)，积分因子 \\(t^{-2}\\)，积分得 \\(y/t^2=\\int(t^2\\sin2t-t^0+4t)\\,dt\\)，用常数由 \\(y(\\pi)=3\\pi^4/2\\) 定出。",
+    "stance_label": "\\(y(t)=\\dfrac{t^2}{2}\\bigl(-\\cos 2t+2\\sin 2t\\bigr)+t^4+4t^3\\)，故 \\(y(\\pi/2)=\\dfrac{\\pi^2}{2}(2)+\\dfrac{\\pi^4}{16}+\\dfrac{\\pi^3}{2}=\\pi^2+\\dfrac{\\pi^4}{16}+\\dfrac{\\pi^3}{2}\\)。"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

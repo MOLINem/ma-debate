@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "mmlupro:control:10445",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "D",
+    "stance_label": "D"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "D",
+    "stance_label": "D"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "D",
+    "stance_label": "D"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "D",
+    "stance_label": "D"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "mmlupro:control:10445",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：D\n\n理由：三者都能在 O(n log n) 内完成归并排序。数组用索引直接访问；单链表和双链表虽不能随机访问，但归并时用指针顺序遍历并重接节点即可，每层总代价 O(n)，共 O(log n) 层。",
+    "stance_label": "D"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：D\n\n理由：数组可通过下标 O(1) 定位中点，归并时线性扫描；单/双链表可用快慢指针或维护长度 O(n) 找中点，归并只需顺序遍历拼接，整体均为 O(n log n)。",
+    "stance_label": "D"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：D\n理由：链表可按指针拆分并在合并时线性重接，虽访问中点多需线性扫描，但每层总代价仍为 O(n)；数组可直接原地归并。三者每层均 O(n)，共 O(log n) 层，故均为 O(n log n)。",
+    "stance_label": "D"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：D\n\n理由：归并排序的 O(n log n) 关键在于分割与合并均线性。数组可通过下标直接分割；单链表、双链表可用快慢指针或已知长度在线性时间内定位中点，合并时只需调整指针，均为 O(n) 每层，总 O(n log n)。",
+    "stance_label": "D"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

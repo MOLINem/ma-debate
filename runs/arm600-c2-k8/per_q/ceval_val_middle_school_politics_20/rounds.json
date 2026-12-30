@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "ceval:val:middle_school_politics:20",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "C",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "C",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "C",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "C",
+    "stance_label": "C"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "ceval:val:middle_school_politics:20",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：C\n社会保障网直接关系民生福祉，织就世界最大社保网旨在保障和改善民生、增进人民福祉，对应“人民幸福”。",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：C\n理由：织就世界最大社会保障网，直接改善民生、增进人民福祉，指向人民幸福；A、B是更宏观目标，D错误。",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：C\n\n社会保障网覆盖5亿人，直接关系民众的基本生活保障与福祉，属于民生建设范畴，旨在实现人民幸福。",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：C\n社会保障网直接关系民生福祉，织就世界最大社保网旨在保障和改善民生、增进人民幸福，属于“人民幸福”的范畴。",
+    "stance_label": "C"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

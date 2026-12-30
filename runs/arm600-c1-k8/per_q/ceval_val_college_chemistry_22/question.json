@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:college_chemistry:22",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "HCl，HBr，HI三种物质的沸点依次升高的主要原因是____",
+ "choices": [
+  "范德华力减小",
+  "取向力增大",
+  "诱导力增大",
+  "色散力增大"
+ ],
+ "gold": "D",
+ "surface_domain": "college_chemistry",
+ "rendered_prompt": "HCl，HBr，HI三种物质的沸点依次升高的主要原因是____\n\n选项：\nA. 范德华力减小\nB. 取向力增大\nC. 诱导力增大\nD. 色散力增大\n\n只回答选项字母，不要输出选项内容。"
+}

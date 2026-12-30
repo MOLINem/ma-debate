@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:middle_school_politics:6",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：A\n理由：中国共产党是执政党、领导核心，但“居于最高地位”的是全国人民代表大会，党不能直接取代国家机关体系；B、C、D表述均正确。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 240.0
+ },
+ {
+  "qid": "ceval:val:middle_school_politics:6",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：A\n\n理由：中国共产党是执政党、领导核心，但“居于最高地位”的是全国人民代表大会；党通过法定程序实现领导，不能直接等同于国家机关体系中的最高地位。B、C、D表述均正确。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 258.0
+ },
+ {
+  "qid": "ceval:val:middle_school_politics:6",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：A\n\n理由：中国共产党是执政党、领导核心，但“居于国家机关体系最高地位”的是全国人民代表大会，党不能代替国家机关行使职权。B、C、D均正确。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 242.0
+ },
+ {
+  "qid": "ceval:val:middle_school_politics:6",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：A\n\n理由：中国共产党是领导核心，但“在整个国家机关体系中居于最高地位”的是全国人民代表大会，而非中国共产党。党通过政治领导等方式实施领导，不能表述为居于国家机关体系最高地位。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 248.0
+ },
+ {
+  "qid": "ceval:val:middle_school_politics:6",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:middle_school_politics:6",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:middle_school_politics:6",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:middle_school_politics:6",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

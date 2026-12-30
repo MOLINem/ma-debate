@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:350",
+ "source": "theoremqa",
+ "answer_type": "numeric",
+ "question": "Given that each cone can contain two ice cream balls, how many different ice cream cones can you make if you have 6 flavors of ice cream and 5 types of cones?",
+ "choices": null,
+ "gold": "180",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "Given that each cone can contain two ice cream balls, how many different ice cream cones can you make if you have 6 flavors of ice cream and 5 types of cones?"
+}

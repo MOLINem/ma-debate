@@ -1,0 +1,42 @@
+{
+ "qid": "math500:holdout:352",
+ "arm": "c2",
+ "k": 4,
+ "tie": true,
+ "tie_type": "T4",
+ "counts": [
+  {
+   "rep": "\\(11+11\\sqrt5\\)。",
+   "n": 1,
+   "idxs": [
+    0
+   ]
+  },
+  {
+   "rep": "\\frac{44\\sqrt3}{3}",
+   "n": 1,
+   "idxs": [
+    1
+   ]
+  },
+  {
+   "rep": "\\(24+2\\sqrt{265}\\)",
+   "n": 1,
+   "idxs": [
+    2
+   ]
+  },
+  {
+   "rep": "44",
+   "n": 1,
+   "idxs": [
+    3
+   ]
+  }
+ ],
+ "equiv_merges": [],
+ "chosen": "\\(11+11\\sqrt5\\)。",
+ "earliest_idx": 0,
+ "gold": "11 \\sqrt{5} + 11",
+ "tie_contains_correct": false
+}

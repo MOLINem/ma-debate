@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "theoremqa:test:522",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：0\n\n理由：当 n≥2 时，多圆盘 U^n 与单位球 B_n 不是双全纯等价的。单位球边界光滑且强拟凸，而多圆盘边界有棱角、非光滑；双全纯映射会保持边界的这些几何性质，故二者不共形等价。",
+  "extracted": "0",
+  "extract": "answer_line",
+  "wtok": 307.0
+ },
+ {
+  "qid": "theoremqa:test:522",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：0  \n理由：当 \\(n>1\\) 时，\\(U^n\\) 与 \\(B_n\\) 不是双全纯等价的。前者是可约域，后者不可约；且 \\(B_n\\) 的边界光滑，而 \\(U^n\\) 的边界有角点。故在 \\(\\mathbb C^n\\) 中不共形等价。",
+  "extracted": "0",
+  "extract": "answer_line",
+  "wtok": 319.0
+ },
+ {
+  "qid": "theoremqa:test:522",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：0  \n理由：当 \\(n\\ge2\\) 时，\\(U^n\\) 是多圆盘，\\(B_n\\) 是单位球。二者的 Bergman 核及自同构群不同，且多圆盘边界有棱角而球边界光滑；由 Cartan 定理等可知它们不双全纯等价于 \\(\\mathbb C^n\\)。",
+  "extracted": "0",
+  "extract": "answer_line",
+  "wtok": 321.0
+ },
+ {
+  "qid": "theoremqa:test:522",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：0  \n理由：当 n≥2 时，U^n 是多圆盘，B_n 是欧氏球，二者虽都单连通但边界几何与自同构群不同；由 Cartan 定理，若能共形等价则全纯自同构群应同构，而二者自同构群维数/结构不同，故不共形等价。",
+  "extracted": "0",
+  "extract": "answer_line",
+  "wtok": 327.0
+ },
+ {
+  "qid": "theoremqa:test:522",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "0",
+  "extracted": "0",
+  "extract": "short_last_line",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:522",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "0",
+  "extracted": "0",
+  "extract": "short_last_line",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:522",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "0",
+  "extracted": "0",
+  "extract": "short_last_line",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:522",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "0",
+  "extracted": "0",
+  "extract": "short_last_line",
+  "wtok": 0.0
+ }
+]

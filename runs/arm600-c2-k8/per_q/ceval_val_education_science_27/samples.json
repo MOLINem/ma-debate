@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:education_science:27",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：B\n赫尔巴特将兴趣状态与教学阶段对应：注意—明了，期待—联想，探求—系统，行动—方法。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 187.0
+ },
+ {
+  "qid": "ceval:val:education_science:27",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：B\n赫尔巴特将兴趣状态与教学阶段对应：注意—明了，期待—联想，探究—系统，行动—方法。因此兴趣处于“期待”时对应联想阶段。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 207.0
+ },
+ {
+  "qid": "ceval:val:education_science:27",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：B\n赫尔巴特四段教学对应兴趣状态：明了—注意，联想—期待，系统—探究，方法—行动。故“期待”对应联想。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 197.0
+ },
+ {
+  "qid": "ceval:val:education_science:27",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：B\n赫尔巴特将兴趣状态与教学阶段对应：注意—明了，期待—联想，探究—系统，行动—方法。因此“期待”对应联想阶段。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 201.0
+ },
+ {
+  "qid": "ceval:val:education_science:27",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:education_science:27",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:education_science:27",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:education_science:27",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

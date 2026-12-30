@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "math500:calib:121",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：6\n\n理由：通分得 $\\frac{3x}{6}+\\frac{2x}{6}=\\frac{5x}{6}=5$，所以 $5x=30$，$x=6$。",
+  "extracted": "6",
+  "extract": "answer_line",
+  "wtok": 186.0
+ },
+ {
+  "qid": "math500:calib:121",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：6  \n理由：通分得 \\(\\frac{3x}{6}+\\frac{2x}{6}=5\\)，即 \\(\\frac{5x}{6}=5\\)，两边乘 \\(6\\) 得 \\(5x=30\\)，所以 \\(x=6\\)。",
+  "extracted": "6",
+  "extract": "answer_line",
+  "wtok": 210.0
+ },
+ {
+  "qid": "math500:calib:121",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：6  \n理由：通分得 \\(\\frac{3x+2x}{6}=5\\)，即 \\(\\frac{5x}{6}=5\\)，两边乘 \\(6\\) 得 \\(5x=30\\)，所以 \\(x=6\\)。",
+  "extracted": "6",
+  "extract": "answer_line",
+  "wtok": 202.0
+ },
+ {
+  "qid": "math500:calib:121",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：6\n\n理由：通分得 \\(\\frac{3x+2x}{6}=\\frac{5x}{6}=5\\)，所以 \\(5x=30\\)，\\(x=6\\)。",
+  "extracted": "6",
+  "extract": "answer_line",
+  "wtok": 178.0
+ },
+ {
+  "qid": "math500:calib:121",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "Let's solve step by step.\n\nWe are given:\n\n\\[\n\\frac{x}{2} + \\frac{x}{3} = 5\n\\]\n\n---\n\n**Step 1: Find a common denominator for the fractions.**\n\nThe denominators are 2 and 3, so the least common denominator is 6.\n\nRewrite each fraction:\n\n\\[\n\\frac{x}{2} = \\frac{3x}{6}, \\quad \\frac{x}{3} = \\frac{2x}{6}\n\\]\n\n---\n\n**Step 2: Combine the fractions.**\n\n\\[\n\\frac{3x}{6} + \\frac{2x}{6} = \\frac{5x}{6}\n\\]\n\nSo the equation becomes:\n\n\\[\n\\frac{5x}{6} = 5\n\\]\n\n---\n\n**Step 3: Solve for \\( x \\).**\n\nMultiply both sides by 6:\n\n\\[\n5x = 30\n\\]\n\nDivide by 5:\n\n\\[\nx = 6\n\\]\n\n---\n\n**Step 4: Check the answer.**\n\n\\[\n\\frac{6}{2} + \\frac{6}{3} = 3 + 2 = 5\n\\]\n\nCorrect.\n\n\\[\n\\boxed{6}\n\\]",
+  "extracted": "6",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:calib:121",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "We have the equation:\n\n\\[\n\\frac{x}{2} + \\frac{x}{3} = 5\n\\]\n\n**Step 1:** Find a common denominator for the fractions.  \nThe least common multiple of 2 and 3 is 6.\n\nRewriting each fraction:\n\n\\[\n\\frac{x}{2} = \\frac{3x}{6}, \\quad \\frac{x}{3} = \\frac{2x}{6}\n\\]\n\nSo:\n\n\\[\n\\frac{3x}{6} + \\frac{2x}{6} = \\frac{5x}{6}\n\\]\n\nThus the equation becomes:\n\n\\[\n\\frac{5x}{6} = 5\n\\]\n\n**Step 2:** Multiply both sides by 6:\n\n\\[\n5x = 30\n\\]\n\n**Step 3:** Divide both sides by 5:\n\n\\[\nx = 6\n\\]\n\n**Final answer:**\n\n\\[\n\\boxed{6}\n\\]",
+  "extracted": "6",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:calib:121",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "Alright — let's go step-by-step.\n\nWe want to solve:  \n\\[\n\\frac{x}{2} + \\frac{x}{3} = 5\n\\]\n\n---\n\n**Step 1: Find a common denominator for the fractions.**  \nThe denominators are 2 and 3, so the least common denominator is 6.\n\nRewrite each fraction with denominator 6:\n\n\\[\n\\frac{x}{2} = \\frac{3x}{6}, \\quad \\frac{x}{3} = \\frac{2x}{6}\n\\]\n\nSo the equation becomes:\n\n\\[\n\\frac{3x}{6} + \\frac{2x}{6} = 5\n\\]\n\n---\n\n**Step 2: Combine the fractions.**  \n\\[\n\\frac{3x + 2x}{6} = \\frac{5x}{6}\n\\]\n\nSo:\n\n\\[\n\\frac{5x}{6} = 5\n\\]\n\n---\n\n**Step 3: Solve for \\(x\\).**  \nMultiply both sides by 6:\n\n\\[\n5x = 30\n\\]\n\nNow divide by 5:\n\n\\[\nx = 6\n\\]\n\n---\n\n**Step 4: Check the answer.**  \nIf \\(x = 6\\):\n\n\\[\n\\frac{6}{2} + \\frac{6}{3} = 3 + 2 = 5\n\\]\n\nCorrect.\n\n---\n\n\\[\n\\boxed{6}\n\\]",
+  "extracted": "6",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:calib:121",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "Alright, let's solve the equation step-by-step.\n\nWe have:\n\n\\[\n\\frac{x}{2} + \\frac{x}{3} = 5\n\\]\n\n**Step 1: Find a common denominator.**\nThe denominators are 2 and 3, so the common denominator is 6.\n\n\\[\n\\frac{x}{2} = \\frac{3x}{6}, \\quad \\frac{x}{3} = \\frac{2x}{6}\n\\]\n\nSo:\n\n\\[\n\\frac{3x}{6} + \\frac{2x}{6} = \\frac{5x}{6}\n\\]\n\n**Step 2: Rewrite the equation.**\n\n\\[\n\\frac{5x}{6} = 5\n\\]\n\n**Step 3: Solve for \\(x\\).**\nMultiply both sides by 6:\n\n\\[\n5x = 30\n\\]\n\nDivide by 5:\n\n\\[\nx = 6\n\\]\n\n**Step 4: Check.**\n\\(\\frac{6}{2} = 3\\), \\(\\frac{6}{3} = 2\\), and \\(3 + 2 = 5\\). Correct.\n\n\\[\n\\boxed{6}\n\\]",
+  "extracted": "6",
+  "extract": "boxed",
+  "wtok": 0.0
+ }
+]

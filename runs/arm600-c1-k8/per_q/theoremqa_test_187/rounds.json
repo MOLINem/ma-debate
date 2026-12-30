@@ -1,0 +1,75 @@
+[
+ {
+  "qid": "theoremqa:test:187",
+  "round": 1,
+  "arm": "c1",
+  "positions": [
+   {
+    "agent_id": "s0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "Let's go step-by-step.\n\nWe have triangle \\(ACD\\).  \nPoint \\(B\\) is on side \\(AC\\), with \\(AB = 3\\) and \\(AC = 5\\), so \\(BC = 5 - 3 = 2\\).\n\nPoint \\(E\\) is on side \\(AD\\), with \\(ED = 3\\).  \nWe are told \\(EB \\parallel DC\\).\n\n---\n\n**Step 1 – Understanding the parallel condition**  \nSince \\(EB \\parallel DC\\), and \\(B\\) is on \\(AC\\) while \\(E\\) is on \\(AD\\), this means \\(EB\\) is a segment cutting across the triangle parallel to base \\(DC\\).\n\nIn triangle \\(ACD\\), \\(E\\) lies on \\(AD\\), \\(B\\) lies on \\(AC\\), and \\(EB \\parallel DC\\).  \nThat makes \\(EB\\) part of a smaller triangle \\(AEB\\) similar to triangle \\(ADC\\).\n\n---\n\n**Step 2 – Setting up similarity**  \nTriangles \\(AEB\\) and \\(ADC\\) are similar (AA similarity: angle A shared, and corresponding angles equal due to parallel lines).\n\nCorresponding sides:  \n- \\(AE\\) corresponds to \\(AD\\)  \n- \\(AB\\) corresponds to \\(AC\\)  \n- \\(EB\\) corresponds to \\(DC\\)\n\nSo the ratio of similarity is:\n\n\\[\n\\frac{AB}{AC} = \\frac{AE}{AD} = \\frac{EB}{DC}\n\\]\n\nWe know \\(AB = 3\\), \\(AC = 5\\), so:\n\n\\[\n\\frac{AB}{AC} = \\frac{3}{5}\n\\]\n\nThus:\n\n\\[\n\\frac{AE}{AD} = \\frac{3}{5}\n\\]\n\n---\n\n**Step 3 – Relating AE and AD**  \nPoint \\(E\\) is on \\(AD\\), and \\(ED = 3\\).  \nSo \\(AD = AE + ED = AE + 3\\).\n\nFrom \\(\\frac{AE}{AD} = \\frac{3}{5}\\):\n\n\\[\nAE = \\frac{3}{5} AD\n\\]\n\nAlso \\(AD = AE + 3\\). Substitute:\n\n\\[\nAD = \\frac{3}{5}AD + 3\n\\]\n\n---\n\n**Step 4 – Solve for AD**  \nMultiply through by 5:\n\n\\[\n5AD = 3AD + 15\n\\]\n\n\\[\n2AD = 15\n\\]\n\n\\[\nAD = 7.5\n\\]\n\n---\n\n**Step 5 – Conclusion**  \nThe length of \\(AD\\) is \\(\\boxed{7.5}\\).",
+    "stance_label": "7.5"
+   },
+   {
+    "agent_id": "s1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "Let’s go through the problem step by step.\n\n---\n\nWe have triangle \\( ACD \\).  \n- \\( B \\) is on side \\( AC \\), with \\( AB = 3 \\) and \\( AC = 5 \\).  \n- So \\( BC = AC - AB = 5 - 3 = 2 \\).  \n- \\( E \\) is on side \\( AD \\).  \n- \\( ED = 3 \\).  \n- \\( EB \\parallel DC \\).  \n- \\( CD = 3.5 \\).\n\n---\n\n### Step 1 – Interpret the parallel condition\nSince \\( EB \\parallel DC \\), and \\( E \\) is on \\( AD \\), \\( B \\) is on \\( AC \\), we have a smaller triangle \\( AEB \\) similar to triangle \\( ADC \\) by the AA (Angle-Angle) similarity (corresponding angles are equal due to parallel lines).\n\n---\n\n### Step 2 – Write the similarity ratio\nIn triangle \\( ADC \\):\n- Side \\( AC \\) corresponds to side \\( AB \\) in triangle \\( AEB \\).\n- Side \\( AD \\) corresponds to side \\( AE \\) in triangle \\( AEB \\).\n- Side \\( DC \\) corresponds to side \\( EB \\) in triangle \\( AEB \\).\n\nThe similarity ratio is:\n\n\\[\n\\frac{AB}{AC} = \\frac{AE}{AD} = \\frac{EB}{DC}\n\\]\n\nFrom \\( AB = 3 \\) and \\( AC = 5 \\):\n\n\\[\n\\frac{AB}{AC} = \\frac{3}{5}\n\\]\n\nSo \\( AE / AD = 3/5 \\).\n\n---\n\n### Step 3 – Express AE in terms of AD\nSince \\( E \\) is on \\( AD \\) and \\( ED = 3 \\):\n\n\\( AD = AE + ED \\) ⇒ \\( AD = AE + 3 \\).\n\nFrom \\( AE / AD = 3/5 \\):\n\n\\[\nAE = \\frac{3}{5} AD\n\\]\n\n---\n\n### Step 4 – Solve for AD\nSubstitute into \\( AD = AE + 3 \\):\n\n\\[\nAD = \\frac{3}{5}AD + 3\n\\]\n\n\\[\nAD - \\frac{3}{5}AD = 3\n\\]\n\n\\[\n\\frac{2}{5}AD = 3\n\\]\n\n\\[\nAD = \\frac{15}{2} = 7.5\n\\]\n\n---\n\n### Step 5 – Check with other given length\nThe similarity ratio also gives \\( EB / DC = 3/5 \\).  \nThis means \\( EB = (3/5) \\times 3.5 = 2.1 \\), which is consistent (no contradiction).\n\n---\n\n\\[\n\\boxed{7.5}\n\\]",
+    "stance_label": "7.5"
+   },
+   {
+    "agent_id": "s2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "Let's go step-by-step.\n\n---\n\n**Step 1 – Understand the problem**\n\nWe have triangle \\( ACD \\).\n\n- \\( B \\) is on side \\( AC \\),  \n- \\( E \\) is on side \\( AD \\).\n- \\( EB \\parallel DC \\) (this is key: it means we have similar triangles).\n- Given:  \n\\( AB = 3 \\), \\( AC = 5 \\), \\( CD = 3.5 \\), \\( ED = 3 \\), and \\( EB \\parallel DC \\).\n\nWe want \\( AD \\).\n\n---\n\n**Step 2 – Diagram reasoning**\n\nSince \\( EB \\parallel DC \\), triangle \\( AEB \\) is similar to triangle \\( ADC \\) by the Basic Proportionality Theorem (Thales) — specifically, the smaller triangle \\( AEB \\) is similar to the larger triangle \\( ADC \\).\n\n---\n\n**Step 3 – Determine ratios**\n\nFrom similarity \\( \\triangle AEB \\sim \\triangle ADC \\):\n\n\\[\n\\frac{AB}{AC} = \\frac{AE}{AD} = \\frac{EB}{DC}\n\\]\n\nWe know \\( AB = 3 \\), \\( AC = 5 \\), so:\n\n\\[\n\\frac{AB}{AC} = \\frac{3}{5}\n\\]\n\nThus \\( \\frac{AE}{AD} = \\frac{3}{5} \\).\n\n---\n\n**Step 4 – Express AE and AD**\n\nLet \\( AD = x \\).  \nThen \\( AE = \\frac{3}{5}x \\).\n\nWe know \\( E \\) is on \\( AD \\), with \\( ED = 3 \\).  \nBut \\( AD = AE + ED \\), so:\n\n\\[\nx = \\frac{3}{5}x + 3\n\\]\n\n---\n\n**Step 5 – Solve for x**\n\n\\[\nx - \\frac{3}{5}x = 3\n\\]\n\\[\n\\frac{2}{5}x = 3\n\\]\n\\[\nx = \\frac{15}{2} = 7.5\n\\]\n\n---\n\n**Step 6 – Check consistency**\n\nWith \\( AD = 7.5 \\), \\( AE = 4.5 \\), \\( ED = 3 \\), sums correctly.\n\nAlso \\( EB / DC = 3/5 \\), so \\( EB = (3/5) \\times 3.5 = 2.1 \\), which is plausible (not asked).\n\n---\n\n\\[\n\\boxed{7.5}\n\\]",
+    "stance_label": "7.5"
+   },
+   {
+    "agent_id": "s3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "Alright, let's go step-by-step.\n\n---\n\n**Step 1 – Understanding the problem**\n\nWe have triangle \\(ACD\\).\n\n- \\(B\\) lies on side \\(AC\\)\n- \\(E\\) lies on side \\(AD\\)\n- Given:\n  - \\(AB = 3\\)\n  - \\(AC = 5\\)\n  - \\(CD = 3.5\\)\n  - \\(ED = 3\\)\n  - \\(EB \\parallel DC\\)\n\nWe need \\(AD\\).\n\n---\n\n**Step 2 – Use the parallel lines property**\n\nSince \\(EB \\parallel DC\\), in triangle \\(ACD\\), we have \\(B\\) on \\(AC\\), \\(E\\) on \\(AD\\), and \\(BE\\) parallel to base \\(CD\\). This means triangles \\(ABE\\) and \\(ACD\\) are similar by AA similarity.\n\nBut careful: In triangle \\(ABE\\), \\(E\\) is on \\(AD\\) and \\(B\\) is on \\(AC\\), with \\(BE\\parallel CD\\), so \\(A\\) is the common vertex for both triangles and corresponding sides are proportional.\n\n---\n\n**Step 3 – Set up ratio**\n\nThe ratio of similarity is:\n\n\\[\n\\frac{AB}{AC} = \\frac{AE}{AD}\n\\]\n\nBut this only holds if \\(B\\) and \\(E\\) are on respective sides from \\(A\\).\n\nWe know \\(AB = 3\\), \\(AC = 5\\), so:\n\n\\[\n\\frac{AB}{AC} = \\frac{3}{5}\n\\]\n\nSo \\(\\frac{AE}{AD} = \\frac{3}{5}\\).\n\nThus:\n\n\\[\nAE = \\frac{3}{5} AD\n\\]\n\n---\n\n**Step 4 – Relationship between AE and ED**\n\nSince \\(E\\) is on \\(AD\\), \\(AD = AE + ED\\).\n\nWe have \\(ED = 3\\), so:\n\n\\[\nAE + 3 = AD\n\\]\n\nAlso \\(AE = \\frac{3}{5}AD\\).\n\nSubstitute:\n\n\\[\n\\frac{3}{5}AD + 3 = AD\n\\]\n\n---\n\n**Step 5 – Solve for AD**\n\n\\[\n3 = AD - \\frac{3}{5}AD\n\\]\n\\[\n3 = \\frac{2}{5}AD\n\\]\n\\[\nAD = \\frac{15}{2} = 7.5\n\\]\n\n---\n\n**Step 6 – Check with given CD length**\n\nWe didn’t use \\(CD=3.5\\) yet. Let’s verify.\n\nFrom similarity, \\(\\frac{BE}{CD} = \\frac{AB}{AC} = \\frac{3}{5}\\).\n\nSo \\(BE = \\frac{3}{5} \\times 3.5 = 2.1\\).\n\nAlso in triangle \\(ABE\\), \\(AB=3\\), \\(AE= \\frac{3}{5} \\times 7.5 = 4.5\\). Does this match? Let’s check proportions.\n\nIn similar triangles:\n\n\\[\n\\frac{AB}{AC} = \\frac{AE}{AD} = \\frac{BE}{CD}\n\\]\n\nThat’s fine: \\( \\frac{3}{5} = \\frac{4.5}{7.5} = 0.6\\), correct.\n\nAnd \\(\\frac{BE}{CD} = 0.6\\) gives \\(BE = 2.1\\), which would be fine. But we don’t need this further; the given CD was extra confirmation that the similarity factor is 3/5.\n\n---\n\nSince everything is consistent, the length is:\n\n\\[\n\\boxed{7.5}\n\\]",
+    "stance_label": "7.5"
+   },
+   {
+    "agent_id": "s4",
+    "slot": 4,
+    "persona": "llama",
+    "answer": "Alright, let's go through the problem step-by-step.\n\n---\n\nWe have triangle \\( ACD \\).  \nPoint \\( B \\) is on side \\( AC \\), with \\( AB = 3 \\) and \\( AC = 5 \\).  \nPoint \\( E \\) is on side \\( AD \\), with \\( ED = 3 \\).  \nWe are told \\( EB \\parallel DC \\).  \nWe need the length of \\( AD \\).\n\n---\n\n**Step 1 – Understanding the parallel condition**\n\nSince \\( EB \\parallel DC \\), and both \\( B \\) and \\( E \\) lie on sides \\( AC \\) and \\( AD \\) respectively, \\( EB \\) is a segment inside triangle \\( ACD \\).\n\nBy the Basic Proportionality Theorem (Thales' theorem in triangle form), a line parallel to one side of a triangle divides the other two sides proportionally.\n\nHere, \\( EB \\parallel DC \\), and \\( B \\) is on \\( AC \\), \\( E \\) is on \\( AD \\).\n\nThus:\n\n\\[\n\\frac{AB}{BC} = \\frac{AE}{ED}\n\\]\n\n---\n\n**Step 2 – Find \\( BC \\)**\n\nWe know \\( AC = 5 \\) and \\( AB = 3 \\), so:\n\n\\[\nBC = AC - AB = 5 - 3 = 2\n\\]\n\n---\n\n**Step 3 – Apply proportion**\n\nFrom the theorem:\n\n\\[\n\\frac{AB}{BC} = \\frac{AE}{ED}\n\\]\n\nSubstitute:\n\n\\[\n\\frac{3}{2} = \\frac{AE}{3}\n\\]\n\n---\n\n**Step 4 – Solve for \\( AE \\)**\n\nCross-multiply:\n\n\\[\n3 \\cdot 3 = 2 \\cdot AE\n\\]\n\\[\n9 = 2AE\n\\]\n\\[\nAE = 4.5\n\\]\n\n---\n\n**Step 5 – Find \\( AD \\)**\n\n\\( AD = AE + ED = 4.5 + 3 = 7.5 \\).\n\n---\n\n\\[\n\\boxed{7.5}\n\\]",
+    "stance_label": "7.5"
+   },
+   {
+    "agent_id": "s5",
+    "slot": 5,
+    "persona": "mistral",
+    "answer": "Alright, let’s go through this step-by-step.\n\nWe have triangle \\( ACD \\).  \n- \\( B \\) is on side \\( AC \\),  \n- \\( E \\) is on side \\( AD \\),  \n- \\( EB \\parallel DC \\).\n\nGiven:  \n\\( AB = 3 \\), \\( AC = 5 \\) ⇒ \\( BC = AC - AB = 5 - 3 = 2 \\).  \n\\( CD = 3.5 \\),  \n\\( ED = 3 \\).  \nWe are to find \\( AD \\).\n\n---\n\n**Step 1 – Understanding the parallel lines**\n\nSince \\( EB \\parallel DC \\), and \\( B \\) is on \\( AC \\), \\( E \\) is on \\( AD \\), the segments \\( EB \\) and \\( DC \\) are parallel, so triangles \\( ABE \\) and \\( ACD \\) are similar.\n\nSpecifically, \\( \\triangle ABE \\sim \\triangle ACD \\).\n\nThe similarity ratio is from corresponding sides:  \n\\( AB \\) in triangle \\( ABE \\) corresponds to \\( AC \\) in triangle \\( ACD \\).  \n\nSo the ratio \\( k = \\frac{AB}{AC} = \\frac{3}{5} \\).\n\n---\n\n**Step 2 – Using similarity to relate sides**\n\nIn similar triangles,  \n\\( \\frac{AE}{AD} = \\frac{AB}{AC} = \\frac{3}{5} \\).  \nAlso \\( \\frac{BE}{CD} = \\frac{3}{5} \\).\n\n---\n\n**Step 3 – Working with \\( AE \\) and \\( ED \\)**\n\nWe know \\( E \\) is on \\( AD \\), so \\( AD = AE + ED \\).  \nWe are given \\( ED = 3 \\).\n\nLet \\( AE = x \\), then \\( AD = x + 3 \\).\n\nFrom similarity:  \n\\( \\frac{AE}{AD} = \\frac{3}{5} \\) ⇒ \\( \\frac{x}{x+3} = \\frac{3}{5} \\).\n\n---\n\n**Step 4 – Solve for \\( x \\)**\n\nCross-multiply:  \n\\( 5x = 3(x + 3) \\)  \n\\( 5x = 3x + 9 \\)  \n\\( 2x = 9 \\)  \n\\( x = 4.5 \\).\n\n---\n\n**Step 5 – Find \\( AD \\)**\n\n\\( AD = x + 3 = 4.5 + 3 = 7.5 \\).\n\n---\n\n\\[\n\\boxed{7.5}\n\\]",
+    "stance_label": "7.5"
+   },
+   {
+    "agent_id": "s6",
+    "slot": 6,
+    "persona": "deepseek",
+    "answer": "Alright, let's go step-by-step.\n\n---\n\nWe are told:\n\n- Triangle \\( ACD \\), with \\( B \\) on \\( AC \\) and \\( E \\) on \\( AD \\).\n- \\( AB = 3 \\), \\( AC = 5 \\) — so \\( BC = 2 \\).\n- \\( CD = 3.5 \\)\n- \\( ED = 3 \\)\n- \\( EB \\parallel DC \\)\n\nWe want \\( AD \\).\n\n---\n\n**Step 1: Interpret the geometry**\n\nBecause \\( B \\) is on side \\( AC \\) and \\( E \\) is on side \\( AD \\), and \\( EB \\) is parallel to \\( DC \\), this means \\( E \\) and \\( B \\) are positioned such that \\( EB \\) is a segment parallel to base \\( DC \\).\n\nIn triangle \\( ACD \\), \\( E \\) is on \\( AD \\) and \\( B \\) is on \\( AC \\), so line \\( EB \\) is parallel to \\( DC \\), so by the basic proportionality theorem (or similar triangles):\n\nTriangles \\( AEB \\) and \\( ADC \\) are similar.\n\n---\n\n**Step 2: Identify the proportionality**\n\nSince \\( EB \\parallel DC \\), the triangles \\( AEB \\) and \\( ADC \\) are similar, with vertex \\( A \\) in common.\n\nThe similarity ratio is:\n\n\\[\n\\frac{AE}{AD} = \\frac{AB}{AC} = \\frac{EB}{DC}\n\\]\n\nWe know \\( AB = 3\\) and \\( AC = 5\\), so:\n\n\\[\n\\frac{AB}{AC} = \\frac{3}{5}\n\\]\n\nThus:\n\n\\[\n\\frac{AE}{AD} = \\frac{3}{5}\n\\]\n\n---\n\n**Step 3: Use the given \\( ED \\) information**\n\nWe have \\( E \\) on \\( AD \\) such that \\( ED = 3 \\).\n\nAlso \\( AD = AE + ED\\).\n\nFrom \\(\\frac{AE}{AD} = \\frac{3}{5}\\), we can write:\n\nLet \\( AE = 3k\\), \\( AD = 5k \\).\n\nThen \\( ED = AD - AE = 5k - 3k = 2k \\).\n\nGiven \\( ED = 3\\), we get \\( 2k = 3\\), so \\( k = 1.5\\).\n\n---\n\n**Step 4: Find \\( AD \\)**\n\n\\( AD = 5k = 5 \\times 1.5 = 7.5 \\).\n\n---\n\n**Step 5: Check with \\( CD \\) info (not strictly necessary but for consistency)**\n\nFrom similarity, \\( \\frac{EB}{DC} = \\frac{3}{5} \\), so \\( EB = \\frac{3}{5} \\times 3.5 = 2.1\\). This is plausible and doesn't conflict.\n\n---\n\n**Final answer:**\n\n\\[\n\\boxed{7.5}\n\\]",
+    "stance_label": "7.5"
+   },
+   {
+    "agent_id": "s7",
+    "slot": 7,
+    "persona": "grok",
+    "answer": "We have triangle \\(ACD\\), with \\(B\\) on side \\(AC\\) and \\(E\\) on side \\(AD\\).  \nGiven:\n\n- \\(AB = 3\\)\n- \\(AC = 5\\)\n- \\(CD = 3.5\\)\n- \\(ED = 3\\)\n- \\(EB \\parallel DC\\)\n\nFirst, note: Since \\(B\\) lies on \\(AC\\), the length \\(BC = AC - AB = 5 - 3 = 2\\).\n\n---\n\n**Step 1 – Use parallel similarity**\n\nSince \\(EB \\parallel DC\\), triangles \\(AEB\\) and \\(ADC\\) are similar by AA similarity (both share angle A, and have corresponding parallel sides).\n\nThen the ratios of corresponding sides are equal:  \n\n\\[\n\\frac{AE}{AD} = \\frac{AB}{AC} = \\frac{3}{5}\n\\]\n\nSo:\n\n\\[\nAE = \\frac{3}{5} AD\n\\]\n\n---\n\n**Step 2 – Express AE in terms of ED**\n\nWe also know that \\(E\\) lies on \\(AD\\), and \\(ED = 3\\). Therefore:\n\n\\[\nAD = AE + ED\n\\]\n\\[\nAD = \\frac{3}{5} AD + 3\n\\]\n\n---\n\n**Step 3 – Solve for AD**\n\nSubtract \\(\\frac{3}{5}AD\\) from both sides:\n\n\\[\nAD - \\frac{3}{5} AD = 3\n\\]\n\\[\n\\frac{2}{5} AD = 3\n\\]\n\\[\nAD = 3 \\times \\frac{5}{2} = \\frac{15}{2} = 7.5\n\\]\n\n---\n\n**Step 4 – Check with similar triangles ratio for bases**  \n\nBy similarity, \\(\\frac{EB}{DC} = \\frac{AB}{AC} = \\frac{3}{5}\\).  \n\nWe know \\(DC = 3.5\\), so \\(EB = 3.5 \\times \\frac{3}{5} = 2.1\\). This didn't enter the calculation, but confirms consistency—parallel implies proportional sides.\n\n---\n\n\\[\n\\boxed{7.5}\n\\]",
+    "stance_label": "7.5"
+   }
+  ],
+  "voting_ids": [
+   "s0",
+   "s1",
+   "s2",
+   "s3",
+   "s4",
+   "s5",
+   "s6",
+   "s7"
+  ]
+ }
+]

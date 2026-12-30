@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "mmlupro:control:2140",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "A",
+    "stance_label": "A"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "A",
+    "stance_label": "A"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "A",
+    "stance_label": "A"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "A",
+    "stance_label": "A"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "mmlupro:control:2140",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：A\n团体成员间的保密义务主要靠自觉与荣誉制度约束，法律通常只约束治疗师而非成员，故非州法或联邦法强制。",
+    "stance_label": "A"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：A\n团体成员间的保密义务主要靠成员自觉遵守的“诚信制度”，法律一般不直接强制约束成员个人，故A最准确。",
+    "stance_label": "A"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：A\n团体成员间的保密无法由法律强制，主要靠成员的自觉与承诺（honor system）；法律约束的是治疗师而非成员。",
+    "stance_label": "A"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：A\n团体成员间的保密义务主要靠成员自律与荣誉制度，法律通常只约束治疗师，难以强制成员。",
+    "stance_label": "A"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:high_school_biology:4",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "有关记忆细胞的叙述中，不正确的是____",
+ "choices": [
+  "受同一抗原刺激后，迅速形成大量的抗体",
+  "受同一抗原刺激后，迅速形成浆细胞",
+  "受同一抗原刺激后，迅速形成效应T细胞",
+  "是B细胞或T细胞增殖分化形成的"
+ ],
+ "gold": "A",
+ "surface_domain": "high_school_biology",
+ "rendered_prompt": "有关记忆细胞的叙述中，不正确的是____\n\n选项：\nA. 受同一抗原刺激后，迅速形成大量的抗体\nB. 受同一抗原刺激后，迅速形成浆细胞\nC. 受同一抗原刺激后，迅速形成效应T细胞\nD. 是B细胞或T细胞增殖分化形成的\n\n只回答选项字母，不要输出选项内容。"
+}

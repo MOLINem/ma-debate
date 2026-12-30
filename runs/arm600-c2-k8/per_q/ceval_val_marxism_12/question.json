@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:marxism:12",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "衡量一个人的人生价值应根据他____",
+ "choices": [
+  "对社会的贡献",
+  "能力大小",
+  "社会地位的高低",
+  "拥有的金钱财富"
+ ],
+ "gold": "A",
+ "surface_domain": "marxism",
+ "rendered_prompt": "衡量一个人的人生价值应根据他____\n\n选项：\nA. 对社会的贡献\nB. 能力大小\nC. 社会地位的高低\nD. 拥有的金钱财富\n\n只回答选项字母，不要输出选项内容。"
+}

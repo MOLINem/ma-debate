@@ -1,0 +1,21 @@
+{
+ "qid": "mmlupro:control:9469",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "Cerenkov radiation can be loosely compared to the shock wave caused by a speed boat traveling in shallow water. If the boat moves at 60 km/hr and if the bow wave has an apex angle of 30°, what is h, the depth of the water? [Phase velocity of water wavesv_ph= \\surd(gh)]",
+ "choices": [
+  "3m",
+  "5m",
+  "8m",
+  "4m",
+  "9m",
+  "6m",
+  "10m",
+  "7m",
+  "2m",
+  "12m"
+ ],
+ "gold": "H",
+ "surface_domain": "physics",
+ "rendered_prompt": "Cerenkov radiation can be loosely compared to the shock wave caused by a speed boat traveling in shallow water. If the boat moves at 60 km/hr and if the bow wave has an apex angle of 30°, what is h, the depth of the water? [Phase velocity of water wavesv_ph= \\surd(gh)]\n\n选项：\nA. 3m\nB. 5m\nC. 8m\nD. 4m\nE. 9m\nF. 6m\nG. 10m\nH. 7m\nI. 2m\nJ. 12m\n\n只回答选项字母，不要输出选项内容。"
+}

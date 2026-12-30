@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "math500:holdout:387",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "Let's go step-by-step.\n\nWe have:\n\n\\[\nf(x) = 5x^2 + 3x + 4\n\\]\n\nWe want \\( f(-2) \\).\n\n1. Substitute \\( x = -2 \\):\n\n\\[\nf(-2) = 5(-2)^2 + 3(-2) + 4\n\\]\n\n2. Compute \\( (-2)^2 = 4 \\):\n\n\\[\n5(4) + 3(-2) + 4\n\\]\n\n3. Multiply:\n\n\\[\n20 - 6 + 4\n\\]\n\n4. Combine:\n\n\\[\n20 - 6 = 14, \\quad 14 + 4 = 18\n\\]\n\n\\[\n\\boxed{18}\n\\]",
+    "stance_label": "18"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "Let's go step-by-step.  \n\nWe have:\n\n\\[\nf(x) = 5x^2 + 3x + 4\n\\]\n\nWe want \\( f(-2) \\).  \n\n1. Substitute \\( x = -2 \\):\n\n\\[\nf(-2) = 5(-2)^2 + 3(-2) + 4\n\\]\n\n2. Compute \\((-2)^2 = 4\\):\n\n\\[\nf(-2) = 5(4) + 3(-2) + 4\n\\]\n\n3. Multiply:\n\n\\[\nf(-2) = 20 - 6 + 4\n\\]\n\n4. Add and subtract:\n\n\\[\n20 - 6 = 14\n\\]\n\\[\n14 + 4 = 18\n\\]\n\nSo:\n\n\\[\n\\boxed{18}\n\\]",
+    "stance_label": "18"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "Let's go step-by-step.\n\nWe have:\n\n\\[\nf(x) = 5x^2 + 3x + 4\n\\]\n\nWe need \\( f(-2) \\).  \nSubstitute \\( x = -2 \\):\n\n\\[\nf(-2) = 5(-2)^2 + 3(-2) + 4\n\\]\n\nFirst, \\( (-2)^2 = 4 \\):\n\n\\[\nf(-2) = 5(4) + 3(-2) + 4\n\\]\n\nNow multiply:\n\n\\[\nf(-2) = 20 - 6 + 4\n\\]\n\nThen add:\n\n\\[\n20 - 6 = 14\n\\]\n\\[\n14 + 4 = 18\n\\]\n\nSo:\n\n\\[\n\\boxed{18}\n\\]",
+    "stance_label": "18"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "Let's compute \\( f(-2) \\) step by step.\n\nWe have:\n\n\\[\nf(x) = 5x^2 + 3x + 4\n\\]\n\nSubstitute \\( x = -2 \\):\n\n\\[\nf(-2) = 5(-2)^2 + 3(-2) + 4\n\\]\n\\[\n= 5(4) + (-6) + 4\n\\]\n\\[\n= 20 - 6 + 4\n\\]\n\\[\n= 18\n\\]\n\nSo the value is:\n\n\\[\n\\boxed{18}\n\\]",
+    "stance_label": "18"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "math500:holdout:387",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：18\n\n理由：把 \\(x=-2\\) 代入得 \\(f(-2)=5(-2)^2+3(-2)+4=5\\cdot4-6+4=20-6+4=18\\)。",
+    "stance_label": "18"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：18\n\n理由：f(-2)=5×(-2)²+3×(-2)+4=5×4-6+4=20-6+4=18。",
+    "stance_label": "18"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：18\n\n理由：$f(-2)=5(-2)^2+3(-2)+4=5\\times4-6+4=20-6+4=18$。",
+    "stance_label": "18"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：18\n\n理由：\\(f(-2)=5(-2)^2+3(-2)+4=5\\times4-6+4=20-6+4=18\\)。",
+    "stance_label": "18"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

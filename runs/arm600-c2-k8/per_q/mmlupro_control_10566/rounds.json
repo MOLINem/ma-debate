@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "mmlupro:control:10566",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "D",
+    "stance_label": "D"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "D",
+    "stance_label": "D"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "D",
+    "stance_label": "D"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "D",
+    "stance_label": "D"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "mmlupro:control:10566",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：D\n\n缓冲区溢出本质是向已分配内存写入超出其边界的数据，导致越界访问未分配给该缓冲区的内存；D 最接近这一“指针访问未分配内存”的概括。",
+    "stance_label": "D"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：D\n缓冲区溢出本质是写入超出缓冲区边界，即通过指针访问了未分配给它的内存。",
+    "stance_label": "D"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：D\n理由：缓冲区溢出本质是写入超出已分配内存边界，导致指针访问到不属于该缓冲区的内存；D最接近这一越界访问概念。",
+    "stance_label": "D"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：D\n\n缓冲区溢出本质是向缓冲区写入超出其容量的数据，导致越界访问了不属于该缓冲区的内存，与D描述一致；B、F属释放后使用，E是未初始化使用。",
+    "stance_label": "D"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

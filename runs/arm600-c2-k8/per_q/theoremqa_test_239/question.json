@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:239",
+ "source": "theoremqa",
+ "answer_type": "numeric",
+ "question": "Find the arc length of y = (1/4)x^4 over the interval [1,2] using the Trapezoidal Rule T_5.",
+ "choices": null,
+ "gold": "3.958",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "Find the arc length of y = (1/4)x^4 over the interval [1,2] using the Trapezoidal Rule T_5."
+}

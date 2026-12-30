@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:electrical_engineer:11",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：B\n\n中性点不直接接地系统单相接地时故障电流小，对音频双线电话的干扰主要按正常运行状态计算，并考虑基波和谐波电压的感应影响；A、C、D均不符合该规定。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 315.0
+ },
+ {
+  "qid": "ceval:val:electrical_engineer:11",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：B\n\n中性点不直接接地系统单相接地故障电流小，对音频双线电话干扰按正常运行状态计算，并考虑基波、谐波电压感应影响。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 289.0
+ },
+ {
+  "qid": "ceval:val:electrical_engineer:11",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：B\n理由：中性点不直接接地系统单相接地故障电流小，对音频双线电话干扰按正常运行状态计算，并计及基波、谐波电压感应影响。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 295.0
+ },
+ {
+  "qid": "ceval:val:electrical_engineer:11",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：D\n理由：中性点不直接接地系统单相接地故障时，故障电流小但在故障点附近产生较强电磁影响；线-地电报回路应按单相接地短路故障状态计算，并考虑基波电流、电压的感应影响。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 321.0
+ },
+ {
+  "qid": "ceval:val:electrical_engineer:11",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:electrical_engineer:11",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:electrical_engineer:11",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:electrical_engineer:11",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:446",
+ "source": "theoremqa",
+ "answer_type": "numeric",
+ "question": "ABCD is a parallelogram such that AB is parallel to DC and DA parallel to CB. The length of side AB is 20 cm. E is a point between A and B such that the length of AE is 3 cm. F is a point between points D and C. Find the length of DF in cm such that the segment EF divide the parallelogram in two regions with equal areas.",
+ "choices": null,
+ "gold": "17",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "ABCD is a parallelogram such that AB is parallel to DC and DA parallel to CB. The length of side AB is 20 cm. E is a point between A and B such that the length of AE is 3 cm. F is a point between points D and C. Find the length of DF in cm such that the segment EF divide the parallelogram in two regions with equal areas."
+}

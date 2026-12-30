@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "mmlupro:control:8427",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "C",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "C",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "C",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "C",
+    "stance_label": "C"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "mmlupro:control:8427",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：C\n\n理由：sin(x) 的 5 次泰勒多项式为 \\(x-\\frac{x^3}{6}+\\frac{x^5}{120}\\)。在 \\(x=1\\) 处，拉格朗日余项约为 \\(\\frac{1^6}{6!}\\approx 0.00139\\)，更精确的绝对误差为 \\(|1-\\sin 1|\\approx 0.000198\\)，对应选项 C。",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：C\n\n理由：sin(x) 的 5 次泰勒多项式为 x−x³/6+x⁵/120。sin(1)≈0.8414709848，P₅(1)=1−1/6+1/120≈0.8416666667，误差≈0.0001956819，最接近 0.000198。",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：C  \n理由：sin(1) 的 5 阶麦克劳林多项式为 \\(1-1/6+1/120\\)。拉格朗日余项绝对值不超过 \\(1/7!\\approx0.000198\\)，实际误差约为 \\(0.0001956\\)，最接近 C。",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：C\n理由：P₅(x)=x−x³/6+x⁵/120，sin1≈0.8414709848，P₅(1)=0.8416666667，误差≈0.0001957，最接近0.000198。",
+    "stance_label": "C"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

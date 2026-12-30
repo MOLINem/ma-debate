@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:540",
+ "source": "theoremqa",
+ "answer_type": "numeric",
+ "question": "If polygon ACDF is similar to polygon VWYZ, AF = 12, CD = 9, YZ = 10, YW = 6, and ZV = 3y-1, find y.",
+ "choices": null,
+ "gold": "3",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "If polygon ACDF is similar to polygon VWYZ, AF = 12, CD = 9, YZ = 10, YW = 6, and ZV = 3y-1, find y."
+}

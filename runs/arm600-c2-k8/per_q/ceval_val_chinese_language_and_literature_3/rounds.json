@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "ceval:val:chinese_language_and_literature:3",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "C",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "C",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "C",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "C",
+    "stance_label": "C"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "ceval:val:chinese_language_and_literature:3",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：C\n“则”在此通“若”，意为“如果”，全句可译为“如果（他）现在来，沛公恐怕就不能占有此地了”，故表示假设。",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：C\n\n“今则来”中“则”用于假设分句，相当于“若、如果”，意为“现在如果来”，故表假设。",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：C\n“今则来”中“则”用于假设分句，相当于“若、如果”，意为“如今如果（他）来”，表假设。",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：C\n“则”在此与“今”搭配，相当于“若、如果”，整句意为“如果（他）来，沛公恐怕就不能占有此地了”，表假设。",
+    "stance_label": "C"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

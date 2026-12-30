@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:18",
+ "source": "theoremqa",
+ "answer_type": "choice",
+ "question": "Let V be the space of all infinite sequences of real numbers. Consider the transformation T(x_0, x_1, x_2, ...) = (x_1, x_2, x_3, ...) from V to V. Is the sequence (1,2,3,...) in the image of T?",
+ "choices": null,
+ "gold": "True",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "Let V be the space of all infinite sequences of real numbers. Consider the transformation T(x_0, x_1, x_2, ...) = (x_1, x_2, x_3, ...) from V to V. Is the sequence (1,2,3,...) in the image of T?"
+}

@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:10648",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：J\n\n理由：汇编语言是低级语言，介于高级语言与机器码之间，经汇编器翻译为二进制指令，可减少执行开销，故选J。",
+  "extracted": "J",
+  "extract": "answer_line",
+  "wtok": 341.0
+ },
+ {
+  "qid": "mmlupro:control:10648",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：J\n\n理由：汇编语言是介于高级语言与机器码之间的低级语言，通过汇编器将助记符指令翻译为二进制机器码，可精细控制硬件并减少执行开销。",
+  "extracted": "J",
+  "extract": "answer_line",
+  "wtok": 353.0
+ },
+ {
+  "qid": "mmlupro:control:10648",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：J\n理由：汇编语言是介于高级语言与机器码之间的低级语言，经汇编器翻译为二进制指令，直接对应硬件操作，可提升执行效率并节省时间。",
+  "extracted": "J",
+  "extract": "answer_line",
+  "wtok": 349.0
+ },
+ {
+  "qid": "mmlupro:control:10648",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：J\n\n汇编语言是介于高级语言与机器码之间的低级语言，用助记符表示指令，经汇编器翻译为二进制机器码，便于直接控制硬件并节省执行时间。",
+  "extracted": "J",
+  "extract": "answer_line",
+  "wtok": 353.0
+ },
+ {
+  "qid": "mmlupro:control:10648",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "J",
+  "extracted": "J",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:10648",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "J",
+  "extracted": "J",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:10648",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "J",
+  "extracted": "J",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:10648",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "J",
+  "extracted": "J",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "math500:calib:299",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：63\n\n理由：矩形内部整数点满足 \\(-5<x<5\\) 且 \\(-4<y<4\\)。\\(x\\) 可取 \\(-4,-3,\\dots,4\\) 共 9 个，\\(y\\) 可取 \\(-3,-2,\\dots,3\\) 共 7 个，故共有 \\(9\\times 7=63\\) 个。",
+  "extracted": "63",
+  "extract": "answer_line",
+  "wtok": 276.0
+ },
+ {
+  "qid": "math500:calib:299",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：63  \n理由：矩形内部整数点需满足 \\(-5<x<5\\)、\\(-4<y<4\\)。整数 \\(x\\) 有 \\(-4\\) 到 \\(4\\) 共 9 个，整数 \\(y\\) 有 \\(-3\\) 到 \\(3\\) 共 7 个，故总数为 \\(9\\times7=63\\)。",
+  "extracted": "63",
+  "extract": "answer_line",
+  "wtok": 274.0
+ },
+ {
+  "qid": "math500:calib:299",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：63  \n理由：内部整数横坐标满足 \\(-4\\le x\\le 4\\)，共9个；纵坐标满足 \\(-3\\le y\\le 3\\)，共7个。因此共有 \\(9\\times 7=63\\) 个整数坐标点。",
+  "extracted": "63",
+  "extract": "answer_line",
+  "wtok": 232.0
+ },
+ {
+  "qid": "math500:calib:299",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：63  \n理由：严格内部整数点满足 \\(-5<x<5\\)、\\(-4<y<4\\)，即 \\(x=-4,\\dots,4\\) 共9个，\\(y=-3,\\dots,3\\) 共7个，故 \\(9\\times 7=63\\)。",
+  "extracted": "63",
+  "extract": "answer_line",
+  "wtok": 244.0
+ },
+ {
+  "qid": "math500:calib:299",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "Alright, let's go step-by-step.\n\n---\n\n**Step 1: Understand the rectangle**\n\nWe have a rectangle with vertices:\n\n- \\((5, 4)\\)\n- \\((5, -4)\\)\n- \\((-5, 4)\\)\n- \\((-5, -4)\\)\n\nSo it’s aligned with the axes:\n\n- \\(x\\) ranges from \\(-5\\) to \\(5\\)\n- \\(y\\) ranges from \\(-4\\) to \\(4\\)\n\nThe sides lie along those vertical and horizontal lines.\n\n---\n\n**Step 2: \"Strictly inside\" meaning**\n\n\"Strictly inside\" means we don't include the boundary.  \nSo:\n\n- For \\(x\\): strictly between \\(-5\\) and \\(5\\) → \\(-5 < x < 5\\)\n- For \\(y\\): strictly between \\(-4\\) and \\(4\\) → \\(-4 < y < 4\\)\n\n---\n\n**Step 3: Integer coordinates**\n\nWe need integer \\(x\\) and \\(y\\) that satisfy the strict inequalities.\n\nFor \\(x\\): integers strictly between \\(-5\\) and \\(5\\) are:\n\\[\n-4, -3, -2, -1, 0, 1, 2, 3, 4\n\\]\nThat’s \\(9\\) integers.\n\nFor \\(y\\): integers strictly between \\(-4\\) and \\(4\\) are:\n\\[\n-3, -2, -1, 0, 1, 2, 3\n\\]\nThat’s \\(7\\) integers.\n\n---\n\n**Step 4: Count pairs**\n\nEach \\(x\\) can be paired with each \\(y\\), so:\n\n\\[\n9 \\times 7 = 63\n\\]\n\n---\n\n**Step 5: Conclusion**\n\nThe number of integer coordinate points strictly inside is \\(63\\).\n\n\\[\n\\boxed{63}\n\\]",
+  "extracted": "63",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:calib:299",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "Alright, let's go step-by-step.\n\nWe have a rectangle with vertices:\n\n- \\((5,4)\\)\n- \\((5,-4)\\)\n- \\((-5,4)\\)\n- \\((-5,-4)\\)\n\n---\n\n### Step 1 – Understanding the rectangle\nFrom the coordinates, the rectangle is aligned with the axes:\n\n- The left side is at \\(x = -5\\)\n- The right side is at \\(x = 5\\)\n- The top side is at \\(y = 4\\)\n- The bottom side is at \\(y = -4\\)\n\nSo the rectangle spans from \\(x = -5\\) to \\(x = 5\\), and \\(y = -4\\) to \\(y = 4\\).\n\n---\n\n### Step 2 – \"Strictly inside\" meaning\n\"Strictly inside\" means we do not include points on the boundary.\n\nBoundary lines:\n\n- \\(x = -5\\) and \\(x = 5\\) are excluded.\n- \\(y = -4\\) and \\(y = 4\\) are excluded.\n\nSo the integer \\(x\\)-coordinates strictly inside are:\n\\[\n-4, -3, -2, -1, 0, 1, 2, 3, 4\n\\]\nThat’s \\(9\\) integer values for \\(x\\).\n\n---\n\n### Step 3 – Integer y-coordinates strictly inside\nThe integer \\(y\\)-coordinates strictly between \\(-4\\) and \\(4\\) are:\n\\[\n-3, -2, -1, 0, 1, 2, 3\n\\]\nThat’s \\(7\\) integer values for \\(y\\).\n\n---\n\n### Step 4 – Count integer coordinate points (lattice points)\nEach \\(x\\) can pair with each \\(y\\):\n\nNumber of points = \\(9 \\times 7 = 63\\).\n\n---\n\n### Step 5 – Conclusion\n\\[\n\\boxed{63}\n\\]",
+  "extracted": "63",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:calib:299",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "We’re given a rectangle with vertices at \\((5,4)\\), \\((5,-4)\\), \\((-5,4)\\), and \\((-5,-4)\\).  \nThis is an axis-aligned rectangle with vertical sides at \\(x=5\\) and \\(x=-5\\), and horizontal sides at \\(y=4\\) and \\(y=-4\\).\n\n---\n\n**Step 1 – Understand \"strictly inside\"**  \n\"Strictly inside\" means not on the boundary, so \\(x\\) must satisfy:\n\n\\[\n-5 < x < 5\n\\]\n\nand \\(y\\) must satisfy:\n\n\\[\n-4 < y < 4\n\\]\n\n---\n\n**Step 2 – Determine integer \\(x\\) values**  \nIntegers \\(x\\) such that \\(-5 < x < 5\\) are:\n\n\\[\nx = -4, -3, -2, -1, 0, 1, 2, 3, 4\n\\]\n\nThat’s \\(9\\) integer values.  \n(We can also check: \\(5 - (-5) = 10\\) total integer points from \\(-5\\) to \\(5\\) inclusive; but we remove the two boundary ones, leaving \\(10 - 2 = 8\\)? Wait—let's count carefully.)\n\nFrom \\(-5\\) to \\(5\\) inclusive, integers are: \\(-5,-4,-3,-2,-1,0,1,2,3,4,5\\) → 11 total.  \nStrictly inside means omit -5 and 5 → that leaves \\(11 - 2 = 9\\). Yes, 9 is correct.\n\n---\n\n**Step 3 – Determine integer \\(y\\) values**  \nIntegers \\(y\\) such that \\(-4 < y < 4\\) are:\n\n\\[\ny = -3, -2, -1, 0, 1, 2, 3\n\\]\n\nThat’s \\(7\\) integer values (from -4 to 4 inclusive there are 9 numbers; removing -4 and 4 leaves 7).\n\n---\n\n**Step 4 – Count the integer coordinate points inside**  \nEach \\(x\\) can be paired with each \\(y\\), so the number of integer-coordinate points strictly inside is:\n\n\\[\n9 \\times 7 = 63\n\\]\n\n---\n\n**Step 5 – Final answer**  \n\\[\n\\boxed{63}\n\\]",
+  "extracted": "63",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:calib:299",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "Let's go through the problem step by step.\n\nWe have a rectangle with vertices:\n\n- \\((5,4)\\)\n- \\((5,-4)\\)\n- \\((-5,4)\\)\n- \\((-5,-4)\\)\n\nThis rectangle’s sides are vertical and horizontal, so it's aligned with the axes.\n\n---\n\n## Step 1 – Understanding the boundaries\n\nThe rectangle has:\n\n- vertical sides at \\(x = 5\\) and \\(x = -5\\)\n- horizontal sides at \\(y = 4\\) and \\(y = -4\\)\n\nThe region \"strictly inside\" means we exclude the boundary points — the integer coordinates must satisfy:\n\\[\n-5 < x < 5\n\\]\n\\[\n-4 < y < 4\n\\]\nBoth strict inequalities.\n\n---\n\n## Step 2 – Possible integer x-values\n\nFor \\(x\\) integer, strict inequality:\n\\[\n-5 < x < 5\n\\]\ngives \\(x \\in \\{-4, -3, -2, -1, 0, 1, 2, 3, 4\\}\\)\n\nCount: \\(4 - (-4) + 1 = 9\\) integer values.\n\n---\n\n## Step 3 – Possible integer y-values\n\nFor \\(y\\) integer, strict inequality:\n\\[\n-4 < y < 4\n\\]\ngives \\(y \\in \\{-3, -2, -1, 0, 1, 2, 3\\}\\)\n\nCount: \\(3 - (-3) + 1 = 7\\) integer values.\n\n---\n\n## Step 4 – Count all integer coordinates inside\n\nEach \\(x\\) can pair with each \\(y\\), giving:\n\\[\n9 \\times 7 = 63\n\\]\ninteger-coordinate pairs strictly inside.\n\n---\n\n\\[\n\\boxed{63}\n\\]",
+  "extracted": "63",
+  "extract": "boxed",
+  "wtok": 0.0
+ }
+]

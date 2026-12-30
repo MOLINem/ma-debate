@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "math500:calib:233",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：30\n\n理由：\\(\\|\\mathbf a\\times\\mathbf b\\|=\\sqrt{3^2+2^2+6^2}=7\\)。又 \\(\\|\\mathbf a\\times\\mathbf b\\|=\\|\\mathbf a\\|\\|\\mathbf b\\|\\sin\\theta=14\\sin\\theta\\)，故 \\(\\sin\\theta=\\tfrac12\\)。角度在 \\(0^\\circ\\) 到 \\(180^\\circ\\) 间，最小为 \\(30^\\circ\\)。",
+  "extracted": "30",
+  "extract": "answer_line",
+  "wtok": 340.0
+ },
+ {
+  "qid": "math500:calib:233",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：30\n\n理由：叉积模长为 \\(\\sqrt{3^2+2^2+6^2}=7\\)。又 \\(\\|\\mathbf a\\times\\mathbf b\\|=\\|\\mathbf a\\|\\|\\mathbf b\\|\\sin\\theta=14\\sin\\theta\\)，故 \\(\\sin\\theta=\\tfrac12\\)。夹角范围为 \\(0^\\circ\\) 到 \\(180^\\circ\\)，最小可能值为 \\(30^\\circ\\)。",
+  "extracted": "30",
+  "extract": "answer_line",
+  "wtok": 330.0
+ },
+ {
+  "qid": "math500:calib:233",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：30\n\n理由：叉积模长为 \\(\\sqrt{3^2+2^2+6^2}=7\\)。又 \\(\\|\\mathbf a\\times\\mathbf b\\|=\\|\\mathbf a\\|\\|\\mathbf b\\|\\sin\\theta=14\\sin\\theta\\)，故 \\(\\sin\\theta=\\tfrac12\\)。角度取最小可能值，得 \\(\\theta=30^\\circ\\)。",
+  "extracted": "30",
+  "extract": "answer_line",
+  "wtok": 312.0
+ },
+ {
+  "qid": "math500:calib:233",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：30\n\n理由：叉积模长为 \\(\\sqrt{3^2+2^2+6^2}=7\\)。又 \\(\\|\\mathbf a\\times\\mathbf b\\|=\\|\\mathbf a\\|\\|\\mathbf b\\|\\sin\\theta=14\\sin\\theta\\)，故 \\(\\sin\\theta=\\frac12\\)，最小夹角为 \\(30^\\circ\\)。",
+  "extracted": "30",
+  "extract": "answer_line",
+  "wtok": 300.0
+ },
+ {
+  "qid": "math500:calib:233",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "We know:\n\n- \\( \\|\\mathbf{a}\\| = 2 \\)\n- \\( \\|\\mathbf{b}\\| = 7 \\)\n- \\( \\mathbf{a} \\times \\mathbf{b} = (3, 2, 6) \\)\n\n---\n\n**Step 1: Magnitude of the cross product**\n\nThe magnitude of the cross product is:\n\n\\[\n\\|\\mathbf{a} \\times \\mathbf{b}\\| = \\sqrt{3^2 + 2^2 + 6^2} = \\sqrt{9 + 4 + 36} = \\sqrt{49} = 7\n\\]\n\n---\n\n**Step 2: Relation between cross product magnitude and angle**\n\nWe know the identity:\n\n\\[\n\\|\\mathbf{a} \\times \\mathbf{b}\\| = \\|\\mathbf{a}\\| \\|\\mathbf{b}\\| \\sin\\theta\n\\]\nwhere \\(\\theta\\) is the angle between \\(\\mathbf{a}\\) and \\(\\mathbf{b}\\).\n\nSubstitute:\n\n\\[\n7 = (2)(7) \\sin\\theta\n\\]\n\\[\n7 = 14 \\sin\\theta\n\\]\n\\[\n\\sin\\theta = \\frac{1}{2}\n\\]\n\n---\n\n**Step 3: Possible angles**\n\nIf \\(\\sin\\theta = \\frac12\\), then \\(\\theta = 30^\\circ\\) or \\(150^\\circ\\).\n\nThe smallest possible angle is \\(30^\\circ\\).\n\n---\n\n\\[\n\\boxed{30}\n\\]",
+  "extracted": "30",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:calib:233",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "We are given:\n\n- \\(\\|\\mathbf{a}\\| = 2\\)\n- \\(\\|\\mathbf{b}\\| = 7\\)\n- \\(\\mathbf{a} \\times \\mathbf{b} = (3, 2, 6)\\)\n\n---\n\n### Step 1: Magnitude of the cross product\nThe magnitude of the cross product is:\n\n\\[\n\\|\\mathbf{a} \\times \\mathbf{b}\\| = \\sqrt{3^2 + 2^2 + 6^2} = \\sqrt{9 + 4 + 36} = \\sqrt{49} = 7.\n\\]\n\n---\n\n### Step 2: Cross product magnitude formula\nThe magnitude satisfies:\n\n\\[\n\\|\\mathbf{a} \\times \\mathbf{b}\\| = \\|\\mathbf{a}\\| \\|\\mathbf{b}\\| \\sin\\theta,\n\\]\nwhere \\(\\theta\\) is the angle between \\(\\mathbf{a}\\) and \\(\\mathbf{b}\\).\n\nSubstitute what we know:\n\n\\[\n7 = (2)(7) \\sin\\theta.\n\\]\n\nThat is:\n\n\\[\n7 = 14 \\sin\\theta \\implies \\sin\\theta = \\frac{1}{2}.\n\\]\n\n---\n\n### Step 3: Possible angles\nThe solutions for \\(\\sin\\theta = \\frac12\\) in \\([0^\\circ, 180^\\circ]\\) are:\n\n\\[\n\\theta = 30^\\circ \\quad\\text{or}\\quad 150^\\circ.\n\\]\n\nThe *smallest possible* angle is \\(30^\\circ\\).\n\n---\n\n\\[\n\\boxed{30}\n\\]",
+  "extracted": "30",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:calib:233",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "We are told:\n\n\\[\n\\|\\mathbf{a}\\| = 2, \\quad \\|\\mathbf{b}\\| = 7, \\quad \\mathbf{a} \\times \\mathbf{b} = (3, 2, 6)\n\\]\n\n---\n\n### Step 1 – Magnitude of the cross product\nThe magnitude of \\(\\mathbf{a} \\times \\mathbf{b}\\) is:\n\n\\[\n\\|\\mathbf{a} \\times \\mathbf{b}\\| = \\sqrt{3^2 + 2^2 + 6^2} = \\sqrt{9 + 4 + 36} = \\sqrt{49} = 7\n\\]\n\n---\n\n### Step 2 – Relation between cross product magnitude and angle\nWe know:\n\n\\[\n\\|\\mathbf{a} \\times \\mathbf{b}\\| = \\|\\mathbf{a}\\| \\|\\mathbf{b}\\| \\sin\\theta\n\\]\nwhere \\(\\theta\\) is the angle between \\(\\mathbf{a}\\) and \\(\\mathbf{b}\\).\n\nPlug in numbers:\n\n\\[\n7 = (2)(7)\\sin\\theta\n\\]\n\\[\n7 = 14 \\sin\\theta\n\\]\n\\[\n\\sin\\theta = \\frac{1}{2}\n\\]\n\n---\n\n### Step 3 – Possible angles\nIf \\(\\sin\\theta = \\frac12\\), then \\(\\theta = 30^\\circ\\) or \\(150^\\circ\\) (in range \\(0^\\circ \\le \\theta \\le 180^\\circ\\)).\n\nThe problem asks for the *smallest possible angle*, which is \\(30^\\circ\\).\n\n---\n\n\\[\n\\boxed{30}\n\\]",
+  "extracted": "30",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:calib:233",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "Alright, let's go step-by-step.  \n\nWe’re told:\n\n- \\( \\|\\mathbf{a}\\| = 2 \\)\n- \\( \\|\\mathbf{b}\\| = 7 \\)\n- \\( \\mathbf{a} \\times \\mathbf{b} = \\begin{pmatrix} 3 \\\\ 2 \\\\ 6 \\end{pmatrix} \\)\n\n---\n\n### Step 1: Magnitude of the cross product\n\nFor any vectors \\( \\mathbf{a} \\) and \\( \\mathbf{b} \\),\n\n\\[\n\\|\\mathbf{a} \\times \\mathbf{b}\\| = \\|\\mathbf{a}\\| \\|\\mathbf{b}\\| \\sin \\theta\n\\]\nwhere \\(\\theta\\) is the angle between them.\n\nFirst, compute \\(\\|\\mathbf{a} \\times \\mathbf{b}\\|\\):\n\n\\[\n\\| (3,2,6) \\| = \\sqrt{3^2 + 2^2 + 6^2} = \\sqrt{9 + 4 + 36} = \\sqrt{49} = 7.\n\\]\n\n---\n\n### Step 2: Use the cross product formula\n\nWe know:\n\n\\[\n7 = (2)(7) \\sin \\theta\n\\]\nSo:\n\n\\[\n7 = 14 \\sin \\theta\n\\]\n\\[\n\\sin \\theta = \\frac{1}{2}\n\\]\n\n---\n\n### Step 3: Determine possible angles\n\n\\(\\sin \\theta = \\frac12\\) means:\n\n\\[\n\\theta = 30^\\circ \\quad \\text{or} \\quad \\theta = 150^\\circ\n\\]\nin the range \\(0^\\circ \\le \\theta \\le 180^\\circ\\).\n\n---\n\n### Step 4: Choose the smallest possible angle\n\nThe smaller is \\(30^\\circ\\).\n\nBut wait — let’s check if both angles are possible with the given data.\n\nThe cross product magnitude only fixes \\(\\sin \\theta\\). The direction of the cross product and dot product aren’t specified; dot product can change sign, hence the angle can be acute or obtuse as long as \\(\\sin\\) matches. So both are possible in principle. Smallest is \\(30^\\circ\\).\n\n---\n\n\\[\n\\boxed{30}\n\\]",
+  "extracted": "30",
+  "extract": "boxed",
+  "wtok": 0.0
+ }
+]

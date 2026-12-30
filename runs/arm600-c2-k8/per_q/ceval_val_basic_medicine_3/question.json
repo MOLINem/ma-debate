@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:basic_medicine:3",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "肺梗死形成的先决条件是____",
+ "choices": [
+  "组织疏松",
+  "严重淤血",
+  "蛋白含量高",
+  "侧支循环不充分"
+ ],
+ "gold": "B",
+ "surface_domain": "basic_medicine",
+ "rendered_prompt": "肺梗死形成的先决条件是____\n\n选项：\nA. 组织疏松\nB. 严重淤血\nC. 蛋白含量高\nD. 侧支循环不充分\n\n只回答选项字母，不要输出选项内容。"
+}

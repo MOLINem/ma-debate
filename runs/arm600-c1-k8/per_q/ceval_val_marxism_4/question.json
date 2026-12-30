@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:marxism:4",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "列宁对辩证唯物主义物质范畴的定义是通过____界定的",
+ "choices": [
+  "物质和意识的关系",
+  "个别与一般的关系",
+  "哲学与具体科学的关系",
+  "认识与实践的关系"
+ ],
+ "gold": "A",
+ "surface_domain": "marxism",
+ "rendered_prompt": "列宁对辩证唯物主义物质范畴的定义是通过____界定的\n\n选项：\nA. 物质和意识的关系\nB. 个别与一般的关系\nC. 哲学与具体科学的关系\nD. 认识与实践的关系\n\n只回答选项字母，不要输出选项内容。"
+}

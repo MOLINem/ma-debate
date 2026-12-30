@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:2543",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：H\n\n理由：样本均值与样本方差是最核心的抽样统计量；在正态总体下，样本均值服从正态分布，样本方差（经适当标准化）服从卡方分布。",
+  "extracted": "H",
+  "extract": "answer_line",
+  "wtok": 466.0
+ },
+ {
+  "qid": "mmlupro:control:2543",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：H\n\n样本均值在总体正态时服从正态分布，样本方差（经自由度调整）服从卡方分布，这是抽样统计中最核心的两个统计量及其分布。",
+  "extracted": "H",
+  "extract": "answer_line",
+  "wtok": 458.0
+ },
+ {
+  "qid": "mmlupro:control:2543",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：H\n样本均值在正态总体下服从正态分布，样本方差（经自由度调整）服从卡方分布，二者是最核心的抽样统计量。",
+  "extracted": "H",
+  "extract": "answer_line",
+  "wtok": 452.0
+ },
+ {
+  "qid": "mmlupro:control:2543",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：H\n样本均值是抽样统计中最核心的统计量，样本方差同样重要；在正态总体下，样本均值服从正态分布，样本方差（经自由度调整）服从卡方分布。",
+  "extracted": "H",
+  "extract": "answer_line",
+  "wtok": 470.0
+ },
+ {
+  "qid": "mmlupro:control:2543",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "H",
+  "extracted": "H",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:2543",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "H",
+  "extracted": "H",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:2543",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "H",
+  "extracted": "H",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:2543",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "H",
+  "extracted": "H",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

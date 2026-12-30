@@ -1,0 +1,21 @@
+{
+ "qid": "mmlupro:control:5755",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "How much energy do Americans waste each year by throwing out the unused ice in their drinks?",
+ "choices": [
+  "6*10^7 J",
+  "6*10^15 J",
+  "6*10^11 J",
+  "6*10^18 J",
+  "6*10^10 J",
+  "6*10^8 J",
+  "6*10^14 J",
+  "6*10^17 J",
+  "6*10^16 J",
+  "6*10^13 J"
+ ],
+ "gold": "G",
+ "surface_domain": "other",
+ "rendered_prompt": "How much energy do Americans waste each year by throwing out the unused ice in their drinks?\n\n选项：\nA. 6*10^7 J\nB. 6*10^15 J\nC. 6*10^11 J\nD. 6*10^18 J\nE. 6*10^10 J\nF. 6*10^8 J\nG. 6*10^14 J\nH. 6*10^17 J\nI. 6*10^16 J\nJ. 6*10^13 J\n\n只回答选项字母，不要输出选项内容。"
+}

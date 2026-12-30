@@ -1,0 +1,21 @@
+{
+ "qid": "mmlupro:control:10853",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "Aquinas claims that:",
+ "choices": [
+  "pleasure exists for the sake of operation.",
+  "operation exists for the sake of pleasure.",
+  "both b and c.",
+  "both a and c.",
+  "neither operation nor pleasure exist for their own sake.",
+  "both a and b.",
+  "pleasure and operation exist for their own sake.",
+  "operation exists for its own sake.",
+  "operation and pleasure exist independently of each other.",
+  "pleasure exists for its own sake."
+ ],
+ "gold": "A",
+ "surface_domain": "philosophy",
+ "rendered_prompt": "Aquinas claims that:\n\n选项：\nA. pleasure exists for the sake of operation.\nB. operation exists for the sake of pleasure.\nC. both b and c.\nD. both a and c.\nE. neither operation nor pleasure exist for their own sake.\nF. both a and b.\nG. pleasure and operation exist for their own sake.\nH. operation exists for its own sake.\nI. operation and pleasure exist independently of each other.\nJ. pleasure exists for its own sake.\n\n只回答选项字母，不要输出选项内容。"
+}

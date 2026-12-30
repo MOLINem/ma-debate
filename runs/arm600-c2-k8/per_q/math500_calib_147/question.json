@@ -1,0 +1,10 @@
+{
+ "qid": "math500:calib:147",
+ "source": "math500",
+ "answer_type": "numeric",
+ "question": "Let $x,$ $y,$ and $z$ be positive real numbers such that $xyz = 2.$  Find the minimum value of\n\\[x^4 + 4y^2 + 4z^4.\\]",
+ "choices": null,
+ "gold": "16",
+ "surface_domain": "intermediate_algebra",
+ "rendered_prompt": "Let $x,$ $y,$ and $z$ be positive real numbers such that $xyz = 2.$  Find the minimum value of\n\\[x^4 + 4y^2 + 4z^4.\\]"
+}

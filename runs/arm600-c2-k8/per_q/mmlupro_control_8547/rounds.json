@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "mmlupro:control:8547",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "B",
+    "stance_label": "B"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "B",
+    "stance_label": "B"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "B",
+    "stance_label": "B"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "H",
+    "stance_label": "H"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "mmlupro:control:8547",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：H\n理由：5%的误差范围表示真实比例很可能落在43%±5%，即38%到48%之间；B的“95%置信”是更严格的技术表述，题干问“best describes”通常取H。",
+    "stance_label": "H"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：B\n理由：民调误差范围5%表示以95%置信度估计真实比例落在43%±5%，即38%到48%之间；B最准确。",
+    "stance_label": "B"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：B\n理由：5%的抽样误差对应95%置信区间，即43%±5%为38%至48%，B准确表述了置信度与区间含义；H虽接近但未提置信水平，表述不够完整。",
+    "stance_label": "B"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：B\n理由：误差范围5%表示在95%置信水平下，真实比例落在43%±5%即38%到48%之间，故B最准确。",
+    "stance_label": "B"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

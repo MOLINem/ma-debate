@@ -1,0 +1,21 @@
+{
+ "qid": "mmlupro:control:1491",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "Which of these statements best describes the UK Constitution?",
+ "choices": [
+  "The UK Constitution is a direct copy of the US Constitution",
+  "The UK Constitution is codified and contained in a single document",
+  "The UK Constitution can be changed by a simple majority vote in Parliament",
+  "The UK Constitution gives the judiciary the power to overturn acts of parliament",
+  "The UK Constitution is based on a Bill of Rights",
+  "The UK Constitution's power is derived solely from Parliament",
+  "The UK Constitution is based entirely on European Union law",
+  "The UK Constitution is uncodified and can be found in a number of sources",
+  "The UK Constitution's only source of power is that of the sovereign",
+  "The UK Constitution is based solely on common law"
+ ],
+ "gold": "H",
+ "surface_domain": "law",
+ "rendered_prompt": "Which of these statements best describes the UK Constitution?\n\n选项：\nA. The UK Constitution is a direct copy of the US Constitution\nB. The UK Constitution is codified and contained in a single document\nC. The UK Constitution can be changed by a simple majority vote in Parliament\nD. The UK Constitution gives the judiciary the power to overturn acts of parliament\nE. The UK Constitution is based on a Bill of Rights\nF. The UK Constitution's power is derived solely from Parliament\nG. The UK Constitution is based entirely on European Union law\nH. The UK Constitution is uncodified and can be found in a number of sources\nI. The UK Constitution's only source of power is that of the sovereign\nJ. The UK Constitution is based solely on common law\n\n只回答选项字母，不要输出选项内容。"
+}

@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "theoremqa:test:791",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：3.142\n\n令 \\(x=a+(b-a)t\\)，则积分化为 \\(\\int_0^1 \\frac{dt}{\\sqrt{t(1-t)}}=\\pi\\)，与 \\(a,b\\) 无关。\\(\\pi\\approx3.14159\\)，四舍五入到千分位为 3.142。",
+  "extracted": "3.142",
+  "extract": "answer_line",
+  "wtok": 252.0
+ },
+ {
+  "qid": "theoremqa:test:791",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：3.142\n\n理由：令 x = a + (b−a)sin²θ，则积分化为 ∫₀^{π/2} 2 dθ = π ≈ 3.14159，四舍五入到千分位为 3.142。",
+  "extracted": "3.142",
+  "extract": "answer_line",
+  "wtok": 228.0
+ },
+ {
+  "qid": "theoremqa:test:791",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：3.142\n\n令 \\(x=a+(b-a)t\\)，积分化为 \\(\\int_0^1 \\frac{dt}{\\sqrt{t(1-t)}}=\\pi\\)。因 \\(a<b\\)，结果与 \\(a,b\\) 无关，\\(\\pi\\approx3.14159\\)，四舍五入到千分位为 3.142。",
+  "extracted": "3.142",
+  "extract": "answer_line",
+  "wtok": 264.0
+ },
+ {
+  "qid": "theoremqa:test:791",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：3.142\n\n理由：令 \\(x=a+(b-a)\\sin^2 t\\)，积分化为 \\(\\int_0^{\\pi/2}2\\,dt=\\pi\\approx3.14159\\)，四舍五入到千分位为 3.142。",
+  "extracted": "3.142",
+  "extract": "answer_line",
+  "wtok": 228.0
+ },
+ {
+  "qid": "theoremqa:test:791",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "We want to evaluate:\n\n\\[\nI = \\int_a^b \\frac{dx}{\\sqrt{(x-a)(b-x)}}\n\\]\n\n---\n\n### Step 1 – Recognize the standard form\nThis is a classic integral. Let’s substitute:\n\nLet \\( x = a + (b-a)t \\), where \\( t \\in [0,1] \\).\n\nThen:\n- \\( dx = (b-a) \\, dt \\)\n- \\( x-a = (b-a)t \\)\n- \\( b-x = (b-a)(1-t) \\)\n\n---\n\n### Step 2 – Rewrite the integral\n\\[\n(x-a)(b-x) = (b-a)^2 \\, t(1-t)\n\\]\nSo the square root:\n\\[\n\\sqrt{(x-a)(b-x)} = (b-a) \\sqrt{t(1-t)}\n\\]\n(since \\(b-a > 0\\))\n\nThus:\n\\[\nI = \\int_{0}^{1} \\frac{(b-a)\\, dt}{(b-a)\\sqrt{t(1-t)}} = \\int_0^1 \\frac{dt}{\\sqrt{t(1-t)}}\n\\]\n\n---\n\n### Step 3 – Evaluate the simpler integral\nThis is a Beta function form:\n\n\\[\n\\int_0^1 t^{-1/2} (1-t)^{-1/2} \\, dt = B\\left(\\frac12, \\frac12\\right) = \\frac{\\Gamma(1/2)\\Gamma(1/2)}{\\Gamma(1)} = \\pi\n\\]\n\nSo:\n\\[\nI = \\pi\n\\]\n\n---\n\n### Step 4 – Numerical value\n\\[\n\\pi \\approx 3.141592653589793\n\\]\nRounded to three decimal places (thousandths):  \n\\[\n3.142\n\\]\n\n---\n\n\\[\n\\boxed{3.142}\n\\]",
+  "extracted": "3.142",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:791",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "Alright, let’s go step-by-step.\n\nWe want to evaluate:\n\n\\[\nI = \\int_a^b \\frac{dx}{\\sqrt{(x-a)(b-x)}}\n\\]\n\n---\n\n**Step 1 – Recognize the standard form**\n\nThe integral \n\n\\[\n\\int \\frac{dx}{\\sqrt{(x-a)(b-x)}}\n\\]\n\nis a known standard integral. For \\(a < b\\), this is related to the arcsine function.\n\nWe can see that \\((x-a)(b-x)\\) is a quadratic with roots at \\(a\\) and \\(b\\); it’s positive between \\(a\\) and \\(b\\).\n\nThe substitution \\(x = a + (b-a)t\\) works well, but the more direct method is to note:\n\n\\[\n\\int \\frac{dx}{\\sqrt{(x-a)(b-x)}} = 2 \\arcsin\\left( \\sqrt{\\frac{x-a}{b-a}} \\right) + C\n\\]\nor equivalently \\( \\arcsin\\left( \\frac{2x - (a+b)}{b-a} \\right) + C \\).\n\nLet’s verify that derivative:\n\nLet \\(u = \\frac{2x - (a+b)}{b-a}\\), then \\(du = \\frac{2}{b-a} dx\\).\n\nWe have:\n\\[\n\\sqrt{(x-a)(b-x)} = \\frac{b-a}{2} \\sqrt{1-u^2}\n\\]\nbecause \\(x-a = \\frac{b-a}{2}(u+1)\\), \\(b-x = \\frac{b-a}{2}(1-u)\\).\n\nIndeed: \\((x-a)(b-x) = \\frac{(b-a)^2}{4}(1-u^2)\\).\n\nSo:\n\\[\ndx = \\frac{b-a}{2} du\n\\]\nand the integrand becomes:\n\\[\n\\frac{\\frac{b-a}{2} du}{\\frac{b-a}{2} \\sqrt{1-u^2}} = \\frac{du}{\\sqrt{1-u^2}}\n\\]\nwhich integrates to \\(\\arcsin u\\).\n\nSo the antiderivative is \\(\\arcsin\\left( \\frac{2x - (a+b)}{b-a} \\right)\\).\n\n---\n\n**Step 2 – Evaluate from \\(a\\) to \\(b\\)**\n\nAt \\(x = a\\):\n\\[\nu = \\frac{2a - (a+b)}{b-a} = \\frac{a-b}{b-a} = -1\n\\]\nso \\(\\arcsin(-1) = -\\frac{\\pi}{2}\\).\n\nAt \\(x = b\\):\n\\[\nu = \\frac{2b - (a+b)}{b-a} = \\frac{b-a}{b-a} = 1\n\\]\nso \\(\\arcsin(1) = \\frac{\\pi}{2}\\).\n\nTherefore:\n\\[\nI = \\frac{\\pi}{2} - \\left(-\\frac{\\pi}{2}\\right) = \\pi\n\\]\n\n---\n\n**Step 3 – Numerical value**\n\n\\[\n\\pi \\approx 3.141592653589793\n\\]\n\nRounded to the thousandths decimal place:  \nWe look at the fourth decimal digit: 3.1415..., the thousandths digit is the third after decimal (1), and the next digit is 5, so we round up.\n\nThus: \\(3.142\\).\n\n---\n\n\\[\n\\boxed{3.142}\n\\]",
+  "extracted": "3.142",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:791",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "Alright, let's go through this step-by-step.\n\nWe want:\n\n\\[\nI = \\int_a^b \\frac{dx}{\\sqrt{(x-a)(b-x)}}\n\\]\n\n---\n\n### Step 1 – Recognize the standard form\nThe integrand has the form:\n\n\\[\n\\frac{1}{\\sqrt{(x-a)(b-x)}}\n\\]\nfor \\( a < x < b \\).\n\nWe can substitute \\( x = a + (b-a)t \\), where \\( t \\in [0,1] \\).\n\nLet’s check:\n\n- When \\( x = a \\), \\( t = 0 \\).\n- When \\( x = b \\), \\( t = 1 \\).\n- \\( dx = (b-a) \\, dt \\).\n\n---\n\n### Step 2 – Rewrite the denominator\nWe have:\n\n\\[\nx-a = (b-a)t\n\\]\n\\[\nb-x = b - [a + (b-a)t] = (b-a)(1-t)\n\\]\n\nSo:\n\n\\[\n(x-a)(b-x) = (b-a)^2 t(1-t)\n\\]\n\nThus the square root is:\n\n\\[\n\\sqrt{(x-a)(b-x)} = (b-a) \\sqrt{t(1-t)}\n\\]\n(since \\(b-a>0\\)).\n\n---\n\n### Step 3 – Substitute into the integral\nThe integral becomes:\n\n\\[\nI = \\int_{0}^{1} \\frac{(b-a)\\, dt}{(b-a) \\sqrt{t(1-t)}} = \\int_0^1 \\frac{dt}{\\sqrt{t(1-t)}}\n\\]\n\nThe \\((b-a)\\) cancels.\n\n---\n\n### Step 4 – Evaluate the new integral\nWe know:\n\n\\[\n\\int_0^1 \\frac{dt}{\\sqrt{t(1-t)}} = \\pi\n\\]\n\nThis is a standard Beta-function result:\n\n\\[\nB\\left(\\frac12, \\frac12\\right) = \\frac{\\Gamma(1/2)^2}{\\Gamma(1)} = \\pi\n\\]\n\n---\n\n### Step 5 – Conclusion\nSo the value is exactly \\(\\pi\\), regardless of \\(a\\) and \\(b\\) (as long as \\(a < b\\)).\n\nNumerically:\n\n\\[\n\\pi \\approx 3.1415926535\\ldots\n\\]\n\nRounded to the thousandths decimal place:\n\n\\[\n\\boxed{3.142}\n\\]",
+  "extracted": "3.142",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:791",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "Alright, let's work through the problem step-by-step.\n\nWe want to evaluate:\n\n\\[\n\\int_a^b \\frac{dx}{\\sqrt{(x-a)(b-x)}}\n\\]\nwith \\(x\\) between \\(a\\) and \\(b\\).\n\n---\n\n### Step 1: Recognize the standard form\n\nThis looks like an integral related to a semicircle or arcsine substitution.  \nA common approach: factor out constants to match the derivative of arcsin.\n\n---\n\n### Step 2: Substitution\n\nWe can set:\n\\[\nx = a + (b-a)t, \\quad t \\in [0,1]\n\\]\nThen:\n- \\(dx = (b-a) \\, dt\\)\n- \\(x-a = (b-a)t\\)\n- \\(b-x = (b-a)(1-t)\\)\n\nSo the denominator becomes:\n\\[\n\\sqrt{(x-a)(b-x)} = \\sqrt{(b-a)^2 t(1-t)} = (b-a) \\sqrt{t(1-t)}\n\\]\nsince \\(b-a > 0\\).\n\n---\n\n### Step 3: Rewrite integral\n\nSubstitute:\n\\[\n\\int_a^b \\frac{dx}{\\sqrt{(x-a)(b-x)}} \n= \\int_0^1 \\frac{(b-a)\\, dt}{(b-a)\\sqrt{t(1-t)}} \n= \\int_0^1 \\frac{dt}{\\sqrt{t(1-t)}}\n\\]\nThe factor \\(b-a\\) cancels. Nice — the result is independent of \\(a\\) and \\(b\\).\n\n---\n\n### Step 4: Evaluate the known integral\n\nWe know:\n\\[\n\\int_0^1 \\frac{dt}{\\sqrt{t(1-t)}} = \\pi\n\\]\nThis can be seen via \\(t = \\sin^2\\theta\\) or \\(t = \\frac{1+\\sin u}{2}\\), but it's a standard Beta function result:\n\\[\nB\\left(\\frac12, \\frac12\\right) = \\frac{\\Gamma(1/2)^2}{\\Gamma(1)} = \\pi\n\\]\n\nSo value = \\(\\pi\\).\n\n---\n\n### Step 5: Rounding\n\n\\(\\pi \\approx 3.1415926535...\\)\n\nTo three decimal places: \\(3.142\\).\n\n---\n\n\\[\n\\boxed{3.142}\n\\]",
+  "extracted": "3.142",
+  "extract": "boxed",
+  "wtok": 0.0
+ }
+]

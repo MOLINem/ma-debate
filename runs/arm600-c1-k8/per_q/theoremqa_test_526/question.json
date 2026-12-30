@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:526",
+ "source": "theoremqa",
+ "answer_type": "choice",
+ "question": "for a given function f(x)=x^2*sin(x). Is there a value $x$ between 10pi and 11pi such that $f'(x) = 0$?",
+ "choices": null,
+ "gold": "True",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "for a given function f(x)=x^2*sin(x). Is there a value $x$ between 10pi and 11pi such that $f'(x) = 0$?"
+}

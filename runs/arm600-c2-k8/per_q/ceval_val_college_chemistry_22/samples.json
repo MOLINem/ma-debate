@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:college_chemistry:22",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：D\nHCl、HBr、HI均为极性分子，但随相对分子质量增大，分子体积和电子数增加，色散力显著增大，成为沸点依次升高的主要原因。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 212.0
+ },
+ {
+  "qid": "ceval:val:college_chemistry:22",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：D\n\nHCl、HBr、HI均为极性分子，但随相对分子质量增大，电子数增多，色散力显著增大，成为沸点依次升高的主要原因。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 206.0
+ },
+ {
+  "qid": "ceval:val:college_chemistry:22",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：D\nHCl、HBr、HI均为极性分子，相对分子质量依次增大，电子数增多，色散力依次增大，而色散力在范德华力中占主导，故沸点依次升高。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 224.0
+ },
+ {
+  "qid": "ceval:val:college_chemistry:22",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：D\n\nHCl、HBr、HI均为极性分子，但随相对分子质量增大，分子体积和变形性增大，色散力显著增强；色散力在范德华力中占比最大，故沸点依次升高。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 230.0
+ },
+ {
+  "qid": "ceval:val:college_chemistry:22",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:college_chemistry:22",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:college_chemistry:22",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:college_chemistry:22",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

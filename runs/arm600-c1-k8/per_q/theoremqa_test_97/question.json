@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:97",
+ "source": "theoremqa",
+ "answer_type": "symbolic",
+ "question": "Fig. Q4 shows the contour of an object. Represent it with an 8-directional chain code. The resultant chain code should be normalized with respect to the starting point of the chain code. Represent the answer as a list with each digit as a element.",
+ "choices": null,
+ "gold": "[0, 2, 0, 2, 1, 7, 1, 2, 0, 3, 0, 6]",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "Fig. Q4 shows the contour of an object. Represent it with an 8-directional chain code. The resultant chain code should be normalized with respect to the starting point of the chain code. Represent the answer as a list with each digit as a element."
+}

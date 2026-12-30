@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:1734",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：J\n\n理由：议员在国会听证中的言论受言论与辩论条款保护，不得在其他场所被追究；该豁免优先于一般诽谤规则，故总统对参议员无有效诽谤诉因。",
+  "extracted": "J",
+  "extract": "answer_line",
+  "wtok": 538.0
+ },
+ {
+  "qid": "mmlupro:control:1734",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：J\n\n理由：参议员在立法听证会上的发言属“言论或辩论”范围，受立法豁免保护，不得在别处被追究，故总统难对其提起诽谤之诉。",
+  "extracted": "J",
+  "extract": "answer_line",
+  "wtok": 534.0
+ },
+ {
+  "qid": "mmlupro:control:1734",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：J\n\n理由：参议员在立法听证中的言论受言论或辩论条款保护，属绝对豁免，不得在其他场所被追究；因此总统对参议员的诽谤之诉不成立。",
+  "extracted": "J",
+  "extract": "answer_line",
+  "wtok": 532.0
+ },
+ {
+  "qid": "mmlupro:control:1734",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：J\n\n理由：议员在立法听证中的言论受国会言论或辩论条款保护，免于在其他场合被追究；该豁免通常优先于名誉侵权诉讼，故最准确的是J。",
+  "extracted": "J",
+  "extract": "answer_line",
+  "wtok": 530.0
+ },
+ {
+  "qid": "mmlupro:control:1734",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "J",
+  "extracted": "J",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:1734",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "J",
+  "extracted": "J",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:1734",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "F",
+  "extracted": "F",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:1734",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "J",
+  "extracted": "J",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

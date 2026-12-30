@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:449",
+ "source": "theoremqa",
+ "answer_type": "numeric",
+ "question": "Compute the are of that part of the helicoid z = arctan(y/x) which lies in the first octant between the cylinder $x^2+y^2 = 1^2$ and $x^2+y^2 = 2^2$.",
+ "choices": null,
+ "gold": "2.843",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "Compute the are of that part of the helicoid z = arctan(y/x) which lies in the first octant between the cylinder $x^2+y^2 = 1^2$ and $x^2+y^2 = 2^2$."
+}

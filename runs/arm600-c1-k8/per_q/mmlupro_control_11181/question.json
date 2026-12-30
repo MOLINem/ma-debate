@@ -1,0 +1,21 @@
+{
+ "qid": "mmlupro:control:11181",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "Before his conversion, what was Tolstoy surrounded by?",
+ "choices": [
+  "things that no one would want",
+  "what is considered deep insight",
+  "a life of poverty and hardship",
+  "the pressures of aristocratic society",
+  "what is considered utter despair",
+  "an abundance of wealth and power",
+  "what is considered complete happiness",
+  "what is considered heavenly bliss",
+  "a world of literature and art",
+  "the turmoil of a war"
+ ],
+ "gold": "G",
+ "surface_domain": "philosophy",
+ "rendered_prompt": "Before his conversion, what was Tolstoy surrounded by?\n\n选项：\nA. things that no one would want\nB. what is considered deep insight\nC. a life of poverty and hardship\nD. the pressures of aristocratic society\nE. what is considered utter despair\nF. an abundance of wealth and power\nG. what is considered complete happiness\nH. what is considered heavenly bliss\nI. a world of literature and art\nJ. the turmoil of a war\n\n只回答选项字母，不要输出选项内容。"
+}

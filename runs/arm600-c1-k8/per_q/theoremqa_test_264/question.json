@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:264",
+ "source": "theoremqa",
+ "answer_type": "symbolic",
+ "question": "A QCIF (176x144) image sequence is encoded using the MPEG video coding algorithm with the following Group Of Pictures (GOP). When a single bit error occurs in the 5th picture of a GOP, which pictures could possibly be affected by this error? Represent the answer in a list sorted in ascending order.",
+ "choices": null,
+ "gold": "[4, 6, 7, 8, 9, 10, 11, 12]",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "A QCIF (176x144) image sequence is encoded using the MPEG video coding algorithm with the following Group Of Pictures (GOP). When a single bit error occurs in the 5th picture of a GOP, which pictures could possibly be affected by this error? Represent the answer in a list sorted in ascending order."
+}

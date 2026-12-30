@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "theoremqa:test:411",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "This is a classic pigeonhole principle problem.\n\nThere are 365 possible birthdays (ignoring leap years for simplicity).\n\nIf we want to **guarantee** that at least some number of people share the same birthday, we use the pigeonhole principle:\n\n- If we distribute 1000 people among 365 birthdays as evenly as possible:\n  - \\( 1000 \\div 365 = 2 \\) with a remainder of \\( 270 \\).\n  - That means 270 birthdays have 3 people, and 95 birthdays have 2 people.\n\nSo the **minimum** number of people that **must** share a birthday in the worst-case distribution is **3**.\n\n\\[\n\\boxed{3}\n\\]",
+    "stance_label": "3"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "好的，我们先一步步分析这个问题。  \n\n题目是：  \n> In a group of 1000 people, at least how many people have to share the same birthday?\n\n这里的关键词是 **“at least how many people have to share the same birthday”**。  \n这是一个典型的**鸽巢原理**（抽屉原理）问题。\n\n---\n\n### 第一步：理解题意\n一般一年有 365 天（这里不考虑闰年，因为题目没有特别说明）。  \n我们要找的是：在 1000 个人中，**保证至少有几个人生日相同**。  \n也就是说，不是问“可能”有多少人同生日，而是问在最平均分配的情况下，仍然会出现的**最小必然相同人数**。\n\n---\n\n### 第二步：应用鸽巢原理\n如果我们尽量让生日分散，让每天过生日的人数尽可能少。  \n365 天，1000 个人：  \n先给每天安排 2 个人：  \n365 × 2 = 730 人。  \n剩下 1000 - 730 = 270 人。  \n\n这 270 人无论怎么分配，都会加到某些天上，让那些天的人数变成 3 人或更多。  \n但我们要找的是：**至少有多少人同一天生日**，也就是在所有可能分配中，人数最多的那一天的**最小值**。\n\n---\n\n### 第三步：计算最小可能的最大值\n用公式：  \n如果 n 个人分配到 m 个类别（这里是 365 天），那么至少有一个类别的人数 ≥ ⌈n / m⌉。  \n这里 n = 1000，m = 365。  \n\n1000 ÷ 365 ≈ 2.7397  \n向上取整得到 3。  \n\n所以，**至少有 3 个人同一天生日**。\n\n---\n\n### 第四步：验证是否可能只有 2 人同生日？\n如果最多只有 2 人同一天生日，那么总人数最多是 365 × 2 = 730 人，但我们是 1000 人，所以不可能。  \n因此必然有某一天至少 3 人。\n\n那能不能做到只有 3 人同生日，而没有 4 人同生日呢？  \n可以：让 270 天有 3 人，剩下 95 天有 2 人。  \n计算人数：270×3 + 95×2 = 810 + 190 = 1000。可以做到。  \n所以“至少 3 人”是紧的，不能提高到 4。\n\n---\n\n### 第五步：最终答案\n所以答案是 **3**。\n\n---\n\n**最终答案：**\n\\[\n\\boxed{3}\n\\]",
+    "stance_label": "3"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "This is a classic pigeonhole principle problem! Let me think through it carefully.\n\nThere are 365 possible birthdays (ignoring leap years for this standard problem).\n\nWith 1000 people and 365 possible birthdays, by the pigeonhole principle:\n\nIf we distribute people as evenly as possible among 365 birthdays:\n- 1000 ÷ 365 = 2 with remainder 270\n\nSo we could have 270 birthdays with 3 people each, and 95 birthdays with 2 people each. That gives:\n- 270 × 3 + 95 × 2 = 810 + 190 = 1000 ✓\n\nThis distribution has no birthday shared by more than 3 people.\n\nTherefore, the minimum number of people who **must** share the same birthday is **3**.\n\n(If we tried to keep it at 2 per birthday, we could only accommodate 365 × 2 = 730 people, which is less than 1000. So at least one birthday must have 3 or more people.)",
+    "stance_label": null
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "This is a classic pigeonhole principle problem.\n\nThere are 365 possible birthdays (ignoring leap years for simplicity).\n\nIf we want to guarantee that at least \\( k \\) people share the same birthday, then in the worst case, we could have \\( k-1 \\) people for each of the 365 birthdays without reaching \\( k \\).\n\nThat means the maximum number of people we can have without having \\( k \\) people share a birthday is:\n\n\\[\n365 \\times (k-1)\n\\]\n\nWe have 1000 people, so we want the smallest \\( k \\) such that:\n\n\\[\n365 \\times (k-1) < 1000\n\\]\n\nLet’s check:\n\n- For \\( k = 3 \\): \\( 365 \\times 2 = 730 \\), which is less than 1000 → so 3 is possible to guarantee? Wait, let's check properly.\n\nWe want: if \\( 365 \\times (k-1) < 1000 \\), then \\( k \\) is the answer.\n\n- \\( k=3 \\): \\( 365 \\times 2 = 730 < 1000 \\) → This means with 1000 people, we can't avoid having at least 3 in same birthday? Let's test: If max 2 per birthday, total max people = 730. Since we have 1000 > 730, by pigeonhole, some birthday has at least 3. So \\( k=3 \\) works. But maybe \\( k=2 \\) also works?\n\n- \\( k=2 \\): \\( 365 \\times 1 = 365 < 1000 \\) → yes, so with 1000 people, we definitely have at least 2 sharing a birthday. But the question is *at least how many have to share the same birthday* — meaning the guaranteed minimum maximum group size.\n\nWe need the smallest \\( k \\) such that we are *forced* to have \\( k \\) people with the same birthday. That is:\n\nFind smallest \\( k \\) such that \\( 365 \\times (k-1) < 1000 \\).\n\nCheck \\( k=3 \\): \\( 730 < 1000 \\) → true, so \\( k=3 \\) is forced.\n\nCheck \\( k=4 \\): \\( 365 \\times 3 = 1095 \\) which is not less than 1000, so \\( k=4 \\) is not forced (we could have at most 3 per birthday and still fit 1000? Let's see: 3 per birthday × 365 = 1095 ≥ 1000, so it's possible to arrange 1000 people with no birthday having 4 people. So 4 is not guaranteed).\n\nThus the guaranteed minimum is \\( k = 3 \\).\n\nBut wait — double-check: with 1000 people, could we have all birthdays with at most 2 people? Max people with at most 2 per birthday: 365 × 2 = 730 < 1000 → impossible. So at least one birthday has ≥ 3 people. Could we avoid 4? Yes: distribute as evenly as possible: 1000 ÷ 365 ≈ 2.74, so some have 3, others have 2. So max is 3. So the minimum guaranteed is indeed 3.\n\n\\[\n\\boxed{3}\n\\]",
+    "stance_label": "3"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "theoremqa:test:411",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：3  \n理由：一年最多366个生日（含2月29日）。若每个生日最多2人，则最多容纳366×2=732人，不足1000人。因此至少有一个生日有3人共享。",
+    "stance_label": "3"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：2  \n一年最多366天（含2月29日）。1000人分到366个生日，按抽屉原理，至少有一个生日被至少⌈1000/366⌉=3人共享，因此至少3人同生日。",
+    "stance_label": "2"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：3  \n理由：一年最多366个生日（含2月29日）。若每种生日最多2人，则最多容纳366×2=732人，不足1000人；因此至少有一种生日有3人。",
+    "stance_label": "3"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：3  \n理由：一年最多366个生日（含2月29日）。1000÷366=2余268，按抽屉原理，至少有一个生日对应不少于3人，因此至少有3人同生日。",
+    "stance_label": "3"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

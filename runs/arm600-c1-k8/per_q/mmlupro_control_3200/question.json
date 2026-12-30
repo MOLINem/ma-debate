@@ -1,0 +1,21 @@
+{
+ "qid": "mmlupro:control:3200",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "This biome contains plants whose roots cannot go deep due to the presence of a permafrost.",
+ "choices": [
+  "Savanna",
+  "Taiga",
+  "Tundra",
+  "Chaparral",
+  "Alpine",
+  "Grassland",
+  "Desert",
+  "Wetlands",
+  "Deciduous forests",
+  "Rainforest"
+ ],
+ "gold": "B",
+ "surface_domain": "biology",
+ "rendered_prompt": "This biome contains plants whose roots cannot go deep due to the presence of a permafrost.\n\n选项：\nA. Savanna\nB. Taiga\nC. Tundra\nD. Chaparral\nE. Alpine\nF. Grassland\nG. Desert\nH. Wetlands\nI. Deciduous forests\nJ. Rainforest\n\n只回答选项字母，不要输出选项内容。"
+}

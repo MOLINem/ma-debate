@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:clinical_medicine:20",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：C\n\n急性粒细胞性白血病时，瘤细胞在骨膜下浸润聚集成肿块，因含髓过氧化物酶而呈绿色，故称绿色瘤（粒细胞肉瘤）。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 206.0
+ },
+ {
+  "qid": "ceval:val:clinical_medicine:20",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：C\n绿色瘤是急性粒细胞性白血病瘤细胞在骨膜下浸润聚集形成的肿块，因含髓过氧化物酶而呈绿色，故称绿色瘤。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 200.0
+ },
+ {
+  "qid": "ceval:val:clinical_medicine:20",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：C\n绿色瘤是急性粒细胞性白血病瘤细胞在骨膜下浸润聚集形成的肿块，因含髓过氧化物酶呈绿色而得名。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 190.0
+ },
+ {
+  "qid": "ceval:val:clinical_medicine:20",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：C\n急性粒细胞性白血病时，瘤细胞在骨膜下浸润聚集成肿块，因含髓过氧化物酶呈绿色，称绿色瘤。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 194.0
+ },
+ {
+  "qid": "ceval:val:clinical_medicine:20",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:clinical_medicine:20",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:clinical_medicine:20",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:clinical_medicine:20",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:496",
+ "source": "theoremqa",
+ "answer_type": "numeric",
+ "question": "Find the smallest positive integer that leaves a remainder of 1 when divided by 4, a remainder of 2 when divided by 3, and a remainder of 5 when divided by 7.",
+ "choices": null,
+ "gold": "17",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "Find the smallest positive integer that leaves a remainder of 1 when divided by 4, a remainder of 2 when divided by 3, and a remainder of 5 when divided by 7."
+}

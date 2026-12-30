@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:4818",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：C\n理由： parietal与mobiliary艺术（洞穴壁画与便携艺术品）直接体现象征思维、抽象表达与审美，是旧石器晚期人类智力进步最有力的标志；其余多为技术或生计变化。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 268.0
+ },
+ {
+  "qid": "mmlupro:control:4818",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：C\n\n理由：旧石器时代晚期最直接体现人类智力飞跃的是洞穴壁画与便携式艺术品，反映抽象思维、象征表达和审美能力的发展。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 244.0
+ },
+ {
+  "qid": "mmlupro:control:4818",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：C\n理由：旧石器时代晚期出现洞穴壁画与可移动艺术（如雕刻、骨角器装饰），被视为象征思维和抽象认知能力显著发展的最强证据；其他选项多为更晚或更早的现象。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 270.0
+ },
+ {
+  "qid": "mmlupro:control:4818",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：C\n理由：旧石器时代晚期的壁画与便携艺术（parietal and mobiliary art）体现了象征思维、抽象表达与审美能力，是智识进步最直接的标志；其余多属更晚或技术/生计层面。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 280.0
+ },
+ {
+  "qid": "mmlupro:control:4818",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:4818",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:4818",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:4818",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

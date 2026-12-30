@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:tax_accountant:11",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：B\n理由：行政诉讼法规定二审应在收到上诉状之日起3个月内作出终审判决，有特殊情况需延长的由高级法院批准，故“6个月”表述错误；A、C、D均符合规定。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 271.0
+ },
+ {
+  "qid": "ceval:val:tax_accountant:11",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：B\n《行政诉讼法》规定二审应在收到上诉状之日起3个月内作出终审判决，有特殊情况需延长的由高级人民法院批准，故B项“6个月”错误。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 255.0
+ },
+ {
+  "qid": "ceval:val:tax_accountant:11",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：B\n\n理由：行政诉讼法规定二审一般应在收到上诉状之日起3个月内作出终审判决，特殊情况经批准可延长，而非6个月，故B错误；A、C、D均符合规定。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 265.0
+ },
+ {
+  "qid": "ceval:val:tax_accountant:11",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：B\n理由：行政诉讼法规定二审一般应在收到上诉状之日起3个月内作出终审判决，而非6个月，故B错误；A、C、D均符合规定。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 253.0
+ },
+ {
+  "qid": "ceval:val:tax_accountant:11",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:tax_accountant:11",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:tax_accountant:11",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:tax_accountant:11",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

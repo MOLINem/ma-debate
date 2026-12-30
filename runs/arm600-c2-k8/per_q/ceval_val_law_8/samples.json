@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:law:8",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：A\n\n乙擅自以甲的名义发邮件拒绝邀请，属于冒用他人姓名，侵犯甲的姓名权。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 242.0
+ },
+ {
+  "qid": "ceval:val:law:8",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：A\n\n乙擅自以甲的名义发邮件拒绝邀请，属于冒用他人姓名、侵害甲姓名权的行为，而非贬损名誉、泄露隐私或侵害名称权。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 268.0
+ },
+ {
+  "qid": "ceval:val:law:8",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：A\n理由：乙未经甲同意，擅自以甲的名义发邮件拒绝邀请，属于冒用他人姓名从事民事活动，侵犯了甲的姓名权。名誉、名称、隐私均不吻合。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 280.0
+ },
+ {
+  "qid": "ceval:val:law:8",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：A\n理由：乙擅自以甲的名义发邮件拒绝邀请，属于冒用他人姓名从事活动，侵犯的是甲的姓名权，而非名誉、名称或隐私权。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 268.0
+ },
+ {
+  "qid": "ceval:val:law:8",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:law:8",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:law:8",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:law:8",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

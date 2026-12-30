@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "ceval:val:middle_school_biology:8",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "B",
+    "stance_label": "B"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "B",
+    "stance_label": "B"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "B",
+    "stance_label": "B"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "B",
+    "stance_label": "B"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "ceval:val:middle_school_biology:8",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：B\n植物吸收的水分绝大部分通过蒸腾作用散失，用于光合作用等的比例很小。",
+    "stance_label": "B"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：B\n植物吸收的水分绝大部分通过蒸腾作用散失，仅约1%用于光合作用等生理过程。",
+    "stance_label": "B"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：B\n植物吸收的水分绝大部分通过蒸腾作用散失，仅约1%用于光合作用等代谢过程，因此主要用于蒸腾作用。",
+    "stance_label": "B"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：B\n\n植物吸收的水分绝大部分通过蒸腾作用散失，仅极少部分用于光合作用等生理过程。",
+    "stance_label": "B"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

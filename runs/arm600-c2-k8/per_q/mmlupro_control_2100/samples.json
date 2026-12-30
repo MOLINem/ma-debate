@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:2100",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：E\n理由：系统脱敏包括建构恐惧等级、放松训练、在放松状态下逐级想象或接触恐惧对象；让来访者表达对每个恐惧意象的感受不属于其标准步骤。",
+  "extracted": "E",
+  "extract": "answer_line",
+  "wtok": 284.0
+ },
+ {
+  "qid": "mmlupro:control:2100",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：E\n\n系统脱敏法核心是放松训练、构建恐惧等级、逐级想象或实际暴露并保持放松。E“让来访者表达对每个恐惧意象的感受”属于情绪宣泄/倾诉，并非系统脱敏的标准步骤。",
+  "extracted": "E",
+  "extract": "answer_line",
+  "wtok": 304.0
+ },
+ {
+  "qid": "mmlupro:control:2100",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：E\n\n系统脱敏法包括建立恐惧等级、放松训练（含催眠/引导想象）、在放松状态下逐级想象或实际接触恐惧对象。要求来访者“表达对每个恐惧意象的感受”并非系统脱敏的标准步骤，属于情绪宣泄/表达性技术。",
+  "extracted": "E",
+  "extract": "answer_line",
+  "wtok": 320.0
+ },
+ {
+  "qid": "mmlupro:control:2100",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：E\n\n系统脱敏的核心是建构恐惧层级、放松训练（含催眠诱导放松）、在放松状态下逐级想象或实际暴露恐惧对象；而“让来访者表达对每个恐惧意象的感受”不属于系统脱敏步骤，故为除外项。",
+  "extracted": "E",
+  "extract": "answer_line",
+  "wtok": 312.0
+ },
+ {
+  "qid": "mmlupro:control:2100",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "E",
+  "extracted": "E",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:2100",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "E",
+  "extracted": "E",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:2100",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "E",
+  "extracted": "E",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:2100",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "E",
+  "extracted": "E",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

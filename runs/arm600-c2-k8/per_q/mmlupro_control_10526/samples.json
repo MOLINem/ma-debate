@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:10526",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：J\n两句话都正确：softmax 常用于多分类逻辑回归；非均匀 softmax 分布的温度参数会改变分布形态，从而影响其熵。",
+  "extracted": "J",
+  "extract": "answer_line",
+  "wtok": 296.0
+ },
+ {
+  "qid": "mmlupro:control:10526",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：J\n两句话都正确：softmax常用于多分类逻辑回归；非均匀softmax分布的温度参数会改变其熵（温度升高通常使分布更均匀、熵增大）。",
+  "extracted": "J",
+  "extract": "answer_line",
+  "wtok": 304.0
+ },
+ {
+  "qid": "mmlupro:control:10526",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：J\n两个陈述都正确：softmax 常用于多分类逻辑回归；非均匀 softmax 分布的温度参数会影响其熵（温度升高通常使熵增大）。",
+  "extracted": "J",
+  "extract": "answer_line",
+  "wtok": 298.0
+ },
+ {
+  "qid": "mmlupro:control:10526",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：J\n两句话都正确：softmax 常用于多分类逻辑回归；softmax 的温度参数会改变分布形状，从而影响其熵。",
+  "extracted": "J",
+  "extract": "answer_line",
+  "wtok": 290.0
+ },
+ {
+  "qid": "mmlupro:control:10526",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "J",
+  "extracted": "J",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:10526",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "J",
+  "extracted": "J",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:10526",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "J",
+  "extracted": "J",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:10526",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "J",
+  "extracted": "J",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

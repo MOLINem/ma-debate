@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:7090",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：J\n\n理由：公司利润先缴企业所得税，税后利润以股息分配给股东时，股东再缴个人所得税，同一笔收入被征两次税，即“双重征税”。",
+  "extracted": "J",
+  "extract": "answer_line",
+  "wtok": 366.0
+ },
+ {
+  "qid": "mmlupro:control:7090",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：J\n\n理由：公司利润先缴企业所得税，税后利润以股息分配给股东后，股东再缴个人所得税，同一笔收入被征两次税，即“双重征税”。",
+  "extracted": "J",
+  "extract": "answer_line",
+  "wtok": 366.0
+ },
+ {
+  "qid": "mmlupro:control:7090",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：J\n\n理由：公司利润先缴企业所得税，税后利润以股息分配给股东时，股东再缴个人所得税，同一笔收益被征两次税，即“双重征税”。",
+  "extracted": "J",
+  "extract": "answer_line",
+  "wtok": 366.0
+ },
+ {
+  "qid": "mmlupro:control:7090",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：J\n理由：公司利润先缴企业所得税，税后利润以股息分配给股东时，股东再缴个人所得税，同一笔收入被征两次税。",
+  "extracted": "J",
+  "extract": "answer_line",
+  "wtok": 356.0
+ },
+ {
+  "qid": "mmlupro:control:7090",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "J",
+  "extracted": "J",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:7090",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "J",
+  "extracted": "J",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:7090",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "J",
+  "extracted": "J",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:7090",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "J",
+  "extracted": "J",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

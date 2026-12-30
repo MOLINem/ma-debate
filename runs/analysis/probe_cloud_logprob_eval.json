@@ -1,0 +1,5 @@
+{
+ "n": 100,
+ "auc_mean_logprob": 0.172,
+ "auc_first_logprob": 0.25
+}

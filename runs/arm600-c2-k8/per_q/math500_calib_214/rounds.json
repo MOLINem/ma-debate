@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "math500:calib:214",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "Let’s break this down step by step.\n\n---\n\n**Step 1 – Define variables**\n\nLet:\n\n- \\( C \\) = set of students taking Calculus\n- \\( P \\) = set of students taking Physics\n- \\( H \\) = set of students taking Chemistry (I’ll use \\( H \\) for chemistry to avoid confusion with \\( C \\) for calculus)\n\nWe have:\n\n- Total students = 360\n- \\( |C \\cap P \\cap H| = 15 \\) (take all three)\n- 15 take none → so 345 take at least one subject.\n\n---\n\n**Step 2 – Known values**\n\nFrom the problem:\n\n- \\( |C| = 180 \\)\n- \\( |C \\cap H| = 75 \\) (calculus and chemistry)\n- \\( |P \\cap H| = 75 \\) (physics and chemistry)\n- \\( |P \\cap C| = 30 \\) (physics and calculus)\n- Also \\( |C \\cap P \\cap H| = 15 \\)\n\nAnd: “Twice as many students take chemistry as take physics.”\nSo \\( |H| = 2|P| \\).\n\n---\n\n**Step 3 – Use inclusion–exclusion for 3 sets**\n\nThe number taking at least one subject:\n\n\\[\n|C \\cup P \\cup H| = |C| + |P| + |H| - |C \\cap P| - |C \\cap H| - |P \\cap H| + |C \\cap P \\cap H|\n\\]\n\nWe know \\( |C \\cup P \\cup H| = 345 \\).\n\nSubstitute knowns:\n\n\\[\n345 = 180 + |P| + |H| - 30 - 75 - 75 + 15\n\\]\n\n---\n\n**Step 4 – Simplify constants**\n\nSum of the intersection terms: \\(-30 - 75 - 75 + 15 = -165\\).\n\nSo:\n\n\\[\n345 = 180 + |P| + |H| - 165\n\\]\n\\[\n345 = 15 + |P| + |H|\n\\]\n\\[\n|P| + |H| = 330\n\\]\n\n---\n\n**Step 5 – Use \\( |H| = 2|P| \\)**\n\n\\[\n|P| + 2|P| = 330\n\\]\n\\[\n3|P| = 330\n\\]\n\\[\n|P| = 110\n\\]\n\n---\n\n**Step 6 – Conclusion**\n\nThe number of students taking physics is:\n\n\\[\n\\boxed{110}\n\\]",
+    "stance_label": "110"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "Let's go step-by-step.\n\n---\n\n**Step 1 – Define variables**\n\nLet:\n\n- \\( C \\) = set of students taking calculus  \n- \\( P \\) = set of students taking physics  \n- \\( H \\) = set of students taking chemistry  \n\nWe know:\n\n- Total students = 360  \n- Students taking all three = 15  \n- Students taking none = 15  \n- \\( |C| = 180 \\)  \n- \\( |C \\cap H| = 75 \\)  \n- \\( |P \\cap H| = 75 \\)  \n- \\( |P \\cap C| = 30 \\)  \n- Number taking chemistry = twice the number taking physics. Let \\( |P| = x \\), then \\( |H| = 2x \\).\n\nWe are to find \\( x \\).\n\n---\n\n**Step 2 – Use principle of inclusion–exclusion**\n\nTotal students taking at least one subject = \\( 360 - 15 = 345 \\).\n\nBy inclusion–exclusion:\n\n\\[\n|C \\cup P \\cup H| = |C| + |P| + |H| - |C \\cap P| - |C \\cap H| - |P \\cap H| + |C \\cap P \\cap H|\n\\]\n\nSubstitute known values:\n\n\\[\n345 = 180 + x + 2x - 30 - 75 - 75 + 15\n\\]\n\n---\n\n**Step 3 – Simplify**\n\nFirst sum the constants: \\( 180 - 30 - 75 - 75 + 15 \\):\n\n- \\(180 - 30 = 150\\)  \n- \\(150 - 75 = 75\\)  \n- \\(75 - 75 = 0\\)  \n- \\(0 + 15 = 15\\)\n\nSo equation becomes:\n\n\\[\n345 = 15 + 3x\n\\]\n\n---\n\n**Step 4 – Solve for \\(x\\)**\n\n\\[\n3x = 330\n\\]\n\\[\nx = 110\n\\]\n\n---\n\n**Step 5 – Conclusion**\n\nNumber of students taking physics = \\(\\boxed{110}\\).",
+    "stance_label": "110"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "Let’s break it down step by step.\n\n---\n\nWe have:\n\n- Total students: \\(360\\)\n- Take all three: \\(15\\)\n- Take none: \\(15\\)\n- Take calculus (C): \\(180\\)\n- Chemistry (Ch) = twice as many as physics (P)\n- Take both calculus and chemistry: \\(75\\)\n- Take both physics and chemistry: \\(75\\)\n- Take both physics and calculus: only \\(30\\) (this is “only” both — meaning exactly those two, not including the triple)\n\nWait, the wording “only 30 take both physics and calculus” means exactly those two subjects, not the triple — let's keep that in mind. However, typically in set problems, \"take both A and B\" means the intersection (could include those in all three). But here it says \"only 30 take both physics and calculus\", so this means exactly 30 in \\(P \\cap C\\) but not in chemistry. Let’s clarify:\n\nWe will use:\n\nLet:\n\n- \\(x =\\) number who take physics.\n- Chemistry \\(= 2x\\).\n\nWe have the triple intersection: 15 take all three.\n\n---\n\n### Step 1 – Adjust the “both” numbers\n\nGiven:  \n- \"75 take both calculus and chemistry\" — in many problems this includes those in all three. But here we have to check: if it *includes* the triple, then exactly \\(75-15=60\\) take only calculus and chemistry.\n\nSame logic:  \n- 75 take both physics and chemistry → includes triple? If it includes triple, then \\(75-15=60\\) take only physics and chemistry.\n\n- “Only 30 take both physics and calculus” — this means exactly those two, not triple. So \\(P \\cap C\\) but not chemistry = 30.\n\nBut if \"both physics and calculus\" includes triple, then the intersection count would be \\(30+15=45\\). The word “only” suggests it’s exactly 30, not including the triple. So \\(P \\cap C\\) total = \\(30 + 15 = 45\\)? Wait, careful: If only 30 take both physics and calculus (and not chemistry), then \\( |P \\cap C| = 30 + 15 = 45\\).\n\nYes, that’s right: \\(P \\cap C\\) = 30 (exactly two) + 15 (all three) = 45.\n\n---\n\n### Step 2 – Use inclusion–exclusion\n\nLet \\(n = 360\\), none = 15, so total in at least one subject = \\(360 - 15 = 345\\).\n\nLet:\n\n- \\(C\\) = calculus = 180  \n- \\(P\\) = physics = \\(x\\)  \n- \\(Ch\\) = chemistry = \\(2x\\)  \n- \\(C \\cap Ch = 75\\) (given, includes triple)  \n- \\(P \\cap Ch = 75\\) (includes triple)  \n- \\(P \\cap C = 45\\) (30 exactly two + 15 triple)  \n- \\(C \\cap P \\cap Ch = 15\\)\n\n---\n\nInclusion–exclusion for three sets:\n\n\\[\n|C \\cup P \\cup Ch| = |C| + |P| + |Ch| - |C \\cap P| - |C \\cap Ch| - |P \\cap Ch| + |C \\cap P \\cap Ch|\n\\]\n\nThat is:\n\n\\[\n345 = 180 + x + 2x - 45 - 75 - 75 + 15\n\\]\n\n---\n\n### Step 3 – Simplify\n\nSum of singles: \\(180 + 3x\\)  \nSubtract pair intersections: \\(-45 -75 -75 = -195\\)  \nAdd triple: \\(+15\\)\n\nSo:\n\n\\(345 = 180 + 3x - 195 + 15\\)  \n\\(345 = (180 - 195 + 15) + 3x\\)  \n\\(180 - 195 = -15\\), plus 15 = 0.\n\nSo:\n\n\\(345 = 3x\\)  \n\\(x = 115\\).\n\n---\n\n### Step 4 – Conclusion\n\nPhysics = \\(x = 115\\).\n\n\\[\n\\boxed{115}\n\\]",
+    "stance_label": "115"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "Let's break this problem down step by step.\n\n---\n\n**Step 1 – Define sets and given numbers**\n\nLet:\n\n- \\( C \\) = set of students taking calculus  \n- \\( P \\) = set of students taking physics  \n- \\( Ch \\) = set of students taking chemistry  \n\nWe have:\n\n- Total students = 360  \n- Students in none = 15  \n- So students in at least one subject = \\( 360 - 15 = 345 \\)\n\nGiven:\n- \\( |C \\cap P \\cap Ch| = 15 \\) (all three)  \n- \\( |C| = 180 \\)  \n- \\( |Ch| = 2 \\times |P| \\) (twice as many take chemistry as physics)  \n- \\( |C \\cap Ch| = 75 \\) (this includes those also in physics)  \n- \\( |P \\cap Ch| = 75 \\) (this includes those also in calculus)  \n- \\( |P \\cap C| = 30 \\) (this includes those also in chemistry)  \n\n---\n\n**Step 2 – Interpret the \"both\" figures**\n\nWhen they say \"75 take both calculus and chemistry\", this generally means the intersection \\( C \\cap Ch \\) **including** the triple overlap, i.e., \\( |C \\cap Ch| = 75 \\).  \nSimilarly \\( |P \\cap Ch| = 75 \\) and \\( |P \\cap C| = 30 \\).\n\nThus, the **exclusive** two-subject groups are:\n\n- \\( C \\cap Ch \\) only = \\( 75 - 15 = 60 \\)  \n- \\( P \\cap Ch \\) only = \\( 75 - 15 = 60 \\)  \n- \\( P \\cap C \\) only = \\( 30 - 15 = 15 \\)\n\n---\n\n**Step 3 – Translate into a Venn diagram region count**\n\nLet \\( x = |P| \\), and \\( |Ch| = 2x \\).\n\nWe can break \\( C \\) into:\n\n\\[\n|C| = (\\text{C only}) + (C \\cap P\\text{ only}) + (C \\cap Ch\\text{ only}) + (\\text{all three})\n\\]\n\\[\n180 = (\\text{C only}) + 15 + 60 + 15\n\\]\n\\[\n180 = (\\text{C only}) + 90\n\\]\nSo \\( \\text{C only} = 90 \\).\n\n---\n\n**Step 4 – Use total students in at least one subject**\n\nThe 4 regions we don’t yet know:\n\n- Physics only  \n- Chemistry only  \n- \\( P \\cap C \\) only = 15 (already known) — wait, that’s known, good.  \n- We know \\( C \\cap Ch \\) only = 60, \\( P \\cap Ch \\) only = 60, all three = 15, C only = 90.\n\nLet’s list known regions so far:\n\n1. C only = 90  \n2. C & P only = 15  \n3. C & Ch only = 60  \n4. All three = 15  \n5. P & Ch only = 60  \n6. P only = ?  \n7. Ch only = ?  \n\nSum so far = \\( 90 + 15 + 60 + 15 + 60 = 240 \\).\n\n---\n\n**Step 5 – Express Physics and Chemistry in terms of unknowns**\n\nLet \\( p = \\) P only, \\( ch = \\) Ch only.\n\n\\( |P| = p + 15 + 60 + 15 = p + 90 \\)  \n\\( |Ch| = ch + 60 + 60 + 15 = ch + 135 \\)\n\nGiven \\( |Ch| = 2|P| \\):\n\n\\[\nch + 135 = 2(p + 90)\n\\]\n\\[\nch + 135 = 2p + 180\n\\]\n\\[\nch = 2p + 45\n\\]\n\n---\n\n**Step 6 – Total in at least one subject = 345**\n\nSum of all 7 regions:\n\n\\[\n90 + 15 + 60 + 15 + 60 + p + ch = 345\n\\]\nKnown sum without p and ch = 240, so:\n\n\\[\n240 + p + ch = 345\n\\]\n\\[\np + ch = 105\n\\]\n\nNow substitute \\( ch = 2p + 45 \\):\n\n\\[\np + (2p + 45) = 105\n\\]\n\\[\n3p + 45 = 105\n\\]\n\\[\n3p = 60\n\\]\n\\[\np = 20\n\\]\n\n---\n\n**Step 7 – Find |P|**\n\n\\( |P| = p + 90 = 20 + 90 = 110 \\).\n\n---\n\n**Step 8 – Check**\n\n\\( ch = 2p + 45 = 40 + 45 = 85 \\",
+    "stance_label": null
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "math500:calib:214",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：110\n\n理由：设物理人数为 \\(P\\)，化学为 \\(2P\\)。由容斥，至少选一门的有 \\(360-15=345\\) 人。  \n\\(345=180+P+2P-30-75-75+15\\)，得 \\(3P=330\\)，所以 \\(P=110\\)。",
+    "stance_label": "110"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：115\n\n理由：设物理人数为P，化学为2P。由容斥：总人数360，三者都不选15，至少选一科345。代入三科交集15、两两交集（物化75、物计30、化计75）、计180，得345=180+P+2P−75−30−75+15，解得P=115。",
+    "stance_label": "115"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：110\n\n理由：设物理人数为x，则化学为2x。由容斥：180+x+2x−75−75−30+15=360−15，得3x=330，x=110。",
+    "stance_label": "110"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：110\n\n理由：设物理人数为 \\(P\\)，化学为 \\(2P\\)。由容斥：\n\\(360=180+P+2P-30-75-75+15+15\\)\n解得 \\(3P=330\\)，\\(P=110\\)。",
+    "stance_label": "110"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

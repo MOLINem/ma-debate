@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "theoremqa:test:150",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：8 kHz\n\n理由：根据奈奎斯特采样定理，为避免混叠，采样率至少应为信号最高频率的2倍。带宽4 kHz对应最高频率4 kHz，故最小采样率为2×4=8 kHz。",
+  "extracted": "8 kHz",
+  "extract": "answer_line",
+  "wtok": 213.0
+ },
+ {
+  "qid": "theoremqa:test:150",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：8 kHz  \n理由：根据奈奎斯特采样定理，采样率至少应为信号最高频率的2倍。带宽4 kHz对应最高频率4 kHz，因此最小采样率为2×4=8 kHz，可避免混叠。",
+  "extracted": "8 kHz",
+  "extract": "answer_line",
+  "wtok": 225.0
+ },
+ {
+  "qid": "theoremqa:test:150",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：8 kHz\n\n理由：根据奈奎斯特采样定理，采样频率至少应为信号最高频率（带宽）的2倍，即 2×4kHz=8kHz，才能避免混叠。",
+  "extracted": "8 kHz",
+  "extract": "answer_line",
+  "wtok": 211.0
+ },
+ {
+  "qid": "theoremqa:test:150",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：8 kHz\n\n理由：根据奈奎斯特采样定理，为避免混叠，采样率至少应为信号最高频率（带宽）的2倍，即 2 × 4 kHz = 8 kHz。",
+  "extracted": "8 kHz",
+  "extract": "answer_line",
+  "wtok": 213.0
+ },
+ {
+  "qid": "theoremqa:test:150",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "# Minimum Sampling Rate to Avoid Aliasing\n\n## Applying the Nyquist–Shannon Sampling Theorem\n\nThe Nyquist–Shannon theorem states that to avoid aliasing when sampling an analog signal, the sampling rate must be **at least twice the highest frequency component** of the signal:\n\n$$f_s \\geq 2 \\cdot f_{max}$$\n\n## Given Information\n\n- The bandwidth of the analog signal is **4 kHz**, meaning the highest frequency component is $f_{max} = 4\\text{ kHz}$.\n\n## Calculation\n\n$$f_s = 2 \\times 4\\text{ kHz} = 8\\text{ kHz}$$\n\n## Answer\n\n**The minimum sampling rate is 8 kHz.**\n\n> **Note:** This is the theoretical minimum (the Nyquist rate). In practice, engineers typically sample at a higher rate (e.g., 10–20% above the Nyquist rate) and use an anti-aliasing filter to account for the non-ideal roll-off of real filters and to provide a guard band.",
+  "extracted": null,
+  "extract": "no_answer_line",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:150",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "The minimum sampling rate to avoid aliasing is given by the **Nyquist rate**:\n\n\\[\nf_s \\geq 2 f_{max}\n\\]\n\nHere, the bandwidth (maximum frequency) is \\(4 \\text{ kHz}\\):\n\n\\[\nf_s = 2 \\times 4 = 8 \\text{ kHz}\n\\]\n\n**Answer: 8 kHz**",
+  "extracted": "8 kHz",
+  "extract": "answer_line",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:150",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "The minimum sampling rate to avoid aliasing is given by the **Nyquist rate**, which is twice the highest frequency component (bandwidth) of the signal.\n\n\\[\nf_s = 2 \\times 4\\text{ kHz} = 8\\text{ kHz}\n\\]\n\n**Answer: 8 kHz**",
+  "extracted": "8 kHz",
+  "extract": "answer_line",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:150",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "The minimum sampling rate to avoid aliasing is given by the Nyquist criterion:\n\n\\[\nf_s \\geq 2 f_{\\max}\n\\]\n\nSince the signal bandwidth is 4 kHz, the maximum frequency is 4 kHz.\n\n\\[\nf_s = 2 \\times 4\\text{ kHz} = 8\\text{ kHz}\n\\]\n\n**Answer: 8 kHz**",
+  "extracted": "8 kHz",
+  "extract": "answer_line",
+  "wtok": 0.0
+ }
+]

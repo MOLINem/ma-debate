@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "mmlupro:control:8989",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "H",
+    "stance_label": "H"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "H",
+    "stance_label": "H"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "H",
+    "stance_label": "H"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "H",
+    "stance_label": "H"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "mmlupro:control:8989",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：H\n\n解方程：5x − 5 = −10，两边加5得5x = −5，除以5得x = −1，对应选项H。",
+    "stance_label": "H"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：H\n\n理由：5x−5=−10，移项得5x=−5，所以x=−1，对应选项H。",
+    "stance_label": "H"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：H\n\n理由：5x − 5 = −10，两边加5得5x = −5，x = −1，对应选项H。",
+    "stance_label": "H"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：H\n解方程：5x−5=−10，移项得5x=−5，所以x=−1，对应选项H。",
+    "stance_label": "H"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

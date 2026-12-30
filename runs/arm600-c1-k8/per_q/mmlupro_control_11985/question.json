@@ -1,0 +1,21 @@
+{
+ "qid": "mmlupro:control:11985",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "Two identical blocks of aluminum are initially at 1300°K and 400°K respectively. The two blocks are then brought into thermal communication and they attain the same temperature. Assuming that the specific heat of aluminum is 0.9 kJ/kg - °K, calculate the irreversibility of the process if the mass of each of the blocks is 5 kgs.",
+ "choices": [
+  "441.1 kJ",
+  "750 kJ",
+  "620 kJ",
+  "399.9 kJ",
+  "320.5 kJ",
+  "275 kJ",
+  "367.5 kJ",
+  "490 kJ",
+  "550 kJ",
+  "505.5 kJ"
+ ],
+ "gold": "A",
+ "surface_domain": "engineering",
+ "rendered_prompt": "Two identical blocks of aluminum are initially at 1300°K and 400°K respectively. The two blocks are then brought into thermal communication and they attain the same temperature. Assuming that the specific heat of aluminum is 0.9 kJ/kg - °K, calculate the irreversibility of the process if the mass of each of the blocks is 5 kgs.\n\n选项：\nA. 441.1 kJ\nB. 750 kJ\nC. 620 kJ\nD. 399.9 kJ\nE. 320.5 kJ\nF. 275 kJ\nG. 367.5 kJ\nH. 490 kJ\nI. 550 kJ\nJ. 505.5 kJ\n\n只回答选项字母，不要输出选项内容。"
+}

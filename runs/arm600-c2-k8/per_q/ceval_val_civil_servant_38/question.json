@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:civil_servant:38",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "0， 4， 3， 10， 6， 7， ____",
+ "choices": [
+  "101",
+  "102",
+  "103",
+  "104"
+ ],
+ "gold": "B",
+ "surface_domain": "civil_servant",
+ "rendered_prompt": "0， 4， 3， 10， 6， 7， ____\n\n选项：\nA. 101\nB. 102\nC. 103\nD. 104\n\n只回答选项字母，不要输出选项内容。"
+}

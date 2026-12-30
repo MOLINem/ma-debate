@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "ceval:val:college_economics:35",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "B",
+    "stance_label": "B"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "B",
+    "stance_label": "B"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "B",
+    "stance_label": "B"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "B",
+    "stance_label": "B"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "ceval:val:college_economics:35",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：B\n\n需求量增长80%高于收入增长40%，需求收入弹性为2，大于1，说明该商品是奢侈品。",
+    "stance_label": "B"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：B\n\n需求量增幅（80%）大于收入增幅（40%），需求收入弹性约为2，大于1，说明该商品需求对收入变化高度敏感，属于奢侈品。",
+    "stance_label": "B"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：B\n\n需求量增幅（80%）大于收入增幅（40%），需求收入弹性约为2>1，说明该商品需求对收入高度敏感，属于奢侈品；低档品和吉芬品的需求收入弹性为负，必需品弹性在0到1之间。",
+    "stance_label": "B"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：B\n\n需求量增幅（80%）大于收入增幅（40%），需求收入弹性约为2，大于1，说明该商品需求对收入变化敏感，属于奢侈品。",
+    "stance_label": "B"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

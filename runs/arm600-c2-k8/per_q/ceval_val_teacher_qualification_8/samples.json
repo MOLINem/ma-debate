@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:teacher_qualification:8",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：D\n理由：小型分散、满足不同兴趣并便于开展多样活动，符合小组活动的特点。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 186.0
+ },
+ {
+  "qid": "ceval:val:teacher_qualification:8",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：D\n理由：小组活动规模小、分散灵活，能开展多样活动，满足不同兴趣并发展才能。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 192.0
+ },
+ {
+  "qid": "ceval:val:teacher_qualification:8",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：D\n理由：题干强调“小型分散、便于开展多种多样活动、满足不同兴趣”，符合小组活动灵活多样的特点。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 198.0
+ },
+ {
+  "qid": "ceval:val:teacher_qualification:8",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：D\n小组活动具有小型、分散、灵活的特点，便于开展多样活动，满足学生不同兴趣并发展才能。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 194.0
+ },
+ {
+  "qid": "ceval:val:teacher_qualification:8",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:teacher_qualification:8",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:teacher_qualification:8",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:teacher_qualification:8",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

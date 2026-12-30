@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:495",
+ "source": "theoremqa",
+ "answer_type": "numeric",
+ "question": "Find the smallest positive integer that leaves a remainder of 5 when divided by 8, a remainder of 1 when divided by 3, and a remainder of 7 when divided by 11.",
+ "choices": null,
+ "gold": "205",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "Find the smallest positive integer that leaves a remainder of 5 when divided by 8, a remainder of 1 when divided by 3, and a remainder of 7 when divided by 11."
+}

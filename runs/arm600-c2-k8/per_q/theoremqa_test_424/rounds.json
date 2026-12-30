@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "theoremqa:test:424",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "Alright, let's go step-by-step.\n\n---\n\n## Step 1 – Understanding the setup\n\nWe have:\n\n- Density of silver iodide particles: \\( 100 \\) particles per unit area (Poisson distributed).\n- Film is divided into very small cells of area \\( dA \\).\n- Each cell can have at most one particle (by assumption).\n- Illumination is uniform, without knowing positions.\n- If a grain is present and illuminated → it becomes visible (\"exposed\").\n- If no grain → remains blank.\n- If grain present but not illuminated → remains blank.\n\nThis is modeled as **binary asymmetric channel** per cell:\n\n- Input \\( X \\in \\{0,1\\} \\): 1 = light present (illumination), 0 = no light.\n- Output \\( Y \\in \\{0,1\\} \\): 1 = developed (visible grain), 0 = blank.\n\n---\n\n## Step 2 – Channel transition probabilities\n\nFrom the problem statement:\n\n- Probability that a cell contains a silver iodide particle: \\( p = 100 \\, dA \\), for small \\( dA \\).\n- If particle present and input = 1 → output = 1 (perfectly exposed).\n- If particle present and input = 0 → output = 0 (not illuminated, stays blank).\n- If no particle → output = 0 regardless of input (vacant portion stays blank).\n\nSo the channel is:\n\nWhen \\( X = 1 \\):\n\n- \\( P(Y=1 | X=1) = p \\) (because must have particle to get output 1).\n- \\( P(Y=0 | X=1) = 1 - p \\).\n\nWhen \\( X = 0 \\):\n\n- \\( P(Y=1 | X=0) = 0 \\) (no light → no exposure).\n- \\( P(Y=0 | X=0) = 1 \\).\n\nThis is a **Z-channel** (binary asymmetric channel) with crossover probability \\( p \\) from 1→0, and 0→1 is impossible.\n\nBut wait: in the problem statement, they say \"crossover probability \\( 1 - 100 dA \\)\".\n\nThat means \\( P(Y=0 | X=1) = 1 - 100 dA \\), so \\( P(Y=1|X=1) = 100 dA\\). Yes, that matches \\( p = 100 dA\\).\n\nSo indeed it's a Z-channel with parameter \\( p = 100 dA\\) (probability of \"success\" given input 1).\n\n---\n\n## Step 3 – Capacity per cell\n\nFor a Z-channel with \\( P(Y=1|X=1) = p \\), \\( P(Y=0|X=1) = 1-p\\), and \\( P(Y=1|X=0) = 0\\), \\(P(Y=0|X=0)=1\\):\n\nLet input distribution be \\( P(X=1) = q \\), \\(P(X=0) = 1-q\\).\n\nOutput distribution:\n\n- \\( P(Y=1) = q p\\).\n- \\( P(Y=0) = 1 - qp\\).\n\nMutual information:\n\n\\[\nI(X;Y) = H(Y) - H(Y|X)\n\\]\n\n\\(H(Y|X) = q H(p) + (1-q) \\cdot 0 = q H(p)\\) where \\(H(p) = -p\\log p - (1-p)\\log(1-p)\\).\n\n\\(H(Y) = -qp \\log(qp) - (1-qp)\\log(1-qp)\\).\n\nSo:\n\n\\[\nI(q) = -qp\\log(qp) - (1-qp)\\log(1-qp) - q H(p)\n\\]\n\nWe maximize over \\(q \\in [0,1]\\).\n\n---\n\n## Step 4 – Known result for Z-channel capacity\n\nFor small \\(p\\), the capacity-achieving \\(q\\) is \\(q^* = \\frac{1}{1+p}\\) approximately (from derivative condition). Actually, exact: derivative of \\(I\\) w.r.t. \\(q\\):\n\nLet’s differentiate:\n\n\\(I(q) = -qp\\log(qp) - (1-qp)\\log(1-qp) - q[-p\\log p - (1-p)\\log(1-p)]\\).\n\nDerivative:\n\nTerm1: derivative of \\(-qp\\log(qp)\\) = \\(-p\\log(qp) - p\\).\n\nTerm2: derivative of \\(-(1-qp)\\log(1-qp)\\) = \\(p\\log(1-qp) + p\\).\n\nTerm3: derivative of \\(-q H(p)\\) = \\(-H(p)\\).\n\nSum = \\(-p\\log(qp) - p + p\\log(1-qp) + p - H(p)\\) = \\(p\\log\\frac{1-qp}{qp} - H(p)\\).\n\nSet = 0:\n\n\\(p\\log\\frac{1-qp}{qp} = H(p)\\).\n\nDivide by \\(p",
+    "stance_label": null
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "Alright, let's go step-by-step and parse the problem.\n\n---\n\nWe have:\n\n- Film with silver iodide crystals, **Poisson distributed** with density \\( \\lambda = 100 \\) particles per unit area.\n- We grid into very small cells of area \\( dA \\).\n- In each cell, **at most one particle** and it is fully inside the cell (no boundary intersections).\n- Each cell acts like a **binary asymmetric channel**:\n  - Input: whether light is incident on the cell (let's say \\( X=1 \\) means light, \\( X=0 \\) means no light).\n  - If particle is present and \\( X=1 \\): output \\( Y=1 \\) (developed, visible).\n  - If particle is present and \\( X=0 \\): output \\( Y=0 \\) (blank).\n  - If no particle: output is always 0 (blank), regardless of \\( X \\).\n\nThey say: \"crossover probability \\( 1 - 100 dA \\)\".\n\n---\n\n### Step 1 – Understanding the channel\nFor a given cell:\n\nProbability that a particle is there: \\( p = 100 dA \\) (since density × area).\nProbability no particle: \\( 1 - p \\).\n\nIf \\( X=1 \\):\n- With probability \\( p \\), \\( Y=1 \\) (particle exposed).\n- With probability \\( 1-p \\), \\( Y=0 \\) (no particle → blank).\n\nIf \\( X=0 \\):\n- \\( Y=0 \\) always (blank), regardless of particle.\n\nSo this is a **Z-channel** (asymmetric) with:\n- \\( P(Y=0 | X=1) = 1 - p \\)\n- \\( P(Y=1 | X=0) = 0 \\)\n- \\( P(Y=1 | X=1) = p \\)\n- \\( P(Y=0 | X=0) = 1 \\)\n\nThey refer to \\( 1 - p \\) as \"crossover probability\" — meaning 1→0 error probability = \\( 1 - 100 dA \\).\n\n---\n\n### Step 2 – Capacity of one cell\nFor a Z-channel with crossover probability \\( \\epsilon = 1-p \\) (i.e., \\( p \\) is probability of successful transmission of a 1), the capacity is:\n\nLet’s recall: For Z-channel with \\( P(Y=1|X=1) = 1-\\epsilon \\), \\( P(Y=0|X=0) = 1 \\), \\( P(Y=1|X=0) = 0 \\):\n\nCapacity \\( C = \\max_{q} I(X;Y) \\) where \\( q = P(X=1) \\).\n\nWe can derive:\n\n- \\( H(Y|X) = q h(\\epsilon) \\), where \\( h \\) is binary entropy? Wait carefully:\n\nActually:\nGiven \\( X=1 \\), \\( Y \\) is 1 with prob \\( 1-\\epsilon \\), 0 with prob \\( \\epsilon \\) → entropy \\( h(\\epsilon) \\).\nGiven \\( X=0 \\), \\( Y=0 \\) deterministically → entropy 0.\n\nSo \\( H(Y|X) = q h(\\epsilon) \\).\n\n\\( P(Y=1) = q(1-\\epsilon) \\).\n\\( H(Y) = h(q(1-\\epsilon)) \\).\n\nThus:\n\\[\nI(X;Y) = h(q(1-\\epsilon)) - q h(\\epsilon)\n\\]\n\nMaximize over \\( q \\in [0,1] \\).\n\n---\n\n### Step 3 – Known result\nThe capacity of Z-channel is:\n\\[\nC = \\log_2(1 + (1-\\epsilon) \\epsilon^{\\epsilon/(1-\\epsilon)})\n\\]\nor equivalently in terms of \\( p = 1-\\epsilon \\):\n\n\\( C = \\log_2(1 + p (1-p)^{(1-p)/p}) \\).\n\nBut here \\( p = 100 dA \\) is small.\n\n---\n\n### Step 4 – Small \\( dA \\) approximation\nWe want total capacity for area \\( A = 0.1 \\).\n\nNumber of cells \\( N = A / dA = 0.1 / dA \\).\n\nEach cell capacity \\( C_{cell} \\approx ? \\)\n\nFor small \\( p \\), \\( \\epsilon = 1-p \\approx 1 \\), but that’s not the small parameter — careful: \\( p \\) small means success prob small.\n\nLet’s do expansion:\n\nFor small \\( p \\):\n\\( C \\approx \\frac{p}{e \\ln 2} \\) maybe? Let’s check: Actually known asymptotic for small \\( p \\):\n\nFrom \\( C = \\log_2(1 + p(1-p)^{(1-p)/p}) \\):\n\nAs \\( p \\to 0 \\), \\( (1-p)^{(1-p)/p} \\approx e^{-1} \\).\n\nSo",
+    "stance_label": null
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "Let's go step-by-step.\n\n---\n\n## 1. Understanding the setup\n\nWe have:\n\n- Film with Poisson-distributed silver iodide grains, density \\( \\lambda = 100 \\) particles per unit area.\n- Fine grid: each cell area \\( dA \\), at most one particle per cell.\n- Probability that a given cell has a particle ≈ \\( 100 \\, dA \\) (for small \\( dA \\)).\n- Illumination: we don't know where the grains are, but we choose illumination pattern (input) per cell: either illuminate or not.\n- If illuminated and grain present → **detected** (receiver sees it, output = 1).\n- If illuminated and no grain → output = 0 (blank).\n- If not illuminated → output = 0 regardless of grain.\n\nThis is like a **binary asymmetric channel**:\n\nFor a given cell:\n\n- Input \\( X = 1 \\) means \"illuminate\".\n- Input \\( X = 0 \\) means \"do not illuminate\".\n- Output \\( Y \\in \\{0,1\\} \\) is whether the receiver sees a developed grain.\n\n---\n\n## 2. Channel transition probabilities\n\nLet \\( p = 100 \\, dA \\) = probability grain is present.\n\nIf \\( X = 1 \\):\n- \\( P(Y=1 | X=1) = p \\) (grain present)\n- \\( P(Y=0 | X=1) = 1-p \\)\n\nIf \\( X = 0 \\):\n- \\( P(Y=1 | X=0) = 0 \\) (no illumination → no exposure)\n- \\( P(Y=0 | X=0) = 1 \\)\n\nSo:\n\n\\[\nP(Y=1|X=1) = p, \\quad P(Y=0|X=1) = 1-p\n\\]\n\\[\nP(Y=1|X=0) = 0, \\quad P(Y=0|X=0) = 1\n\\]\n\nThe problem says: *\"crossover probability \\( 1 - 100 dA \\)\"* for the binary asymmetric channel — that’s \\( P(Y=0|X=1) \\), consistent with above.\n\n---\n\n## 3. Capacity per cell\n\nThe capacity of a binary asymmetric channel (Z-channel here) with these transitions must be computed.\n\nFor Z-channel with \\( P(Y=1|X=0) = 0 \\) and \\( P(Y=1|X=1) = p \\):\n\nLet input distribution be \\( P(X=1) = q \\), \\( P(X=0) = 1-q \\).\n\nOutput probabilities:\n\n\\( P(Y=1) = q p \\).\n\n\\( P(Y=0) = 1 - q p \\).\n\nConditional entropy \\( H(Y|X) \\):\n\n- If \\( X=1 \\), \\( Y \\) is 1 with prob \\( p \\), 0 with prob \\( 1-p \\), entropy \\( h_2(p) \\).\n- If \\( X=0 \\), \\( Y=0 \\) deterministically, entropy 0.\n\nSo:\n\\[\nH(Y|X) = q \\, h_2(p)\n\\]\nwhere \\( h_2 \\) is binary entropy function in bits.\n\n\\( H(Y) = h_2(qp) \\).\n\nMutual information:\n\\[\nI(q) = h_2(qp) - q h_2(p)\n\\]\n\nCapacity per cell: \\( C_{\\text{cell}} = \\max_{q \\in [0,1]} I(q) \\).\n\n---\n\n## 4. Maximizing over \\( q \\)\n\nWe can differentiate:\n\nLet’s compute derivative w.r.t. \\( q \\):\n\n\\( I(q) = h_2(qp) - q h_2(p) \\).\n\nDerivative:\n\\[\nI'(q) = p \\log_2 \\frac{1 - qp}{qp} - h_2(p)\n\\]\nSet = 0:\n\n\\[\np \\log_2 \\frac{1 - qp}{qp} = h_2(p)\n\\]\n\\[\n\\log_2 \\frac{1 - qp}{qp} = \\frac{h_2(p)}{p}\n\\]\n\\[\n\\frac{1 - qp}{qp} = 2^{h_2(p)/p}\n\\]\nLet \\( R = 2^{h_2(p)/p} \\).\n\nThen \\( 1 - qp = R \\, qp \\) ⇒ \\( 1 = qp (R+1) \\) ⇒ \\( qp = \\frac{1}{R+1} \\).\n\nSo \\( q^* = \\frac{1}{p(R+1)} \\).\n\nCheck: \\( q^* \\le 1 \\) requires \\( p(R+1) \\ge 1 \\). For small \\( p \\), \\( R \\) large? Let’s check:\n\nFor small \\( p \\):\n\n\\( h_2(p)",
+    "stance_label": "h_2(p)"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "Let's go step-by-step.\n\n---\n\n**Step 1 – Understanding the model**\n\nWe have photographic film with silver iodide crystals distributed as a Poisson process with density  \n\\(\\lambda = 100\\) particles per unit area.\n\nThe film is gridded finely, so small cells have area \\(dA\\). It is assumed:\n\n- At most one particle per cell.  \n- No particle is cut by boundaries.  \n\nTherefore each cell behaves like a binary asymmetric channel:\n\n- If light **is** incident (input = 1), then with probability \\(p = 100\\, dA\\) there is a particle present, so the output is \"exposed grain\". Otherwise (vacant cell), blank.  \n- If no light (input = 0), output is always blank (since unilluminated grains and vacancies both give blank).  \n\nWait, careful: We are told light incident on a cell **exposes the grain if it is there**, otherwise blank. If no light, grain is not exposed and thus blank. So if input \\(X=0\\), output \\(Y=0\\) with probability 1.\n\nIf input \\(X=1\\):\n\n- With probability \\(p = 100\\, dA\\): particle present ⇒ \\(Y=1\\).\n- With probability \\(1-p\\): no particle ⇒ \\(Y=0\\).\n\nSo the channel is:\n\n\\[\nP(Y=1|X=1) = p = 100\\, dA\n\\]\n\\[\nP(Y=0|X=1) = 1 - 100\\, dA\n\\]\n\\[\nP(Y=1|X=0) = 0\n\\]\n\\[\nP(Y=0|X=0) = 1\n\\]\n\nThe problem text refers to \"crossover probability \\(1 - 100 dA\\)\". That’s actually \\(P(Y=0|X=1)\\), so indeed \"crossover\" from 1 → 0 has probability \\(1 - 100 dA\\). That matches.\n\n---\n\n**Step 2 – Channel capacity per cell**\n\nThis is a **Z-channel** (binary asymmetric channel where 1 can be received as 0, but 0 is always received as 0).\n\nFor a Z-channel with crossover probability \\(q = P(0|1)\\) (here \\(q = 1 - 100dA\\)), and \\(P(1|1) = 1-q = p = 100 dA\\), the capacity is:\n\nThe capacity of a Z-channel with \\(P(0|1) = q\\) is:\n\n\\[\nC = \\max_{\\alpha} \\left[ H(Y) - \\alpha H(q) \\right]\n\\]\nwhere \\(\\alpha = P(X=1)\\).\n\nOutput distribution:\n\n- \\(P(Y=1) = \\alpha (1-q)\\)\n- \\(P(Y=0) = 1 - \\alpha (1-q)\\)\n\nSo  \n\\(H(Y) = h_2(\\alpha(1-q))\\), where \\(h_2\\) is binary entropy.\n\nAlso \\(H(Y|X) = \\alpha H(q)\\).\n\nThus:\n\n\\[\nC = \\max_{\\alpha} \\left[ h_2(\\alpha(1-q)) - \\alpha h_2(q) \\right]\n\\]\n\n---\n\n**Step 3 – Simplify for small \\(dA\\)**\n\nHere \\(1-q = p = 100 dA\\) is small. So \\(q = 1 - p\\) ≈ 1 – very high error when sending 1.\n\nWait, this means sending 1 is almost useless unless \\(p\\) sizable — but here \\(p\\) is tiny per cell.  \n\nBut we must take the limit as \\(dA \\to 0\\) to get capacity per unit area? Actually the given question: \"What is capacity of a 0.1 unit area film?\"\n\nWe can compute total capacity over area \\(A=0.1\\):\n\nNumber of cells \\(n = A / dA\\).  \nEach cell has capacity \\(C_{\\text{cell}}\\) (in bits per cell). Total capacity = \\(n \\times C_{\\text{cell}}\\).\n\nAs \\(dA \\to 0\\), \\(C_{\\text{cell}}\\) will be ≈ const × \\(dA\\)? Let’s check:\n\nFor small \\(p = 100 dA\\), \\(q = 1-p\\).\n\nFor small \\(p\\), \\(h_2(q) = h_2(p) \\approx p \\log_2(1/p) + p/\\ln 2\\) (approx). But this is for small \\(p\\), hmm but here \\(p\\) small means \\(q\\) near 1 — confusion.\n\nActually \\(q = 1-p\\) near 1 has \\(h_2(q) = h_2(p)\\) by symmetry.\n\nSmall \\(p\\) means \\(h_2(p) \\approx p \\log_2(1/p) + O(p)\\).\n\nNow for small \\(p\\), \\(\\alpha(1-q",
+    "stance_label": "Now for small  p ,  \\alpha(1-q"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "theoremqa:test:424",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：约 \\(6.44\\) 比特（按 \\(0.1\\) 面积、粒子密度 \\(100\\) 计，平均约 \\(10\\) 个粒子；容量约 \\(10\\log_2 e\\approx 14.4\\) 纳特，即约 \\(20.8\\) 比特？）\n\n更正：容量约为 \\(0.1\\cdot100\\cdot\\log_2 e\\approx 14.4\\) 比特。\n\n理由：极细网格下每格为二元非对称信道，输入受粒子存在概率 \\(p=100dA\\) 限制；对 \\(dA\\to0\\)，每单位面积容量趋于密度 \\(\\lambda\\log_2 e\\)，故 \\(0.1\\) 面积约 \\(10\\log_2 e\\approx14.4\\) 比特。",
+    "stance_label": "约 \\(6.44\\) 比特（按 \\(0.1\\) 面积、粒子密度 \\(100\\) 计，平均约 \\(10\\) 个粒子；容量约 \\(10\\log_2 e\\approx 14.4\\) 纳特，即约 \\(20.8\\) 比特？）"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：约 0.0477 比特（即 \\(C\\approx 0.1\\times100\\times\\log_2\\frac{100}{100-1}\\) 的极限形式，约 \\(4.77\\times10^{-2}\\) 比特）。\n\n理由：每单元为擦除型二元信道，容量 \\(C_{\\text{cell}}=h_2(1-100dA)\\)；细网格极限下 \\(dA\\to0\\)，得容量密度约 \\(100\\log_2\\frac{100}{100-1}\\approx0.477\\) 比特/单位面积，乘 0.1 得约 0.0477 比特。",
+    "stance_label": "约 0.0477 比特（即 \\(C\\approx 0.1\\times100\\times\\log_2\\frac{100}{100-1}\\) 的极限形式，约 \\(4.77\\times10^{-2}\\) 比特）。"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：约 3.29 比特。容量为 \\(100A\\cdot\\max_{q} I_{\\mathrm{BAC}}(q,1-q)\\)，其中 \\(A=0.1\\)，故 \\(10\\cdot \\max I\\)。二元非对称信道容量在输入分布 \\(q\\) 满足 \\(e^{I(0;0)}\\) 等条件时最优；数值上 \\(q\\approx0.52\\)，\\(I\\approx0.329\\) 奈特/粒子，乘 10 得约 3.29 比特（若按奈特计约 2.28）。",
+    "stance_label": "约 3.29 比特。容量为 \\(100A\\cdot\\max_{q} I_{\\mathrm{BAC}}(q,1-q)\\)，其中 \\(A=0.1\\)，故 \\(10\\cdot \\max I\\)。二元非对称信道容量在输入分布 \\(q\\) 满足 \\(e^{I(0;0)}\\) 等条件时最优；数值上 \\(q\\approx0.52\\)，\\(I\\approx0.329\\) 奈特/粒子，乘 10 得约 3.29 比特（若按奈特计约 2.28）。"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：约 \\(0.147\\) 比特（或 \\(0.148\\) 比特）。\n\n理由：0.1 面积含平均 \\(10\\) 个颗粒，每格曝光/未曝光构成二元非对称信道，单格容量为 \\(h_2(p)-h_2(p(1-e^{-10}))\\)，对全部格求和并令 \\(dA\\to0\\)，得 \\(10/e\\approx 0.147\\) 比特，与近似式 \\(\\frac{10}{e\\ln 2}\\cdot\\frac{e}{2}\\) 一致。",
+    "stance_label": "约 \\(0.147\\) 比特（或 \\(0.148\\) 比特）。"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

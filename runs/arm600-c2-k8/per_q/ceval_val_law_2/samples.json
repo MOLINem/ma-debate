@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:law:2",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：D\n\n理由：张某是著作权人，论文发表后他人作为资料刊登属法定许可情形，可不经著作权人同意，但应支付报酬；甲期刊社非著作权人，无须向其支付。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 260.0
+ },
+ {
+  "qid": "ceval:val:law:2",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：D\n\n理由：张某是著作权人，未声明不得转载，乙期刊社作为资料刊登可适用报刊转载的法定许可，不必经张某同意，但应支付报酬；甲期刊社非著作权人，无须向其支付。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 272.0
+ },
+ {
+  "qid": "ceval:val:law:2",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：D\n\n理由：张某是论文著作权人，未作版权说明不影响其享有著作权。乙期刊社作为资料刊登，可适用报刊转载的法定许可，无须经张某同意，但应向其支付报酬；甲期刊社仅为出版单位，非著作权人。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 286.0
+ },
+ {
+  "qid": "ceval:val:law:2",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：D\n\n理由：张某是著作权人，论文未作版权说明不等于放弃权利；乙期刊社作为资料刊登，属于转载、摘编已发表作品，可不经张某同意，但应支付报酬，且无须经甲期刊社同意。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 278.0
+ },
+ {
+  "qid": "ceval:val:law:2",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:law:2",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:law:2",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:law:2",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:11016",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：J\n\n亚里士多德认为本质或形式不能脱离个体而存在；若某物种所有成员都被毁灭，其本质或形式也随之毁灭。",
+  "extracted": "J",
+  "extract": "answer_line",
+  "wtok": 347.0
+ },
+ {
+  "qid": "mmlupro:control:11016",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：J\n\n亚里士多德认为本质（形式）不能脱离个体而存在；若物种所有成员被毁灭，其本质或形式也随之毁灭。",
+  "extracted": "J",
+  "extract": "answer_line",
+  "wtok": 347.0
+ },
+ {
+  "qid": "mmlupro:control:11016",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：J\n\n亚里士多德认为本质不能脱离个体存在；若物种所有成员毁灭，其本质或形式也随之毁灭。",
+  "extracted": "J",
+  "extract": "answer_line",
+  "wtok": 337.0
+ },
+ {
+  "qid": "mmlupro:control:11016",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：J\n亚里士多德认为本质/形式不能脱离个体而存在；物种成员全灭，则其形式也随个体一同消亡，故为J。",
+  "extracted": "J",
+  "extract": "answer_line",
+  "wtok": 353.0
+ },
+ {
+  "qid": "mmlupro:control:11016",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "J",
+  "extracted": "J",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:11016",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "J",
+  "extracted": "J",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:11016",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "J",
+  "extracted": "J",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:11016",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "J",
+  "extracted": "J",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

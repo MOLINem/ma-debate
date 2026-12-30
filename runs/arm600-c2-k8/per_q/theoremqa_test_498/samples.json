@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "theoremqa:test:498",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：0.5716\n\n理由：无冲突概率为全不发送或恰有一站发送：\\(0.65^5+5\\times0.35\\times0.65^4\\approx0.4284\\)。故因多站同时发送而浪费的时隙比例为 \\(1-0.4284=0.5716\\)。",
+  "extracted": "0.5716",
+  "extract": "answer_line",
+  "wtok": 300.0
+ },
+ {
+  "qid": "theoremqa:test:498",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：0.5716（约57.16%）\n\n理由：5个站点每时隙独立以0.35发送。无冲突概率为全不发送或恰1个发送：0.65⁵ + 5×0.35×0.65⁴ ≈ 0.1160 + 0.3124 = 0.4284。故冲突浪费比例 = 1 − 0.4284 = 0.5716。",
+  "extracted": "0.5716（约57.16%）",
+  "extract": "answer_line",
+  "wtok": 348.0
+ },
+ {
+  "qid": "theoremqa:test:498",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：约 0.5716（57.16%）\n\n理由：每时隙无冲突概率为全不发送或恰有1站发送：0.65^5 + 5×0.35×0.65^4 ≈ 0.1160 + 0.3124 = 0.4284；故多站同时发送的浪费比例 = 1 − 0.4284 = 0.5716。",
+  "extracted": "约 0.5716（57.16%）",
+  "extract": "answer_line",
+  "wtok": 340.0
+ },
+ {
+  "qid": "theoremqa:test:498",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：0.5716\n\n理由：5 个站点各自以 0.35 概率发送，某时隙无人发送概率为 0.65^5，恰有一人发送概率为 5×0.35×0.65^4。浪费概率 = 1 − 0.65^5 − 5×0.35×0.65^4 ≈ 1 − 0.1160 − 0.3124 = 0.5716。",
+  "extracted": "0.5716",
+  "extract": "answer_line",
+  "wtok": 359.0
+ },
+ {
+  "qid": "theoremqa:test:498",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "# Wasted Slots Due to Collisions\n\n## Setup\n\nWe have **5 stations**, each transmitting independently with probability **p = 0.35** in each slot.\n\nA slot is **wasted** if **2 or more stations** transmit simultaneously (a collision).\n\n## Approach\n\nThe cleanest way: compute the probability that a slot is **not wasted**, then subtract from 1.\n\nA slot is *not wasted* if either:\n- **0 stations** transmit, or\n- **exactly 1 station** transmits.\n\n### Probability of 0 transmissions\n\n$$P(0) = (1 - 0.35)^5 = 0.65^5$$\n\n$$0.65^5 = 0.11603$$\n\n### Probability of exactly 1 transmission\n\nChoose which station transmits (5 ways), it transmits (0.35), the other 4 don't (0.65⁴):\n\n$$P(1) = \\binom{5}{1}(0.35)(0.65)^4 = 5 \\times 0.35 \\times 0.17851$$\n\n$$P(1) = 5 \\times 0.35 \\times 0.17851 = 0.31239$$\n\n### Probability of no waste\n\n$$P(\\text{no waste}) = P(0) + P(1) = 0.11603 + 0.31239 = 0.42842$$\n\n### Probability of waste (collision)\n\n$$P(\\text{waste}) = 1 - 0.42842 = \\boxed{0.57158}$$\n\n## Answer\n\n**About 57.2% of slots are wasted** due to multiple simultaneous transmission attempts.\n\n## Sanity Check\n\nLet's verify by direct computation of P(≥2):\n\n| k stations transmit | P(k) |\n|---|---|\n| 0 | 0.11603 |\n| 1 | 0.31239 |\n| 2 | $\\binom{5}{2}(0.35)^2(0.65)^3 = 10(0.1225)(0.27463) = 0.33642$ |\n| 3 | $\\binom{5}{3}(0.35)^3(0.65)^2 = 10(0.042875)(0.4225) = 0.18115$ |\n| 4 | $\\binom{5}{4}(0.35)^4(0.65) = 5(0.015006)(0.65) = 0.04877$ |\n| 5 | $(0.35)^5 = 0.00525$ |\n\nSum of k ≥ 2: $0.33642 + 0.18115 + 0.04877 + 0.00525 = 0.57159$ ✓\n\nThis matches — roughly **57%** of slots are wasted, which illustrates why the contention approach becomes inefficient at higher loads (here the offered load is $5 \\times 0.35 = 1.75$ transmissions per slot, well above the ideal of ~1).",
+  "extracted": "0.57158",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:498",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "Alright — let's go through the problem step by step.  \n\nWe’re told:  \n\n- 5 stations  \n- Each station attempts to transmit in a given slot with probability \\( p = 0.35 \\)  \n- Transmissions are independent  \n- We want the fraction of slots wasted due to **multiple simultaneous attempts** (collisions)  \n\n---\n\n### Step 1 — Interpret “wasted slots”\nA slot is wasted if **two or more** stations attempt to transmit at the same time (because that causes a collision).  \n\nWe should find:\n\n\\[\nP(\\text{collision}) = P(\\text{2 or more stations transmit})\n\\]\n\n---\n\n### Step 2 — Distribution of number of transmitting stations\nLet \\( X \\) be the number of stations transmitting in a slot.  \n\nThen \\( X \\sim \\text{Binomial}(n=5, p=0.35) \\):\n\n\\[\nP(X = k) = \\binom{5}{k} (0.35)^k (0.65)^{5-k}\n\\]\n\n---\n\n### Step 3 — Find probability of collision\nWe can compute:\n\n\\[\nP(\\text{collision}) = 1 - P(X=0) - P(X=1)\n\\]\n\n---\n\n**For \\(X=0\\)**:\n\n\\[\nP(X=0) = (0.65)^5\n\\]\n\\[\n0.65^2 = 0.4225, \\quad 0.65^3 \\approx 0.274625, \\quad 0.65^4 \\approx 0.17850625, \\quad 0.65^5 \\approx 0.1160290625\n\\]\nSo:\n\\[\nP(X=0) \\approx 0.1160\n\\]\n\n---\n\n**For \\(X=1\\)**:\n\n\\[\nP(X=1) = \\binom{5}{1}(0.35)(0.65)^4 = 5 \\times 0.35 \\times 0.17850625\n\\]\nFirst, \\(5 \\times 0.35 = 1.75\\)  \nThen \\(1.75 \\times 0.17850625 \\approx 0.312386\\) (let’s check: \\(0.17850625 \\times 1.75 = 0.312386\\) exactly roughly).  \n\nSo \\(P(X=1) \\approx 0.3124\\).\n\n---\n\n### Step 4 — Subtract from 1\n\\[\nP(\\text{collision}) \\approx 1 - 0.1160 - 0.3124 = 0.5716\n\\]\n\n---\n\n### Step 5 — Conclusion\nThe fraction of slots wasted due to multiple simultaneous transmissions is approximately:\n\n\\[\n\\boxed{0.5716}\n\\]\nor about **57.16%**.",
+  "extracted": "0.5716",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:498",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "Alright, let's go step-by-step.\n\n---\n\nWe have **5 stations**, each transmitting in a given slot with probability \\(p = 0.35\\).\n\nWe want the fraction of slots wasted due to **multiple simultaneous transmission attempts** — that means **2 or more stations transmitting in the same slot**.\n\n---\n\n### Step 1: Probability of no transmission in a slot\nEach station transmits with \\(p = 0.35\\), so it does **not** transmit with probability \\(1 - p = 0.65\\).\n\nFor all 5 stations to be silent:\n\n\\[\nP(\\text{no Tx}) = (0.65)^5\n\\]\n\n---\n\n### Step 2: Probability of exactly one station transmitting\nChoose which station transmits: \\( \\binom{5}{1} = 5\\) ways.\n\nProbability for one specific station transmitting and the rest not:\n\n\\[\np \\cdot (0.65)^4\n\\]\n\nSo:\n\n\\[\nP(\\text{exactly 1 Tx}) = 5 \\cdot 0.35 \\cdot (0.65)^4\n\\]\n\n---\n\n### Step 3: Probability of multiple transmissions\nMultiple transmissions happen if **2 or more stations transmit**.  \nThat's the complement of (no transmission or exactly one transmission):\n\n\\[\nP(\\text{multiple}) = 1 - P(\\text{no Tx}) - P(\\text{exactly 1 Tx})\n\\]\n\n---\n\n### Step 4: Compute\nFirst, \\( (0.65)^5 \\):\n\n- \\(0.65^2 = 0.4225\\)  \n- \\(0.65^3 = 0.274625\\)  \n- \\(0.65^4 = 0.17850625\\)  \n- \\(0.65^5 = 0.1160290625\\)\n\nSo \\(P(\\text{no Tx}) \\approx 0.1160\\).\n\nNow \\(P(\\text{exactly 1 Tx})\\):\n\n\\(0.35 \\times 0.17850625 = 0.0624771875\\)  \nMultiply by 5: \\(0.3123859375\\).\n\n---\n\n### Step 5: Subtract\n\\[\nP(\\text{multiple}) = 1 - 0.1160290625 - 0.3123859375\n\\]\n\\[\n= 1 - 0.428415 = 0.571585\n\\]\n\n---\n\n### Step 6: Interpret\nThis means about **57.16%** of the slots are wasted due to collisions (multiple simultaneous transmissions).\n\n\\[\n\\boxed{0.5716}\n\\]",
+  "extracted": "0.5716",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:498",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "Alright — let's break this down step by step.\n\n---\n\nWe have:\n\n- Number of stations \\( n = 5 \\)\n- Each station transmits with probability \\( p = 0.35 \\) in each slot\n- They are independent\n- We want the fraction of slots wasted due to **multiple simultaneous transmission attempts**\n- Meaning: wasted if 2 or more stations transmit in the same slot\n\n---\n\n### Step 1 — Probability that a given station transmits\n\\( p = 0.35 \\), so probability it does not transmit:  \n\\( 1 - p = 0.65 \\)\n\n---\n\n### Step 2 — Probability of exactly \\( k \\) stations transmitting\n\nWe can model number of transmitting stations with binomial distribution:\n\n\\[\nP(k) = \\binom{5}{k} (0.35)^k (0.65)^{5-k}\n\\]\n\n---\n\n### Step 3 — Probability of wasted slot\n\nA slot is wasted if \\( k \\ge 2 \\):\n\n\\[\nP(\\text{wasted}) = 1 - P(0) - P(1)\n\\]\n\n---\n\n### Step 4 — Compute \\( P(0) \\) and \\( P(1) \\)\n\n- \\( P(0) = (0.65)^5 \\)\n\n\\( 0.65^2 = 0.4225 \\)  \n\\( 0.65^3 = 0.274625 \\)  \n\\( 0.65^4 = 0.17850625 \\)  \n\\( 0.65^5 = 0.1160290625 \\)\n\nSo \\( P(0) \\approx 0.11603 \\)\n\n---\n\n- \\( P(1) = \\binom{5}{1} (0.35)^1 (0.65)^4 \\)  \n\\( = 5 \\times 0.35 \\times 0.17850625 \\)  \nFirst: \\( 5 \\times 0.35 = 1.75 \\)  \n\\( 1.75 \\times 0.17850625 = 0.3123859375 \\)\n\nSo \\( P(1) \\approx 0.31239 \\)\n\n---\n\n### Step 5 — Sum and subtract\n\n\\[\nP(0) + P(1) \\approx 0.11603 + 0.31239 = 0.42842\n\\]\n\n\\[\nP(\\text{wasted}) = 1 - 0.42842 = 0.57158\n\\]\n\n---\n\n### Step 6 — Conclusion\n\nThe fraction of slots wasted due to multiple simultaneous transmission attempts is approximately:\n\n\\[\n\\boxed{0.572}\n\\]\n\nOr about **57.2%**.",
+  "extracted": "0.572",
+  "extract": "boxed",
+  "wtok": 0.0
+ }
+]

@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:college_programming:9",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "在C++程序中出现____情况时，将引发一个异常。",
+ "choices": [
+  "在 main 函数的结尾少了一个大括号",
+  "for 循环语法错误",
+  "被零除或数组溢出",
+  "数组没有被赋满值"
+ ],
+ "gold": "C",
+ "surface_domain": "college_programming",
+ "rendered_prompt": "在C++程序中出现____情况时，将引发一个异常。\n\n选项：\nA. 在 main 函数的结尾少了一个大括号\nB. for 循环语法错误\nC. 被零除或数组溢出\nD. 数组没有被赋满值\n\n只回答选项字母，不要输出选项内容。"
+}

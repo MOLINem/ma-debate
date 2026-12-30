@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "theoremqa:test:527",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "Yes.  \n\n\\[\n\\cos\\frac{\\pi}{8}=\\frac{\\sqrt{2+\\sqrt{2}}}{2}\n\\]\n\nThis follows from the half-angle formula:\n\n\\[\n\\cos\\frac{\\theta}{2}=\\sqrt{\\frac{1+\\cos\\theta}{2}}\n\\]\n\nTaking \\(\\theta=\\frac{\\pi}{4}\\), so \\(\\cos\\theta=\\frac{\\sqrt2}{2}\\):\n\n\\[\n\\cos\\frac{\\pi}{8}\n=\\sqrt{\\frac{1+\\frac{\\sqrt2}{2}}{2}}\n=\\sqrt{\\frac{2+\\sqrt2}{4}}\n=\\frac{\\sqrt{2+\\sqrt2}}{2}.\n\\]\n\nSo the equality is correct.",
+    "stance_label": null
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "Yes.  \n\n\\[\n\\cos\\left(\\frac{\\pi}{8}\\right)=\\frac{\\sqrt{2+\\sqrt{2}}}{2}\n\\]\n\nThis follows from the half-angle identity:\n\n\\[\n\\cos\\left(\\frac{\\theta}{2}\\right)=\\sqrt{\\frac{1+\\cos\\theta}{2}}\n\\]\n\nTaking \\(\\theta=\\frac{\\pi}{4}\\), we get\n\n\\[\n\\cos\\left(\\frac{\\pi}{8}\\right)\n=\\sqrt{\\frac{1+\\cos(\\pi/4)}{2}}\n=\\sqrt{\\frac{1+\\frac{\\sqrt2}{2}}{2}}\n=\\sqrt{\\frac{2+\\sqrt2}{4}}\n=\\frac{\\sqrt{2+\\sqrt2}}{2}.\n\\]\n\nSo the equality is correct.",
+    "stance_label": null
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "Yes, that’s correct.\n\n\\[\n\\cos\\left(\\frac{\\pi}{8}\\right)=\\frac{\\sqrt{2+\\sqrt{2}}}{2}\n\\]\n\nThis follows from the half-angle formula:\n\n\\[\n\\cos\\left(\\frac{\\theta}{2}\\right)=\\sqrt{\\frac{1+\\cos\\theta}{2}}\n\\]\n\nTaking \\(\\theta=\\frac{\\pi}{4}\\), we have \\(\\cos(\\pi/4)=\\frac{\\sqrt{2}}{2}\\), so\n\n\\[\n\\cos\\left(\\frac{\\pi}{8}\\right)\n=\\sqrt{\\frac{1+\\frac{\\sqrt{2}}{2}}{2}}\n=\\sqrt{\\frac{2+\\sqrt{2}}{4}}\n=\\frac{\\sqrt{2+\\sqrt{2}}}{2}.\n\\]",
+    "stance_label": null
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "Yes.  \n\n\\[\n\\cos\\left(\\frac{\\pi}{8}\\right)=\\cos 22.5^\\circ=\\frac{\\sqrt{2+\\sqrt{2}}}{2}.\n\\]\n\nThis follows from the half-angle formula:\n\n\\[\n\\cos\\left(\\frac{\\theta}{2}\\right)=\\sqrt{\\frac{1+\\cos\\theta}{2}},\n\\]\n\nwith \\(\\theta=\\frac{\\pi}{4}\\), since \\(\\cos(\\pi/4)=\\frac{\\sqrt{2}}{2}\\):\n\n\\[\n\\cos\\left(\\frac{\\pi}{8}\\right)\n=\\sqrt{\\frac{1+\\frac{\\sqrt{2}}{2}}{2}}\n=\\sqrt{\\frac{2+\\sqrt{2}}{4}}\n=\\frac{\\sqrt{2+\\sqrt{2}}}{2}.\n\\]",
+    "stance_label": null
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "theoremqa:test:527",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：是的。由半角公式 \\(\\cos^2(\\pi/8)=\\frac{1+\\cos(\\pi/4)}{2}=\\frac{2+\\sqrt2}{4}\\)，取正值得 \\(\\cos(\\pi/8)=\\frac{\\sqrt{2+\\sqrt2}}{2}\\)。",
+    "stance_label": "的。由半角公式 \\(\\cos^2(\\pi/8)=\\frac{1+\\cos(\\pi/4)}{2}=\\frac{2+\\sqrt2}{4}\\)，取正值得 \\(\\cos(\\pi/8)=\\frac{\\sqrt{2+\\sqrt2}}{2}\\)。"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：是的，\\(\\cos(\\pi/8)=(\\sqrt{2+\\sqrt{2}})/2\\)。\n\n理由：由半角公式 \\(\\cos(\\pi/8)=\\sqrt{(1+\\cos(\\pi/4))/2}=\\sqrt{(1+\\sqrt2/2)/2}=\\sqrt{2+\\sqrt2}/2\\)，且 \\(\\pi/8\\) 在第一象限，取正值。",
+    "stance_label": "的，\\(\\cos(\\pi/8)=(\\sqrt{2+\\sqrt{2}})/2\\)。"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：是。  \n因为 \\(\\cos\\frac{\\pi}{8}=\\sqrt{\\frac{1+\\cos(\\pi/4)}{2}}=\\sqrt{\\frac{1+\\sqrt2/2}{2}}=\\frac{\\sqrt{2+\\sqrt2}}{2}\\)。",
+    "stance_label": "。"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：是，等式成立。\n\n理由：由半角公式 \\(\\cos^2(\\theta/2)=\\frac{1+\\cos\\theta}{2}\\)，取 \\(\\theta=\\pi/4\\)，得 \\(\\cos(\\pi/8)=\\sqrt{\\frac{1+\\sqrt2/2}{2}}=\\frac{\\sqrt{2+\\sqrt2}}{2}\\)。",
+    "stance_label": "，等式成立。"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

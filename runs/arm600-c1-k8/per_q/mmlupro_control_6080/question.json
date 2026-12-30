@@ -1,0 +1,21 @@
+{
+ "qid": "mmlupro:control:6080",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "The energy released from the breakdown of the high-energy phosphates, ATP and phosphocreatine, can sustain maximal exertion exercise for about:",
+ "choices": [
+  "20-30 minutes.",
+  "1-2 seconds.",
+  "10-15 minutes.",
+  "30-40 seconds.",
+  "90-100 seconds.",
+  "50-60 seconds.",
+  "70-80 seconds.",
+  "5-10 seconds.",
+  "1-2 hours.",
+  "2-3 minutes."
+ ],
+ "gold": "H",
+ "surface_domain": "health",
+ "rendered_prompt": "The energy released from the breakdown of the high-energy phosphates, ATP and phosphocreatine, can sustain maximal exertion exercise for about:\n\n选项：\nA. 20-30 minutes.\nB. 1-2 seconds.\nC. 10-15 minutes.\nD. 30-40 seconds.\nE. 90-100 seconds.\nF. 50-60 seconds.\nG. 70-80 seconds.\nH. 5-10 seconds.\nI. 1-2 hours.\nJ. 2-3 minutes.\n\n只回答选项字母，不要输出选项内容。"
+}

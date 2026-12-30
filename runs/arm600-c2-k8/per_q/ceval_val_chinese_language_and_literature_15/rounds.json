@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "ceval:val:chinese_language_and_literature:15",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "C",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "C",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "C",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "C",
+    "stance_label": "C"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "ceval:val:chinese_language_and_literature:15",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：C\n汤显祖是明代戏曲家，代表作《牡丹亭》，被誉为“中国十六世纪的莎士比亚”。",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：C\n汤显祖是明代戏曲家，代表作《牡丹亭》，因作品的人文精神与艺术成就被比作“中国十六世纪的莎士比亚”。",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：C\n汤显祖是明代戏曲家，代表作《牡丹亭》，被誉为“中国十六世纪的莎士比亚”。",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：C\n汤显祖是明代戏曲家，代表作《牡丹亭》，与莎士比亚同时代，故被誉为“中国十六世纪的莎士比亚”。",
+    "stance_label": "C"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

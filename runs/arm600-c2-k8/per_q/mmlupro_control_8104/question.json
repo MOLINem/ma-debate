@@ -1,0 +1,21 @@
+{
+ "qid": "mmlupro:control:8104",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "Find the maximum possible order for an element of S_n for n = 6.",
+ "choices": [
+  "30",
+  "48",
+  "24",
+  "6",
+  "60",
+  "36",
+  "12",
+  "105",
+  "18",
+  "72"
+ ],
+ "gold": "D",
+ "surface_domain": "math",
+ "rendered_prompt": "Find the maximum possible order for an element of S_n for n = 6.\n\n选项：\nA. 30\nB. 48\nC. 24\nD. 6\nE. 60\nF. 36\nG. 12\nH. 105\nI. 18\nJ. 72\n\n只回答选项字母，不要输出选项内容。"
+}

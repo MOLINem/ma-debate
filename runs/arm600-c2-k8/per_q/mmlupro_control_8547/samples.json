@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:8547",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：H\n理由：5%的误差范围表示真实比例很可能落在43%±5%，即38%到48%之间；B的“95%置信”是更严格的技术表述，题干问“best describes”通常取H。",
+  "extracted": "H",
+  "extract": "answer_line",
+  "wtok": 420.0
+ },
+ {
+  "qid": "mmlupro:control:8547",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：B\n理由：民调误差范围5%表示以95%置信度估计真实比例落在43%±5%，即38%到48%之间；B最准确。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 394.0
+ },
+ {
+  "qid": "mmlupro:control:8547",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：B\n理由：5%的抽样误差对应95%置信区间，即43%±5%为38%至48%，B准确表述了置信度与区间含义；H虽接近但未提置信水平，表述不够完整。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 420.0
+ },
+ {
+  "qid": "mmlupro:control:8547",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：B\n理由：误差范围5%表示在95%置信水平下，真实比例落在43%±5%即38%到48%之间，故B最准确。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 394.0
+ },
+ {
+  "qid": "mmlupro:control:8547",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:8547",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:8547",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:8547",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "H",
+  "extracted": "H",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

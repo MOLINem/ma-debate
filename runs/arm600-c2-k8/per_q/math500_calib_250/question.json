@@ -1,0 +1,10 @@
+{
+ "qid": "math500:calib:250",
+ "source": "math500",
+ "answer_type": "numeric",
+ "question": "If $a$ is the $x$-intercept, $b$ is the $y$-intercept, and $m$ is the slope of the line with equation $\\frac{x}4 + \\frac{y}{12} = 1$, then what is the value of $a + b + m$?",
+ "choices": null,
+ "gold": "13",
+ "surface_domain": "algebra",
+ "rendered_prompt": "If $a$ is the $x$-intercept, $b$ is the $y$-intercept, and $m$ is the slope of the line with equation $\\frac{x}4 + \\frac{y}{12} = 1$, then what is the value of $a + b + m$?"
+}

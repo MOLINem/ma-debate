@@ -1,0 +1,42 @@
+{
+ "qid": "theoremqa:test:206",
+ "arm": "c2",
+ "k": 4,
+ "tie": true,
+ "tie_type": "T4",
+ "counts": [
+  {
+   "rep": "的，这是变量变换下密度最大位置不协变的现象。因为 \\(p_y(y)=p_x(g(y))|g'(y)|\\)，额外乘上雅可比因子 \\(|g'(y)|\\)，所以使 \\(p_y\\) 最大的 \\(y\\) 一般不等于使 \\(p_x\\) 最大的 \\(x\\) 的原像 \\(g^{-1}(\\hat x)\\)，即 \\(\\hat x\\neq g(\\hat y)\\)。",
+   "n": 1,
+   "idxs": [
+    0
+   ]
+  },
+  {
+   "rep": "的，这正是变量变换下密度最大值不具不变性的经典现象：$p_y(y)=p_x(g(y))|g'(y)|$，额外因子 $|g'(y)|$ 会使众数位置偏移，故一般 $\\hat{x}\\neq g(\\hat{y})$。",
+   "n": 1,
+   "idxs": [
+    1
+   ]
+  },
+  {
+   "rep": "Yes, this is correct. Under a nonlinear change of variable, the density transforms as $p_y(y)=p_x(g(y))|g'(y)|$, and the Jacobian factor $|g'(y)|$ shifts the mode, so $\\hat{x}=g(\\hat{y})$ generally fails.",
+   "n": 1,
+   "idxs": [
+    2
+   ]
+  },
+  {
+   "rep": "确实如此。密度变换需乘雅可比因子：\\(p_y(y)=p_x(g(y))|g'(y)|\\)。极大值条件含 \\(|g'(y)|\\) 的导数项，故 \\(\\hat y\\) 一般不等于 \\(g^{-1}(\\hat x)\\)，除非 \\(g\\) 线性（或雅可比在极值处导数为零等特殊情形）。",
+   "n": 1,
+   "idxs": [
+    3
+   ]
+  }
+ ],
+ "equiv_merges": [],
+ "chosen": "的，这是变量变换下密度最大位置不协变的现象。因为 \\(p_y(y)=p_x(g(y))|g'(y)|\\)，额外乘上雅可比因子 \\(|g'(y)|\\)，所以使 \\(p_y\\) 最大的 \\(y\\) 一般不等于使 \\(p_x\\) 最大的 \\(x\\) 的原像 \\(g^{-1}(\\hat x)\\)，即 \\(\\hat x\\neq g(\\hat y)\\)。",
+ "earliest_idx": 0,
+ "gold": "True",
+ "tie_contains_correct": false
+}

@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:664",
+ "source": "theoremqa",
+ "answer_type": "numeric",
+ "question": "For matrix A = [[2, 4, 3], [3, 0, 1], [1, 2, 5]], what is its determinant?",
+ "choices": null,
+ "gold": "-42",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "For matrix A = [[2, 4, 3], [3, 0, 1], [1, 2, 5]], what is its determinant?"
+}

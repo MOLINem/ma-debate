@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "ceval:val:advanced_mathematics:11",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "D",
+    "stance_label": "D"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "D",
+    "stance_label": "D"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "D",
+    "stance_label": "D"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "D",
+    "stance_label": "D"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "ceval:val:advanced_mathematics:11",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：D\n\n分子有理化后为 \\(\\dfrac{x\\cos x-\\sin x}{\\sqrt{1+x\\cos x}+\\sqrt{1+\\sin x}}\\)，分母趋于2，故原极限等于 \\(\\frac12\\lim\\frac{x\\cos x-\\sin x}{x^3}\\)。展开：\\(x\\cos x-\\sin x=-\\frac13x^3+o(x^3)\\)，极限为 \\(-\\frac16\\)。",
+    "stance_label": "D"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：D\n\n分子有理化后约为 \\(\\frac{x\\cos x-\\sin x}{2x^3}\\)。展开：\\(x\\cos x=x-\\frac{x^3}{2}+O(x^5)\\)，\\(\\sin x=x-\\frac{x^3}{6}+O(x^5)\\)，差为 \\(-\\frac{x^3}{3}+O(x^5)\\)，除以 \\(2x^3\\) 得 \\(-\\frac16\\)。",
+    "stance_label": "D"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：D\n\n分子有理化后，分子为 \\(x\\cos x-\\sin x\\)。展开：\\(x\\cos x-\\sin x\\sim -\\frac{2}{3}x^3\\)，分母为 \\(x^3(\\sqrt{1+x\\cos x}+\\sqrt{1+\\sin x})\\sim 2x^3\\)，故极限为 \\(-\\frac{1}{3}\\)？再核对：\\(x\\cos x=x-\\frac{x^3}{2}+\\cdots\\)，\\(\\sin x=x-\\frac{x^3}{6}+\\cdots\\)，差为 \\(-\\frac{x^3}{3}\\)，除以 \\(2x^3\\) 得 \\(-\\frac16\\)。选 D。",
+    "stance_label": "D"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：D\n\n理由：分子有理化后为 $\\dfrac{x\\cos x-\\sin x}{\\sqrt{1+x\\cos x}+\\sqrt{1+\\sin x}}$，分母趋近于 $2$。又 $x\\cos x-\\sin x\\sim -\\frac{x^3}{3}$，故原极限为 $-\\frac{1}{6}$。",
+    "stance_label": "D"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

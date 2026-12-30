@@ -1,0 +1,21 @@
+{
+ "qid": "mmlupro:control:8949",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "Find the sum of all positive integers less than 196 and relatively prime to 98.",
+ "choices": [
+  "7650",
+  "8123",
+  "8232",
+  "8223",
+  "7432",
+  "7900",
+  "8500",
+  "8701",
+  "9022",
+  "8322"
+ ],
+ "gold": "C",
+ "surface_domain": "math",
+ "rendered_prompt": "Find the sum of all positive integers less than 196 and relatively prime to 98.\n\n选项：\nA. 7650\nB. 8123\nC. 8232\nD. 8223\nE. 7432\nF. 7900\nG. 8500\nH. 8701\nI. 9022\nJ. 8322\n\n只回答选项字母，不要输出选项内容。"
+}

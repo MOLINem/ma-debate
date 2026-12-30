@@ -1,0 +1,20 @@
+{
+ "qid": "mmlupro:control:5918",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "An auditor decides to use the blank form of positive accounts receivable confirmation. The auditor should be aware that the blank form may be ineffective because",
+ "choices": [
+  "The auditor may have selected the wrong accounts to send the blank form to.",
+  "The blank form might be too complicated for the recipient to understand.",
+  "Accounts actually confirmed may not be representative of the population.",
+  "Accounts unconfirmed may have already been written off as uncollectible.",
+  "The blank form might be lost in the mail, resulting in no response.",
+  "All accounts do not have an equal opportunity to be selected for confirmation.",
+  "The recipient may not have the necessary information to fill the blank form.",
+  "Few responses may occur because more effort is required of recipients.",
+  "The blank form may be mistaken for junk mail and discarded."
+ ],
+ "gold": "H",
+ "surface_domain": "other",
+ "rendered_prompt": "An auditor decides to use the blank form of positive accounts receivable confirmation. The auditor should be aware that the blank form may be ineffective because\n\n选项：\nA. The auditor may have selected the wrong accounts to send the blank form to.\nB. The blank form might be too complicated for the recipient to understand.\nC. Accounts actually confirmed may not be representative of the population.\nD. Accounts unconfirmed may have already been written off as uncollectible.\nE. The blank form might be lost in the mail, resulting in no response.\nF. All accounts do not have an equal opportunity to be selected for confirmation.\nG. The recipient may not have the necessary information to fill the blank form.\nH. Few responses may occur because more effort is required of recipients.\nI. The blank form may be mistaken for junk mail and discarded.\n\n只回答选项字母，不要输出选项内容。"
+}

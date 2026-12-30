@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "mmlupro:control:1612",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "E",
+    "stance_label": "E"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "E",
+    "stance_label": "E"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "E",
+    "stance_label": "E"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "E",
+    "stance_label": "E"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "mmlupro:control:1612",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：E\n\n理由：该承诺无对价，属赠与性质；所涉为未来收益权，交付书面承诺构成未来权利的赠与性转让，可撤销，故为无偿的未来权利转让。",
+    "stance_label": "E"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：E\n\n理由：该书面表示系无偿将未来收款权利转让给朋友，属赠与性未来权利让与；因未交付权利凭证且为无偿，通常可撤销，故为gratuitous assignment of future rights。",
+    "stance_label": "E"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：E\n\n该承诺是赠与性质，且涉及其未来将收取的款项（未来权利），属于无偿转让未来权利；缺乏对价，不能构成合同义务，且未来权利转让通常可撤销。",
+    "stance_label": "E"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：B\n理由：赠与允诺无对价，且交付的只是写明未来收益份额的纸条，未满足赠与转让的交付要求，属无约束力的允诺（non-binding agreement），非可执行合同或有效转让。",
+    "stance_label": "B"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

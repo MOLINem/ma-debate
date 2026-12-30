@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:226",
+ "source": "theoremqa",
+ "answer_type": "symbolic",
+ "question": "What is the Fisher information for the Gaussian distribution family $f_\\theta(x)=N(0,\\theta)$? (a) $2\\theta$. (b) $2\\theta^2$. (c) $0.5\\theta^{-1}$. (d) $0.5\\theta^{-2}$. Which option is correct?",
+ "choices": null,
+ "gold": "(d)",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "What is the Fisher information for the Gaussian distribution family $f_\\theta(x)=N(0,\\theta)$? (a) $2\\theta$. (b) $2\\theta^2$. (c) $0.5\\theta^{-1}$. (d) $0.5\\theta^{-2}$. Which option is correct?"
+}

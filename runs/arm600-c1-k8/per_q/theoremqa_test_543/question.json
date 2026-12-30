@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:543",
+ "source": "theoremqa",
+ "answer_type": "numeric",
+ "question": "Using Taylor's Approximation Theorem to show: What is $\\lim_{x \\to 0} \\frac{e^\\frac{x^4}{2}-\\cos(x^2)}{x^4}$",
+ "choices": null,
+ "gold": "1.0",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "Using Taylor's Approximation Theorem to show: What is $\\lim_{x \\to 0} \\frac{e^\\frac{x^4}{2}-\\cos(x^2)}{x^4}$"
+}

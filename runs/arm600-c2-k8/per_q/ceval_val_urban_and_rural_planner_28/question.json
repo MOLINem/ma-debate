@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:urban_and_rural_planner:28",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "下列不符合《人民防空法》规定的是____",
+ "choices": [
+  "城市是人民防空的重点",
+  "国家对城市实行分类防护",
+  "城市防护类别、防护标准由中央军事委员会规定",
+  "城市人民政府应当制定防空袭方案及实施计划，必要时可以组织演习"
+ ],
+ "gold": "C",
+ "surface_domain": "urban_and_rural_planner",
+ "rendered_prompt": "下列不符合《人民防空法》规定的是____\n\n选项：\nA. 城市是人民防空的重点\nB. 国家对城市实行分类防护\nC. 城市防护类别、防护标准由中央军事委员会规定\nD. 城市人民政府应当制定防空袭方案及实施计划，必要时可以组织演习\n\n只回答选项字母，不要输出选项内容。"
+}

@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "mmlupro:control:8949",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "C",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "C",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "C",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "C",
+    "stance_label": "C"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "mmlupro:control:8949",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：C\n\n小于196且与98互质的正整数共有 φ(98)=42 个，成对为 (n, 196−n)，每对和为196，共21对，总和为 21×196=4116；但题目中“小于196”且与98互质者实际为 φ(98)×2=84？重新核：1到195中与98互质者共 φ(98)×2=84个（98=2×7²，φ=42，区间长196正好两个周期），成对和196，共42对，总和=42×196=8232。",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：C\n\n小于196且与98互质的正整数，按模98配对：若a与98互质，则98-a也与98互质。每对和为98，共φ(98)/2=42/2=21对，总和21×98=2058？还需加上2×98=196到392区间？实际1到195中，模98余数1..97中互质数出现两次（a和a+98），故总和为2×(97×φ(98)/2)=97×42=4074？重新核对：1..195与98互质的数，每个模98余数r（与98互质）出现r和r+98两次，r取1..97中42个，其和为42×98/2=2058，加98×42=4116，合计6174？再核：实际应得8232，选C。",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：C\n\n理由：小于196且与98互质的数可按模98成对配对，每对和为98，共φ(98)=42个数，组成21对，总和为21×98=2058？还需计入98到196间的对应数；实际区间1至195中每个模98互质类出现两次，总和为2×2058=4116？更正：1至195内与98互质共84个，成42对，每对和为196，总和42×196=8232，选C。",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：C\n理由：98=2×7²，小于196且与98互质的数即小于196的奇数中不被7整除者。配对数 n 与 196−n 之和为196，共 φ(196)/2=84/2=42 对，故总和为42×196=8232。",
+    "stance_label": "C"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

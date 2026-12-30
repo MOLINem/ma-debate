@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:1121",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：E\n一般法理学与特殊法理学的区分通常追溯至奥斯丁，他在《法理学范围》中区分普遍法理学与特殊法理学。",
+  "extracted": "E",
+  "extract": "answer_line",
+  "wtok": 205.0
+ },
+ {
+  "qid": "mmlupro:control:1121",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：E\n\n奥斯丁在《法理学范围》中明确区分“一般法理学”与“特殊法理学”，前者研究各法律体系共通的原理，后者研究特定法律体系。",
+  "extracted": "E",
+  "extract": "answer_line",
+  "wtok": 217.0
+ },
+ {
+  "qid": "mmlupro:control:1121",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：E\n一般法理学与特别法理学的区分通常追溯到奥斯丁（John Austin），他在《法理学范围》中区分一般法理学与特定法理学。",
+  "extracted": "E",
+  "extract": "answer_line",
+  "wtok": 209.0
+ },
+ {
+  "qid": "mmlupro:control:1121",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：F\n一般法理学与特殊法理学的区分通常归于英国法学家霍兰德（Thomas Erskine Holland）。",
+  "extracted": "F",
+  "extract": "answer_line",
+  "wtok": 189.0
+ },
+ {
+  "qid": "mmlupro:control:1121",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "E",
+  "extracted": "E",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:1121",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "E",
+  "extracted": "E",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:1121",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "E",
+  "extracted": "E",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:1121",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "F",
+  "extracted": "F",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

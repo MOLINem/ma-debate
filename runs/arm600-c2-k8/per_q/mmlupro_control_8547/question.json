@@ -1,0 +1,21 @@
+{
+ "qid": "mmlupro:control:8547",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "As reported on CNN, in a May 1999 national poll 43% of high school students expressed fear about going to school. Which of the following best describes what is meant by the poll having a margin of error of 5%?",
+ "choices": [
+  "There is a 0.05 probability that the 43% result is in error.",
+  "The pollsters are 95% confident that the true proportion is between 38% and 48%.",
+  "Five percent of the students refused to participate in the poll.",
+  "The poll's results could be 5% higher or lower due to random chance.",
+  "Five percent of the students surveyed did not understand the question.",
+  "There is a 5% chance that the results of the poll are completely inaccurate.",
+  "Only 5% of the students surveyed gave valid responses.",
+  "It is likely that the true proportion of high school students afraid to go to school is between 38% and 48%.",
+  "The poll's results are 5% away from the true proportion.",
+  "Between 38% and 48% of those surveyed expressed fear about going to school."
+ ],
+ "gold": "B",
+ "surface_domain": "math",
+ "rendered_prompt": "As reported on CNN, in a May 1999 national poll 43% of high school students expressed fear about going to school. Which of the following best describes what is meant by the poll having a margin of error of 5%?\n\n选项：\nA. There is a 0.05 probability that the 43% result is in error.\nB. The pollsters are 95% confident that the true proportion is between 38% and 48%.\nC. Five percent of the students refused to participate in the poll.\nD. The poll's results could be 5% higher or lower due to random chance.\nE. Five percent of the students surveyed did not understand the question.\nF. There is a 5% chance that the results of the poll are completely inaccurate.\nG. Only 5% of the students surveyed gave valid responses.\nH. It is likely that the true proportion of high school students afraid to go to school is between 38% and 48%.\nI. The poll's results are 5% away from the true proportion.\nJ. Between 38% and 48% of those surveyed expressed fear about going to school.\n\n只回答选项字母，不要输出选项内容。"
+}

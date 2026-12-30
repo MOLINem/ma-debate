@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "math500:holdout:456",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "Alright, let's go step-by-step.\n\nWe have the polynomial:\n\n\\[\nP(x) = x^4 + 5x^3 + 9x^2 - x - 14\n\\]\n\nWe want integer roots. By the Rational Root Theorem, any integer root must divide the constant term \\(-14\\).\n\nPossible integer roots: \\(\\pm 1, \\pm 2, \\pm 7, \\pm 14\\).\n\n---\n\n### Step 1: Test small values\n\n- \\(P(1) = 1 + 5 + 9 - 1 - 14 = 0\\).  \n  So \\(x = 1\\) is a root.\n\n---\n\n### Step 2: Divide by \\(x - 1\\)\n\nUsing synthetic division with coefficients \\(1, 5, 9, -1, -14\\):\n\n1 | 1   5   9   -1   -14  \n  |     1   6   15   14  \n  ---------------------  \n    1   6  15   14    0\n\nQuotient is \\(x^3 + 6x^2 + 15x + 14\\).\n\n---\n\n### Step 3: Find roots of cubic\n\nTest \\(x = -1\\):  \n\\((-1)^3 + 6(1) + 15(-1) + 14 = -1 + 6 - 15 + 14 = 4 \\neq 0\\).\n\nTest \\(x = -2\\):  \n\\((-8) + 6(4) + 15(-2) + 14 = -8 + 24 - 30 + 14 = 0\\).  \nSo \\(x = -2\\) is a root.\n\n---\n\n### Step 4: Divide cubic by \\(x + 2\\)\n\nCoefficients: \\(1, 6, 15, 14\\)  \nUsing synthetic division with \\(-2\\):\n\n-2 | 1   6   15   14  \n   |    -2   -8  -14  \n   -----------------  \n     1   4    7    0\n\nQuotient: \\(x^2 + 4x + 7\\).\n\n---\n\n### Step 5: Check quadratic for integer roots\n\nDiscriminant: \\(4^2 - 4(1)(7) = 16 - 28 = -12 < 0\\).  \nNo real roots, so no integer roots from here.\n\n---\n\n### Step 6: Conclusion\n\nInteger roots found: \\(1, -2\\).\n\n\\[\n\\boxed{1, -2}\n\\]",
+    "stance_label": "1, -2"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "Alright, let's go step-by-step.\n\nWe want integer roots of:\n\n\\[\nx^4 + 5x^3 + 9x^2 - x - 14 = 0\n\\]\n\n---\n\n### Step 1 – Rational Root Theorem\nPossible integer roots must divide the constant term \\(-14\\).  \nSo candidates: \\(\\pm 1, \\pm 2, \\pm 7, \\pm 14\\).\n\n---\n\n### Step 2 – Test candidates\nLet’s test \\(x = 1\\):\n\n\\[\n1 + 5 + 9 - 1 - 14 = 0\n\\]\nThat works: \\(1+5=6\\), \\(6+9=15\\), \\(15-1=14\\), \\(14-14=0\\).  \nSo \\(x=1\\) is a root.\n\n---\n\n### Step 3 – Divide by \\(x-1\\)\nSynthetic division with coefficients \\(1, 5, 9, -1, -14\\):\n\n1 | 1   5   9   -1   -14  \n  |     1   6   15   14  \n-------------------------  \n    1   6  15   14    0  \n\nQuotient: \\(x^3 + 6x^2 + 15x + 14\\).\n\n---\n\n### Step 4 – Find roots of cubic\nTest possible integer roots (still dividing 14): \\(\\pm 1, \\pm 2, \\pm 7, \\pm 14\\).\n\nTest \\(x = -1\\):\n\n\\((-1)^3 + 6(1) + 15(-1) + 14 = -1 + 6 - 15 + 14 = 4\\) → not zero.\n\nTest \\(x = -2\\):\n\n\\((-8) + 6(4) + 15(-2) + 14 = -8 + 24 - 30 + 14 = 0\\).  \nYes, \\(x=-2\\) works.\n\n---\n\n### Step 5 – Divide cubic by \\(x+2\\)\nCoefficients: \\(1, 6, 15, 14\\) with root \\(-2\\):\n\n-2 | 1   6   15   14  \n   |    -2   -8  -14  \n---------------------  \n     1   4    7    0  \n\nQuotient: \\(x^2 + 4x + 7\\).\n\n---\n\n### Step 6 – Solve quadratic\n\\(x^2 + 4x + 7 = 0\\) has discriminant \\(16 - 28 = -12 < 0\\) → no real roots, hence no integer roots.\n\n---\n\n### Step 7 – Conclusion\nThe integer roots are \\(1\\) and \\(-2\\).\n\n\\[\n\\boxed{1, -2}\n\\]",
+    "stance_label": "1, -2"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "Alright, let's go step-by-step.\n\nWe are solving:\n\n\\[\nx^4 + 5x^3 + 9x^2 - x - 14 = 0\n\\]\n\nWe only want integer roots.\n\n---\n\n**Step 1 – Possible integer roots (Rational Root Theorem)**\n\nThe polynomial has integer coefficients. Possible rational roots are ± factors of the constant term (-14) divided by factors of the leading coefficient (1).\n\nFactors of 14: ±1, ±2, ±7, ±14.\n\nSince the leading coefficient is 1, possible integer candidates are:  \n±1, ±2, ±7, ±14.\n\n---\n\n**Step 2 – Test candidates**\n\nLet \\( f(x) = x^4 + 5x^3 + 9x^2 - x - 14 \\).\n\n- \\( f(1) = 1 + 5 + 9 - 1 - 14 = 0 \\) → so \\( x=1 \\) is a root.\n\n- \\( f(-1) = 1 - 5 + 9 + 1 - 14 = -8 \\) → not zero.\n\n- \\( f(2) = 16 + 40 + 36 - 2 - 14 = 76 \\) → not zero.\n\n- \\( f(-2) = 16 - 40 + 36 + 2 - 14 = 0 \\) → so \\( x=-2 \\) is a root.\n\n- \\( f(7) \\) is huge → unlikely, but check \\( f(7) \\) quickly?  \n  \\( 7^4=2401, 5*343=1715, 9*49=441, -7, -14\\). Sum: 2401+1715=4116, +441=4557, -7=4550, -14=4536, not zero.\n\n- \\( f(-7) \\) huge negative? Maybe check: \\( (-7)^4=2401\\), \\(5(-343)=-1715\\), sum 686, +441=1127, +7=1134, -14=1120, not zero.\n\n- \\( f(14) \\) huge, not zero.\n\n- \\( f(-14) \\) huge, not zero.\n\n---\n\n**Step 3 – Factor out known roots.**\n\nWe have roots 1 and -2. Let's divide.\n\nFirst, divide by \\(x - 1\\):\n\nUsing synthetic division with coefficients [1, 5, 9, -1, -14]:\n\nBring down 1.  \nMultiply by 1 → 1, add to 5 → 6.  \nMultiply by 1 → 6, add to 9 → 15.  \nMultiply by 1 → 15, add to -1 → 14.  \nMultiply by 1 → 14, add to -14 → 0. Good.\n\nSo quotient: \\(x^3 + 6x^2 + 15x + 14\\).\n\n---\n\n**Step 4 – Divide by \\(x+2\\)** (root -2):\n\nCoefficients: [1, 6, 15, 14].  \nBring down 1.  \nMultiply by -2 → -2, add to 6 → 4.  \nMultiply by -2 → -8, add to 15 → 7.  \nMultiply by -2 → -14, add to 14 → 0. Good.\n\nQuotient: \\(x^2 + 4x + 7\\).\n\n---\n\n**Step 5 – Solve \\(x^2 + 4x + 7 = 0\\)**\n\nDiscriminant: \\(16 - 28 = -12\\) → no real roots, so no integer roots from here.\n\n---\n\n**Step 6 – Conclusion**\n\nThe integer roots are \\(1, -2\\).\n\n\\[\n\\boxed{1,-2}\n\\]",
+    "stance_label": "1,-2"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "We want integer roots of  \n\\[\nx^4 + 5x^3 + 9x^2 - x - 14 = 0.\n\\]  \nBy the Rational Root Theorem, possible integer roots divide \\(14\\): \\(\\pm1, \\pm2, \\pm7, \\pm14\\).\n\nCheck \\(x = 1\\):\n\\[\n1 + 5 + 9 - 1 - 14 = 0.\n\\]\nSo \\(x=1\\) is a root.\n\nCheck \\(x = -2\\):\n\\[\n16 - 40 + 36 + 2 - 14 = 0.\n\\]\nSo \\(x=-2\\) is a root.\n\nCheck \\(x = -1\\):\n\\[\n1 - 5 + 9 + 1 - 14 = -8 \\neq 0.\n\\]\n\nCheck \\(x = 2\\):\n\\[\n16 + 40 + 36 - 2 - 14 = 76 \\neq 0.\n\\]\n\nCheck \\(x = -7\\):\n\\[\n2401 - 1715 + 441 + 7 - 14 = 1120 \\neq 0.\n\\]\nCheck \\(x = 7\\):\n\\[\n2401 + 1715 + 441 - 7 - 14 = 4536 \\neq 0.\n\\]\n\nCheck \\(x = -14\\) and \\(14\\) would give huge numbers, so we can factor after finding two roots.\n\nDivide the polynomial by \\((x-1)(x+2) = x^2 + x - 2\\):\n\nFirst divide by \\(x-1\\):  \nSynthetic division with 1: coefficients \\(1,5,9,-1,-14\\):  \nBring down 1, multiply by 1 → 1, add to 5 → 6, multiply by 1 → 6, add to 9 → 15, multiply by 1 → 15, add to -1 → 14, multiply by 1 → 14, add to -14 → 0.  \nQuotient: \\(x^3 + 6x^2 + 15x + 14\\).\n\nNow divide by \\(x+2\\) (root -2): coefficients \\(1,6,15,14\\):  \nBring down 1, multiply by -2 → -2, add to 6 → 4, multiply by -2 → -8, add to 15 → 7, multiply by -2 → -14, add to 14 → 0.  \nQuotient: \\(x^2 + 4x + 7\\).\n\nThis quadratic has discriminant \\(16 - 28 = -12 < 0\\), so no real roots, hence no integer roots.\n\nTherefore, integer roots are:\n\\[\n\\boxed{1, -2}\n\\]",
+    "stance_label": "1, -2"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "math500:holdout:456",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：1, -2\n\n理由：设 \\(P(x)=x^4+5x^3+9x^2-x-14\\)。整数根必为常数项 \\(-14\\) 的因数。检验得 \\(P(1)=0\\)、\\(P(-2)=0\\)。因式分解为 \\((x-1)(x+2)(x^2+4x+7)\\)，后一二次式判别式 \\(16-28<0\\)，无实根，故整数根仅 \\(1,-2\\)。",
+    "stance_label": "1, -2"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：1, -2\n\n理由：有理根定理候选为常数项因数 ±1, ±2, ±7, ±14。代入检验：\\(x=1\\) 得 \\(1+5+9-1-14=0\\)；\\(x=-2\\) 得 \\(16-40+36+2-14=0\\)。其余候选均不为零，故整数根为 1, -2。",
+    "stance_label": "1, -2"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：1, -2\n\n理由：设 \\(P(x)=x^4+5x^3+9x^2-x-14\\)。整数根必为常数项 \\(-14\\) 的因数。检验得 \\(P(1)=0\\)，\\(P(-2)=0\\)；其余因数 \\(\\pm1,\\pm2,\\pm7,\\pm14\\) 中仅 \\(-1,7,-7,14\\) 不满足。故整数根为 \\(1,-2\\)。",
+    "stance_label": "1, -2"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：1, -2\n\n理由：设多项式为 \\(P(x)\\)。\\(P(1)=1+5+9-1-14=0\\)，\\(P(-2)=16-40+36+2-14=0\\)。有理根定理下整数根只能为 \\(\\pm1,\\pm2,\\pm7,\\pm14\\)，检验其余整数均不为零，故整数根为 \\(1,-2\\)。",
+    "stance_label": "1, -2"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

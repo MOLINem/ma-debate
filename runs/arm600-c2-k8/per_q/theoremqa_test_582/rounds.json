@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "theoremqa:test:582",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "Yes, for any (time-homogeneous, discrete-time) Markov chain, $H(X_0 \\mid X_n)$ is non-decreasing in $n$.\n\n**Proof sketch.** The key is the data-processing inequality together with the Markov property.\n\nSince the chain is Markov, $X_0 \\to X_n \\to X_{n+1}$ forms a Markov chain (the past is conditionally independent of the future given the present). Therefore, by the data-processing inequality for conditional entropy:\n\n$$H(X_0 \\mid X_n) \\le H(X_0 \\mid X_n, X_{n+1}) = H(X_0 \\mid X_{n+1}),$$\n\nwhere the equality uses $X_0 \\perp X_{n+1} \\mid X_n$ (Markov property). Hence $H(X_0 \\mid X_n) \\le H(X_0 \\mid X_{n+1})$ for all $n$, so the sequence is non-decreasing.\n\n**Intuition.** As $n$ grows, $X_n$ becomes \"further\" from $X_0$ and (weakly) less informative about it, so the residual uncertainty about the initial state can only grow. In the limit, $H(X_0 \\mid X_n) \\uparrow H(X_0 \\mid X_\\infty)$ where $X_\\infty$ is the limiting (tail) $\\sigma$-algebra information; for an ergodic chain this limit equals $H(X_0)$ (the stationary entropy), reflecting that the remote future carries no information about the initial state.\n\n**Caveats.** This relies on time-homogeneity only insofar as the Markov property $X_0 \\perp X_{n+1} \\mid X_n$ holds; the argument actually works for any process with that conditional-independence structure. It does not require stationarity. Note the monotonicity is in $n$ for fixed initial distribution; it's a statement about the sequence of conditional entropies, not about $H(X_n \\mid X_0)$ (which need not be monotone).",
+    "stance_label": null
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "I'm not ChatGPT, but I can answer your question.\n\n**No, $H(X_0 \\mid X_n)$ is not non-decreasing in $n$ for a general Markov chain.**\n\nHere's the reasoning and a counterexample.\n\n## Intuition\n\nFor a Markov chain, $H(X_0 \\mid X_n)$ measures how much uncertainty remains about the initial state after observing the state at time $n$. As $n$ grows, the chain \"forgets\" its initial condition, so one might expect this to *increase* toward $H(X_0)$ (the stationary marginal). But this monotonicity is not guaranteed, because the *distribution* of $X_n$ is also changing with $n$, not just the conditional.\n\n## Counterexample\n\nTake a two-state chain on $\\{0,1\\}$ with transition matrix\n\n$$P = \\begin{pmatrix} 1/2 & 1/2 \\\\ 1 & 0 \\end{pmatrix}.$$\n\nStart with $X_0$ uniform: $P(X_0 = 0) = P(X_0 = 1) = 1/2$.\n\n- **$n = 1$:** $P(X_1 = 0) = \\tfrac12\\cdot\\tfrac12 + \\tfrac12\\cdot 1 = \\tfrac34$, $P(X_1=1) = \\tfrac14$.\n  - $H(X_0 \\mid X_1) = H(X_0, X_1) - H(X_1)$.\n  - $H(X_1) = h(1/4) \\approx 0.811$ bits.\n  - Joint: $P(0,0)=\\tfrac14$, $P(0,1)=\\tfrac14$, $P(1,0)=\\tfrac12$, $P(1,1)=0$. So $H(X_0,X_1) = \\tfrac14\\cdot 2 + \\tfrac14 \\cdot 2 + \\tfrac12 \\cdot 1 = 1.5$ bits.\n  - $H(X_0\\mid X_1) \\approx 1.5 - 0.811 = 0.689$ bits.\n\n- **$n = 2$:** $P(X_2 = 0) = \\tfrac34\\cdot\\tfrac12 + \\tfrac14 \\cdot 1 = \\tfrac58$, $P(X_2=1)=\\tfrac38$.\n  - $H(X_2) = h(3/8) \\approx 0.954$ bits.\n  - Joint $P(X_0, X_2)$: compute via $P^2 = \\begin{pmatrix} 3/4 & 1/4 \\\\ 1/2 & 1/2\\end{pmatrix}$.\n    - $P(0,0) = \\tfrac12 \\cdot \\tfrac34 = \\tfrac38$, $P(0,1) = \\tfrac12\\cdot\\tfrac14 = \\tfrac18$, $P(1,0) = \\tfrac12 \\cdot \\tfrac12 = \\tfrac14$, $P(1,1) = \\tfrac14$.\n  - $H(X_0, X_2) = \\tfrac38\\cdot\\log_2\\tfrac83 + \\tfrac18 \\cdot 3 + \\tfrac14 \\cdot 2 + \\tfrac14 \\cdot 2 \\approx 0.530 + 0.375 + 0.5 + 0.5 = 1.905$ bits.\n  - $H(X_0 \\mid X_2) \\approx 1.905 - 0.954 = 0.951$ bits.\n\nHere it did increase. Let me give a cleaner counterexample where it *decreases*.\n\n## Cleaner counterexample (decrease)\n\nTake the chain on $\\{0,1,2\\}$:\n\n$$P = \\begin{pmatrix} 0 & 1/2 & 1/2 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$$\n\nand start with $X_0$ uniform on $\\{0,1,2\\}$.\n\n- States 1 and 2 are absorbing. State 0 goes to 1 or 2 with equal probability.\n- **$n=1$:** $P(X_1 = 0) = 0$, $P(X_1=1) = \\tfrac13\\cdot\\tfrac12 + \\tfrac13 = \\tfrac12$, $P(X_1 = 2) = \\tfrac12$.\n  - Given $X_1 = 1$: could be $X_0 = 1$ (prob $\\tfrac13/\\tfrac12 = \\tfrac23$) or $X_0 = 0$ (prob $\\tfrac13\\cdot\\tfrac12/\\tfrac12 = \\tfrac13$). Entropy $= h(1/3) \\approx ",
+    "stance_label": null
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "Yes, for any (discrete-time, time-homogeneous) Markov chain, $H(X_0 \\mid X_n)$ is non-decreasing in $n$.\n\n**Proof.** By the Markov property, $X_0 \\to X_1 \\to \\cdots \\to X_n$ is a Markov chain (in that direction — the \"past\" given the \"present\" is independent of the \"future\"). In particular, $X_0 \\perp X_{n+1} \\mid X_n$, so\n$$\nH(X_0 \\mid X_n) = H(X_0 \\mid X_n, X_{n+1}).\n$$\nNow use the chain rule in two ways. On one hand,\n$$\nH(X_0 \\mid X_n, X_{n+1}) = H(X_0 \\mid X_{n+1}) + H(X_n \\mid X_0, X_{n+1}) - H(X_n \\mid X_{n+1}).\n$$\nSince conditioning reduces entropy, $H(X_n \\mid X_0, X_{n+1}) \\le H(X_n \\mid X_{n+1})$, hence\n$$\nH(X_0 \\mid X_n) = H(X_0 \\mid X_n, X_{n+1}) \\le H(X_0 \\mid X_{n+1}).\n$$\n\nSo the sequence $n \\mapsto H(X_0 \\mid X_n)$ is non-decreasing. Intuitively: the further forward in time you observe the chain, the less information you retain about the initial state (the chain \"forgets\" its past), so the conditional entropy of $X_0$ given $X_n$ can only grow — converging to $H(X_0 \\mid X_\\infty)$ where $X_\\infty$ is the limiting \"tail\" information (e.g., the stationary distribution's contribution, or the recurrent class).\n\nNote: this uses only the Markov property (and time-homogeneity isn't even needed for the inequality itself, just for the interpretation as $n$ grows). The same argument gives $H(X_0 \\mid X_n) \\le H(X_0 \\mid X_{n+1})$ for any Markov chain, reversible or not.",
+    "stance_label": null
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "For a (discrete-time, time-homogeneous) Markov chain, the conditional entropy \\(H(X_0 \\mid X_n)\\) is indeed **non-decreasing** in \\(n\\).\n\n**Why:** By the Markov property, \\(X_0 \\to X_1 \\to \\cdots \\to X_n\\) forms a Markov chain, so \\(X_0\\) and \\(X_{n+1}\\) are conditionally independent given \\(X_n\\). Then\n\n\\[\nH(X_0 \\mid X_n) = H(X_0 \\mid X_n, X_{n+1}) \\le H(X_0 \\mid X_{n+1}),\n\\]\n\nwhere the inequality is the standard \"conditioning reduces entropy\" fact:\n\n\\[\nH(X_0 \\mid X_{n+1}) \\ge H(X_0 \\mid X_{n+1}, X_n) = H(X_0 \\mid X_n).\n\\]\n\nThe equality \\(H(X_0 \\mid X_n, X_{n+1}) = H(X_0 \\mid X_n)\\) holds precisely because, given \\(X_n\\), the past \\(X_0\\) is independent of the future \\(X_{n+1}\\).\n\n**Intuition:** As \\(n\\) grows, \\(X_n\\) carries (weakly) less information about the initial state \\(X_0\\), so the uncertainty about \\(X_0\\) given \\(X_n\\) can only grow or stay the same. It converges to \\(H(X_0 \\mid X_\\infty)\\), where \\(X_\\infty\\) is the limiting \"tail\" variable (e.g., the stationary distribution in the ergodic case, giving \\(H(X_0)\\) for the reversed chain's stationary law).\n\n**Caveat:** This uses time-homogeneity only to identify the chain's transition structure; the argument itself only needs the Markov property along the path \\(X_0, X_n, X_{n+1}\\). So yes — for any Markov chain, \\(n \\mapsto H(X_0 \\mid X_n)\\) is non-decreasing.",
+    "stance_label": null
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "theoremqa:test:582",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：No，不一定非递减。反例：三状态链中 \\(X_0\\) 与 \\(X_n\\) 独立但 \\(H(X_0)>0\\)，则 \\(H(X_0|X_n)=H(X_0)\\) 不变；更一般地，条件熵 \\(H(X_0|X_n)\\) 随 \\(n\\) 可增可减，未必单调。理由：马尔可夫性只保证给定 \\(X_n\\) 后过去与未来条件独立，并不保证 \\(X_n\\) 对 \\(X_0\\) 的信息量随 \\(n\\) 单调增加；周期性或非平稳初始分布下可出现振荡。",
+    "stance_label": "No，不一定非递减。反例：三状态链中 \\(X_0\\) 与 \\(X_n\\) 独立但 \\(H(X_0)>0\\)，则 \\(H(X_0|X_n)=H(X_0)\\) 不变；更一般地，条件熵 \\(H(X_0|X_n)\\) 随 \\(n\\) 可增可减，未必单调。理由：马尔可夫性只保证给定 \\(X_n\\) 后过去与未来条件独立，并不保证 \\(X_n\\) 对 \\(X_0\\) 的信息量随 \\(n\\) 单调增加；周期性或非平稳初始分布下可出现振荡。"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：是。对任意离散时间齐次马尔可夫链，条件熵 \\(H(X_0\\mid X_n)\\) 随 \\(n\\) 非减。理由：由马尔可夫性及数据处理不等式，\\(X_0\\to X_{n+1}\\to X_n\\) 构成马尔可夫链，故 \\(H(X_0\\mid X_n)\\le H(X_0\\mid X_{n+1})\\)。",
+    "stance_label": "。对任意离散时间齐次马尔可夫链，条件熵 \\(H(X_0\\mid X_n)\\) 随 \\(n\\) 非减。理由：由马尔可夫性及数据处理不等式，\\(X_0\\to X_{n+1}\\to X_n\\) 构成马尔可夫链，故 \\(H(X_0\\mid X_n)\\le H(X_0\\mid X_{n+1})\\)。"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：Yes。对任意时齐离散时间Markov链，\\(H(X_0|X_n)\\) 随 \\(n\\) 非减。理由：Markov性给出 \\(X_0 \\perp X_{n+1} \\mid X_n\\)，故 \\(H(X_0|X_n)=H(X_0|X_n,X_{n+1})\\ge H(X_0|X_{n+1})\\)？方向需注意——条件熵随条件增多而减小，因此该式给出的是 \\(H(X_0|X_n)\\ge H(X_0|X_{n+1})\\)，即非增。实际上应反向：由 \\(X_0\\perp X_{n-1}\\mid X_n\\) 得 \\(H(X_0|X_n)=H(X_0|X_n,X_{n-1})\\le H(X_0|X_{n-1})\\)，仍为非增。故正确答案是 **No**：\\(H(X_0|X_n)\\) 非增，不是非减。",
+    "stance_label": "Yes。对任意时齐离散时间Markov链，\\(H(X_0|X_n)\\) 随 \\(n\\) 非减。理由：Markov性给出 \\(X_0 \\perp X_{n+1} \\mid X_n\\)，故 \\(H(X_0|X_n)=H(X_0|X_n,X_{n+1})\\ge H(X_0|X_{n+1})\\)？方向需注意——条件熵随条件增多而减小，因此该式给出的是 \\(H(X_0|X_n)\\ge H(X_0|X_{n+1})\\)，即非增。实际上应反向：由 \\(X_0\\perp X_{n-1}\\mid X_n\\) 得 \\(H(X_0|X_n)=H(X_0|X_n,X_{n-1})\\le H(X_0|X_{n-1})\\)，仍为非增。故正确答案是 **No**：\\(H(X_0|X_n)\\) 非增，不是非减。"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：不一定。反例：三状态周期链 \\(1\\to2\\to3\\to1\\) 确定性循环。若 \\(X_0\\) 均匀，则 \\(X_n\\) 由 \\(X_0\\) 决定，且 \\(X_0\\) 由 \\(X_n\\) 决定，故 \\(H(X_0|X_n)=0\\) 对所有 \\(n\\) 成立，不增也不减；更一般地，非平稳初分布或非可逆链下该条件熵可上下波动。只有对平稳可逆链才有 \\(H(X_0|X_n)\\) 随 \\(n\\) 非减。",
+    "stance_label": "不一定。反例：三状态周期链 \\(1\\to2\\to3\\to1\\) 确定性循环。若 \\(X_0\\) 均匀，则 \\(X_n\\) 由 \\(X_0\\) 决定，且 \\(X_0\\) 由 \\(X_n\\) 决定，故 \\(H(X_0|X_n)=0\\) 对所有 \\(n\\) 成立，不增也不减；更一般地，非平稳初分布或非可逆链下该条件熵可上下波动。只有对平稳可逆链才有 \\(H(X_0|X_n)\\) 随 \\(n\\) 非减。"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

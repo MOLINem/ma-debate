@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:473",
+ "source": "theoremqa",
+ "answer_type": "numeric",
+ "question": "Assume that the Black-Scholes framework holds. The price of a nondividened-paying stock is $30. The price of a put option on this stock is $4.00. You are given $(i) $\\Delta=-0.28$. (ii) $\\Gamma=0.10$ Using the delta-gamma approximation, determine the price of the put option if the stock price changes to $31.50.",
+ "choices": null,
+ "gold": "3.7",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "Assume that the Black-Scholes framework holds. The price of a nondividened-paying stock is $30. The price of a put option on this stock is $4.00. You are given $(i) $\\Delta=-0.28$. (ii) $\\Gamma=0.10$ Using the delta-gamma approximation, determine the price of the put option if the stock price changes to $31.50."
+}

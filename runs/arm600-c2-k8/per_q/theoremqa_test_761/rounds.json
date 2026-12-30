@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "theoremqa:test:761",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "For a simple planar graph with \\(n \\ge 3\\) vertices, the maximum number of edges is:\n\n\\[\n3n - 6\n\\]\n\nWith \\(n = 30\\):\n\n\\[\n3(30) - 6 = 90 - 6 = 84\n\\]\n\nSo the maximum number of edges is:\n\n\\[\n\\boxed{84}\n\\]\n\nThis bound is attainable (e.g., by a maximal planar graph / triangulation on 30 vertices).",
+    "stance_label": "84"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "Alright — you’re asking about the maximum number of edges in a simple planar graph with 30 vertices.\n\nFor a simple planar graph with \\( n \\geq 3 \\) vertices, the maximum number of edges is:\n\n\\[\n3n - 6\n\\]\n\nThis comes from Euler’s formula and the fact that in a planar graph (with no crossings), each face is bounded by at least 3 edges.\n\nHere \\( n = 30 \\):\n\n\\[\n3(30) - 6 = 90 - 6 = 84\n\\]\n\nSo the maximum is:\n\n\\[\n\\boxed{84}\n\\]",
+    "stance_label": "84"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "For a simple planar graph with \\( n \\ge 3 \\) vertices, the maximum number of edges is \\( 3n - 6 \\).\n\nWith \\( n = 30 \\):\n\n\\[\n3(30) - 6 = 90 - 6 = 84\n\\]\n\nSo the maximum number of edges is **84**.\n\nThis bound is attainable (e.g., by a maximal planar graph / triangulation on 30 vertices).",
+    "stance_label": null
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "For a simple planar graph with \\(n \\ge 3\\) vertices, the maximum number of edges is:\n\n\\[\n3n - 6\n\\]\n\nWith \\(n = 30\\):\n\n\\[\n3(30) - 6 = 90 - 6 = 84\n\\]\n\nSo the maximum number of edges is **84**.\n\nThis bound is achievable (e.g., by a maximal planar graph / triangulation).",
+    "stance_label": null
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "theoremqa:test:761",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：84。简单平面图 \\(n\\ge 3\\) 时边数至多 \\(3n-6\\)，故 \\(n=30\\) 时最多 \\(3\\times30-6=84\\)。该上界可由三角剖分型平面图达到，所以最大值就是 84。",
+    "stance_label": "84。简单平面图 \\(n\\ge 3\\) 时边数至多 \\(3n-6\\)，故 \\(n=30\\) 时最多 \\(3\\times30-6=84\\)。该上界可由三角剖分型平面图达到，所以最大值就是 84。"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：84\n\n理由：简单平面图当 \\(n\\ge 3\\) 时边数至多 \\(3n-6\\)。取 \\(n=30\\)，得 \\(3\\times30-6=84\\)。该上界可由三角剖分平面图达到，故最大边数为 84。",
+    "stance_label": "84"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：84  \n理由：简单平面图在 \\(n\\ge 3\\) 时边数至多 \\(3n-6\\)。代入 \\(n=30\\)，得 \\(3\\times30-6=84\\)，且该上界可由极大平面图达到。",
+    "stance_label": "84"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：84  \n理由：简单平面图若 \\(n\\ge3\\)，边数满足 \\(m\\le 3n-6\\)。当 \\(n=30\\) 时，\\(m\\le 3\\times30-6=84\\)，且该上界可由三角剖分达到，因此最大为 84。",
+    "stance_label": "84"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

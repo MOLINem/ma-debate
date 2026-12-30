@@ -1,0 +1,75 @@
+[
+ {
+  "qid": "theoremqa:test:150",
+  "round": 1,
+  "arm": "c1",
+  "positions": [
+   {
+    "agent_id": "s0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "The Nyquist sampling theorem states that the sampling rate must be at least twice the highest frequency component of the signal to avoid aliasing.\n\nFor a signal with bandwidth 4 kHz, the minimum sampling rate is:\n\n**f_s = 2 × 4 kHz = 8 kHz**\n\nSo the answer is **8 kHz**.",
+    "stance_label": "So the answer is 8 kHz."
+   },
+   {
+    "agent_id": "s1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "The minimum sampling rate is **8 kHz**.\n\nThis follows from the **Nyquist–Shannon sampling theorem**: to avoid aliasing, the sampling rate must be at least twice the highest frequency component (or bandwidth) of the signal.\n\n\\[\nf_s \\geq 2 \\times 4\\text{ kHz} = 8\\text{ kHz}\n\\]\n\nSo the minimum sampling rate is **8 kHz**.",
+    "stance_label": "So the minimum sampling rate is 8 kHz."
+   },
+   {
+    "agent_id": "s2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "The minimum sampling rate to avoid aliasing is given by the **Nyquist rate**:\n\n\\[\nf_s \\geq 2 f_{\\max}\n\\]\n\nGiven the signal bandwidth is 4 kHz (so \\(f_{\\max} = 4\\) kHz):\n\n\\[\nf_s = 2 \\times 4 = 8 \\text{ kHz}\n\\]\n\n**Answer: 8 kHz**",
+    "stance_label": "8 kHz"
+   },
+   {
+    "agent_id": "s3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "To eliminate aliasing, the sampling rate must satisfy the Nyquist criterion: the sampling frequency must be at least twice the highest frequency component of the signal.\n\nGiven the signal bandwidth is 4 kHz, the minimum sampling rate is:\n\n\\[\nf_s = 2 \\times 4\\ \\text{kHz} = 8\\ \\text{kHz}\n\\]\n\n**Answer: 8 kHz**",
+    "stance_label": "8 kHz"
+   },
+   {
+    "agent_id": "s4",
+    "slot": 4,
+    "persona": "llama",
+    "answer": "The minimum sampling rate to avoid aliasing is given by the Nyquist rate:\n\n\\[\nf_s \\geq 2 f_{\\max}\n\\]\n\nHere, the bandwidth is 4 kHz, so the maximum frequency is 4 kHz:\n\n\\[\nf_s = 2 \\times 4\\text{ kHz} = 8\\text{ kHz}\n\\]\n\n**Answer: 8 kHz**",
+    "stance_label": "8 kHz"
+   },
+   {
+    "agent_id": "s5",
+    "slot": 5,
+    "persona": "mistral",
+    "answer": "The minimum sampling rate to avoid aliasing is given by the Nyquist rate:\n\n\\[\nf_s \\geq 2 f_{max}\n\\]\n\nHere, the bandwidth is 4 kHz, so the highest frequency component is 4 kHz.\n\n\\[\nf_s = 2 \\times 4\\text{ kHz} = 8\\text{ kHz}\n\\]\n\n**Answer: 8 kHz**",
+    "stance_label": "8 kHz"
+   },
+   {
+    "agent_id": "s6",
+    "slot": 6,
+    "persona": "deepseek",
+    "answer": "The minimum sampling rate to avoid aliasing is given by the Nyquist rate:\n\n\\[\nf_s \\geq 2 f_{\\max}\n\\]\n\nFor a bandwidth of 4 kHz:\n\n\\[\nf_s = 2 \\times 4\\text{ kHz} = 8\\text{ kHz}\n\\]\n\n**Answer: 8 kHz**",
+    "stance_label": "8 kHz"
+   },
+   {
+    "agent_id": "s7",
+    "slot": 7,
+    "persona": "grok",
+    "answer": "# Minimum Sampling Rate to Avoid Aliasing\n\n## Applying the Nyquist–Shannon Sampling Theorem\n\nThe Nyquist–Shannon theorem states that to avoid aliasing, the sampling rate must be at least **twice the highest frequency** in the signal.\n\nGiven:\n- Bandwidth (maximum frequency) = **4 kHz**\n\n$$f_s \\geq 2 \\times f_{\\max} = 2 \\times 4\\text{ kHz} = \\boxed{8\\text{ kHz}}$$\n\n## Answer\n\n**8 kHz**\n\nAt exactly 8 kHz, sampling occurs right at the Nyquist rate (2 samples per cycle of the highest frequency). In practice, engineers often sample slightly above this (e.g., 8.2–10 kHz) and use an anti-aliasing filter, since sampling *exactly* at the Nyquist rate requires an ideal brick-wall filter and perfect reconstruction — but for the theoretical minimum asked here, the answer is **8 kHz**.",
+    "stance_label": "8\\text{ kHz}"
+   }
+  ],
+  "voting_ids": [
+   "s0",
+   "s1",
+   "s2",
+   "s3",
+   "s4",
+   "s5",
+   "s6",
+   "s7"
+  ]
+ }
+]

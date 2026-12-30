@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "math500:holdout:488",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "Let's go step-by-step.\n\n---\n\nWe know:\n\n- Sale price = $14.40\n- Discount = 60% off\n- That means sale price is 40% of the original price.\n\nLet the original price be \\( x \\).\n\nIf 60% is off, then the customer pays 40% of original price:\n\n\\[\n0.40x = 14.40\n\\]\n\nNow solve for \\( x \\):\n\n\\[\nx = \\frac{14.40}{0.40}\n\\]\n\n\\[\nx = 36\n\\]\n\nSo the original price was **$36**.\n\n\\[\n\\boxed{36}\n\\]",
+    "stance_label": "36"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "Let's go step-by-step.\n\n---\n\nWe are told the sale price is **$14.40**, and this is **60% off** the original price.\n\nIf it's 60% off, that means the sale price is **40%** of the original price, because:\n\n\\[\n100\\% - 60\\% = 40\\%\n\\]\n\nSo:\n\n\\[\n40\\% \\text{ of original price} = 14.40\n\\]\n\nLet the original price be \\( x \\).\n\n\\[\n0.40x = 14.40\n\\]\n\nDivide both sides by 0.40:\n\n\\[\nx = \\frac{14.40}{0.40} = 36\n\\]\n\n---\n\n**Final answer:**\n\n\\[\n\\boxed{36}\n\\]",
+    "stance_label": "36"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "Let's go step-by-step.\n\n---\n\n**Step 1: Understand the problem.**\n\nThe sale price is **$14.40**, and this is **60% off** the original price.\n\nThat means the sale price is **40% of the original price** (since 100% − 60% = 40%).\n\n---\n\n**Step 2: Set up the equation.**\n\nLet \\( x \\) = original price.\n\nWe know:\n\n\\[\n0.40x = 14.40\n\\]\n\n---\n\n**Step 3: Solve for \\( x \\).**\n\n\\[\nx = \\frac{14.40}{0.40}\n\\]\n\nDividing by 0.40 is the same as multiplying by \\( \\frac{1}{0.40} = 2.5 \\):\n\n\\[\nx = 14.40 \\times 2.5 = 36\n\\]\n\n---\n\n**Step 4: Conclusion.**\n\nThe original price was:\n\n\\[\n\\boxed{36}\n\\]",
+    "stance_label": "36"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "Let's go through it step-by-step.\n\n1. We know the sale price is $\\$14.40$.\n\n2. The shirt is **60% off**, meaning the sale price is \\(100\\% - 60\\% = 40\\%\\) of the original price.\n\n3. Let the original price be \\( x \\).\n\n   The sale price is 40% of \\( x \\):\n   \\[\n   0.40x = 14.40\n   \\]\n\n4. Solve for \\( x \\):\n   \\[\n   x = \\frac{14.40}{0.40} = 36\n   \\]\n\n5. So the original price was \\(\\$36\\).\n\n\\[\n\\boxed{36}\n\\]",
+    "stance_label": "36"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "math500:holdout:488",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：36  \n理由：售价是原价的 \\(40\\%\\)（因为打了 \\(60\\%\\) 折扣），所以原价为 \\(14.40 \\div 0.4 = 36\\) 美元。",
+    "stance_label": "36"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：36\n\n理由：售价是原价的 \\(100\\%-60\\%=40\\%\\)。设原价为 \\(x\\)，则 \\(0.4x=14.40\\)，所以 \\(x=14.40\\div0.4=36\\) 美元。",
+    "stance_label": "36"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：36\n\n理由：售价是原价的 \\(40\\%\\)（即打六折），所以原价为 \\(14.40 \\div 0.4 = 36\\) 美元。",
+    "stance_label": "36"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：36\n\n设原价为 \\(x\\)。打六折后的售价是原价的 \\(40\\%\\)，故 \\(0.4x=14.40\\)，解得 \\(x=36\\)。",
+    "stance_label": "36"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

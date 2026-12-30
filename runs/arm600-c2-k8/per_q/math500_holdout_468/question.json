@@ -1,0 +1,10 @@
+{
+ "qid": "math500:holdout:468",
+ "source": "math500",
+ "answer_type": "numeric",
+ "question": "The square root of $t$ is greater than $2$ and less than $3.5$. How many integer values of $t$ satisfy this condition?",
+ "choices": null,
+ "gold": "8",
+ "surface_domain": "algebra",
+ "rendered_prompt": "The square root of $t$ is greater than $2$ and less than $3.5$. How many integer values of $t$ satisfy this condition?"
+}

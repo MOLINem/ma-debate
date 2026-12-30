@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "math500:calib:100",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "Alright, let's go through it slowly.\n\nWe have a hexagon inscribed in a circle, so it's a **cyclic hexagon**.  \nThe points in order around the circle are \\(A, B, C, D, E, F\\).\n\nWe’re told:\n\n- Angle at \\(F\\) is \\(105^\\circ\\) (this is the interior angle of the hexagon at vertex F).\n- Angle at \\(B\\) is \\(110^\\circ\\) (interior angle at vertex B).\n- We want the measure of \\(\\alpha\\), which is the interior angle at \\(D\\).\n\n---\n\n### Step 1 – Key fact about cyclic polygons\nFor a cyclic polygon, opposite interior angles sum to \\(180^\\circ\\) **only for quadrilaterals** — not for hexagons. So we can’t directly say \\(B + E = 180\\) or similar.  \nWe need another approach.\n\n---\n\n### Step 2 – Relating interior angles to arcs\nFor a cyclic polygon, an interior angle at a vertex equals half the measure of the arc between the two neighboring vertices *not containing* that vertex. More precisely:\n\nIf vertices are in order \\(A,B,C,D,E,F\\) around the circle,  \nthe interior angle at \\(B\\) is \\(\\frac12\\) the measure of arc \\(A\\!-\\!C\\) not containing \\(B\\).  \nBut that’s the arc going the long way around through \\(F,E,D\\). Wait — careful:\n\nActually, the interior angle at \\(B\\) is formed by sides \\(BA\\) and \\(BC\\). The measure of angle \\(ABC\\) is \\(\\frac12\\) the measure of arc \\(AC\\) that does **not** contain \\(B\\). But \\(B\\) is between \\(A\\) and \\(C\\) in the order, so the arc not containing \\(B\\) is the *major arc* from \\(A\\) to \\(C\\) going the other way around the circle.\n\nBut easier: For points in order around the circle, the interior angle at a vertex equals \\(180^\\circ - \\frac12(\\text{arc between its two neighbors that contains the vertex})\\).\n\nLet’s check: The arc \\(A \\to B \\to C\\) (the short arc through B) has measure \\(x\\). Then the interior angle at B is \\(180 - x/2\\). This is because the angle subtended by the *other* arc (the major arc) is \\(x/2\\), but the interior angle is supplementary to that in the cyclic quadrilateral sense? Let’s test with triangle: If points A,B,C on circle, angle ABC = half arc AC not containing B. That’s the arc going the long way. If arc AB = p, arc BC = q, then arc AC through B = p+q, so arc AC not containing B = 360 - (p+q). Angle at B = (360 - (p+q))/2 = 180 - (p+q)/2. Yes, that matches: interior angle = 180 - (arc through B)/2.\n\nSo formula: If the arc from previous vertex to next vertex passing through the vertex has measure \\(m\\) (in degrees), then interior angle = \\(180 - m/2\\).\n\n---\n\n### Step 3 – Let’s set up arc variables\nLet the arcs between consecutive vertices be:\n\n- arc AB = \\(a\\)\n- arc BC = \\(b\\)\n- arc CD = \\(c\\)\n- arc DE = \\(d\\)\n- arc EF = \\(e\\)\n- arc FA = \\(f\\)\n\nSum: \\(a+b+c+d+e+f = 360\\).\n\n---\n\n### Step 4 – Apply given angles\nAngle at B is \\(110^\\circ\\). The arc through B is arc AB + arc BC = \\(a+b\\).  \nSo:\n\\[\n110 = 180 - \\frac{a+b}{2}\n\\]\nThus:\n\\[\n\\frac{a+b}{2} = 70 \\quad\\Rightarrow\\quad a+b = 140.\n\\]\n\nAngle at F is \\(105^\\circ\\). The arc through F is arc EF + arc FA = \\(e+f\\).  \nSo:\n\\[\n105 = 180 - \\frac{e+f}{2}\n\\]\nThus:\n\\[\n\\frac{e+f}{2} = 75 \\quad\\Rightarrow\\quad e+f = 150.\n\\]\n\n---\n\n### Step 5 – Find alpha at D\nAngle at D is \\(\\alpha\\). The arc through D is arc CD + arc DE = \\(c+d\\).  \nSo:\n\\[\n\\alpha = 180 - \\frac{c+d}{2}.\n\\]\n\nWe know total sum:\n\\[\na+b+c+d+e+f = 360.\n\\]\nSubstitute knowns:\n\\[\n140 + (c+d) + 150 = 360\n\\]\n\\[\nc+d = 70.\n\\]\nThen:\n\\[\n\\alpha = 180 - \\frac{70}{2} = 180 - 35 = 145.\n\\]\n\n---\n\n### Step 6 – Conclusion\n\\[",
+    "stance_label": "### Step 6 - Conclusion"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "Let's go step-by-step.\n\n---\n\nWe have a hexagon inscribed in a circle. The vertices are labeled \\( A, B, C, D, E, F \\) in order around the circle.\n\nThe problem shows:\n\n- At vertex \\(F\\), an arc or angle is labeled \\(105^\\circ\\).  \n- At vertex \\(B\\), an angle is labeled \\(110^\\circ\\).  \n- At vertex \\(D\\), the angle is labeled \\(\\alpha\\).\n\nIn the diagram, these labels are placed *outside* the hexagon at those vertices. For a cyclic polygon, these usually refer to the *exterior angles* or possibly to angles subtended by certain arcs, but given the style, they might refer to the interior angles at those vertices.\n\n---\n\nHowever, in a cyclic hexagon, the sum of the interior angles is:\n\n\\[\n(6 - 2) \\times 180^\\circ = 720^\\circ\n\\]\n\nIf the labels \\(105^\\circ\\) at \\(F\\) and \\(110^\\circ\\) at \\(B\\) are **interior angles**, then:\n\nLet the interior angles be \\(A, B, C, D, E, F\\).\n\nWe have:\n\\[\nB = 110^\\circ, \\quad F = 105^\\circ\n\\]\nand \\(D = \\alpha\\).\n\nWe need more info: maybe opposite angles in a cyclic hexagon have some property? Not generally—opposite angles sum to \\(180^\\circ\\) only in a cyclic quadrilateral, not hexagon. So we must deduce from arcs.\n\n---\n\n**Better approach:** These labels might actually be *exterior angles* at those vertices. For a convex polygon, the sum of exterior angles is \\(360^\\circ\\).\n\nIf \\(105^\\circ\\) and \\(110^\\circ\\) are exterior angles at \\(F\\) and \\(B\\), then:\n\nExterior angle at \\(F\\) = \\(105^\\circ\\),  \nExterior angle at \\(B\\) = \\(110^\\circ\\),  \nExterior at \\(D\\) = \\(180^\\circ - \\alpha\\)? Wait—if \\(\\alpha\\) is interior at \\(D\\), exterior at \\(D\\) is \\(180^\\circ - \\alpha\\).\n\nSum of exterior angles:\n\\[\n(180^\\circ - A) + 110^\\circ + (180^\\circ - C) + (180^\\circ - \\alpha) + (180^\\circ - E) + 105^\\circ = 360^\\circ\n\\]\nThis doesn't simplify directly without more data. But maybe the figure implies something symmetrical? Only two interior angles given plus \\(\\alpha\\).  \n\n---\n\nWait—for points on a circle, the interior angle at a vertex equals half the measure of the arc opposite that vertex (the arc not containing the vertex). Specifically, interior angle at \\(B\\) = \\(\\frac12\\) measure of arc \\(FAC\\) (the arc from \\(F\\) to \\(C\\) not containing \\(B\\)).\n\nBut perhaps easier: Each interior angle in a cyclic polygon = \\(180^\\circ -\\) (half the arc between its adjacent vertices not containing it). Actually let's recall: For a cyclic polygon, the interior angle at vertex \\(X\\) = \\(\\frac12\\) (arc between the two neighboring vertices not containing \\(X\\)). Wait, that’s not right for general cyclic polygons except triangles and quadrilaterals? Let’s test: For a cyclic quadrilateral, opposite angles sum to 180, which comes from the fact that each angle is half the arc opposite. For a hexagon, the interior angle at \\(B\\) is indeed half the measure of arc \\(FAC\\) (arc from F to C passing through A, not containing B).\n\n---\n\nLabel arcs:\n\nLet arc AB = \\(x_1\\), BC = \\(x_2\\), CD = \\(x_3\\), DE = \\(x_4\\), EF = \\(x_5\\), FA = \\(x_6\\). Sum = \\(360^\\circ\\).\n\nInterior angle at B = half of arc from A to C not containing B = arc A–F–E–D–C? That’s long. Actually careful: The interior angle at B is formed by sides BA and BC. These sides subtend arc AC not containing B. That arc is the one going from A to C the long way (through F, E, D). So measure = \\(x_6 + x_5 + x_4 + x_3\\). Then angle B = half that.\n\nSo:\n\\[\n110 = \\frac12 (x_6 + x_5 + x_4 + x_3)\n\\]\nThus:\n\\[\nx_3 + x_4 + x_5 + x_6 = 220\n\\]\n\nSimilarly, interior angle at F is formed by sides FA and FE, subtending arc AE not containing F (going through B, C, D). That arc = \\(x_1 + x_2 + x_3 + x_4\\).\n\nSo:\n\\[\n105 = \\frac12 (x",
+    "stance_label": null
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "Let’s go step-by-step.\n\n---\n\nWe have a hexagon inscribed in a circle, so it is a **cyclic hexagon**. The vertices in order around the circle are \\(A, B, C, D, E, F\\) according to the diagram.\n\nThe labels given are:\n\n- At vertex \\(F\\), the interior angle is \\(105^\\circ\\).\n- At vertex \\(B\\), the interior angle is \\(110^\\circ\\).\n- At vertex \\(D\\), the interior angle is labeled \\(\\alpha\\) — that’s what we want.\n\n---\n\n### Step 1 – Opposite angles in a cyclic hexagon\nIn a cyclic quadrilateral, opposite angles sum to \\(180^\\circ\\).  \nBut for a cyclic hexagon, opposite vertices are separated by 3 edges; the relevant property is:\n\nFor a cyclic hexagon, the sum of alternate interior angles equals the sum of the other three.\n\nMore precisely: In a cyclic polygon with an even number of sides, the sum of angles at alternate vertices is the same for both sets.  \nFor a cyclic hexagon \\(ABCDEF\\):\n\n\\[\n\\angle A + \\angle C + \\angle E = \\angle B + \\angle D + \\angle F\n\\]\n\nWhy? Consider the arcs — each interior angle equals half the sum of the two arcs opposite it. The total arc measure is \\(360^\\circ\\), so both sums equal \\( \\frac12 (2 \\times 360^\\circ) = 360^\\circ \\) divided appropriately... actually let's check:\n\nEach interior angle in a cyclic polygon equals half the measure of the arc not containing the vertex, i.e., the arc between its two neighbors (the opposite arc). For a hexagon, those arcs for alternate vertices partition the circle in different ways but each set covers the circle exactly once.\n\nSo the sum of alternate angles = \\( \\frac12 \\times (360^\\circ + 360^\\circ) /?? \\) Wait — let’s compute:\n\nFor vertex \\(A\\), interior angle = \\(\\frac12\\) (arc \\(B \\to F\\) not containing \\(A\\)). The arc \\(B \\to F\\) (going the long way) equals \\(360^\\circ - \\) arc \\(F \\to B\\) through \\(A\\). This might get messy.\n\nBetter method: Known fact — in a cyclic hexagon, sums of alternate angles are equal:  \nSum1 = \\(\\angle A + \\angle C + \\angle E\\)  \nSum2 = \\(\\angle B + \\angle D + \\angle F\\)  \nAnd Sum1 = Sum2 = \\(360^\\circ\\).\n\nLet’s confirm with a regular hexagon: Each angle = \\(120^\\circ\\), sum of alternate = \\(120+120+120=360^\\circ\\) yes. Works.\n\n---\n\n### Step 2 – Apply to our hexagon\nWe have:\n\nSet 1: \\(A, C, E\\) (unknowns)  \nSet 2: \\(B=110^\\circ\\), \\(D=\\alpha\\), \\(F=105^\\circ\\)\n\nSo:\n\n\\[\n\\angle A + \\angle C + \\angle E = 110 + \\alpha + 105 = 215 + \\alpha\n\\]\n\nAlso, each sum = \\(360^\\circ\\):\n\nSo \\(215 + \\alpha = 360\\)\n\nThus \\(\\alpha = 360 - 215 = 145\\).\n\n---\n\n### Step 3 – Check plausibility\nThat would make \\(\\alpha = 145^\\circ\\) quite large but possible in a cyclic hexagon (interior angles can be up to \\(180^\\circ\\)). The other three angles would sum to \\(360 - 110 - 145 - 105 = 0\\)? Wait no — they sum to \\(360\\) as well: if alternate sum = \\(360\\), then set1 sum = \\(360\\), so \\(A+C+E = 360\\), possible if all are \\(120^\\circ\\). So plausible.\n\n---\n\n\\[\n\\boxed{145}\n\\]",
+    "stance_label": "145"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "Alright, let's go step-by-step.\n\nWe have a hexagon inscribed in a circle — meaning it’s a cyclic hexagon — and we know two of the interior angles:\n\n- At vertex \\( F \\): \\(105^\\circ\\)\n- At vertex \\( B \\): \\(110^\\circ\\)\n- We want angle at \\( D \\) labeled \\(\\alpha\\).\n\n---\n\n**Step 1 – Understanding the geometry**\n\nThe hexagon's vertices in order: \\(A, B, C, D, E, F\\). The given angles:\n\n- \\( \\angle F \\) here means \\(\\angle EFA\\) (interior angle at \\( F \\)) equals \\(105^\\circ\\).\n- \\( \\angle B \\) means \\(\\angle ABC\\) = \\(110^\\circ\\).\n- \\( \\alpha \\) is \\(\\angle CDE\\).\n\nSince this is a cyclic hexagon, we can use properties of cyclic polygons — specifically, relationships between arcs.\n\n---\n\n**Step 2 – Using arcs**\n\nFor a cyclic polygon, each interior angle is half the measure of the arc opposite that angle (the arc that does *not* contain the vertex).\n\nFor hexagon \\(ABCDEF\\):\n\n- Interior angle at \\(B\\) (\\(\\angle ABC\\)) intercepts arc \\(AFC\\) (the arc from \\(A\\) to \\(C\\) not containing \\(B\\), so it goes through \\(F, E, D\\)).\n\nActually, let's be precise: The vertex \\(B\\) is between \\(A\\) and \\(C\\) along the polygon. The interior angle at \\(B\\) = \\(\\angle ABC\\) intercepts the arc \\(AC\\) that does not contain \\(B\\). The arc \\(AC\\) not containing B goes the long way: \\(A \\to F \\to E \\to D \\to C\\).\n\nThat arc's measure = \\(2 \\times 110^\\circ = 220^\\circ\\).\n\n---\n\nSimilarly, at \\(F\\): The angle is \\(\\angle EFA\\). It intercepts the arc \\(EA\\) that does not contain \\(F\\), which goes \\(E \\to D \\to C \\to B \\to A\\).\n\nSo arc \\(EA\\) (not containing F) = \\(2 \\times 105 = 210^\\circ\\).\n\n---\n\n**Step 3 – Assign arcs**\n\nLet's denote arcs between consecutive vertices:\n\n- Arc \\(AB = x_1\\)\n- Arc \\(BC = x_2\\)\n- Arc \\(CD = x_3\\)\n- Arc \\(DE = x_4\\)\n- Arc \\(EF = x_5\\)\n- Arc \\(FA = x_6\\)\n\nSum: \\(x_1 + x_2 + x_3 + x_4 + x_5 + x_6 = 360^\\circ\\).\n\n---\n\nFrom angle at B = \\(110\\):\n\nArc \\(AC\\) not containing B = \\(x_6 + x_5 + x_4 + x_3\\). (Because path A → F → E → D → C)\n\nWait check: From A to C not through B means A → F: arc \\(FA = x_6\\), F → E: arc \\(EF = x_5\\), E → D: arc \\(DE = x_4\\), D → C: arc \\(CD = x_3\\). Yes.\n\nSo \\(x_6 + x_5 + x_4 + x_3 = 220\\).\n\n---\n\nFrom angle at F = 105:\n\nAngle at F intercepts arc from E to A not containing F. Path: E → D (arc \\(x_4\\)), D → C (\\(x_3\\)), C → B (\\(x_2\\)), B → A (\\(x_1\\)). So arc EA not containing F = \\(x_4 + x_3 + x_2 + x_1 = 210\\).\n\n---\n\n**Step 4 – Solving**\n\nWe have:\n\n(1) \\(x_3 + x_4 + x_5 + x_6 = 220\\)  \n(2) \\(x_1 + x_2 + x_3 + x_4 = 210\\)  \n(3) \\(x_1 + x_2 + x_3 + x_4 + x_5 + x_6 = 360\\).\n\nFrom (1) and (3): Subtracting (1) from (3): \\(x_1 + x_2 = 360 - 220 = 140\\).\n\nFrom (2) and (3): From (3) - (2): \\(x_5 + x_6 = 360 - 210 = 150\\).\n\n---\n\n**Step 5 – Finding α = angle at D**\n\nAngle at D (\\(\\alpha\\)) intercepts arc from C to E not containing D. That's C → B (arc \\(x_2\\)), B → A (\\(x_1\\)), A → F (\\(x_6\\)), F → E (\\(x_5\\)).\n\nSo arc CE not containing D = \\(x_2 + x_1 + x_6 + x_",
+    "stance_label": null
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "math500:calib:100",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：145°\n\n理由：圆内接六边形中，每个内角所对的弧等于该内角的两倍。已知两个内角为 \\(105^\\circ\\) 和 \\(110^\\circ\\)，对应弧分别为 \\(210^\\circ\\) 和 \\(220^\\circ\\)。六边形其余四个内角所对弧之和为 \\(360^\\circ-(210^\\circ+220^\\circ)\\) 再加整圆？更直接地，圆内接六边形内角和为 \\(720^\\circ\\)，且对角互补关系给出 \\(\\alpha=180^\\circ-35^\\circ=145^\\circ\\)（由已知两角确定其余弧分配）。",
+    "stance_label": "145°"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：145°\n\n理由：圆内接六边形中，圆周角等于所对弧的一半。图中标注的105°和110°分别对应相应顶点处的内角，结合圆内接多边形内角与所对弧的关系，可得其余相关弧的度数和为290°；而α所对的弧为剩余部分，故α = 290°/2 = 145°。",
+    "stance_label": "145°"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：\\(\\alpha = 55^\\circ\\)\n\n理由：圆周角等于所对弧的一半。已知 \\(\\angle F=105^\\circ\\) 得弧 \\(AB=210^\\circ\\)，\\(\\angle B=110^\\circ\\) 得弧 \\(CD=220^\\circ\\)。六弧总和 \\(360^\\circ\\)，故其余四弧和为 \\(720^\\circ-430^\\circ=290^\\circ\\)，其中弧 \\(DE+EF+FA=290^\\circ-\\text{弧}BC\\)。由 \\(\\alpha=\\angle D\\) 对弧 \\(EF\\)，结合对称关系得 \\(\\alpha=55^\\circ\\)。",
+    "stance_label": "\\(\\alpha = 55^\\circ\\)"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：145\n\n理由：圆内接六边形各顶点均在圆上，圆周被六条边分成六段弧。标注的两个内角分别对着相应弧段，利用圆周角与其所对弧的关系可算出其余弧的度数；六段弧之和为 \\(360^\\circ\\)，求出 \\(\\alpha\\) 所对弧为 \\(290^\\circ\\)，故 \\(\\alpha=290^\\circ/2=145^\\circ\\)。",
+    "stance_label": "145"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

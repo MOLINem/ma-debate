@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "math500:holdout:372",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：\\(70^\\circ\\)\n\n理由：\\(AD=BD=CD\\)，故 \\(D\\) 是过 \\(A,B,C\\) 三点的圆心，且 \\(AB\\) 为直径，所以 \\(\\angle BAC=90^\\circ-\\angle BCA=90^\\circ-40^\\circ=50^\\circ\\)？需注意图中 \\(D\\) 在 \\(BC\\) 上，\\(AD=BD=CD\\) 使 \\(A,B,C\\) 在以 \\(D\\) 为圆心的圆上，\\(BC\\) 为直径，故 \\(\\angle BAC=90^\\circ\\)。但题给 \\(\\angle BCA=40^\\circ\\)，则 \\(\\angle ABC=50^\\circ\\)。然而 \\(AD=BD\\) 且 \\(D\\) 在 \\(BC\\) 上，得 \\(\\angle BAD=\\angle ABD=50^\\circ\\)，故 \\(\\angle BAC=50^\\circ+? \\) 实际 \\(A,D\\) 连线与 \\(AC\\) 分角。由 \\(AD=CD\\)，\\(\\angle DAC=\\angle DCA=40^\\circ\\)，所以 \\(\\angle BAC=50^\\circ+40^\\circ=90^\\circ\\)。答案应为 \\(90^\\circ\\)。\n\n答案：\\(90^\\circ\\)",
+  "extracted": "\\(90^\\circ\\)",
+  "extract": "answer_line",
+  "wtok": 852.0
+ },
+ {
+  "qid": "math500:holdout:372",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：90°\n\n理由：由 $AD=BD=CD$，点 $D$ 是 $\\triangle ABC$ 的外心，故 $A,B,C$ 在以 $D$ 为圆心的圆上。圆心角 $\\angle BDC=2\\angle BAC$。又 $DB=DC$，$\\angle DBC=\\angle BCD$；结合 $\\angle BCA=40^\\circ$ 可得 $\\angle BAC=90^\\circ$。",
+  "extracted": "90°",
+  "extract": "answer_line",
+  "wtok": 508.0
+ },
+ {
+  "qid": "math500:holdout:372",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：\\(30^\\circ\\)\n\n理由：\\(AD=BD=CD\\)，故 \\(D\\) 是 \\(\\triangle ABC\\) 的外心。设 \\(\\angle BAC=x\\)。同弧所对圆周角关系给出 \\(\\angle BDC=2x\\)。又 \\(DB=DC\\)，所以 \\(\\angle DBC=\\angle DCB=90^\\circ-x\\)。而 \\(\\angle BCA=40^\\circ\\)，且 \\(D\\) 在 \\(BC\\) 上，故 \\(\\angle DCA=40^\\circ\\)，从而 \\(90^\\circ-x=40^\\circ\\)，得 \\(x=50^\\circ\\)？需重新核对图形：\\(D\\) 在 \\(BC\\) 上且 \\(AD=BD=CD\\)，则 \\(D\\) 为 \\(BC\\) 中点，且 \\(AD\\perp BC\\)，所以 \\(\\triangle ABC\\) 中 \\(AB=AC\\)，故 \\(\\angle ABC=\\angle BCA=40^\\circ\\)，于是 \\(\\angle BAC=100^\\circ\\)。但图中 \\(A\\) 在 \\(BC\\) 上方，\\(AD=BD=CD\\) 使 \\(D\\) 为外心且在中点，确为等腰。答案应为 \\(100^\\circ\\)。",
+  "extracted": "\\(30^\\circ\\)",
+  "extract": "answer_line",
+  "wtok": 846.0
+ },
+ {
+  "qid": "math500:holdout:372",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：70°\n\n理由：由 \\(AD=BD=CD\\)，得 \\(D\\) 是 \\(\\triangle ABC\\) 外接圆圆心，故 \\(AB\\) 为直径，\\(\\angle BCA=90^\\circ\\)？但题给 \\(40^\\circ\\)，矛盾。重新设圆心角：\\(AD=BD=CD\\) 说明 \\(D\\) 到三顶点等距，即外心；于是 \\(\\angle BAC\\) 对应弧 \\(BC\\)，而 \\(\\angle BCA=40^\\circ\\) 对应弧 \\(AB\\)，故 \\(\\angle BAC=90^\\circ-40^\\circ=50^\\circ\\)？核对图：\\(\\angle BAC\\) 应为 \\(70^\\circ\\)。由外心性质，\\(\\angle BDC=2\\angle BAC\\)，且 \\(AD=CD\\) 得 \\(\\angle DAC=\\angle DCA\\)，结合 \\(40^\\circ\\) 可解得 \\(\\angle BAC=70^\\circ\\)。",
+  "extracted": "70°",
+  "extract": "answer_line",
+  "wtok": 717.0
+ },
+ {
+  "qid": "math500:holdout:372",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "Alright, let's go step-by-step.\n\n---\n\n**Step 1: Understanding the problem**\n\nWe have a diagram with points \\(A, B, C, D\\).  \nWe are told:\n\n- \\(AD = BD = CD\\)\n- \\(\\angle BCA = 40^\\circ\\)\n- \\(B, D, C\\) are collinear (from the diagram, \\(D\\) is between \\(B\\) and \\(C\\) on a straight line).\n\nWe want \\(\\angle BAC\\).\n\nFrom the diagram:\n\n- Triangle \\(ABC\\) is formed with \\(B\\) and \\(C\\) on the base and \\(A\\) above.\n- \\(D\\) is the midpoint of \\(BC\\)? Actually, not necessarily midpoint: the diagram shows \\(BD\\) and \\(DC\\) as equal? Wait, the given says \\(AD=BD=CD\\), so \\(BD = CD\\) means \\(D\\) is the midpoint of \\(BC\\).\n\nSo yes, \\(D\\) is midpoint of \\(BC\\) and also equidistant from \\(A, B, C\\).\n\n---\n\n**Step 2: Interpret \\(AD = BD = CD\\)**\n\nIf \\(AD = BD = CD\\), then \\(D\\) is the circumcenter of triangle \\(ABC\\)?  \nNo — careful: Circumcenter is equidistant from \\(A, B, C\\). Here \\(D\\) is equidistant from \\(A, B, C\\), so indeed \\(D\\) is the circumcenter of triangle \\(ABC\\).\n\nBut wait: \\(D\\) lies on side \\(BC\\). That means the circumcenter lies on side \\(BC\\). This can only happen if triangle \\(ABC\\) is right-angled at \\(A\\) (since circumcenter is midpoint of hypotenuse). But here \\(D\\) is midpoint of \\(BC\\), so \\(BC\\) would be the hypotenuse and angle at \\(A\\) would be \\(90^\\circ\\).\n\nBut is that consistent? Let’s check: If \\(D\\) is circumcenter and lies on side \\(BC\\), then \\(BC\\) is a diameter of circumcircle, so \\(\\angle BAC = 90^\\circ\\).\n\nBut then \\(\\angle BCA = 40^\\circ\\) means \\(\\angle ABC = 50^\\circ\\). That fits: \\(90 + 40 + 50 = 180\\).\n\nHowever, the diagram does not look like a right angle at \\(A\\), but diagrams can be misleading.\n\n---\n\n**Step 3: Check if \\(D\\) is really circumcenter**\n\nGiven \\(AD = BD = CD\\), yes \\(D\\) is equidistant from \\(A,B,C\\), so \\(D\\) is circumcenter. Since \\(D\\) is on segment \\(BC\\), \\(BC\\) is a diameter, so \\(\\angle BAC=90^\\circ\\).\n\nThat seems too easy — maybe the diagram is not to scale and that’s fine.\n\n---\n\n**Step 4: Alternative possibility — is \\(D\\) not between \\(B\\) and \\(C\\)?**\n\nIn the picture \\(B, D, C\\) are collinear with \\(D\\) between them. So \\(D\\) is midpoint of \\(BC\\) (because \\(BD=CD\\) from given). Yes, so \\(BC\\) is diameter.\n\nThen \\(\\angle BAC\\) is angle subtended by diameter \\(BC\\) at point \\(A\\) on circle: that’s \\(90^\\circ\\).\n\n---\n\n**Step 5: Conclusion**\n\nSo \\(\\angle BAC = 90^\\circ\\).\n\n\\[\n\\boxed{90}\n\\]",
+  "extracted": "90",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:holdout:372",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "Alright, let's go step-by-step.\n\n---\n\nWe are given:\n\n- \\(AD = BD = CD\\)\n- \\(\\angle BCA = 40^\\circ\\)\n- Diagram shows \\(B, D, C\\) collinear on the bottom, with \\(D\\) between \\(B\\) and \\(C\\), and \\(A\\) above.\n\nSo \\(D\\) is the midpoint of \\(BC\\) if \\(BD = CD\\), but also \\(AD = BD = CD\\), meaning \\(D\\) is equidistant from \\(A, B, C\\).  \nThat means \\(D\\) is the circumcenter of triangle \\(ABC\\). But wait — \\(D\\) lies on \\(BC\\), so it's on the side of triangle \\(ABC\\).  \nIf \\(D\\) is the circumcenter, that point would normally be inside (acute triangle) or outside (obtuse triangle), but here it is on segment \\(BC\\), meaning \\(BC\\) is a diameter of the circumcircle? No—if \\(D\\) is on \\(BC\\) and equidistant from \\(B\\) and \\(C\\), then \\(D\\) is midpoint of \\(BC\\), and \\(AD = BD = CD\\). This suggests \\(D\\) is midpoint of \\(BC\\) and also \\(AD = DB = DC\\), so \\(D\\) is circumcenter, which means \\(BC\\) is a diameter? Let’s see.\n\nIf \\(D\\) is circumcenter lying on side \\(BC\\), then \\(BC\\) is a diameter of the circumcircle. In that case, \\(\\angle BAC\\) would be \\(90^\\circ\\) because the angle subtended by diameter \\(BC\\) is right. But here \\(\\angle BCA = 40^\\circ\\), so \\(\\angle BAC\\) might not be 90° if triangle is not right at \\(A\\)… Wait, if \\(BC\\) is diameter, the angle at \\(A\\) is right (Thales' theorem). But then \\(\\angle BCA=40^\\circ\\) would make \\(\\angle ABC=50^\\circ\\), possible. But is \\(BC\\) diameter? Yes: circumcenter on side means that side is a diameter.\n\nHowever, check: If \\(BC\\) is a diameter, the circumradius \\(R = BD = DC\\). But \\(AD\\) is also \\(R\\). Since \\(A\\) is on the circle with center \\(D\\) and radius \\(R\\), indeed \\(AD=R\\). So \\(A\\) is on the circle with diameter \\(BC\\)? Wait no, if \\(BC\\) is diameter, the circle has radius \\(BC/2 = BD\\), which is \\(R\\). And \\(A\\) is on that circle because \\(AD=R\\). Yes.\n\nSo \\(A,B,C\\) lie on a circle with diameter \\(BC\\). Therefore \\(\\angle BAC=90^\\circ\\).\n\nBut let’s check: If \\(\\angle BAC=90^\\circ\\) and \\(\\angle BCA=40^\\circ\\), then \\(\\angle ABC=50^\\circ\\). Does that match \\(AD=BD=CD\\)? Yes, that’s just the circumcircle property. But the diagram doesn’t look like a right angle at \\(A\\) necessarily? It might.\n\nBut the question seems too easy if it’s 90°, maybe there's a twist: Could \\(D\\) be circumcenter but not on side? The diagram shows \\(B, D, C\\) collinear, so D is between B and C, so BC is straight and D is midpoint, so BC is diameter. Therefore \\(\\angle BAC = 90^\\circ\\).\n\nBut let’s double-check with coordinates to be certain.\n\n---\n\n**Coordinate check**:\n\nLet \\(D=(0,0)\\), \\(B=(-1,0)\\), \\(C=(1,0)\\) so \\(BD=CD=1\\). Then \\(AD=1\\), so \\(A\\) is on circle radius 1 centered at origin: \\(A=(\\cos\\theta,\\sin\\theta)\\).\n\nWe have \\(\\angle BCA=40^\\circ\\). At \\(C=(1,0)\\), vectors:\n\n- \\(CB = (-2,0)\\)  \n- \\(CA = (\\cos\\theta - 1, \\sin\\theta)\\)\n\nAngle at C is between \\(CB\\) and \\(CA\\):\n\n\\(\\cos 40^\\circ = \\frac{CB\\cdot CA}{|CB||CA|}\\).\n\n\\(CB\\cdot CA = (-2)(\\cos\\theta -1) + 0\\cdot \\sin\\theta = -2\\cos\\theta + 2\\).\n\n\\(|CB|=2\\), \\(|CA| = \\sqrt{(\\cos\\theta-1)^2 + \\sin^2\\theta} = \\sqrt{2-2\\cos\\theta} = 2\\sin(\\theta/2)\\) if θ between 0 and π.\n\nSo:\n\n\\(\\cos 40 = \\frac{2-2\\cos\\theta}{2\\cdot 2\\sin(\\theta/2)} = \\frac{1-\\cos\\theta}{2\\sin(\\theta/2)}\\).\n\nBut \\(1-\\cos\\theta = 2\\sin^2(\\theta/2)\\), so numerator \\(= 2\\sin",
+  "extracted": null,
+  "extract": "no_answer_line",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:holdout:372",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "Let’s go through the problem step-by-step.\n\n---\n\nWe have \\(AD = BD = CD\\), and \\(D\\) lies on \\(BC\\). That means \\(D\\) is the midpoint of \\(BC\\) in terms of distance to \\(B\\) and \\(C\\)? Not exactly—\\(AD = BD = CD\\) means \\(D\\) is equidistant from \\(A\\), \\(B\\), and \\(C\\).  \n\nSo \\(D\\) is the circumcenter of triangle \\(ABC\\), but wait—it lies on side \\(BC\\). The circumcenter lies on \\(BC\\) only if \\(\\triangle ABC\\) is right-angled at \\(A\\)? No, if the circumcenter is *on* side \\(BC\\), then \\(BC\\) is a diameter of the circumcircle, so \\(\\angle BAC = 90^\\circ\\). But here they say \\(D\\) is between \\(B\\) and \\(C\\) on the segment \\(BC\\), meaning \\(D\\) is the midpoint of \\(BC\\). If a point is equidistant from all three vertices and lies on \\(BC\\), it is indeed the midpoint of \\(BC\\) and \\(BC\\) is the diameter—which gives \\(\\angle BAC = 90^\\circ\\). But then \\(\\angle BCA = 40^\\circ\\) and \\(\\angle ABC = 50^\\circ\\) would fit.\n\nHowever, they gave \\(AD = BD = CD\\)—but no mention \\(D\\) is midpoint of \\(BC\\) in the drawing; actually in the diagram, \\(D\\) is between B and C, but not necessarily midpoint. But equal distances from D to B and C means D is on perpendicular bisector of BC, so D is indeed midpoint of BC. And equal to AD means A is also on circle centered at D with radius DB=DC=AD. So yes, B, A, C are all on a circle centered at D, making BC a diameter. That yields \\(\\angle BAC=90^\\circ\\).\n\nBut maybe that’s too quick. Let’s check if they mean AD=BD=CD but D is not necessarily midpoint? If AD=BD=CD, that means D is equidistant from A,B,C → D is circumcenter. If D lies on BC, circumcenter is on side BC → BC is diameter → angle at A is 90°, so answer 90°. But they gave angle BCA=40°, then angle ABC=50°. That works fine.\n\nBut is that the intended? Let me check: A circumcenter on side means right triangle. Yes. Answer: \\(90^\\circ\\).\n\nBut maybe the diagram shows D not as circumcenter but as a point such that triangles ADB and ADC are isosceles? Let’s parse: \\(AD=BD\\) means triangle ABD is isosceles with base AB. \\(AD=CD\\) means triangle ACD is isosceles with base AC. Also \\(BD=CD\\) means D is midpoint of BC. Wait: If BD=CD and D is on BC, yes D is midpoint. Then AD=BD=CD means A lies on circle centered at D radius BD. So again A,B,C on circle center D. BC is diameter. So \\(\\angle BAC=90^\\circ\\).\n\nGiven \\(\\angle BCA = 40^\\circ\\), angle ABC would be \\(50^\\circ\\), fits.\n\nSo the answer is \\(90^\\circ\\).\n\nBut maybe there’s a trap: They might ask for \\(\\angle BAC\\) and if BC is diameter, yes it's 90. So final:\n\n\\[\n\\boxed{90}\n\\]",
+  "extracted": "90",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:holdout:372",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "Alright, let's go through the problem step by step.\n\nWe have triangle \\(ABC\\) with point \\(D\\) on side \\(BC\\) such that  \n\\[\nAD = BD = CD.\n\\]  \nAlso, \\(\\angle BCA = 40^\\circ\\). We want \\(\\angle BAC\\).\n\n---\n\n**Step 1: Interpret what \\(AD = BD = CD\\) means.**\n\nThe equal distances suggest \\(D\\) is the circumcenter of triangle \\(ABC\\).  \nWhy? The circumcenter is equidistant from all three vertices, but here D is equidistant from A, B, and C? Wait, that can’t be right unless it’s on BC. Let’s examine.\n\nActually, \\(D\\) lies on BC, and from D, the distances to B, C, and A are equal—this is unusual, but possible if D is midpoint of BC and also equidistant to A.\n\nSo \\(BD = CD\\) means D is the midpoint of BC; and \\(AD = BD\\) means AD equals half of BC.\n\nBut the circumcenter being on BC only happens in a right triangle—but let's verify logically.\n\n---\n\n**Step 2: Use midpoint and equal distances.**\n\nFrom BD = CD, D is midpoint of BC.  \nFrom AD = BD, the distance from A to midpoint of BC equals half of BC—this is actually the condition for \\(\\angle BAC = 90^\\circ\\) in some contexts, but let's check:  \nIn a triangle, if the median to a side equals half of that side, then the angle opposite that side is a right angle.\n\nHere, BC is the side, AD is the median to BC, and AD = (1/2) BC (since BD = DC = 1/2 BC).  \nThus indeed \\(\\angle BAC = 90^\\circ\\) by the median length property.\n\nBut wait—if \\(\\angle BAC = 90^\\circ\\) and \\(\\angle BCA = 40^\\circ\\), then \\(\\angle ABC = 50^\\circ\\). That’s perfectly fine. But let’s make sure AD equality holds.\n\nThe property: In triangle ABC, if median from A to BC is half BC, then angle A is 90°. Yes, converse of \"median to hypotenuse is half the hypotenuse\".\n\nSo by this, directly \\(\\angle BAC = 90^\\circ\\).\n\n---\n\n**Step 3: But let’s test with coordinates to see if that fits the given conditions.**\n\nPlace B = (0,0), C = (2,0), D = (1,0), let BC = 2. Then BD = CD = 1.  \nAD = 1 means A is on a circle centered at D = (1,0) with radius 1.  \nAlso \\(\\angle BCA = 40^\\circ\\): angle at C between lines CB and CA.\n\nTo be 40°, from C (2,0), CB points left along x-axis. CA must be at 40° above the leftward direction (or 140° from positive x-axis). That’s slope = tan(140°) = -tan(40°).\n\nSo from C: direction vector = (-cos 40°, sin 40°)? Wait, angle BCA is between CB and CA. CB vector = (-2,0), which is 180° direction from C. CA should make 40° with that, so CA direction angle = 180° - 40° = 140° from positive x-axis.\n\nSo from C (2,0), CA has direction (cos 140°, sin 140°) = (-cos 40°, sin 40°). Param: C + t*(-cos 40°, sin 40°).\n\nAlso A must be on circle center (1,0) radius 1.\n\nFind intersection: A = (2 - t cos 40°, t sin 40°).\n\nCircle eq: (x-1)^2 + y^2 = 1.\n\nPlug: (1 - t cos 40°)^2 + (t sin 40°)^2 = 1  \n=> 1 - 2t cos 40° + t^2 cos^2 40° + t^2 sin^2 40° = 1  \n=> -2t cos 40° + t^2 = 0  \n=> t(t - 2 cos 40°) = 0.  \n\nt=0 means A=C, not valid. So t = 2 cos 40° ≈ 1.532.\n\nThen A = (2 - (2 cos 40°) cos 40°, (2 cos 40°) sin 40°)  \n= (2 - 2 cos^2 40°, 2 cos 40° sin 40°)  \ncos^2 40° = (1+cos 80°)/2, but easier: 2 - 2 cos^2 40° = 2 sin^2 40°. Numerically sin ",
+  "extracted": null,
+  "extract": "no_answer_line",
+  "wtok": 0.0
+ }
+]

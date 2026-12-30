@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:255",
+ "source": "theoremqa",
+ "answer_type": "symbolic",
+ "question": "for the matrix $A=(\\begin{array}{rrrrr} 1 & 2 & 3 & 4 & -3 \\1 & 2 & 0 & -5 & 1 \\2 & 4 & -3 & -19 & 6 \\3 & 6 & -3 & -24 & 7\\end{array})$, what is its row rank and column rank? return the two numbers as a list.",
+ "choices": null,
+ "gold": "[2, 2]",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "for the matrix $A=(\\begin{array}{rrrrr} 1 & 2 & 3 & 4 & -3 \\1 & 2 & 0 & -5 & 1 \\2 & 4 & -3 & -19 & 6 \\3 & 6 & -3 & -24 & 7\\end{array})$, what is its row rank and column rank? return the two numbers as a list."
+}

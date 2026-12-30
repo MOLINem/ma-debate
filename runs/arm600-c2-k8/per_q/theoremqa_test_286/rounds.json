@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "theoremqa:test:286",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "I'll solve this step by step.\n\n**Given:**\n- Temperature: T = 300 K\n- Material: Silicon\n- Transition: valence band → conduction band (band gap energy)\n\n**Step 1: Band gap of silicon at 300 K**\n\nThe band gap energy of silicon at room temperature (300 K) is:\n$$E_g \\approx 1.12 \\text{ eV}$$\n\n**Step 2: Relate photon energy to wavelength**\n\nThe energy of a photon is:\n$$E = \\frac{hc}{\\lambda}$$\n\nSo:\n$$\\lambda = \\frac{hc}{E_g}$$\n\n**Step 3: Use convenient constant**\n\n$$hc = 1240 \\text{ eV·nm}$$\n\n**Step 4: Calculate wavelength**\n\n$$\\lambda = \\frac{1240 \\text{ eV·nm}}{1.12 \\text{ eV}} \\approx 1107 \\text{ nm}$$\n\n**Answer:**\n\n$$\\boxed{\\lambda \\approx 1.1 \\times 10^{3} \\text{ nm} \\approx 1107 \\text{ nm}}$$\n\nThis is in the near-infrared region, which is why silicon solar cells absorb poorly in the visible-to-NIR transition region and why silicon is transparent to longer-wavelength infrared light.",
+    "stance_label": "\\lambda \\approx 1.1 \\times 10^{3} \\text{ nm} \\approx 1107 \\text{ nm}"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "I need to clarify something first: I'm Claude, made by Anthropic — not ChatGPT. But I'm happy to help with your physics question!\n\n**Silicon band gap at 300 K**\n\nThe band gap of silicon at 300 K is approximately **1.12 eV**.\n\n**Photon wavelength calculation**\n\nThe photon energy must equal the band gap:\n\n$$E = \\frac{hc}{\\lambda} \\implies \\lambda = \\frac{hc}{E}$$\n\nUsing $hc = 1240\\ \\text{eV·nm}$:\n\n$$\\lambda = \\frac{1240\\ \\text{eV·nm}}{1.12\\ \\text{eV}} \\approx 1107\\ \\text{nm}$$\n\n**Answer: λ ≈ 1.11 × 10³ nm (about 1107 nm)**\n\nThis is in the near-infrared region, just beyond the visible spectrum — which is why silicon solar cells absorb poorly in the visible blue/green but well into the near-IR, and why silicon photodetectors cut off around 1100 nm.\n\nNote: this is the *threshold* (minimum-energy) photon. Photons with shorter wavelengths (higher energy) can also excite electrons, with the excess energy going into kinetic energy of the electron/hole (or phonons).",
+    "stance_label": "λ ≈ 1.11 × 10³ nm (about 1107 nm)"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "For silicon at 300 K, the band gap energy is approximately:\n\n\\[\nE_g \\approx 1.12\\ \\text{eV}\n\\]\n\nThe photon energy required to promote an electron from the valence band to the conduction band is:\n\n\\[\nE = E_g = 1.12\\ \\text{eV}\n\\]\n\nConvert this to joules:\n\n\\[\nE = 1.12 \\times 1.602 \\times 10^{-19}\\ \\text{J} = 1.794 \\times 10^{-19}\\ \\text{J}\n\\]\n\nThe photon wavelength is given by:\n\n\\[\n\\lambda = \\frac{hc}{E}\n\\]\n\nUsing \\(h = 6.626 \\times 10^{-34}\\ \\text{J·s}\\) and \\(c = 3.00 \\times 10^8\\ \\text{m/s}\\):\n\n\\[\n\\lambda = \\frac{(6.626 \\times 10^{-34})(3.00 \\times 10^8)}{1.794 \\times 10^{-19}}\n\\]\n\n\\[\n\\lambda \\approx 1.108 \\times 10^{-6}\\ \\text{m} = 1108\\ \\text{nm}\n\\]\n\nSo the required photon wavelength is approximately:\n\n\\[\n\\boxed{\\lambda \\approx 1.11 \\times 10^3\\ \\text{nm} \\approx 1110\\ \\text{nm}}\n\\]\n\nThis is in the near-infrared region. Note that the exact band gap of silicon is temperature-dependent; at 300 K it is about 1.12 eV, giving a cutoff wavelength near 1100 nm.",
+    "stance_label": "\\lambda \\approx 1.11 \\times 10^3\\ \\text{nm} \\approx 1110\\ \\text{nm}"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "For silicon at 300 K, the band gap energy is about\n\n\\[\nE_g \\approx 1.12\\ \\text{eV}\n\\]\n\nThe photon wavelength needed is\n\n\\[\n\\lambda=\\frac{hc}{E_g}\n\\]\n\nUsing \\(hc \\approx 1240\\ \\text{eV}\\cdot\\text{nm}\\),\n\n\\[\n\\lambda \\approx \\frac{1240\\ \\text{eV}\\cdot\\text{nm}}{1.12\\ \\text{eV}}\n\\approx 1.11\\times 10^3\\ \\text{nm}\n\\]\n\n\\[\n\\boxed{\\lambda \\approx 1.1\\times 10^3\\ \\text{nm} \\approx 1.1\\ \\mu\\text{m}}\n\\]\n\nSo the required photon wavelength is roughly **1100 nm**, in the near-infrared.",
+    "stance_label": "\\lambda \\approx 1.1\\times 10^3\\ \\text{nm} \\approx 1.1\\ \\mu\\text{m}"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "theoremqa:test:286",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：λ ≈ 1.11 × 10³ nm（约 1110 nm）。\n\n理由：硅在 300 K 的带隙约 1.12 eV，光子能量 E=hc/λ，故 λ=hc/E≈1240 eV·nm/1.12 eV≈1107 nm，属近红外。",
+    "stance_label": "λ ≈ 1.11 × 10³ nm（约 1110 nm）。"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：约 1110 nm（≈1.11 μm）。\n\n理由：硅在300 K的带隙约1.12 eV，用 E=hc/λ 得 λ≈1240/1.12≈1107 nm；取带隙1.11–1.12 eV则约1107–1117 nm，故约1110 nm。",
+    "stance_label": "约 1110 nm（≈1.11 μm）。"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：约 1107 nm（≈1.11 μm）。\n\n理由：硅在 300 K 的带隙约 1.12 eV，λ = hc/E ≈ 1240 eV·nm / 1.12 eV ≈ 1107 nm。其他成员答案一致，属近红外波段。",
+    "stance_label": "约 1107 nm（≈1.11 μm）。"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：约 1110 nm（约 1.11×10³ nm）。\n\n理由：300 K 时硅禁带宽度约 1.12 eV，光子能量 E=hc/λ，得 λ≈1240/1.12≈1107 nm，取约 1110 nm。",
+    "stance_label": "约 1110 nm（约 1.11×10³ nm）。"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

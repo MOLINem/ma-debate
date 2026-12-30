@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:2796",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：D\n理由：Fiedler 认为领导效果取决于领导风格与情境三因素（上下级关系、任务结构、职位权力）的匹配，D 准确概括了这一点。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 427.0
+ },
+ {
+  "qid": "mmlupro:control:2796",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：D\n理由：Fiedler权变模型认为领导效能取决于领导风格与情境因素（上下级关系、任务结构、职位权力）的匹配，D项准确概括。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 425.0
+ },
+ {
+  "qid": "mmlupro:control:2796",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：D\n理由：Fiedler认为领导效能取决于领导风格与情境三因素（任务结构、上下级关系、职位权力）的匹配，D准确概括了这一权变模型。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 427.0
+ },
+ {
+  "qid": "mmlupro:control:2796",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：D\n理由：Fiedler认为领导效能取决于领导风格与情境有利度的匹配，情境由上下级关系、任务结构和职位权力三因素构成。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 415.0
+ },
+ {
+  "qid": "mmlupro:control:2796",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:2796",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:2796",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:2796",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

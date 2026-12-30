@@ -1,0 +1,20 @@
+{
+ "qid": "mmlupro:control:1121",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "The distinction between general and particular jurisprudence was recognized by",
+ "choices": [
+  "Kelsen",
+  "Hart",
+  "Roscoe Pound",
+  "Dworkin",
+  "Austin",
+  "Holland",
+  "Blackstone",
+  "Holmes",
+  "Salmond"
+ ],
+ "gold": "E",
+ "surface_domain": "law",
+ "rendered_prompt": "The distinction between general and particular jurisprudence was recognized by\n\n选项：\nA. Kelsen\nB. Hart\nC. Roscoe Pound\nD. Dworkin\nE. Austin\nF. Holland\nG. Blackstone\nH. Holmes\nI. Salmond\n\n只回答选项字母，不要输出选项内容。"
+}

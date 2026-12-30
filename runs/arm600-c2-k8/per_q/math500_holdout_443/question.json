@@ -1,0 +1,10 @@
+{
+ "qid": "math500:holdout:443",
+ "source": "math500",
+ "answer_type": "numeric",
+ "question": "What is the integer value of $x$ in the arithmetic sequence $3^2, x, 3^4$?",
+ "choices": null,
+ "gold": "45",
+ "surface_domain": "algebra",
+ "rendered_prompt": "What is the integer value of $x$ in the arithmetic sequence $3^2, x, 3^4$?"
+}

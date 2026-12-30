@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "math500:calib:113",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：8000\n\n理由：\\(26^2-24^2=(26-24)(26+24)=2\\times50=100\\)，所以括号内为 \\(100-10=90\\)。于是 \\(90^2-10^2=8100-100=8000\\)。",
+  "extracted": "8000",
+  "extract": "answer_line",
+  "wtok": 222.0
+ },
+ {
+  "qid": "math500:calib:113",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：8000\n\n理由：$26^2-24^2=(26-24)(26+24)=2\\times50=100$，所以括号内为 $100-10=90$。于是 $90^2-10^2=(90-10)(90+10)=80\\times100=8000$。",
+  "extracted": "8000",
+  "extract": "answer_line",
+  "wtok": 236.0
+ },
+ {
+  "qid": "math500:calib:113",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：8000\n\n理由：$(26^2-24^2-10)^2-10^2 = (100-10)^2-100 = 90^2-100 = 8100-100 = 8000$。",
+  "extracted": "8000",
+  "extract": "answer_line",
+  "wtok": 200.0
+ },
+ {
+  "qid": "math500:calib:113",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：8000\n\n理由：\\(26^2-24^2=(26-24)(26+24)=2\\times50=100\\)，故括号内为 \\(100-10=90\\)。于是 \\(90^2-10^2=8100-100=8000\\)。",
+  "extracted": "8000",
+  "extract": "answer_line",
+  "wtok": 222.0
+ },
+ {
+  "qid": "math500:calib:113",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "Let's go step-by-step.\n\nWe have:\n\n\\[\n(26^2 - 24^2 - 10)^2 - 10^2\n\\]\n\n---\n\n**Step 1: Compute \\(26^2\\) and \\(24^2\\)**\n\n\\[\n26^2 = 676\n\\]\n\\[\n24^2 = 576\n\\]\n\n---\n\n**Step 2: Subtract**\n\n\\[\n26^2 - 24^2 = 676 - 576 = 100\n\\]\n\n---\n\n**Step 3: Subtract 10**\n\n\\[\n100 - 10 = 90\n\\]\n\n---\n\n**Step 4: Square it**\n\n\\[\n90^2 = 8100\n\\]\n\n---\n\n**Step 5: Subtract \\(10^2\\)**\n\n\\[\n8100 - 100 = 8000\n\\]\n\n---\n\n\\[\n\\boxed{8000}\n\\]",
+  "extracted": "8000",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:calib:113",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "Alright, let's go step-by-step.\n\nWe have:  \n\\[\n(26^2 - 24^2 - 10)^2 - 10^2\n\\]\n\n---\n\n**Step 1: Compute \\(26^2\\) and \\(24^2\\)**\n\n\\[\n26^2 = 676\n\\]\n\\[\n24^2 = 576\n\\]\n\n---\n\n**Step 2: Subtract \\(24^2\\) from \\(26^2\\)**\n\n\\[\n676 - 576 = 100\n\\]\n\n---\n\n**Step 3: Subtract 10**\n\n\\[\n100 - 10 = 90\n\\]\n\n---\n\n**Step 4: Square the result**\n\n\\[\n90^2 = 8100\n\\]\n\n---\n\n**Step 5: Subtract \\(10^2\\)**\n\n\\[\n8100 - 100 = 8000\n\\]\n\n---\n\n\\[\n\\boxed{8000}\n\\]",
+  "extracted": "8000",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:calib:113",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "Let's go step-by-step.\n\nWe want:\n\n\\[\n(26^2 - 24^2 - 10)^2 - 10^2\n\\]\n\n---\n\n**Step 1: Compute \\(26^2\\) and \\(24^2\\)**\n\n\\(26^2 = 676\\)  \n\\(24^2 = 576\\)\n\n---\n\n**Step 2: Subtract**\n\n\\(676 - 576 = 100\\)\n\n---\n\n**Step 3: Subtract 10**\n\n\\(100 - 10 = 90\\)\n\n---\n\n**Step 4: Square the result**\n\n\\(90^2 = 8100\\)\n\n---\n\n**Step 5: Subtract \\(10^2\\)**\n\n\\(10^2 = 100\\)  \n\\(8100 - 100 = 8000\\)\n\n---\n\n\\[\n\\boxed{8000}\n\\]",
+  "extracted": "8000",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:calib:113",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "Let’s go step-by-step.\n\nWe are given:\n\n\\[\n(26^2 - 24^2 - 10)^2 - 10^2\n\\]\n\n---\n\n### Step 1: Compute \\(26^2\\) and \\(24^2\\)\n\\[\n26^2 = 676\n\\]\n\\[\n24^2 = 576\n\\]\n\n---\n\n### Step 2: Substitute into \\(26^2 - 24^2 - 10\\)\n\\[\n676 - 576 - 10\n\\]\nFirst, \\(676 - 576 = 100\\).\n\nThen \\(100 - 10 = 90\\).\n\nSo the inside expression is \\(90\\).\n\n---\n\n### Step 3: Square it\n\\[\n90^2 = 8100\n\\]\n\n---\n\n### Step 4: Subtract \\(10^2 = 100\\)\n\\[\n8100 - 100 = 8000\n\\]\n\n---\n\n\\[\n\\boxed{8000}\n\\]",
+  "extracted": "8000",
+  "extract": "boxed",
+  "wtok": 0.0
+ }
+]

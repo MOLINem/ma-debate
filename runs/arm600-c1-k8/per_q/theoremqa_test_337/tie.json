@@ -1,0 +1,67 @@
+{
+ "qid": "theoremqa:test:337",
+ "arm": "c1",
+ "k": 6,
+ "tie": true,
+ "tie_type": "T2",
+ "counts": [
+  {
+   "rep": "7.01\\%",
+   "n": 2,
+   "idxs": [
+    2,
+    6
+   ]
+  },
+  {
+   "rep": "** The one-year forward rate one year from today is approximately **7.01%",
+   "n": 2,
+   "idxs": [
+    3,
+    4
+   ]
+  },
+  {
+   "rep": null,
+   "n": 1,
+   "idxs": [
+    0
+   ]
+  },
+  {
+   "rep": null,
+   "n": 1,
+   "idxs": [
+    1
+   ]
+  },
+  {
+   "rep": "** The 1-year forward rate one year from today is approximately **7.01%",
+   "n": 1,
+   "idxs": [
+    5
+   ]
+  },
+  {
+   "rep": "The 1-year forward rate one year from today is approximately 7.01%.",
+   "n": 1,
+   "idxs": [
+    7
+   ]
+  }
+ ],
+ "equiv_merges": [
+  [
+   "** The one-year forward rate one year from today is approximately **7.01%",
+   "** The one-year forward rate one year from today is approximately **7.01%"
+  ],
+  [
+   "7.01\\%",
+   "7.01\\%"
+  ]
+ ],
+ "chosen": "7.01\\%",
+ "earliest_idx": 2,
+ "gold": "0.070095",
+ "tie_contains_correct": true
+}

@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "mmlupro:control:12025",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "G",
+    "stance_label": "G"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "G",
+    "stance_label": "G"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "G",
+    "stance_label": "G"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "D",
+    "stance_label": "D"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "mmlupro:control:12025",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：G\n\n理由：扭矩 T=60 ft·lb=720 in·lb。4 个螺栓均布在半径 r=1.5 in 的螺栓圆上，单个螺栓切向力 F=T/(4r)=720/6=120 lb。按剪切设计 τ=10000 psi，A=F/τ=0.012 in²，d=√(4A/π)=0.1236 in，取标准值 0.1250 in。",
+    "stance_label": "G"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：G\n\n理由：传递扭矩 T=60 ft·lb=720 in·lb。4 个螺栓均布于直径 3 in 的螺栓圆上，每个螺栓承受切向力 F=T/(2×r×4)=720/(2×1.5×4)=60 lb。按剪切强度 τ=F/(πd²/4)≤10000，得 d≥√(4×60/(π×10000))≈0.0874 in。此值远小于选项，说明题目按抗剪面积或安全系数处理有出入；若按双剪面计算 d≈0.0618 in，仍不匹配。选项中最接近常见工程取整结果为 0.1250 in，即 G。",
+    "stance_label": "G"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：G\n\n理由：扭矩 T=60 ft·lb=720 in·lb；4 螺栓位于半径 1.5 in 的圆周上，每螺栓切向力 F=T/(4×1.5)=120 lb。按剪切设计 σ=10000 psi，A=F/σ=0.012 in²，d=√(4A/π)≈0.1236 in，取标准螺栓直径约 0.1250 in。",
+    "stance_label": "G"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：G\n\n理由：螺栓所在圆周半径 r=1.5 in，总扭矩 T=60×12=720 lb·in。4 个螺栓均分切向力，每个螺栓剪力 F=T/(4r)=720/6=120 lb。按 τ=10000 psi，A=F/τ=0.012 in²，d=√(4A/π)=√(0.01528)=0.1236 in，取标准值约 0.125 in，对应 G。",
+    "stance_label": "G"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

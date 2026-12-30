@@ -1,0 +1,10 @@
+{
+ "qid": "math500:holdout:420",
+ "source": "math500",
+ "answer_type": "symbolic",
+ "question": "Find the projection of $\\mathbf{a}$ onto $\\mathbf{b} = \\begin{pmatrix} 2 \\\\ 6 \\\\ 3 \\end{pmatrix}$ if $\\mathbf{a} \\cdot \\mathbf{b} = 8.$",
+ "choices": null,
+ "gold": "\\begin{pmatrix} 16/49 \\\\ 48/49 \\\\ 24/49 \\end{pmatrix}",
+ "surface_domain": "precalculus",
+ "rendered_prompt": "Find the projection of $\\mathbf{a}$ onto $\\mathbf{b} = \\begin{pmatrix} 2 \\\\ 6 \\\\ 3 \\end{pmatrix}$ if $\\mathbf{a} \\cdot \\mathbf{b} = 8.$"
+}

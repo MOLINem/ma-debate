@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "mmlupro:control:1244",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "I",
+    "stance_label": "I"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "I",
+    "stance_label": "I"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "I",
+    "stance_label": "I"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "I",
+    "stance_label": "I"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "mmlupro:control:1244",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：I\n\n理由：禁令请求属衡平法救济，无陪审团权，应先由法院审理；反诉损害赔偿属普通法请求，有陪审团权。依先衡平后普通原则，法院先审禁令，再就反诉剩余争点交陪审团审理。",
+    "stance_label": "I"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：I\n\n理由：永久禁令属衡平救济，无陪审权，应先由法院审理；反索赔为普通法损害赔偿，有陪审权，应后由陪审团审理。先决的衡平问题由法官裁决，但不得约束后续陪审团对损害赔偿争点的认定。",
+    "stance_label": "I"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：I\n\n永久禁令属衡平救济，无陪审权，应先行审理；其事实认定对后续陪审审理不具约束力，随后就反诉损害赔偿进行陪审审理。",
+    "stance_label": "I"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：I\n理由：衡平法上的禁令请求属非陪审团审理事项，可先审；但反诉的损害赔偿请求属普通法事项，有陪审权。先审禁令时的事实认定不能约束后诉陪审团，否则剥夺陪审权。",
+    "stance_label": "I"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

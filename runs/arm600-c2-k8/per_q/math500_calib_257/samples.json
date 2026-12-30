@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "math500:calib:257",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：864\n\n理由：1 立方英尺 = 1728 立方英寸，故棱长 \\(a=\\sqrt[3]{1728}=12\\) 英寸。表面积 \\(6a^2=6\\times144=864\\) 平方英寸。",
+  "extracted": "864",
+  "extract": "answer_line",
+  "wtok": 199.0
+ },
+ {
+  "qid": "math500:calib:257",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：864\n\n理由：1立方英尺＝12³＝1728立方英寸，故棱长为12英寸。每个面面积为12²＝144平方英寸，6个面总面积为6×144＝864平方英寸。",
+  "extracted": "864",
+  "extract": "answer_line",
+  "wtok": 187.0
+ },
+ {
+  "qid": "math500:calib:257",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：864\n\n1 立方英尺 = \\(12^3=1728\\) 立方英寸，故棱长为 \\(12\\) 英寸。一个面的面积为 \\(12^2=144\\) 平方英寸，6 个面共 \\(6\\times144=864\\) 平方英寸。",
+  "extracted": "864",
+  "extract": "answer_line",
+  "wtok": 213.0
+ },
+ {
+  "qid": "math500:calib:257",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：864\n\n理由：1 立方英尺 = \\(12^3=1728\\) 立方英寸，所以立方体棱长为 12 英寸。总表面积 \\(=6\\times12^2=6\\times144=864\\) 平方英寸。",
+  "extracted": "864",
+  "extract": "answer_line",
+  "wtok": 199.0
+ },
+ {
+  "qid": "math500:calib:257",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "Let's go step-by-step.\n\n---\n\n**Step 1: Convert volume from cubic feet to cubic inches.**\n\nWe know:  \n\\( 1 \\text{ ft} = 12 \\text{ in} \\)  \nSo:  \n\\( 1 \\text{ ft}^3 = (12)^3 \\text{ in}^3 = 1728 \\text{ in}^3 \\)\n\nThe cube’s volume is \\( 1 \\text{ ft}^3 \\), so in cubic inches it is:\n\n\\[\nV = 1728 \\text{ in}^3\n\\]\n\n---\n\n**Step 2: Find the side length of the cube.**\n\nFor a cube, \\( V = s^3 \\), so:\n\n\\[\ns^3 = 1728\n\\]\n\\[\ns = \\sqrt[3]{1728}\n\\]\n\nSince \\( 12^3 = 1728 \\), we have:\n\n\\[\ns = 12 \\text{ inches}\n\\]\n\n---\n\n**Step 3: Find total surface area.**\n\nA cube has 6 faces, each of area \\( s^2 \\):\n\n\\[\n\\text{Area of one face} = 12^2 = 144 \\text{ in}^2\n\\]\n\\[\n\\text{Total surface area} = 6 \\times 144 = 864 \\text{ in}^2\n\\]\n\n---\n\n**Final answer:**\n\n\\[\n\\boxed{864}\n\\]",
+  "extracted": "864",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:calib:257",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "Alright, let’s go step-by-step.\n\n---\n\n**Step 1: Understand the given information**\n\nWe know:\n\n- Volume of the cube = \\( 1 \\) cubic foot.\n- We want total surface area in **square inches**.\n\nFirst, it's easier to find the cube’s side length in feet, then convert to inches.\n\n---\n\n**Step 2: Find the side length in feet**\n\nVolume of a cube:  \n\\[\nV = s^3\n\\]  \nGiven \\(V = 1\\) cubic foot, we have:  \n\\[\ns^3 = 1\n\\]  \nSo:  \n\\[\ns = 1 \\text{ foot}\n\\]\n\n---\n\n**Step 3: Convert side length to inches**\n\nSince \\(1\\) foot = \\(12\\) inches:  \n\\[\ns = 12 \\text{ inches}\n\\]\n\n---\n\n**Step 4: Find total surface area**\n\nA cube has 6 faces, each a square of side length \\(s\\).  \nArea of one face = \\(s^2 = 12^2 = 144\\) square inches.\n\nTotal surface area:  \n\\[\n6 \\times 144 = 864\n\\]\n\n---\n\n**Step 5: Conclusion**\n\n\\[\n\\boxed{864}\n\\]",
+  "extracted": "864",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:calib:257",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "Alright, let's go step-by-step.\n\n---\n\n**Step 1: Understand the problem**\n\nWe have a cube with volume \\( 1 \\ \\text{cubic foot} \\).  \nWe need to find the total surface area in **square inches**.\n\n---\n\n**Step 2: Find the side length in feet**\n\nVolume of a cube:  \n\\[\nV = s^3\n\\]  \nGiven \\( V = 1 \\ \\text{ft}^3 \\), we have:  \n\\[\ns^3 = 1\n\\]  \nSo:  \n\\[\ns = 1 \\ \\text{ft}\n\\]\n\n---\n\n**Step 3: Convert side length to inches**\n\n1 foot = 12 inches, so:  \n\\[\ns = 12 \\ \\text{inches}\n\\]\n\n---\n\n**Step 4: Surface area of the cube in square inches**\n\nSurface area of a cube:  \n\\[\nA = 6s^2\n\\]  \nSubstitute \\( s = 12 \\):  \n\\[\nA = 6 \\times (12)^2 = 6 \\times 144 = 864\n\\]\n\n---\n\n**Step 5: Conclusion**\n\nThe total surface area is:  \n\\[\n\\boxed{864}\n\\] square inches.",
+  "extracted": "864",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:calib:257",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "Alright, let's go step-by-step.\n\n---\n\nWe have a cube with **volume** \\( 1\\ \\text{ft}^3 \\).\n\n**Step 1: Convert volume to cubic inches**\n\n1 foot = 12 inches, so:\n\n\\[\n1\\ \\text{ft}^3 = (12)^3\\ \\text{in}^3 = 1728\\ \\text{in}^3\n\\]\n\nSo the volume of the cube is \\( 1728\\ \\text{in}^3 \\).\n\n---\n\n**Step 2: Find the side length**\n\nFor a cube, volume \\( V = s^3 \\), where \\( s \\) is the side length.\n\n\\[\ns^3 = 1728\n\\]\n\\[\ns = \\sqrt[3]{1728} = 12\\ \\text{in}\n\\]\n(since \\( 12^3 = 1728 \\), makes sense — indeed, 1 ft = 12 in).\n\n---\n\n**Step 3: Find total surface area**\n\nSurface area of a cube = \\( 6s^2 \\).\n\n\\[\ns^2 = 12^2 = 144\n\\]\n\\[\n\\text{Surface area} = 6 \\times 144 = 864\n\\]\n\n---\n\n**Step 4: Conclusion**\n\n\\[\n\\boxed{864}\n\\] square inches.",
+  "extracted": "864",
+  "extract": "boxed",
+  "wtok": 0.0
+ }
+]

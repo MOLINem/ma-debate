@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:411",
+ "source": "theoremqa",
+ "answer_type": "numeric",
+ "question": "In a group of 1000 people, at least how many people have to share the same birthday?",
+ "choices": null,
+ "gold": "3",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "In a group of 1000 people, at least how many people have to share the same birthday?"
+}

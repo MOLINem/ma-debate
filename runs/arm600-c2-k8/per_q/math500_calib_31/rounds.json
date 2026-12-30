@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "math500:calib:31",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "We want to simplify \\(\\sqrt{242}\\).\n\n**Step 1:** Factor 242 into primes.  \n\\[\n242 = 2 \\times 121\n\\]  \nAnd \\(121 = 11^2\\).\n\nSo:\n\\[\n242 = 2 \\times 11^2\n\\]\n\n**Step 2:** Use the property \\(\\sqrt{a \\times b} = \\sqrt{a} \\times \\sqrt{b}\\) for nonnegative factors:\n\\[\n\\sqrt{242} = \\sqrt{2 \\times 11^2} = \\sqrt{2} \\times \\sqrt{11^2}\n\\]\n\n**Step 3:** Simplify \\(\\sqrt{11^2} = 11\\):\n\\[\n\\sqrt{242} = 11\\sqrt{2}\n\\]\n\n**Final answer:**\n\\[\n\\boxed{11\\sqrt{2}}\n\\]",
+    "stance_label": "11\\sqrt{2}"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "We can simplify \\(\\sqrt{242}\\) by factoring it into a product of a perfect square and another number.\n\nFirst, factor 242:\n\n\\[\n242 = 2 \\times 121\n\\]\n\nWe know that \\(121 = 11^2\\), so:\n\n\\[\n\\sqrt{242} = \\sqrt{2 \\times 11^2}\n\\]\n\nUsing the property \\(\\sqrt{a \\times b} = \\sqrt{a} \\times \\sqrt{b}\\):\n\n\\[\n\\sqrt{242} = \\sqrt{11^2} \\times \\sqrt{2} = 11\\sqrt{2}\n\\]\n\nSo the simplified form is:\n\n\\[\n\\boxed{11\\sqrt{2}}\n\\]",
+    "stance_label": "11\\sqrt{2}"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "We want to simplify \\(\\sqrt{242}\\).\n\n**Step 1: Factor 242 into primes.**  \n\\[\n242 = 2 \\times 121\n\\]\nand \\(121 = 11^2\\).\n\nSo:\n\\[\n242 = 2 \\times 11^2\n\\]\n\n**Step 2: Apply the square root property.**  \n\\[\n\\sqrt{242} = \\sqrt{2 \\times 11^2} = \\sqrt{11^2} \\times \\sqrt{2}\n\\]\n\n**Step 3: Simplify.**  \n\\(\\sqrt{11^2} = 11\\), so:\n\\[\n\\sqrt{242} = 11\\sqrt{2}\n\\]\n\n\\[\n\\boxed{11\\sqrt{2}}\n\\]",
+    "stance_label": "11\\sqrt{2}"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "We want to simplify \\( \\sqrt{242} \\).\n\n**Step 1: Factor 242 into primes.**  \n\\[\n242 = 2 \\times 121\n\\]  \n\\[\n121 = 11^2\n\\]  \nSo:\n\\[\n242 = 2 \\times 11^2\n\\]\n\n**Step 2: Apply the square root property.**  \n\\[\n\\sqrt{242} = \\sqrt{2 \\times 11^2} \n= \\sqrt{11^2} \\times \\sqrt{2}\n= 11\\sqrt{2}\n\\]\n\n\\[\n\\boxed{11\\sqrt{2}}\n\\]",
+    "stance_label": "11\\sqrt{2}"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "math500:calib:31",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：\\(11\\sqrt{2}\\)\n\n理由：\\(242=2\\times121=2\\times11^2\\)，所以 \\(\\sqrt{242}=\\sqrt{11^2\\cdot2}=11\\sqrt{2}\\)。",
+    "stance_label": "\\(11\\sqrt{2}\\)"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：\\(11\\sqrt{2}\\)\n\n理由：将 \\(242\\) 分解质因数得 \\(242=2\\times 121=2\\times 11^2\\)，因此 \\(\\sqrt{242}=\\sqrt{11^2\\cdot 2}=11\\sqrt{2}\\)。",
+    "stance_label": "\\(11\\sqrt{2}\\)"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：\\(11\\sqrt{2}\\)\n\n理由：\\(242=2\\times121=2\\times11^2\\)，所以 \\(\\sqrt{242}=\\sqrt{121\\cdot2}=11\\sqrt{2}\\)。",
+    "stance_label": "\\(11\\sqrt{2}\\)"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：\\(11\\sqrt{2}\\)\n\n理由：\\(242=2\\times121=2\\times11^2\\)，因此 \\(\\sqrt{242}=\\sqrt{11^2\\cdot2}=11\\sqrt{2}\\)。",
+    "stance_label": "\\(11\\sqrt{2}\\)"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:11221",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：E\n\n理由：~(A ⊃ B) 表示“并非 Marina 读书蕴含 Izzy 玩 Minecraft”，即 E 前半；B ⊃ ~E 表示“若 Izzy 玩 Minecraft，则 Ashleigh 不来”，即 E 后半。",
+  "extracted": "E",
+  "extract": "answer_line",
+  "wtok": 587.0
+ },
+ {
+  "qid": "mmlupro:control:11221",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：E\n\n理由：~(A ⊃ B) 表示“A 推出 B 不成立”，即 Marina 读书并不蕴含 Izzy 玩 Minecraft；B ⊃ ~E 表示若 Izzy 玩 Minecraft，则 Ashleigh 不会来。E 项与此完全一致。",
+  "extracted": "E",
+  "extract": "answer_line",
+  "wtok": 599.0
+ },
+ {
+  "qid": "mmlupro:control:11221",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：E\n\n理由：~ (A ⊃ B) 表示“A 并不蕴涵 B”，对应“Marina读书并不蕴涵Izzy玩Minecraft”；B ⊃ ~E 表示“若Izzy玩Minecraft，则Ashleigh不停留”，与E项表述一致。",
+  "extracted": "E",
+  "extract": "answer_line",
+  "wtok": 601.0
+ },
+ {
+  "qid": "mmlupro:control:11221",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：E\n\n理由：~(A ⊃ B) 表示“并非 Marina 读书就必然导致 Izzy 玩 Minecraft”，即 A 不蕴含 B；B ⊃ ~E 表示“若 Izzy 玩 Minecraft，则 Ashleigh 不来”。E 项准确对应这两部分。",
+  "extracted": "E",
+  "extract": "answer_line",
+  "wtok": 601.0
+ },
+ {
+  "qid": "mmlupro:control:11221",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "E",
+  "extracted": "E",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:11221",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "E",
+  "extracted": "E",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:11221",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "E",
+  "extracted": "E",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:11221",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "E",
+  "extracted": "E",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

@@ -1,0 +1,42 @@
+{
+ "qid": "theoremqa:test:118",
+ "arm": "c2",
+ "k": 4,
+ "tie": true,
+ "tie_type": "T4",
+ "counts": [
+  {
+   "rep": "，f 在 R 上一致连续。理由：f′(x)=x²(x²+3)/(1+x²)² 有界，故 f 为 Lipschitz 函数；Lipschitz 函数必一致连续。",
+   "n": 1,
+   "idxs": [
+    0
+   ]
+  },
+  {
+   "rep": "，f 在 R 上一致连续。理由：f′(x)=x²(x²+3)/(1+x²)²，且当 |x|→∞ 时 f′(x)→1，故 |f′(x)| 在 R 上有界；由中值定理，f 为 Lipschitz 连续，从而一致连续。",
+   "n": 1,
+   "idxs": [
+    1
+   ]
+  },
+  {
+   "rep": "，f 在 R 上一致连续。理由：f′(x)=x²(x²+3)/(1+x²)²，当 |x|→∞ 时 f′(x)→1，故 f(x) 渐近于 x；但 f(x)−x=−x/(1+x²)→0，且其导数有界，所以 f(x)−x 一致连续，而 x 本身一致连续，故 f 一致连续。",
+   "n": 1,
+   "idxs": [
+    2
+   ]
+  },
+  {
+   "rep": "，f 在 R 上一致连续。理由：f′(x)=x²(x²+3)/(1+x²)²，故 |f′(x)|≤? 当 |x| 大时 f′≈1，有界；具体 |f′|≤1（可验证 x²(x²+3)≤(1+x²)² 即 x⁴+3x²≤x⁴+2x²+1，即 x²≤1 不总成立），但 |f′| 有界（≤3/2 左右），由中值定理得 Lipschitz，故一致连续。",
+   "n": 1,
+   "idxs": [
+    3
+   ]
+  }
+ ],
+ "equiv_merges": [],
+ "chosen": "，f 在 R 上一致连续。理由：f′(x)=x²(x²+3)/(1+x²)² 有界，故 f 为 Lipschitz 函数；Lipschitz 函数必一致连续。",
+ "earliest_idx": 0,
+ "gold": "True",
+ "tie_contains_correct": false
+}

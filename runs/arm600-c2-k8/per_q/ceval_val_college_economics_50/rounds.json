@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "ceval:val:college_economics:50",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "B",
+    "stance_label": "B"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "B",
+    "stance_label": "B"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "B",
+    "stance_label": "B"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "B",
+    "stance_label": "B"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "ceval:val:college_economics:50",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：B\n\n理由：CAPM：E(R)=6%+1.8×(10%−6%)=6%+7.2%=13.2%，即0.132。",
+    "stance_label": "B"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：B\n理由：CAPM预期报酬率=无风险利率+β×(市场报酬率−无风险利率)=6%+1.8×(10%−6%)=6%+7.2%=13.2%，即0.132。",
+    "stance_label": "B"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：B\n理由：CAPM：E(R)=Rf+β×(Rm−Rf)=6%+1.8×(10%−6%)=6%+7.2%=13.2%，即0.132。",
+    "stance_label": "B"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：B\n理由：CAPM：E(R)=6%+1.8×(10%−6%)=6%+7.2%=13.2%，即0.132。",
+    "stance_label": "B"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

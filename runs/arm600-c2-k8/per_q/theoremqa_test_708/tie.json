@@ -1,0 +1,42 @@
+{
+ "qid": "theoremqa:test:708",
+ "arm": "c2",
+ "k": 4,
+ "tie": true,
+ "tie_type": "T4",
+ "counts": [
+  {
+   "rep": "约 1.5546 bits。",
+   "n": 1,
+   "idxs": [
+    0
+   ]
+  },
+  {
+   "rep": "熵率约为 **1.5546 bits/步",
+   "n": 1,
+   "idxs": [
+    1
+   ]
+  },
+  {
+   "rep": "约 1.565 比特。",
+   "n": 1,
+   "idxs": [
+    2
+   ]
+  },
+  {
+   "rep": "约 1.640 比特/步。",
+   "n": 1,
+   "idxs": [
+    3
+   ]
+  }
+ ],
+ "equiv_merges": [],
+ "chosen": "约 1.5546 bits。",
+ "earliest_idx": 0,
+ "gold": "2.03",
+ "tie_contains_correct": false
+}

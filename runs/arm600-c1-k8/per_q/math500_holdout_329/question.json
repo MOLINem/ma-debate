@@ -1,0 +1,10 @@
+{
+ "qid": "math500:holdout:329",
+ "source": "math500",
+ "answer_type": "numeric",
+ "question": "A bicycle is traveling at 20 feet per minute. What is the bicycle's speed expressed in inches per second?",
+ "choices": null,
+ "gold": "4",
+ "surface_domain": "prealgebra",
+ "rendered_prompt": "A bicycle is traveling at 20 feet per minute. What is the bicycle's speed expressed in inches per second?"
+}

@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:2668",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：E\n理由：描述统计用集中趋势、离散程度等概括数据；推断统计据样本推断总体、检验假设并作结论。",
+  "extracted": "E",
+  "extract": "answer_line",
+  "wtok": 370.0
+ },
+ {
+  "qid": "mmlupro:control:2668",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：E\n理由：描述统计用均值、离散度等概括样本数据；推断统计据样本推断总体、检验假设并得出结论。E准确区分二者用途。",
+  "extracted": "E",
+  "extract": "answer_line",
+  "wtok": 380.0
+ },
+ {
+  "qid": "mmlupro:control:2668",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：E  \n理由：描述统计用于概括和呈现数据（如集中趋势、离散程度）；推断统计基于样本数据推断总体、检验假设并得出结论。",
+  "extracted": "E",
+  "extract": "answer_line",
+  "wtok": 376.0
+ },
+ {
+  "qid": "mmlupro:control:2668",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：E\n理由：描述统计用集中趋势、离散程度等概括数据；推断统计据样本数据推断总体、作结论并检验假设。",
+  "extracted": "E",
+  "extract": "answer_line",
+  "wtok": 372.0
+ },
+ {
+  "qid": "mmlupro:control:2668",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "E",
+  "extracted": "E",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:2668",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "E",
+  "extracted": "E",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:2668",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "E",
+  "extracted": "E",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:2668",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "E",
+  "extracted": "E",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:736",
+ "source": "theoremqa",
+ "answer_type": "numeric",
+ "question": "Suppose the graph of a polynomial f(t) = a + bt + ct^2 passes through points (1, -1), (2, 3), and (3, 13). What is f(-1)?",
+ "choices": null,
+ "gold": "9",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "Suppose the graph of a polynomial f(t) = a + bt + ct^2 passes through points (1, -1), (2, 3), and (3, 13). What is f(-1)?"
+}

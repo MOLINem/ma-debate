@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:666",
+ "source": "theoremqa",
+ "answer_type": "numeric",
+ "question": "Passing to polar coordinates, calculate the double integral $\\iint_S ydxdy$ with $y$ > 0, where S is a semicircle of a diameter 1 with center at point C(1/2, 0) above the X axis.",
+ "choices": null,
+ "gold": "0.0833",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "Passing to polar coordinates, calculate the double integral $\\iint_S ydxdy$ with $y$ > 0, where S is a semicircle of a diameter 1 with center at point C(1/2, 0) above the X axis."
+}

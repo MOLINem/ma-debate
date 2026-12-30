@@ -1,0 +1,21 @@
+{
+ "qid": "mmlupro:control:4572",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "At 25°C, sucrose and water form an ideal solution and the solu-bility of sucrose in the water is 6.2molal. Calculate the heat of fusion of sucrose given that its molecular weight is 342, melting point is 200°C and the heat of fusion of water is 1400 cal/mole.",
+ "choices": [
+  "3650 cal = 3.65 kcal",
+  "3750 cal = 3.75 kcal",
+  "4000 cal = 4.0 kcal",
+  "4100 cal = 4.1 kcal",
+  "3200 cal = 3.2 kcal",
+  "3900 cal = 3.9 kcal",
+  "3500 cal = 3.5 kcal",
+  "3800 cal = 3.8 kcal",
+  "3000 cal = 3.0 kcal",
+  "3400 cal = 3.4 kcal"
+ ],
+ "gold": "A",
+ "surface_domain": "chemistry",
+ "rendered_prompt": "At 25°C, sucrose and water form an ideal solution and the solu-bility of sucrose in the water is 6.2molal. Calculate the heat of fusion of sucrose given that its molecular weight is 342, melting point is 200°C and the heat of fusion of water is 1400 cal/mole.\n\n选项：\nA. 3650 cal = 3.65 kcal\nB. 3750 cal = 3.75 kcal\nC. 4000 cal = 4.0 kcal\nD. 4100 cal = 4.1 kcal\nE. 3200 cal = 3.2 kcal\nF. 3900 cal = 3.9 kcal\nG. 3500 cal = 3.5 kcal\nH. 3800 cal = 3.8 kcal\nI. 3000 cal = 3.0 kcal\nJ. 3400 cal = 3.4 kcal\n\n只回答选项字母，不要输出选项内容。"
+}

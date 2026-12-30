@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:3803",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：A\n\n理由：ρ = zM/(N_A a³)。取 M(Ca)=40.08 g/mol，z=4（FCC 实际含4个原子），a=3.48×10⁻¹⁰ m，得 ρ≈4.74×10³ kg/m³，对应 A。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 416.0
+ },
+ {
+  "qid": "mmlupro:control:3803",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：A\n\n理由：ρ = zM/(N_A a³)。取 z=4（FCC 每胞 4 个原子）、M=40.08 g/mol、a=3.48×10⁻¹⁰ m，得 a³≈4.21×10⁻²⁹ m³，ρ≈(4×40.08×10⁻³)/(6.022×10²³×4.21×10⁻²⁹)≈4.74×10³ kg/m³，对应 A。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 506.0
+ },
+ {
+  "qid": "mmlupro:control:3803",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：A\n\n密度 ρ = zM/(N_A a³)。钙摩尔质量约 40.08 g/mol，z=3，a=3.48 Å=3.48×10⁻¹⁰ m。代入得 ρ≈4.74×10³ kg/m³，对应选项 A。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 410.0
+ },
+ {
+  "qid": "mmlupro:control:3803",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：A\n\n理由：FCC 中 z=4，而非题给的 3。密度 ρ = z·M/(N_A·a³) = 4×40.08/(6.022×10²³×(3.48×10⁻¹⁰)³) ≈ 4.74×10³ kg/m³，对应 A。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 430.0
+ },
+ {
+  "qid": "mmlupro:control:3803",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:3803",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:3803",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:3803",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

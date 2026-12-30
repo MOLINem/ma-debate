@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:teacher_qualification:8",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "“小型分散，便于开展多种多样的活动，满足学生不同的兴趣、爱好，发展学生的才能，使学生得到更多的学习和锻炼的机会。”这种课外活动的形式是____。",
+ "choices": [
+  "科技活动",
+  "学科活动",
+  "个人活动",
+  "小组活动"
+ ],
+ "gold": "D",
+ "surface_domain": "teacher_qualification",
+ "rendered_prompt": "“小型分散，便于开展多种多样的活动，满足学生不同的兴趣、爱好，发展学生的才能，使学生得到更多的学习和锻炼的机会。”这种课外活动的形式是____。\n\n选项：\nA. 科技活动\nB. 学科活动\nC. 个人活动\nD. 小组活动\n\n只回答选项字母，不要输出选项内容。"
+}

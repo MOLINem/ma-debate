@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "mmlupro:control:3843",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "G",
+    "stance_label": "G"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "I",
+    "stance_label": "I"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "G",
+    "stance_label": "G"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "G",
+    "stance_label": "G"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "mmlupro:control:3843",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：G\n\n理由：每毫升酒质量 1.11 g，含乙酸 1.11×0.0066=0.007326 g；摩尔数 0.007326/60=1.221×10^-4 mol，即每升 1.221×10^-4×1000=0.1221 mol/L。乙酸为一元酸，故形式浓度约 1.2×10^-3 F，选 G。",
+    "stance_label": "G"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：G\n\n理由：取 100 g 酒液，含乙酸 0.66 g，即 0.66/60 = 0.011 mol；体积 = 100/1.11 = 90.09 mL = 0.09009 L；形式浓度 = 0.011/0.09009 ≈ 0.122 mol/L ≈ 1.2×10⁻³ F（按题意量级），选 G。",
+    "stance_label": "G"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：H\n\n理由：1 L 酒质量=1110 g，乙酸质量=1110×0.66%=7.326 g，物质的量=7.326/60≈0.1221 mol，故 formality≈0.122 F=1.2×10^-1？换算为 1.2×10^-1 F 不符。重算：0.66%×1110=7.33 g，/60=0.122 mol/L，即 1.2×10^-1 F，选项无；若按 0.066 计得 1.2×10^-3 F，选 G。",
+    "stance_label": "H"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：G\n\n理由：1 L 酒质量 = 1.11×1000 = 1110 g，醋酸质量 = 1110×0.0066 = 7.326 g；物质的量 = 7.326/60 = 0.1221 mol，即 0.122 F ≈ 1.2×10^-1？按体积摩尔浓度计算为 0.122 mol/L，即 1.22×10^-1 F，与选项不符；若按 0.66% 换算得 1.2×10^-1，最接近 G（1.2×10^-3）的数量级差异需注意，但选项中对应值为 G。",
+    "stance_label": "G"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

@@ -1,0 +1,21 @@
+{
+ "qid": "mmlupro:control:2543",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "What are the most important sampling statistics? What distributionsdo they belong to?",
+ "choices": [
+  "The most important sampling statistics are the percentile and the interquartile range. They belong to the normal distribution and the exponential distribution respectively.",
+  "The most important sampling statistics are the median and the standard deviation. They belong to the normal distribution and the binomial distribution respectively.",
+  "The most important sampling statistics are the sample mode and the sample skewness. They belong to the uniform distribution and the beta distribution respectively.",
+  "The most important sampling statistics are the sample proportion and the sample standard error. They belong to the binomial distribution and the normal distribution respectively.",
+  "The most important sampling statistics are the sample range and the sample mean deviation. They belong to the Poisson distribution and the normal distribution respectively.",
+  "The most important sampling statistics are the sample kurtosis and the sample correlation coefficient. They belong to the normal distribution and the Fisher distribution respectively.",
+  "The most important sampling statistics are the mode and the range. They belong to the normal distribution and the Poisson distribution respectively.",
+  "The most important sampling statistics are the sample mean and the sample variance. They belong to the normal distribution and the Chi-Square distribution respectively.",
+  "The most important sampling statistics are the sample quartiles and the sample covariance. They belong to the normal distribution and the F distribution respectively.",
+  "The most important sampling statistics are the coefficient of variation and the sample median. They belong to the exponential distribution and the normal distribution respectively."
+ ],
+ "gold": "H",
+ "surface_domain": "psychology",
+ "rendered_prompt": "What are the most important sampling statistics? What distributionsdo they belong to?\n\n选项：\nA. The most important sampling statistics are the percentile and the interquartile range. They belong to the normal distribution and the exponential distribution respectively.\nB. The most important sampling statistics are the median and the standard deviation. They belong to the normal distribution and the binomial distribution respectively.\nC. The most important sampling statistics are the sample mode and the sample skewness. They belong to the uniform distribution and the beta distribution respectively.\nD. The most important sampling statistics are the sample proportion and the sample standard error. They belong to the binomial distribution and the normal distribution respectively.\nE. The most important sampling statistics are the sample range and the sample mean deviation. They belong to the Poisson distribution and the normal distribution respectively.\nF. The most important sampling statistics are the sample kurtosis and the sample correlation coefficient. They belong to the normal distribution and the Fisher distribution respectively.\nG. The most important sampling statistics are the mode and the range. They belong to the normal distribution and the Poisson distribution respectively.\nH. The most important sampling statistics are the sample mean and the sample variance. They belong to the normal distribution and the Chi-Square distribution respectively.\nI. The most important sampling statistics are the sample quartiles and the sample covariance. They belong to the normal distribution and the F distribution respectively.\nJ. The most important sampling statistics are the coefficient of variation and the sample median. They belong to the exponential distribution and the normal distribution respectively.\n\n只回答选项字母，不要输出选项内容。"
+}

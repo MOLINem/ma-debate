@@ -1,0 +1,18 @@
+{
+ "qid": "mmlupro:control:6967",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "Which of the following will shift the demand curve for the Mexican peso to the left?",
+ "choices": [
+  "An increase in the international demand for Mexican-made textiles",
+  "Speculation that the peso will increase in value",
+  "A decrease in the international demand for Mexican-made textiles",
+  "An increase in the international demand for Mexican tourism",
+  "A stable rate of inflation in Mexico relative to other countries",
+  "A lower rate of inflation in Mexico relative to other countries",
+  "An increase in interest rates in Mexico relative to other countries"
+ ],
+ "gold": "C",
+ "surface_domain": "economics",
+ "rendered_prompt": "Which of the following will shift the demand curve for the Mexican peso to the left?\n\n选项：\nA. An increase in the international demand for Mexican-made textiles\nB. Speculation that the peso will increase in value\nC. A decrease in the international demand for Mexican-made textiles\nD. An increase in the international demand for Mexican tourism\nE. A stable rate of inflation in Mexico relative to other countries\nF. A lower rate of inflation in Mexico relative to other countries\nG. An increase in interest rates in Mexico relative to other countries\n\n只回答选项字母，不要输出选项内容。"
+}

@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "mmlupro:control:5424",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "D",
+    "stance_label": "D"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "D",
+    "stance_label": "D"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "D",
+    "stance_label": "D"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "D",
+    "stance_label": "D"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "mmlupro:control:5424",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：D\n\n韦伯最低成本区位论认为，运输成本是决定工业区位的最重要因素，企业倾向于布局在运输成本最低处；劳动力与集聚因素只在其节约超过运输成本增量时才改变区位。",
+    "stance_label": "D"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：D\n阿尔弗雷德·韦伯的工业区位论以最小成本为核心，认为运输成本是最重要的区位因素，其次才是劳动力成本和集聚因素。",
+    "stance_label": "D"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：D\n韦伯最低成本区位论认为，运输成本是决定工业区位的最重要因素，企业倾向于选择运输成本最小的地点；劳动力与集聚因素只是在此基础上可能引起区位偏离的次要因素。",
+    "stance_label": "D"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：D\n韦伯最小成本理论认为，工业区位首先由运输成本决定，企业倾向布局在运费最低点；劳动力与集聚因素只是可能使区位偏离运输最优点的次要修正因素。",
+    "stance_label": "D"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

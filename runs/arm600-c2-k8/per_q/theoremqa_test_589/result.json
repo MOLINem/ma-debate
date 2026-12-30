@@ -1,0 +1,23 @@
+{
+ "qid": "theoremqa:test:589",
+ "arm": "c2",
+ "answer_type": "numeric",
+ "final_answer": "54 N，方向指向 \\(q_2\\)（即从 \\(q_1\\) 指向 \\(q_2\\)）。",
+ "correct": null,
+ "reason": "numeric|prose_math",
+ "tie": false,
+ "tie_type": null,
+ "calls_n": 8,
+ "wtok": 7078.0,
+ "budget_k": 8,
+ "B": 3520.0,
+ "rel_gap": 1.0107954545454545,
+ "equal_cost_quality": "reference",
+ "first_round_agreement": false,
+ "rounds_n": 2,
+ "over_budget": true,
+ "ref_wtok": 3520.0,
+ "n_samples": 8,
+ "cost_usd_total": 0.0009909200000000002,
+ "ts": "2026-12-28T14:13:35Z"
+}

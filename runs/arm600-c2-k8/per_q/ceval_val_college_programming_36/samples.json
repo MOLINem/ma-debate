@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:college_programming:36",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：A\n顺序表按位置随机存取为O(1)，取第1个元素及其前趋可直接下标访问；单链表、双链表、循环链表均需从头遍历，时间更长。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 223.0
+ },
+ {
+  "qid": "ceval:val:college_programming:36",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：A\n顺序表按下标可直接随机访问第1个元素及其前趋，时间均为O(1)；链表需从头遍历，效率低。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 203.0
+ },
+ {
+  "qid": "ceval:val:college_programming:36",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：A\n\n顺序表取第1个元素及前趋可直接按下标访问，时间复杂度O(1)；链表需从头遍历，效率低。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 201.0
+ },
+ {
+  "qid": "ceval:val:college_programming:36",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：A\n顺序表按下标可直接访问第1个元素，且其前趋可按相邻位置直接取得，均为O(1)；链表取前趋和首元素需遍历或依赖指针，最省时间的是顺序表。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 237.0
+ },
+ {
+  "qid": "ceval:val:college_programming:36",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:college_programming:36",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:college_programming:36",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:college_programming:36",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

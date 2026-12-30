@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:616",
+ "source": "theoremqa",
+ "answer_type": "choice",
+ "question": "Is 10 a quadratic residue modulo 19? Use Gauss's Lemma to answer it.",
+ "choices": null,
+ "gold": "False",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "Is 10 a quadratic residue modulo 19? Use Gauss's Lemma to answer it."
+}

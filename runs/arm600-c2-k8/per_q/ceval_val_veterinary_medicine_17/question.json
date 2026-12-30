@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:veterinary_medicine:17",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "转录是指____",
+ "choices": [
+  "DNA的自我复制过程",
+  "RNA的自我复制过程",
+  "以DNA为模板合成RNA的过程",
+  "以RNA为模板合成DNA的过程"
+ ],
+ "gold": "C",
+ "surface_domain": "veterinary_medicine",
+ "rendered_prompt": "转录是指____\n\n选项：\nA. DNA的自我复制过程\nB. RNA的自我复制过程\nC. 以DNA为模板合成RNA的过程\nD. 以RNA为模板合成DNA的过程\n\n只回答选项字母，不要输出选项内容。"
+}

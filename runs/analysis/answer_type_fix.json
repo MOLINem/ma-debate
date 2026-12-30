@@ -1,0 +1,472 @@
+{
+ "anomalous_n": 27,
+ "qids": [
+  "theoremqa:test:108",
+  "theoremqa:test:118",
+  "theoremqa:test:162",
+  "theoremqa:test:18",
+  "theoremqa:test:206",
+  "theoremqa:test:224",
+  "theoremqa:test:257",
+  "theoremqa:test:285",
+  "theoremqa:test:294",
+  "theoremqa:test:384",
+  "theoremqa:test:436",
+  "theoremqa:test:526",
+  "theoremqa:test:527",
+  "theoremqa:test:55",
+  "theoremqa:test:574",
+  "theoremqa:test:578",
+  "theoremqa:test:582",
+  "theoremqa:test:609",
+  "theoremqa:test:616",
+  "theoremqa:test:67",
+  "theoremqa:test:673",
+  "theoremqa:test:688",
+  "theoremqa:test:697",
+  "theoremqa:test:705",
+  "theoremqa:test:83",
+  "theoremqa:test:93",
+  "theoremqa:test:95"
+ ],
+ "tiers": {
+  "c1": {
+   "n": 27,
+   "before_ok": 0,
+   "before_none": 27,
+   "after_ok": 11,
+   "changed": [
+    {
+     "qid": "theoremqa:test:118",
+     "old": null,
+     "new": true,
+     "pred": "True",
+     "reason": "text|equal"
+    },
+    {
+     "qid": "theoremqa:test:162",
+     "old": null,
+     "new": true,
+     "pred": "True",
+     "reason": "text|equal"
+    },
+    {
+     "qid": "theoremqa:test:18",
+     "old": null,
+     "new": true,
+     "pred": "True",
+     "reason": "text|equal"
+    },
+    {
+     "qid": "theoremqa:test:285",
+     "old": null,
+     "new": true,
+     "pred": "True",
+     "reason": "text|equal"
+    },
+    {
+     "qid": "theoremqa:test:294",
+     "old": null,
+     "new": true,
+     "pred": "False",
+     "reason": "text|equal"
+    },
+    {
+     "qid": "theoremqa:test:384",
+     "old": null,
+     "new": true,
+     "pred": "True",
+     "reason": "text|equal"
+    },
+    {
+     "qid": "theoremqa:test:526",
+     "old": null,
+     "new": true,
+     "pred": "True",
+     "reason": "text|equal"
+    },
+    {
+     "qid": "theoremqa:test:578",
+     "old": null,
+     "new": true,
+     "pred": "False",
+     "reason": "text|equal"
+    },
+    {
+     "qid": "theoremqa:test:616",
+     "old": null,
+     "new": true,
+     "pred": "False",
+     "reason": "text|equal"
+    },
+    {
+     "qid": "theoremqa:test:688",
+     "old": null,
+     "new": true,
+     "pred": "False",
+     "reason": "text|equal"
+    },
+    {
+     "qid": "theoremqa:test:83",
+     "old": null,
+     "new": true,
+     "pred": "True",
+     "reason": "text|equal"
+    }
+   ]
+  },
+  "c2": {
+   "n": 9,
+   "before_ok": 0,
+   "before_none": 9,
+   "after_ok": 2,
+   "changed": [
+    {
+     "qid": "theoremqa:test:257",
+     "old": null,
+     "new": true,
+     "pred": "True",
+     "reason": "text|equal"
+    },
+    {
+     "qid": "theoremqa:test:294",
+     "old": null,
+     "new": true,
+     "pred": "False",
+     "reason": "text|equal"
+    }
+   ]
+  },
+  "4b": {
+   "n": 27,
+   "before_ok": 0,
+   "before_none": 27,
+   "after_ok": 18,
+   "changed": [
+    {
+     "qid": "theoremqa:test:108",
+     "old": null,
+     "new": true,
+     "pred": "False",
+     "reason": "text|equal"
+    },
+    {
+     "qid": "theoremqa:test:162",
+     "old": null,
+     "new": true,
+     "pred": "True",
+     "reason": "text|equal"
+    },
+    {
+     "qid": "theoremqa:test:206",
+     "old": null,
+     "new": true,
+     "pred": "True",
+     "reason": "text|equal"
+    },
+    {
+     "qid": "theoremqa:test:257",
+     "old": null,
+     "new": true,
+     "pred": "True",
+     "reason": "text|equal"
+    },
+    {
+     "qid": "theoremqa:test:285",
+     "old": null,
+     "new": true,
+     "pred": "True",
+     "reason": "text|equal"
+    },
+    {
+     "qid": "theoremqa:test:384",
+     "old": null,
+     "new": true,
+     "pred": "True",
+     "reason": "text|equal"
+    },
+    {
+     "qid": "theoremqa:test:526",
+     "old": null,
+     "new": true,
+     "pred": "True",
+     "reason": "text|equal"
+    },
+    {
+     "qid": "theoremqa:test:527",
+     "old": null,
+     "new": true,
+     "pred": "True",
+     "reason": "text|equal"
+    },
+    {
+     "qid": "theoremqa:test:55",
+     "old": null,
+     "new": true,
+     "pred": "False",
+     "reason": "text|equal"
+    },
+    {
+     "qid": "theoremqa:test:574",
+     "old": null,
+     "new": true,
+     "pred": "True",
+     "reason": "text|equal"
+    },
+    {
+     "qid": "theoremqa:test:578",
+     "old": null,
+     "new": true,
+     "pred": "False",
+     "reason": "text|equal"
+    },
+    {
+     "qid": "theoremqa:test:609",
+     "old": null,
+     "new": true,
+     "pred": "True",
+     "reason": "text|equal"
+    },
+    {
+     "qid": "theoremqa:test:67",
+     "old": null,
+     "new": true,
+     "pred": "True",
+     "reason": "text|equal"
+    },
+    {
+     "qid": "theoremqa:test:673",
+     "old": null,
+     "new": true,
+     "pred": "True",
+     "reason": "text|equal"
+    },
+    {
+     "qid": "theoremqa:test:688",
+     "old": null,
+     "new": true,
+     "pred": "False",
+     "reason": "text|equal"
+    },
+    {
+     "qid": "theoremqa:test:705",
+     "old": null,
+     "new": true,
+     "pred": "True",
+     "reason": "text|equal"
+    },
+    {
+     "qid": "theoremqa:test:83",
+     "old": null,
+     "new": true,
+     "pred": "True",
+     "reason": "text|equal"
+    },
+    {
+     "qid": "theoremqa:test:93",
+     "old": null,
+     "new": true,
+     "pred": "False",
+     "reason": "text|equal"
+    }
+   ]
+  },
+  "35b": {
+   "n": 0,
+   "before_ok": 0,
+   "before_none": 0,
+   "after_ok": 0,
+   "changed": []
+  },
+  "tianxi": {
+   "n": 27,
+   "before_ok": 0,
+   "before_none": 27,
+   "after_ok": 26,
+   "changed": [
+    {
+     "qid": "theoremqa:test:108",
+     "old": null,
+     "new": true,
+     "pred": "False",
+     "reason": "text|equal"
+    },
+    {
+     "qid": "theoremqa:test:118",
+     "old": null,
+     "new": true,
+     "pred": "True",
+     "reason": "text|equal"
+    },
+    {
+     "qid": "theoremqa:test:162",
+     "old": null,
+     "new": true,
+     "pred": "True",
+     "reason": "text|equal"
+    },
+    {
+     "qid": "theoremqa:test:18",
+     "old": null,
+     "new": true,
+     "pred": "True",
+     "reason": "text|equal"
+    },
+    {
+     "qid": "theoremqa:test:206",
+     "old": null,
+     "new": true,
+     "pred": "True",
+     "reason": "text|equal"
+    },
+    {
+     "qid": "theoremqa:test:257",
+     "old": null,
+     "new": true,
+     "pred": "True",
+     "reason": "text|equal"
+    },
+    {
+     "qid": "theoremqa:test:285",
+     "old": null,
+     "new": true,
+     "pred": "True",
+     "reason": "text|equal"
+    },
+    {
+     "qid": "theoremqa:test:294",
+     "old": null,
+     "new": true,
+     "pred": "False",
+     "reason": "text|equal"
+    },
+    {
+     "qid": "theoremqa:test:384",
+     "old": null,
+     "new": true,
+     "pred": "True",
+     "reason": "text|equal"
+    },
+    {
+     "qid": "theoremqa:test:436",
+     "old": null,
+     "new": true,
+     "pred": "True",
+     "reason": "text|equal"
+    },
+    {
+     "qid": "theoremqa:test:526",
+     "old": null,
+     "new": true,
+     "pred": "True",
+     "reason": "text|equal"
+    },
+    {
+     "qid": "theoremqa:test:527",
+     "old": null,
+     "new": true,
+     "pred": "True",
+     "reason": "text|equal"
+    },
+    {
+     "qid": "theoremqa:test:55",
+     "old": null,
+     "new": true,
+     "pred": "False",
+     "reason": "text|equal"
+    },
+    {
+     "qid": "theoremqa:test:574",
+     "old": null,
+     "new": true,
+     "pred": "True",
+     "reason": "text|equal"
+    },
+    {
+     "qid": "theoremqa:test:578",
+     "old": null,
+     "new": true,
+     "pred": "False",
+     "reason": "text|equal"
+    },
+    {
+     "qid": "theoremqa:test:582",
+     "old": null,
+     "new": true,
+     "pred": "True",
+     "reason": "text|equal"
+    },
+    {
+     "qid": "theoremqa:test:609",
+     "old": null,
+     "new": true,
+     "pred": "True",
+     "reason": "text|equal"
+    },
+    {
+     "qid": "theoremqa:test:616",
+     "old": null,
+     "new": true,
+     "pred": "False",
+     "reason": "text|equal"
+    },
+    {
+     "qid": "theoremqa:test:67",
+     "old": null,
+     "new": true,
+     "pred": "True",
+     "reason": "text|equal"
+    },
+    {
+     "qid": "theoremqa:test:673",
+     "old": null,
+     "new": true,
+     "pred": "True",
+     "reason": "text|equal"
+    },
+    {
+     "qid": "theoremqa:test:688",
+     "old": null,
+     "new": true,
+     "pred": "False",
+     "reason": "text|equal"
+    },
+    {
+     "qid": "theoremqa:test:697",
+     "old": null,
+     "new": true,
+     "pred": "True",
+     "reason": "text|equal"
+    },
+    {
+     "qid": "theoremqa:test:705",
+     "old": null,
+     "new": true,
+     "pred": "True",
+     "reason": "text|equal"
+    },
+    {
+     "qid": "theoremqa:test:83",
+     "old": null,
+     "new": true,
+     "pred": "True",
+     "reason": "text|equal"
+    },
+    {
+     "qid": "theoremqa:test:93",
+     "old": null,
+     "new": true,
+     "pred": "False",
+     "reason": "text|equal"
+    },
+    {
+     "qid": "theoremqa:test:95",
+     "old": null,
+     "new": true,
+     "pred": "True",
+     "reason": "text|equal"
+    }
+   ]
+  }
+ }
+}

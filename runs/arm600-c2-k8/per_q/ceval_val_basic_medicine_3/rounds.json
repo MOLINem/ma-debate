@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "ceval:val:basic_medicine:3",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "D",
+    "stance_label": "D"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "B",
+    "stance_label": "B"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "D",
+    "stance_label": "D"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "D",
+    "stance_label": "D"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "ceval:val:basic_medicine:3",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：B\n肺梗死形成需先有肺动脉阻塞，而梗死发生的关键条件是局部严重淤血，使侧支循环不足以代偿；单纯动脉阻塞在肺循环正常时多不形成梗死。",
+    "stance_label": "B"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：D\n肺梗死形成的先决条件是肺循环侧支循环不充分（如左心衰竭致肺淤血），使肺动脉分支阻塞后局部肺组织缺血坏死；单纯肺动脉阻塞多不引起梗死。",
+    "stance_label": "D"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：D\n肺梗死形成的先决条件是侧支循环不充分，因为肺有肺动脉和支气管动脉双重血供，若侧支循环良好，即使肺动脉阻塞也不易发生梗死。",
+    "stance_label": "D"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：D\n\n肺梗死多发生于已有严重肺淤血时，但决定梗死形成的关键先决条件是侧支循环不充分（肺有肺动脉和支气管动脉双重供血，吻合支不足才易梗死）；单纯组织疏松或蛋白含量高并非先决条件。",
+    "stance_label": "D"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

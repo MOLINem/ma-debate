@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:physician:44",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：B\n\n1981年第一次全国医学伦理道德学术讨论会确立的医德基本原则包括“救死扶伤”“实行社会主义人道主义”“全心全意为人民服务”，故应选“以上都是”。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 218.0
+ },
+ {
+  "qid": "ceval:val:physician:44",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：B\n1981年第一次全国医学伦理道德学术讨论会确立的医德基本原则包括“救死扶伤、防病治病，实行社会主义人道主义，全心全意为人民服务”，故应选“以上都是”。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 226.0
+ },
+ {
+  "qid": "ceval:val:physician:44",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：B\n1981年第一次全国医学伦理道德学术讨论会确立的医德基本原则包括“救死扶伤”“实行社会主义人道主义”“全心全意为人民服务”，故应选“以上都是”。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 218.0
+ },
+ {
+  "qid": "ceval:val:physician:44",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：B\n1981年第一次全国医学伦理道德学术讨论会确立的医德基本原则包括“救死扶伤、实行社会主义人道主义、全心全意为人民服务”，故应选“以上都是”。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 218.0
+ },
+ {
+  "qid": "ceval:val:physician:44",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:physician:44",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:physician:44",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:physician:44",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

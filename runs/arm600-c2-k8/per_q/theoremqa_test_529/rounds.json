@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "theoremqa:test:529",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "0",
+    "stance_label": "0"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "0",
+    "stance_label": "0"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "0",
+    "stance_label": "0"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "Let's reason through the problem.\n\nWe want a **holomorphic function** \\( f \\) on the open unit disk \\( B(0,1) \\) whose image is the entire complex plane \\( \\mathbb{C} \\).\n\n---\n\n### Key facts:\n\n1. **Open mapping theorem**: A non-constant holomorphic function on a domain maps open sets to open sets.  \n   If the image is all of \\( \\mathbb{C} \\), it is open (consistent with the theorem).  \n   But we need more: surjectivity onto \\( \\mathbb{C} \\).\n\n2. **Picard’s little theorem** says that a non-constant entire function omits at most one value.  \n   But here \\( f \\) is not defined on all of \\( \\mathbb{C} \\) — only on the disk.\n\n3. **Liouville’s theorem** doesn't apply directly because the domain is bounded.\n\n4. However:  \n   The disk is a hyperbolic Riemann surface.  \n   A holomorphic map from the disk to \\( \\mathbb{C} \\) that is surjective would imply \\(\\mathbb{C}\\) is a quotient of the disk, but \\(\\mathbb{C}\\) is parabolic, not hyperbolic. Still, surjective maps from disk onto \\(\\mathbb{C}\\) do exist? Let's check.\n\n   Actually, since \\(\\mathbb{C}\\) is not biholomorphic to a quotient of the disk by a group action (by Picard’s theorem, the universal cover of \\(\\mathbb{C}\\) is \\(\\mathbb{C}\\) itself, not the disk), it might still be possible via non-covering maps.\n\n5. There's a classical result: There is **no** non-constant holomorphic map from the disk **onto** \\(\\mathbb{C}\\) that is also **proper**, but surjectivity alone is different.\n\n   Let's recall: the disk is conformally equivalent to the upper half-plane. Is there an analytic surjection from the upper half-plane to \\(\\mathbb{C}\\)? The exponential map from \\(\\mathbb{C}\\) to \\(\\mathbb{C}^*\\) is not the right setting.  \n\n   One might try \\( f(z) = \\frac{z}{(1-z)^2} \\) (the Koebe function), but that maps the disk to \\(\\mathbb{C} \\setminus (-\\infty, -1/4]\\), not all of \\(\\mathbb{C}\\).\n\n6. **Big Picard theorem**: not relevant (only about essential singularities).\n\n7. But there is a theorem: **No holomorphic function on the disk can be surjective onto \\(\\mathbb{C}\\)**. Reason: If \\(f\\) were surjective, then for every \\(w \\in \\mathbb{C}\\) there exists \\(z\\) with \\(f(z)=w\\). In particular, \\(f\\) would be unbounded.\n\n   Can we use the fact that \\(\\mathbb{C}\\) is simply connected? Yes — but the disk is also simply connected, so that's not an obstruction by topology.\n\n   Actually, let's look at it from the perspective of value distribution:  \n   If \\(f: \\mathbb{D} \\to \\mathbb{C}\\) is holomorphic and surjective, then by Picard’s theorem applied to \\(1/(f-a)\\) for suitable \\(a\\)? Not quite — Picard's theorem is about entire functions or about functions with isolated singularities.\n\n   But there's another approach: The Little Picard theorem states that a function omitting two values in \\(\\mathbb{C}\\) must be constant if entire. Here the function is not entire, so that doesn’t apply.\n\n8. Known fact: There exists a holomorphic function from the disk onto \\(\\mathbb{C} \\setminus \\{0\\}\\) (e.g., \\( \\exp((1+z)/(1-z)) \\)). But onto all of \\(\\mathbb{C}\\)?  \n   The difference is subtle: would it need to hit 0 as well? Yes, surjective onto \\(\\mathbb{C}\\) means hitting 0. If it hits 0, then \\(f\\) has a zero.\n\n   Suppose \\(f(0)=0\\) WLOG by translation. If \\(f\\) is surjective, then \\(f\\) takes values arbitrarily large in modulus.\n\n   Potential construction: the inverse of the universal covering map from \\(\\mathbb{D} \\to \\mathbb{C}\\setminus\\{0,1\\}\\) doesn’t make sense here—universal cover of \\(\\mathbb{C}\\) is \\(\\mathbb{C}\\), not \\(\\mathbb{D}\\).\n\n   Actually, there is a known theorem: **A holomorphic map from \\(\\mathbb{D}\\) onto \\(\\mathbb{C}\\) does exist**.  \n   One example: Use the fact that \\(\\mathbb{C}\\) is the increasing union of disks \\( \\{|z|<n\\} \\). By Runge’s theorem, we can approximate polynomial maps to cover bigger and bigger disks, but to get exact surjectivity requires more care.\n\n   However, due to the open mapping theorem, the image is open and connected. For surjectivity, we need the image to be both open and closed in \\(\\mathbb{C}\\), but \\(\\",
+    "stance_label": null
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "theoremqa:test:529",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：0\n\n理由：单位圆盘上的全纯函数像若为整个复平面，则其反函数分支或覆盖性质会导致圆盘与复平面共形等价，违背刘维尔定理及单值化定理；圆盘上的全纯函数不可能满射到 C。",
+    "stance_label": "0"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：0\n\n理由：若全纯函数 $f$ 把单位圆盘映满整个复平面，则其像集为开集且包含所有复数。由开映射定理及皮卡小定理，全纯函数在圆盘上至多漏掉一个点（除非为常数），不可能漏掉无穷多个点，故不存在。",
+    "stance_label": "0"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：0\n\n理由：若全纯函数 $f$ 将单位圆盘映满整个 $\\mathbb{C}$，则 $f$ 非常值，由开映射定理 $f(B)$ 是开集且为 $\\mathbb{C}$；但全纯函数在圆盘上的像不能覆盖整个复平面（如 $1/(f)$ 等论证或 Picard/值分布理论），且全纯像为开且非全平面。故不存在。",
+    "stance_label": "0"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：0\n\n理由：若全纯函数 $f$ 将单位圆盘映满整个复平面 $\\mathbb{C}$，则 $f$ 非常值且为满射，这会使 $f$ 成为超越整函数型映射；但单位圆盘单连通且 $f$ 全纯，$f(B)$ 不可能覆盖 $\\mathbb{C}$ 而不取某些值，因皮卡定理/开映射限制与圆盘有界性矛盾。更直接地，$\\mathbb{C}$ 非双曲，而全纯满射从双曲圆盘到 $\\mathbb{C}$ 不存在（如 $\\mathbb{C}$ 上无非常值全纯函数从圆盘满射，因值域受皮卡型约束）。故不存在。",
+    "stance_label": "0"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

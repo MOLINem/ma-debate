@@ -1,0 +1,23 @@
+{
+ "qid": "ceval:val:tax_accountant:17",
+ "arm": "c1",
+ "answer_type": "choice",
+ "final_answer": "D",
+ "correct": true,
+ "reason": "choice|exact",
+ "tie": false,
+ "tie_type": null,
+ "calls_n": 8,
+ "wtok": 1016.0,
+ "budget_k": 8,
+ "B": 3520.0,
+ "rel_gap": 0.7113636363636363,
+ "equal_cost_quality": "out_of_tolerance",
+ "first_round_agreement": true,
+ "rounds_n": 1,
+ "over_budget": false,
+ "ref_wtok": 3520.0,
+ "n_samples": 8,
+ "cost_usd_total": 0.00014224,
+ "ts": "2026-12-28T08:01:30Z"
+}

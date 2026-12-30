@@ -1,0 +1,21 @@
+{
+ "qid": "mmlupro:control:4247",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "Neutral atoms of chlorine are bombarded by high-energy photons, causing the ejection of electrons from the various filled subshells. Electrons originally from which subshell would have the highest velocity after being ejected?",
+ "choices": [
+  "1s",
+  "5p",
+  "4d",
+  "2s",
+  "2p",
+  "4s",
+  "5s",
+  "4p",
+  "3d",
+  "3p"
+ ],
+ "gold": "J",
+ "surface_domain": "chemistry",
+ "rendered_prompt": "Neutral atoms of chlorine are bombarded by high-energy photons, causing the ejection of electrons from the various filled subshells. Electrons originally from which subshell would have the highest velocity after being ejected?\n\n选项：\nA. 1s\nB. 5p\nC. 4d\nD. 2s\nE. 2p\nF. 4s\nG. 5s\nH. 4p\nI. 3d\nJ. 3p\n\n只回答选项字母，不要输出选项内容。"
+}

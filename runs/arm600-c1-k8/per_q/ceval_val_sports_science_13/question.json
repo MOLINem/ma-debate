@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:sports_science:13",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "下列能最好评价肺通气功能的指标是____",
+ "choices": [
+  "肺通气量",
+  "肺活量",
+  "补吸气量",
+  "时间肺活量"
+ ],
+ "gold": "D",
+ "surface_domain": "sports_science",
+ "rendered_prompt": "下列能最好评价肺通气功能的指标是____\n\n选项：\nA. 肺通气量\nB. 肺活量\nC. 补吸气量\nD. 时间肺活量\n\n只回答选项字母，不要输出选项内容。"
+}

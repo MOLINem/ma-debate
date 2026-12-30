@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "mmlupro:control:7663",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "A",
+    "stance_label": "A"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "C",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "C",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "C",
+    "stance_label": "C"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "mmlupro:control:7663",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：C  \n调整后GNP＝名义GNP÷价格指数×100。逐年计算得1946年约475.7、1951年576.6、1958年679.5、1964年874.3、1968年1051.8、1972年1171.5、1974年1210.8、1975年1186.1，与C最接近。",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：C\n\n理由：调整后GNP=名义GNP÷(价格指数/100)。1946年209.6÷0.4406≈475.7，1951年330.2÷0.5727≈576.6，1972年1171.5÷1.0=1171.5≈1171.1，1975年1498.9÷1.2637≈1186.1，与C吻合。",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：C\n\n理由：调整后GNP＝名义GNP÷价格指数×100。逐项计算得1946年约475.7、1951年576.6、1958年679.5、1964年874.3、1968年1051.8、1972年1171.1、1974年1210.8、1975年1186.1，与C一致。",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：C\n理由：调整后GNP=名义GNP÷（价格指数÷100）。1946年209.6÷0.4406≈475.7，其余各年计算也与C一致。",
+    "stance_label": "C"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

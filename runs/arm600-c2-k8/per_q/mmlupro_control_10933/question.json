@@ -1,0 +1,21 @@
+{
+ "qid": "mmlupro:control:10933",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "Plato's view is that true beauty is _____.",
+ "choices": [
+  "found in everyday objects",
+  "only found in art",
+  "not of this world",
+  "found only in human-made objects",
+  "only found in the human body",
+  "a materialistic concept only appreciated by the wealthy",
+  "only found in the mind's understanding",
+  "nonexistent",
+  "everywhere in the natural world",
+  "a subjective concept that differs from person to person"
+ ],
+ "gold": "C",
+ "surface_domain": "philosophy",
+ "rendered_prompt": "Plato's view is that true beauty is _____.\n\n选项：\nA. found in everyday objects\nB. only found in art\nC. not of this world\nD. found only in human-made objects\nE. only found in the human body\nF. a materialistic concept only appreciated by the wealthy\nG. only found in the mind's understanding\nH. nonexistent\nI. everywhere in the natural world\nJ. a subjective concept that differs from person to person\n\n只回答选项字母，不要输出选项内容。"
+}

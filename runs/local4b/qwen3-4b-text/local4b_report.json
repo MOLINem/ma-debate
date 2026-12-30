@@ -1,0 +1,157 @@
+{
+ "adapter": "openai_compat",
+ "runs": 3,
+ "invariants": {
+  "n_valid": 0,
+  "n_parse_fail": 3,
+  "n_run_fail": 0,
+  "requests": 3,
+  "covered_scenarios": [
+   "parse_fail"
+  ]
+ },
+ "config": {
+  "model": "qwen3-4b-text:latest",
+  "base_url": "http://127.0.0.1:11434/v1",
+  "seed": 7,
+  "temperature": 0.0
+ },
+ "inputs": {
+  "questions_sha256": "7b4398238251131f5ec87bee2851499024d492893cda5bc59f0516ef8d740a1b",
+  "key_sha256": "84fd4cf811f9638f1e26d53ca4d7556aaf839b8b36d1cad9202b993fa63739c7"
+ },
+ "n_records": 3,
+ "n_failures": 0,
+ "n_parse_fail": 3,
+ "scored": {
+  "r7:magnetic-tweezers-saltbridge": {
+   "answers": [
+    null,
+    null,
+    null
+   ],
+   "per_arm_exact_keys": [
+    null,
+    null,
+    null
+   ],
+   "exact_keys": {
+    "representative": null,
+    "ok": null,
+    "reason": "sigfig.v1|sigfig_parse_fail",
+    "counts": {}
+   },
+   "per_arm_complete_link": [
+    null,
+    null,
+    null
+   ],
+   "complete_link": {
+    "representative": null,
+    "ok": null,
+    "reason": "sigfig.v1|sigfig_parse_fail",
+    "counts": {}
+   }
+  }
+ },
+ "records": [
+  {
+   "qid": "r7:magnetic-tweezers-saltbridge",
+   "run": 0,
+   "stage": "parse_fail",
+   "raw_text": "我们逐步推导：\n\n---\n\n**第一步：判断磁珠磁矩是否饱和**\n\n磁珠是单畴超顺磁微球，直径 d = 1.00 μm = 1.00×10⁻⁶ m。\n\n饱和磁化强度 M_s = 4.00×10⁵ A/m。\n\n磁矩 m = M_s × V，其中 V 是体积。\n\nV = (4/3)πr³ = (4/3)π(0.5×10⁻⁶)³ = (4/3)π(1.25×10⁻¹⁸) ≈ 5.236×10⁻¹⁸ m³\n\n所以 m = 4.00×10⁵ ×  5.236×10⁻¹⁸ = 2.094×10⁻¹² A·m²\n\n线圈产生的磁场在轴线上（z=5.00 mm）：\n\n线圈可视为 N=1500 匝单圈，半径 R=5.00 mm = 5.00×10⁻³ m，电流 I=0.980 A。\n\n轴线上磁场（近轴点，z<<R）：\n\nB = (μ₀ N I / 2) * (1 - z²/R²) / (R² + z²)^(3/2) —— 但题目说“线圈长度远小于半径”，且“可按 N 匝单圈绕组处理”，所以用单圈公式：\n\nB = (μ₀ N I / 2) * (1 - z²/R²) / (R² + z²)^(3/2) —— 但 z=5.00 mm，R=5.00 mm，所以 z=R，代入：\n\nB = (μ₀ N I / 2) * (1 - 1) / (R² + z²)^(3/2) = 0？不对，这是错误的。\n\n实际上，对于圆环轴线上点，磁场公式是：\n\nB = (μ₀ N I / 2) * (R² - z²) / (R² + z²)^(3/2)\n\n当 z = R 时：\n\nB = (μ₀ N I / 2) * (R² - R²) / (2R²)^(3/2) = 0 —— 但这是错误的，因为当 z=R 时，磁场不为零，公式应为：\n\n标准公式：B_z = (μ₀ N I / 2) * (R² - z²) / (R² + z²)^(3/2)\n\n当 z = R 时：\n\nB_z = (μ₀ N I / 2) * (0) / (2R²)^(3/2) = 0 —— 但这是错的，因为当 z=R 时，磁场应为：\n\n实际上，正确公式是：\n\nB_z = (μ₀ N I / 2) * (R² - z²) / (R² + z²)^(3/2)\n\n代入 z = R：\n\nB_z = (μ₀ N I / 2) * (0) / (2R²)^(3/2) = 0 —— 但这是错的，因为当 z=R 时，磁场不为零，公式应为：\n\n实际上，标准公式是：\n\nB_z = (μ₀ N I / 2) * (R² - z²) / (R² + z²)^(3/2)\n\n当 z = R 时：\n\nB_z = (μ₀ N I / 2) * (0) / (2R²)^(3/2) = 0 —— 但这是错的，因为当 z=R 时，磁场不为零，公式应为：\n\n实际上，正确公式是：\n\nB_z = (μ₀ N I / 2) * (R² - z²) / (R² + z²)^(3/2)\n\n代入 z = R：\n\nB_z = (μ₀ N I / 2) * (0) / (2R²)^(3/2) = 0 —— 但这是错的，因为当 z=R 时，磁场不为零，公式应为：\n\n实际上，正确公式是：\n\nB_z = (μ₀ N I / 2) * (R² - z²) / (R² + z²)^(3/2)\n\n代入 z = R：\n\nB_z = (μ₀ N I / 2) * (0) / (2R²)^(3/2) = 0 —— 但这是错的，因为当 z=R 时，磁场不为零，公式应为：\n\n实际上，正确公式是：\n\nB_z = (μ₀ N I / 2) * (R² - z²) / (R² + z²)^(3/2)\n\n代入 z = R：\n\nB_z = (μ₀ N I / 2) * (0) / (2R²)^(3/2) = 0 —— 但这是错的，因为当 z=R 时，磁场不为零，公式应为：\n\n实际上，正确公式是：\n\nB_z = (μ₀ N I / 2) * (R² - z²) / (R² + z²)^(3/2)\n\n代入 z = R：\n\nB_z = (μ₀ N I / 2) * (",
+   "finish_reason": "length",
+   "usage": {
+    "prompt_tokens": 646,
+    "prompt_tokens_details": {
+     "cached_tokens": 3
+    },
+    "completion_tokens": 1200,
+    "total_tokens": 1846
+   },
+   "model": "qwen3-4b-text:latest",
+   "request_id": "chatcmpl-KZW3HOAKHRMRK5GSHP6MSNPDKE",
+   "attempts": 1,
+   "seed_requested": 7,
+   "seed_status": "unverified",
+   "determinism_verified": false,
+   "request": {
+    "url": "http://127.0.0.1:11434/v1/chat/completions",
+    "model": "qwen3-4b-text:latest",
+    "temperature": 0.0,
+    "seed": 7,
+    "max_tokens": 1200,
+    "attempts": 1
+   },
+   "work": null,
+   "final_answer": null
+  },
+  {
+   "qid": "r7:magnetic-tweezers-saltbridge",
+   "run": 1,
+   "stage": "parse_fail",
+   "raw_text": "我们逐步推导：\n\n---\n\n**第一步：判断磁珠磁矩是否饱和**\n\n磁珠是单畴超顺磁微球，直径 d = 1.00 μm = 1.00×10⁻⁶ m。\n\n磁化强度饱和值 M_s = 4.00×10⁵ A/m。\n\n磁矩 m = M_s × V，其中 V 是体积。\n\nV = (4/3)πr³ = (4/3)π(0.5×10⁻⁶)³ = (4/3)π(1.25×10⁻¹⁸) ≈ 5.236×10⁻¹⁸ m³\n\n所以 m_sat = M_s × V = 4.00×10⁵ ×  5.236×10⁻¹⁸ = 2.094×10⁻¹² A·m²\n\n线圈产生的磁场在轴线上（z=5.00 mm）：\n\n线圈可视为 N=1500 匝单圈，半径 R=5.00 mm = 5.00×10⁻³ m，电流 I=0.980 A。\n\n轴线上磁场（近轴点，z<<R）：\n\nB = (μ₀ N I / 2) * (R² / (R² + z²)^(3/2)) ≈ (μ₀ N I / 2) * (1 / z³) （当 z<<R 时近似不成立，但 z=5.00 mm，R=5.00 mm，所以 z≈R，不能用近似）\n\n更准确地，对于圆环轴线上磁场：\n\nB = (μ₀ N I / 2) * (R² / (R² + z²)^(3/2))\n\n代入：\n\nR = 5.00×10⁻³ m, z = 5.00×10⁻³ m\n\nR² = z² = 25.0×10⁻⁶ m²\n\n所以：\n\nB = (4π×10⁻⁷ × 1500 × 0.980 / 2) × (25.0×10⁻⁶) / (25.0×10⁻⁶ + 25.0×10⁻⁶)^(3/2)\n\n= (4π×10⁻⁷ × 1500 × 0.980 / 2) × (25.0×10⁻⁶) / (50.0×10⁻⁶)^(3/2)\n\n= (4π×10⁻⁷ × 1500 × 0.980 / 2) × (25.0×10⁻⁶) / (50.0×10⁻⁶)^(3/2)\n\n计算分母：(50.0×10⁻⁶)^(3/2) = (5.00×10⁻⁵)³ = 1.25×10⁻¹⁴？不对：\n\n(50.0×10⁻⁶)^(3/2) = (50.0)^(3/2) × (10⁻⁶)^(3/2) = 50√50 × 10⁻⁹ ≈ 50×7.071×10⁻⁹ = 3.535×10⁻⁷\n\n分子：25.0×10⁻⁶\n\n所以比例 = 25.0×10⁻⁶ / 3.535×10⁻⁷ ≈ 70.8\n\nB = (4π×10⁻⁷ × 1500 × 0.980 / 2) × 70.8\n\n先算系数：\n\n4π×10⁻⁷ = 1.2566×10⁻⁶\n\n×1500 = 1.885×10⁻³\n\n×0.980 = 1.847×10⁻³\n\n/2 = 9.235×10⁻⁴\n\n×70.8 ≈ 6.54×10⁻² T\n\n所以 B ≈ 0.0654 T\n\n现在计算 Langevin 参数：\n\nm_sat·B / k_B T = (2.094×10⁻¹²) × (0.0654) / (1.381×10⁻²³ × 310)\n\n= (1.368×10⁻¹³) / (4.281×10⁻²¹) ≈ 3.20×10⁷\n\n远大于 1，说明磁矩已饱和，因此磁矩取 m_sat·L(x)，即饱和磁化强度乘以长度。\n\n---\n\n**第二步：计算磁力势能**\n\n磁力势能 U = -m·B·cosθ，但因为磁珠沿磁场轴方向，θ=0，所以 U = -m_sat·L(x)·B\n\n但注意：L(x) 是磁珠的磁矩长度，即磁化矢量方向与磁场方向一致，所以 U = -m_sat·L(x)·B\n\n但 L(x)",
+   "finish_reason": "length",
+   "usage": {
+    "prompt_tokens": 646,
+    "prompt_tokens_details": {
+     "cached_tokens": 645
+    },
+    "completion_tokens": 1200,
+    "total_tokens": 1846
+   },
+   "model": "qwen3-4b-text:latest",
+   "request_id": "chatcmpl-26CKZ7UTMWI26HOJWJTI57XRNF",
+   "attempts": 1,
+   "seed_requested": 7,
+   "seed_status": "unverified",
+   "determinism_verified": false,
+   "request": {
+    "url": "http://127.0.0.1:11434/v1/chat/completions",
+    "model": "qwen3-4b-text:latest",
+    "temperature": 0.0,
+    "seed": 7,
+    "max_tokens": 1200,
+    "attempts": 1
+   },
+   "work": null,
+   "final_answer": null
+  },
+  {
+   "qid": "r7:magnetic-tweezers-saltbridge",
+   "run": 2,
+   "stage": "parse_fail",
+   "raw_text": "我们逐步推导：\n\n---\n\n**第一步：判断磁珠磁矩是否饱和**\n\n磁珠是单畴超顺磁微球，直径 d = 1.00 μm = 1.00×10⁻⁶ m。\n\n磁化强度饱和值 M_s = 4.00×10⁵ A/m。\n\n磁矩 m = M_s × V，其中 V 是体积。\n\nV = (4/3)πr³ = (4/3)π(0.5×10⁻⁶)³ = (4/3)π(1.25×10⁻¹⁸) ≈ 5.236×10⁻¹⁸ m³\n\n所以 m_sat = M_s × V = 4.00×10⁵ ×  5.236×10⁻¹⁸ = 2.094×10⁻¹² A·m²\n\n线圈产生的磁场在轴线上（z=5.00 mm）：\n\n线圈可视为 N=1500 匝单圈，半径 R=5.00 mm = 5.00×10⁻³ m，电流 I=0.980 A。\n\n轴线上磁场（近轴点，z<<R）：\n\nB = (μ₀ N I / 2) * (R² / (R² + z²)^(3/2)) ≈ (μ₀ N I / 2) * (1 / z³) （当 z<<R 时近似不成立，但 z=5.00 mm，R=5.00 mm，所以 z≈R，不能用近似）\n\n更准确地，对于圆环轴线上磁场：\n\nB = (μ₀ N I / 2) * (R² / (R² + z²)^(3/2))\n\n代入：\n\nR = 5.00×10⁻³ m, z = 5.00×10⁻³ m\n\nR² = z² = 25.0×10⁻⁶ m²\n\n所以：\n\nB = (4π×10⁻⁷ × 1500 × 0.980 / 2) × (25.0×10⁻⁶) / (25.0×10⁻⁶ + 25.0×10⁻⁶)^(3/2)\n\n= (4π×10⁻⁷ × 1500 × 0.980 / 2) × (25.0×10⁻⁶) / (50.0×10⁻⁶)^(3/2)\n\n= (4π×10⁻⁷ × 1500 × 0.980 / 2) × (25.0×10⁻⁶) / (50.0×10⁻⁶)^(3/2)\n\n计算分母：(50.0×10⁻⁶)^(3/2) = (5.00×10⁻⁵)³ = 1.25×10⁻¹⁴？不对：\n\n(50.0×10⁻⁶)^(3/2) = (50.0)^(3/2) × (10⁻⁶)^(3/2) = 50√50 × 10⁻⁹ ≈ 50×7.071×10⁻⁹ = 3.535×10⁻⁷\n\n分子：25.0×10⁻⁶\n\n所以比例 = 25.0×10⁻⁶ / 3.535×10⁻⁷ ≈ 70.8\n\nB = (4π×10⁻⁷ × 1500 × 0.980 / 2) × 70.8\n\n先算系数：\n\n4π×10⁻⁷ = 1.2566×10⁻⁶\n\n×1500 = 1.885×10⁻³\n\n×0.980 = 1.847×10⁻³\n\n/2 = 9.235×10⁻⁴\n\n×70.8 ≈ 6.54×10⁻² T\n\n所以 B ≈ 0.0654 T\n\n现在计算 Langevin 参数：\n\nm_sat·B / k_B T = (2.094×10⁻¹²) × (0.0654) / (1.381×10⁻²³ × 310)\n\n= (1.368×10⁻¹³) / (4.281×10⁻²¹) ≈ 3.20×10⁷\n\n远大于 1，说明磁矩已饱和，因此磁矩取 m_sat·L(x)，即饱和磁化强度乘以长度。\n\n---\n\n**第二步：计算磁力势能**\n\n磁力势能 U = -m·B·cosθ，但因为磁珠沿磁场轴方向，θ=0，所以 U = -m_sat·L(x)·B\n\n但注意：L(x) 是磁珠的磁矩长度，即磁化矢量方向与磁场方向一致，所以 U = -m_sat·L(x)·B\n\n但 L(x)",
+   "finish_reason": "length",
+   "usage": {
+    "prompt_tokens": 646,
+    "prompt_tokens_details": {
+     "cached_tokens": 645
+    },
+    "completion_tokens": 1200,
+    "total_tokens": 1846
+   },
+   "model": "qwen3-4b-text:latest",
+   "request_id": "chatcmpl-SULIUUF2RKOA6B2VWOIA3DCRK2",
+   "attempts": 1,
+   "seed_requested": 7,
+   "seed_status": "unverified",
+   "determinism_verified": false,
+   "request": {
+    "url": "http://127.0.0.1:11434/v1/chat/completions",
+    "model": "qwen3-4b-text:latest",
+    "temperature": 0.0,
+    "seed": 7,
+    "max_tokens": 1200,
+    "attempts": 1
+   },
+   "work": null,
+   "final_answer": null
+  }
+ ],
+ "vote_labels": {
+  "exact_keys": "默认主投票（判定器 RTOL 并桶）",
+  "complete_link": "声明政策等价并桶（描述性对照，非默认）"
+ },
+ "caveat": "描述性单臂试点，不作显著性结论；不与既有臂混算；rc=0 只代表报告生成成功，不代表所有调用成功"
+}

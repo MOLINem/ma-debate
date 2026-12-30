@@ -1,0 +1,10 @@
+{
+ "qid": "math500:holdout:411",
+ "source": "math500",
+ "answer_type": "numeric",
+ "question": "Six witches and ten sorcerers are at an arcane mixer. The witches have decided to shake hands with each of the sorcerers. None of the witches bothered to shake each other's hands, since they are all good friends already, and the sorcerers all sort of hate each other and did not shake hands with other sorcerers. How many handshakes took place at the mixer?",
+ "choices": null,
+ "gold": "60",
+ "surface_domain": "prealgebra",
+ "rendered_prompt": "Six witches and ten sorcerers are at an arcane mixer. The witches have decided to shake hands with each of the sorcerers. None of the witches bothered to shake each other's hands, since they are all good friends already, and the sorcerers all sort of hate each other and did not shake hands with other sorcerers. How many handshakes took place at the mixer?"
+}

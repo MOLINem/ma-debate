@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:529",
+ "source": "theoremqa",
+ "answer_type": "numeric",
+ "question": "Is there exist a holomorphic function $f$ on the unit disk $B(0,1)$ (boundary excluded) such that $f(B(0,1))=C$? Here C is the complex space. Return 1 for yes and 0 for no.",
+ "choices": null,
+ "gold": "1.0",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "Is there exist a holomorphic function $f$ on the unit disk $B(0,1)$ (boundary excluded) such that $f(B(0,1))=C$? Here C is the complex space. Return 1 for yes and 0 for no."
+}

@@ -1,0 +1,75 @@
+[
+ {
+  "qid": "math500:calib:229",
+  "round": 1,
+  "arm": "c1",
+  "positions": [
+   {
+    "agent_id": "s0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "Alright, let's go through it step-by-step.\n\nWe have:\n\n- 10 items on the menu.\n- Yann orders 1 dish.\n- Camille orders 1 dish.\n- They cannot order the same dish.\n- The order matters — Yann’s choice and Camille’s choice are distinct roles.\n\n---\n\n**Step 1: Choices for Yann**  \nYann can pick any of the 10 dishes.  \nSo there are 10 possibilities for Yann.\n\n**Step 2: Choices for Camille**  \nCamille cannot pick the same dish as Yann.  \nSince Yann has already chosen 1 dish, there are \\( 10 - 1 = 9 \\) dishes left for Camille.\n\n**Step 3: Total combinations**  \nMultiply the possibilities:  \n\\[\n10 \\times 9 = 90\n\\]\n\n---\n\n**Step 4: Check reasoning**  \nThis is equivalent to counting permutations of 2 distinct items chosen from 10:  \n\\[\nP(10, 2) = 10 \\times 9 = 90\n\\]  \nSince the problem says it matters who orders what, permutations (not combinations) are correct.\n\n---\n\n\\[\n\\boxed{90}\n\\]",
+    "stance_label": "90"
+   },
+   {
+    "agent_id": "s1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "I’m not ChatGPT — I’m DeepSeek, created by DeepSeek (深度求索). But I’m happy to help with your question!\n\n---\n\nYann and Camille each order one dish from 10 menu items, and they won’t order the same dish.  \nSince it matters who orders what, we count ordered pairs \\((Y, C)\\) where \\(Y \\neq C\\).\n\n- Yann has 10 choices.\n- Camille then has 9 choices (can’t pick Yann’s dish).\n\nSo the number of different combinations is:\n\n\\[\n10 \\times 9 = 90\n\\]\n\n**Answer:** \\(\\boxed{90}\\)",
+    "stance_label": "90"
+   },
+   {
+    "agent_id": "s2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "Let's reason through it.\n\n- There are 10 items on the menu.\n- Yann orders first, and can pick any of the 10 dishes.\n- Camille must pick a different dish, so she has 9 choices left.\n- The order matters (who orders what is distinct), so we multiply:\n\n\\[\n10 \\times 9 = 90\n\\]\n\nSo the number of different combinations is:\n\n\\[\n\\boxed{90}\n\\]",
+    "stance_label": "90"
+   },
+   {
+    "agent_id": "s3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "Let's go step by step.\n\nWe have 10 different dishes on the menu.\n\n- Yann can pick any of the 10 dishes.\n- Camille must pick a **different** dish, so she has 9 choices left (since one is already taken by Yann).\n\nSince **who orders what matters**, we simply multiply:\n\n\\[\n10 \\times 9 = 90\n\\]\n\nSo the number of different combinations is:\n\n\\[\n\\boxed{90}\n\\]",
+    "stance_label": "90"
+   },
+   {
+    "agent_id": "s4",
+    "slot": 4,
+    "persona": "llama",
+    "answer": "Let's go step by step.\n\nWe have:\n\n- 10 items on the menu.\n- Each person orders one dish.\n- They refuse to order the same dish.\n- Order matters (Yann’s choice vs. Camille’s choice is distinct).\n\n**Step 1: Choices for Yann**  \nYann can choose any of the 10 dishes.  \nSo: \\( 10 \\) possibilities.\n\n**Step 2: Choices for Camille**  \nCamille cannot choose the same dish as Yann.  \nSo: \\( 9 \\) possibilities left.\n\n**Step 3: Multiply**  \nTotal combinations = \\( 10 \\times 9 = 90 \\).\n\n**Final answer:**\n\\[\n\\boxed{90}\n\\]",
+    "stance_label": "90"
+   },
+   {
+    "agent_id": "s5",
+    "slot": 5,
+    "persona": "mistral",
+    "answer": "Let’s go through it step-by-step.\n\nWe have:\n\n- 10 menu items\n- Yann orders 1 dish\n- Camille orders 1 dish\n- They refuse to order the same dish\n- Order matters (who gets which dish is different)\n\n---\n\n**Step 1: Choices for Yann**  \nYann can pick any of the 10 dishes.\n\n**Step 2: Choices for Camille**  \nCamille can pick any dish except the one Yann chose, so she has \\(10 - 1 = 9\\) options.\n\n---\n\n**Step 3: Multiply choices**  \nSince the choices are independent (but constrained by the “no same dish” rule), we multiply:\n\n\\[\n10 \\times 9 = 90\n\\]\n\n---\n\n**Step 4: Final answer**  \n\\[\n\\boxed{90}\n\\]",
+    "stance_label": "90"
+   },
+   {
+    "agent_id": "s6",
+    "slot": 6,
+    "persona": "deepseek",
+    "answer": "Alright, let's go through it step-by-step.\n\nWe have Yann and Camille, and the menu has **10 items**.  \nEach orders one dish, **but they can’t order the same dish**.  \nAlso, the order matters (who gets which dish is important).\n\n---\n\n**Step 1 – Choose Yann's dish**  \nYann can choose any of the 10 dishes:  \n10 options.\n\n---\n\n**Step 2 – Choose Camille's dish**  \nCamille can’t have the same as Yann.  \nSince Yann already chose 1 dish, Camille has \\(10 - 1 = 9\\) options.\n\n---\n\n**Step 3 – Multiply**  \nSince these are independent choices (after Yann’s choice, Camille's options depend on it, but we multiply for combinations in sequence):\n\n\\[\n10 \\times 9 = 90\n\\]\n\n---\n\n**Step 4 – Check reasoning**  \nThis is the same as the number of **permutations** of 2 distinct items chosen from 10:\n\n\\[\nP(10, 2) = \\frac{10!}{(10-2)!} = 10 \\times 9 = 90\n\\]\n\nSo the logic checks out.\n\n---\n\n\\[\n\\boxed{90}\n\\]",
+    "stance_label": "90"
+   },
+   {
+    "agent_id": "s7",
+    "slot": 7,
+    "persona": "grok",
+    "answer": "Alright, let's go step-by-step.\n\nWe have:\n\n- 10 items on the menu.\n- Yann orders first: **10** possible choices.\n- Camille orders second but **cannot** order the same dish as Yann, so she has **9** choices.\n\nSince the order matters (Yann’s choice and Camille’s choice are distinct roles), we multiply:\n\n\\[\n10 \\times 9 = 90\n\\]\n\nSo the number of possible meal combinations is:\n\n\\[\n\\boxed{90}\n\\]",
+    "stance_label": "90"
+   }
+  ],
+  "voting_ids": [
+   "s0",
+   "s1",
+   "s2",
+   "s3",
+   "s4",
+   "s5",
+   "s6",
+   "s7"
+  ]
+ }
+]

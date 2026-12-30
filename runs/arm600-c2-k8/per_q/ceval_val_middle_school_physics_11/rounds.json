@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "ceval:val:middle_school_physics:11",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "C",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "C",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "C",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "C",
+    "stance_label": "C"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "ceval:val:middle_school_physics:11",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：C\n理由：宿迁六月平均气温约25 °C，非10 °C；书包重300 N约合30 kg，过重不现实；课桌高约75 cm符合实际；50 m短跑4 s远超世界纪录，不现实。",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：C\n\n理由：宿迁六月均温约25 °C，非10 °C；书包300 N约30 kg，过重；课桌高约75 cm符合实际；50 m跑4 s远超世界纪录，约7 s较合理。",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：C\n\n理由：课桌高度约75 cm符合实际。A项宿迁六月均温远高于10 °C；B项书包重300 N约30 kg，过重；D项50 m跑4 s远超世界纪录，不合理。",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：C  \n理由：初中生课桌高度约75 cm符合实际；宿迁六月均温远高于10 ℃，书包重300 N约30 kg过重，50 m跑4 s远超世界纪录。",
+    "stance_label": "C"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

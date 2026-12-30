@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:veterinary_medicine:9",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "酶的非竞争性抑制剂对酶促反应的影响是____。",
+ "choices": [
+  "$ν_{max}$ 不变，$K_m$ 增大",
+  "$ν_{max}$不变，$K_m$减小",
+  "$ν_{max}$增大，$K_m$不变",
+  "$ν_{max}$减小，$K_m$不变"
+ ],
+ "gold": "D",
+ "surface_domain": "veterinary_medicine",
+ "rendered_prompt": "酶的非竞争性抑制剂对酶促反应的影响是____。\n\n选项：\nA. $ν_{max}$ 不变，$K_m$ 增大\nB. $ν_{max}$不变，$K_m$减小\nC. $ν_{max}$增大，$K_m$不变\nD. $ν_{max}$减小，$K_m$不变\n\n只回答选项字母，不要输出选项内容。"
+}

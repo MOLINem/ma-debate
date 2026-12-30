@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:386",
+ "source": "theoremqa",
+ "answer_type": "numeric",
+ "question": "Suppose a convex 3d-object has 15 vertices and 39 edges. How many faces does it have?",
+ "choices": null,
+ "gold": "26",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "Suppose a convex 3d-object has 15 vertices and 39 edges. How many faces does it have?"
+}

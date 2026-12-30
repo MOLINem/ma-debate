@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:11097",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：A\n理由：阿育王（Ashoka）在羯陵伽战争后皈依佛教，以“正法”（dharma）治国，倡导非暴力、宽容与慈悲，并派遣使团传播佛法，最符合“传播非暴力之法”的描述。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 260.0
+ },
+ {
+  "qid": "mmlupro:control:11097",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：A\n阿育王弘扬非暴力与佛法，以石刻诏书倡导宽容、戒杀，并派遣传教士传播佛教，最符合题意。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 210.0
+ },
+ {
+  "qid": "mmlupro:control:11097",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：A\n阿育王在羯陵伽战争后皈依佛教，以“正法”治国，倡导非暴力、宽容与慈悲，并派遣传教士向外传播佛法，最符合“传播非暴力佛法”的领导者。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 246.0
+ },
+ {
+  "qid": "mmlupro:control:11097",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：A\n理由：阿育王在羯陵伽战役后皈依佛教，倡导非暴力（不害）并以佛法治国，广泛传播佛教伦理，最符合“传播非暴力佛法”的领导者。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 236.0
+ },
+ {
+  "qid": "mmlupro:control:11097",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:11097",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:11097",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:11097",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

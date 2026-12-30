@@ -699,9 +699,12 @@ def test_public_entries_accept_answer_format():
 
 def test_answer_format_validation_and_dispatch():
     """C-095：格式拼错必须报错；finite_set / interval 走各自语义。"""
-    import pytest as _pytest
     from core.verdict import symbolic_equivalent as se, check_answer_format
-    _pytest.raises(ValueError, check_answer_format, "vectr")
+    try:
+        check_answer_format("vectr")
+        raise AssertionError("expected ValueError for bad answer_format")
+    except ValueError:
+        pass
     assert check_answer_format(None) == "auto"
     assert se("[2,1]", "[1,2]", "finite_set") == (True, "finite_set_equal")
     assert se("[2,1]", "[1,2]", "auto") == (False, "interval_mismatch")

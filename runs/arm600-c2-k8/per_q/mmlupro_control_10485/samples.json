@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:10485",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：I\nRoBERTa 预训练语料约 160GB，BERT 约 16GB，确实约 10 倍，Statement 1 真。ResNeXt 论文（2017）及 2018 常见实现用 ReLU，而非 tanh，Statement 2 假。",
+  "extracted": "I",
+  "extract": "answer_line",
+  "wtok": 362.0
+ },
+ {
+  "qid": "mmlupro:control:10485",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：I\n\nRoBERTa 预训练语料约 160GB，BERT 约 16GB，约为 10 倍，Statement 1 为真。ResNeXt（2018）通常用 ReLU，而非 tanh，Statement 2 为假。",
+  "extracted": "I",
+  "extract": "answer_line",
+  "wtok": 348.0
+ },
+ {
+  "qid": "mmlupro:control:10485",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：I\n理由：RoBERTa 使用约160GB语料，是BERT约16GB的约10倍，故陈述1真；ResNeXt在2018年通常用ReLU而非tanh，故陈述2假。",
+  "extracted": "I",
+  "extract": "answer_line",
+  "wtok": 332.0
+ },
+ {
+  "qid": "mmlupro:control:10485",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：I\nRoBERTa 预训练语料约 160GB，BERT 约 16GB，前者约为后者 10 倍，陈述1真。ResNeXt 常规使用 ReLU 而非 tanh，陈述2假。",
+  "extracted": "I",
+  "extract": "answer_line",
+  "wtok": 334.0
+ },
+ {
+  "qid": "mmlupro:control:10485",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "I",
+  "extracted": "I",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:10485",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "I",
+  "extracted": "I",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:10485",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "I",
+  "extracted": "I",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:10485",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "I",
+  "extracted": "I",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "mmlupro:control:6806",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "G",
+    "stance_label": "G"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "G",
+    "stance_label": "G"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "G",
+    "stance_label": "G"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "G",
+    "stance_label": "G"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "mmlupro:control:6806",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：G\n该患者有高热、咽痛、吞咽痛、声音改变、软腭右侧前移、悬雍垂左偏、扁桃体渗出及牙关紧闭，提示右侧扁桃体周围脓肿。除抗生素外，首选切开引流。",
+    "stance_label": "G"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：G\n\n右侧扁桃体周围脓肿（软腭前移、悬雍垂左偏、牙关紧闭、高热），需在抗生素基础上行切开引流。",
+    "stance_label": "G"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：G\n\n理由：症状和体征（单侧软腭前移、悬雍垂偏斜、扁桃体渗出、牙关紧闭、高热）提示右侧扁桃体周围脓肿。除抗生素外，主要处理为切开引流。",
+    "stance_label": "G"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：G\n\n理由：右侧扁桃体周围脓肿，表现为软腭前移、悬雍垂左偏、牙关紧闭；除抗生素外需切开引流。",
+    "stance_label": "G"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

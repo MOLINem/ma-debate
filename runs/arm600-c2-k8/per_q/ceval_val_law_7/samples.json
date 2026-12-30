@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:law:7",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：D\n\n乙在甲持木棍猛击其头部、生命受现实紧迫威胁时持刀反击致甲重伤，属正当防卫，未超过必要限度，不构成犯罪。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 264.0
+ },
+ {
+  "qid": "ceval:val:law:7",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：D\n\n乙在甲持木棍猛击其头部、生命受到现实紧迫威胁时抽刀反击致甲重伤，属于制止正在进行的不法侵害的正当防卫，未明显超过必要限度，不构成犯罪。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 278.0
+ },
+ {
+  "qid": "ceval:val:law:7",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：D\n乙在甲持木棍猛击头部、生命受威胁时持刀反击致甲重伤，属正当防卫，未超过必要限度，不构成犯罪。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 258.0
+ },
+ {
+  "qid": "ceval:val:law:7",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：D\n\n乙在遭到甲持木棍猛击头部、生命健康面临现实紧迫危险时，用水果刀反击致甲重伤，属于正当防卫，未超过必要限度，不构成犯罪。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 270.0
+ },
+ {
+  "qid": "ceval:val:law:7",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:law:7",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:law:7",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:law:7",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

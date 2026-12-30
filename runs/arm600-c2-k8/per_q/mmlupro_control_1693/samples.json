@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:1693",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：B\n\n理由：州法院在判决前仅要求存入“可能赔偿的足额款项”即交付占有，属于预先占用程序；第五修正案征收条款经第十四修正案适用于各州，并不要求征收前实际支付补偿，事后补偿亦可，故B最能支持该命令。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 520.0
+ },
+ {
+  "qid": "mmlupro:control:1693",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：B\n\n理由：第五修正案征收条款经第十四修正案适用于各州，只要求“公正补偿”，并不要求征收前先行支付；法院将补偿金提存即可，故该命令合宪。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 486.0
+ },
+ {
+  "qid": "mmlupro:control:1693",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：B\n\n理由：第五修正案征收条款经第十四修正案适用于各州，但仅要求最终给予公正补偿，并不要求征收前即支付；法院先行占有并存入法院足以覆盖可能赔偿的款项，符合宪法要求，故B是最佳维持理由。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 510.0
+ },
+ {
+  "qid": "mmlupro:control:1693",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：B\n理由：征收权须有公正补偿，但不要求征收前即支付；存入法院足以保障补偿，故州法院命令合宪。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 460.0
+ },
+ {
+  "qid": "mmlupro:control:1693",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:1693",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:1693",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:1693",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

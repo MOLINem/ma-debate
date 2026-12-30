@@ -1,0 +1,23 @@
+{
+ "qid": "ceval:val:law:2",
+ "arm": "c1",
+ "answer_type": "choice",
+ "final_answer": "B",
+ "correct": false,
+ "reason": "choice|choice_mismatch",
+ "tie": false,
+ "tie_type": null,
+ "calls_n": 8,
+ "wtok": 888.0,
+ "budget_k": 8,
+ "B": 3520.0,
+ "rel_gap": 0.7477272727272727,
+ "equal_cost_quality": "out_of_tolerance",
+ "first_round_agreement": false,
+ "rounds_n": 1,
+ "over_budget": false,
+ "ref_wtok": 3520.0,
+ "n_samples": 8,
+ "cost_usd_total": 0.00012432000000000003,
+ "ts": "2026-12-28T07:57:34Z"
+}

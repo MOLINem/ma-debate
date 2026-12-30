@@ -1,0 +1,75 @@
+[
+ {
+  "qid": "theoremqa:test:529",
+  "round": 1,
+  "arm": "c1",
+  "positions": [
+   {
+    "agent_id": "s0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "No. A nonconstant holomorphic function on the unit disk cannot have image all of \\(\\mathbb C\\). By Picard’s little theorem, an entire nonconstant function omits at most one value, but more directly, if \\(f\\) were holomorphic on \\(B(0,1)\\) and surjective onto \\(\\mathbb C\\), then it would be a nonconstant holomorphic map from a hyperbolic domain to \\(\\mathbb C\\), which is impossible by the Little Picard theorem applied via a suitable covering/Montel argument; equivalently, \\(\\mathbb C\\) is not a hyperbolic target for such a map from the disk. Also, if \\(f\\) is nonconstant, its image is open, but surjectivity onto \\(\\mathbb C\\) would force \\(f\\) to be a covering map onto \\(\\mathbb C\\), which cannot happen since \\(\\mathbb C\\) is simply connected and the disk is not conformally equivalent to \\(\\mathbb C\\).\n\n**0**",
+    "stance_label": "0"
+   },
+   {
+    "agent_id": "s1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "1",
+    "stance_label": "1"
+   },
+   {
+    "agent_id": "s2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "0",
+    "stance_label": "0"
+   },
+   {
+    "agent_id": "s3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "0",
+    "stance_label": "0"
+   },
+   {
+    "agent_id": "s4",
+    "slot": 4,
+    "persona": "llama",
+    "answer": "0",
+    "stance_label": "0"
+   },
+   {
+    "agent_id": "s5",
+    "slot": 5,
+    "persona": "mistral",
+    "answer": "0",
+    "stance_label": "0"
+   },
+   {
+    "agent_id": "s6",
+    "slot": 6,
+    "persona": "deepseek",
+    "answer": "0",
+    "stance_label": "0"
+   },
+   {
+    "agent_id": "s7",
+    "slot": 7,
+    "persona": "grok",
+    "answer": "0",
+    "stance_label": "0"
+   }
+  ],
+  "voting_ids": [
+   "s0",
+   "s1",
+   "s2",
+   "s3",
+   "s4",
+   "s5",
+   "s6",
+   "s7"
+  ]
+ }
+]

@@ -1,0 +1,23 @@
+{
+ "qid": "theoremqa:test:565",
+ "arm": "c2",
+ "answer_type": "numeric",
+ "final_answer": "线性迭代约需 \\(11\\) 步（从 \\(x_0=1\\) 算起，使误差达到 \\(10^{-6}\\)）；用 Aitken \\(\\Delta^2\\) 加速，在得到 \\(x_1,x_2,x_3\\) 后即可外推，约需 \\(3\\) 次迭代（即 3 个新近似值）即可达到六位小数。",
+ "correct": null,
+ "reason": "numeric|pred_symbolic_symbolic_parse_fail",
+ "tie": true,
+ "tie_type": "T4",
+ "calls_n": 8,
+ "wtok": 10484.0,
+ "budget_k": 8,
+ "B": 3520.0,
+ "rel_gap": 1.978409090909091,
+ "equal_cost_quality": "reference",
+ "first_round_agreement": false,
+ "rounds_n": 2,
+ "over_budget": true,
+ "ref_wtok": 3520.0,
+ "n_samples": 8,
+ "cost_usd_total": 0.0014677600000000002,
+ "ts": "2026-12-28T14:11:15Z"
+}

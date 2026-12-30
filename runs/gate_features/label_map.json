@@ -1,0 +1,17 @@
+{
+ "label_definition": {
+  "难": "C1 与 C2 都错 且 4b 也错",
+  "异常": "C1 与 C2 都错 且 4b 对",
+  "中间": "4b 错 但 C1 或 C2 至少一个对",
+  "简单": "4b 对 且 非「云都错」"
+ },
+ "label_counts": {
+  "难": 128,
+  "异常": 26,
+  "中间": 236,
+  "简单": 210
+ },
+ "N": 1024,
+ "pad_token": "<pad>",
+ "field": "padded_text（render_question 题面）"
+}

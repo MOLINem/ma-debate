@@ -1,0 +1,75 @@
+[
+ {
+  "qid": "math500:holdout:390",
+  "round": 1,
+  "arm": "c1",
+  "positions": [
+   {
+    "agent_id": "s0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "Alright, let's go step-by-step.\n\nWe’re given the curve:\n\n\\[\ny = \\frac{1}{\\sqrt{2}}(x^2 - 3)\n\\]\n\nWe want the smallest distance from the origin \\((0,0)\\) to a point \\((x,y)\\) on this curve.\n\n---\n\n### Step 1: Distance squared function\nDistance from origin to \\((x,y)\\) is \\(\\sqrt{x^2 + y^2}\\).  \nMinimizing the distance is the same as minimizing the square of the distance:\n\n\\[\nD^2 = x^2 + y^2\n\\]\n\nSubstitute \\(y\\):\n\n\\[\nD^2 = x^2 + \\frac{1}{2}(x^2 - 3)^2\n\\]\n\n---\n\n### Step 2: Simplify\nExpand:\n\n\\[\nD^2 = x^2 + \\frac{1}{2}(x^4 - 6x^2 + 9)\n\\]\n\\[\n= x^2 + \\frac{1}{2}x^4 - 3x^2 + \\frac{9}{2}\n\\]\n\\[\n= \\frac{1}{2}x^4 - 2x^2 + \\frac{9}{2}\n\\]\n\n---\n\n### Step 3: Minimize\nLet \\(f(x) = \\frac12 x^4 - 2x^2 + \\frac92\\).\n\nDerivative:\n\n\\[\nf'(x) = 2x^3 - 4x = 2x(x^2 - 2)\n\\]\n\nSet \\(f'(x)=0\\):\n\n\\[\nx=0 \\quad \\text{or} \\quad x^2=2 \\implies x = \\pm \\sqrt{2}\n\\]\n\n---\n\n### Step 4: Check values\n- For \\(x=0\\):  \n\\(y = \\frac{1}{\\sqrt{2}}(0 - 3) = -\\frac{3}{\\sqrt{2}}\\).  \n\\(D^2 = 0 + \\frac{9}{2} = 4.5\\).\n\n- For \\(x = \\pm \\sqrt{2}\\):  \n\\(x^2=2\\), so \\(y = \\frac{1}{\\sqrt{2}}(2 - 3) = -\\frac{1}{\\sqrt{2}}\\).  \n\\(D^2 = 2 + \\frac12 = 2.5\\).\n\nThe minimum \\(D^2\\) is \\(5/2\\).\n\n---\n\n### Step 5: Smallest distance\nThe smallest distance is \\(\\sqrt{\\frac{5}{2}} = \\frac{\\sqrt{10}}{2}\\).\n\nHere \\(a=10\\), \\(b=2\\). \\(10\\) is not divisible by the square of any integer greater than 1? Wait — 10 = 2×5, so yes, it is square-free.\n\n---\n\n### Step 6: Compute \\(a+b\\)\n\\(a+b = 10+2=12\\).\n\n---\n\n\\[\n\\boxed{12}\n\\]",
+    "stance_label": "12"
+   },
+   {
+    "agent_id": "s1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "Alright, let’s go step-by-step.\n\nWe have the curve:\n\n\\[\ny = \\frac{1}{\\sqrt{2}}(x^2 - 3)\n\\]\n\nWe want the smallest distance from the origin \\((0,0)\\) to a point \\((x, y)\\) on this curve.\n\n---\n\n**Step 1: Distance formula**\n\nThe distance squared from the origin to a point \\((x, y)\\) is:\n\n\\[\nD^2 = x^2 + y^2\n\\]\n\nSubstitute \\(y\\):\n\n\\[\nD^2 = x^2 + \\frac{1}{2}(x^2 - 3)^2\n\\]\n\n---\n\n**Step 2: Expand**\n\n\\[\nD^2 = x^2 + \\frac12 (x^4 - 6x^2 + 9)\n\\]\n\\[\nD^2 = x^2 + \\frac12 x^4 - 3x^2 + \\frac92\n\\]\n\\[\nD^2 = \\frac12 x^4 - 2x^2 + \\frac92\n\\]\n\n---\n\n**Step 3: Minimize**\n\nLet \\(u = x^2\\), with \\(u \\ge 0\\):\n\n\\[\nD^2 = \\frac12 u^2 - 2u + \\frac92\n\\]\n\nTake derivative with respect to \\(u\\):\n\n\\[\n\\frac{d}{du}D^2 = u - 2\n\\]\n\nSet to zero: \\(u = 2\\).\n\nSince \\(u = x^2 \\ge 0\\), \\(u = 2\\) is fine.\n\nCheck second derivative: \\(1 > 0\\), so this is a minimum.\n\n---\n\n**Step 4: Evaluate**\n\nAt \\(u = 2\\):\n\n\\[\nD^2 = \\frac12 (4) - 2(2) + \\frac92 = 2 - 4 + \\frac92\n\\]\n\\[\n= -2 + 4.5 = 2.5 = \\frac52\n\\]\n\nSo:\n\n\\[\nD = \\sqrt{\\frac52} = \\frac{\\sqrt{10}}{2}\n\\]\n\n---\n\n**Step 5: Match the form \\(\\sqrt{a}/b\\)**\n\nWe have \\(\\frac{\\sqrt{10}}{2}\\). Here \\(a = 10\\), \\(b = 2\\). \\(10\\) is not divisible by the square of any integer greater than 1 (since \\(10 = 2 \\cdot 5\\), no square factors).\n\nThus \\(a + b = 10 + 2 = 12\\).\n\n---\n\n\\[\n\\boxed{12}\n\\]",
+    "stance_label": "12"
+   },
+   {
+    "agent_id": "s2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "Alright, let's go step-by-step.\n\n---\n\nWe have the curve:\n\n\\[\ny = \\frac{1}{\\sqrt{2}}(x^2 - 3)\n\\]\n\nWe want the smallest distance from the origin \\((0,0)\\) to a point \\((x,y)\\) on this curve.\n\n**Step 1: Distance squared formula**\n\nThe distance squared from the origin to a point \\((x, y)\\) on the curve is:\n\n\\[\nD^2 = x^2 + y^2\n\\]\n\nSince \\(y = \\frac{1}{\\sqrt{2}}(x^2 - 3)\\), substitute:\n\n\\[\nD^2 = x^2 + \\frac{1}{2}(x^2 - 3)^2\n\\]\n\n---\n\n**Step 2: Expand and simplify**\n\n\\[\nD^2 = x^2 + \\frac{1}{2}(x^4 - 6x^2 + 9)\n\\]\n\\[\n= x^2 + \\frac{1}{2}x^4 - 3x^2 + \\frac{9}{2}\n\\]\n\\[\n= \\frac{1}{2}x^4 - 2x^2 + \\frac{9}{2}\n\\]\n\n---\n\n**Step 3: Minimize \\(D^2\\)**\n\nLet \\(u = x^2\\) (since \\(x^2 \\ge 0\\)):\n\n\\[\nf(u) = \\frac12 u^2 - 2u + \\frac{9}{2}\n\\]\nWe minimize for \\(u \\ge 0\\).\n\nDerivative:\n\n\\[\nf'(u) = u - 2\n\\]\nSet \\(f'(u) = 0 \\Rightarrow u = 2\\).\n\nSince \\(u \\ge 0\\), check boundaries:\n\n- \\(u = 2\\) gives:\n\n\\[\nf(2) = \\frac12(4) - 2(2) + \\frac{9}{2} = 2 - 4 + 4.5 = 2.5\n\\]\n\n- \\(u=0\\) gives \\(f(0) = 0 - 0 + 4.5 = 4.5\\).\n\nSince \\(2.5 < 4.5\\), the minimum occurs at \\(u=2\\).\n\n---\n\n**Step 4: Find minimal \\(D\\)**\n\nWhen \\(u = 2\\), \\(x^2 = 2 \\Rightarrow x = \\pm\\sqrt{2}\\).\n\nThen \\(y = \\frac{1}{\\sqrt{2}}(2 - 3) = \\frac{-1}{\\sqrt{2}}\\).\n\nDistance squared: \\(D^2 = 2.5 = \\frac{5}{2}\\).  \nSo:\n\n\\[\nD = \\sqrt{\\frac{5}{2}} = \\frac{\\sqrt{10}}{2}\n\\]\n\n---\n\n**Step 5: Match the required form**\n\nThey want \\(\\frac{\\sqrt{a}}{b}\\) with \\(a\\) square-free positive integer:\n\n\\[\n\\frac{\\sqrt{10}}{2}\n\\]\nSo \\(a = 10\\), \\(b=2\\).\n\nCheck \\(a=10\\) is square-free (factors \\(2 \\cdot 5\\), no square factors) — yes.\n\nThus \\(a+b = 10+2 = 12\\).\n\n---\n\n\\[\n\\boxed{12}\n\\]",
+    "stance_label": "12"
+   },
+   {
+    "agent_id": "s3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "Alright, let's go step-by-step.\n\nWe have the curve:\n\n\\[\ny = \\frac{1}{\\sqrt{2}}(x^2 - 3)\n\\]\n\nWe want the smallest distance from the origin \\((0,0)\\) to a point \\((x,y)\\) on this curve.\n\n---\n\n## Step 1 – Distance formula\n\nThe distance squared from origin to point \\((x,y)\\):\n\n\\[\nD^2 = x^2 + y^2\n\\]\n\nSince \\(y = \\frac{1}{\\sqrt{2}}(x^2 - 3)\\), substitute into \\(D^2\\):\n\n\\[\nD^2 = x^2 + \\left[ \\frac{1}{\\sqrt{2}}(x^2 - 3) \\right]^2\n\\]\n\\[\n= x^2 + \\frac{1}{2}(x^2 - 3)^2\n\\]\n\n---\n\n## Step 2 – Simplify\n\n\\[\nD^2 = x^2 + \\frac{1}{2}(x^4 - 6x^2 + 9)\n\\]\n\\[\n= x^2 + \\frac{1}{2}x^4 - 3x^2 + \\frac{9}{2}\n\\]\n\\[\n= \\frac{1}{2}x^4 - 2x^2 + \\frac{9}{2}\n\\]\n\n---\n\n## Step 3 – Minimize \\(D^2\\)\n\nLet \\(u = x^2 \\ge 0\\). Then:\n\n\\[\nf(u) = \\frac12 u^2 - 2u + \\frac{9}{2}\n\\]\n\nDifferentiate with respect to \\(u\\):\n\n\\[\nf'(u) = u - 2\n\\]\n\nSet \\(f'(u)=0\\) → \\(u = 2\\). Since \\(u \\ge 0\\), this is the only critical point, and \\(f''(u)=1>0\\) means it's a minimum.\n\n---\n\n## Step 4 – Check boundaries\n\nIf \\(u \\to \\infty\\), \\(f(u) \\to \\infty\\), so minimum is at \\(u=2\\).\n\n---\n\n## Step 5 – Find minimum \\(D^2\\)\n\nAt \\(u=2\\):\n\n\\[\nf(2) = \\frac12(4) - 2(2) + \\frac{9}{2}\n= 2 - 4 + 4.5 = 2.5 = \\frac{5}{2}\n\\]\n\nThus \\(D^2 = \\frac{5}{2}\\), so:\n\n\\[\nD = \\sqrt{\\frac{5}{2}} = \\frac{\\sqrt{10}}{2}\n\\]\n\n---\n\n## Step 6 – Match \\(\\sqrt{a}/b\\)\n\n\\(\\frac{\\sqrt{10}}{2}\\) matches with \\(a=10\\), \\(b=2\\). Indeed \\(10\\) is not divisible by any square greater than 1.\n\nThen \\(a+b=10+2=12\\).\n\n---\n\n\\[\n\\boxed{12}\n\\]",
+    "stance_label": "12"
+   },
+   {
+    "agent_id": "s4",
+    "slot": 4,
+    "persona": "llama",
+    "answer": "Alright, let's go step-by-step.\n\nWe have the curve:\n\n\\[\ny = \\frac{1}{\\sqrt{2}} (x^2 - 3)\n\\]\n\nWe want the minimal distance from the origin \\((0,0)\\) to a point \\((x, y)\\) on this curve.\n\n---\n\n### Step 1 – Set up the distance squared function\n\nDistance squared from origin:\n\n\\[\nD^2 = x^2 + y^2\n\\]\n\nSubstitute \\(y\\):\n\n\\[\nD^2 = x^2 + \\frac{1}{2}(x^2 - 3)^2\n\\]\n\n---\n\n### Step 2 – Simplify\n\nExpand:\n\n\\[\nD^2 = x^2 + \\frac{1}{2}(x^4 - 6x^2 + 9)\n\\]\n\\[\n= x^2 + \\frac{1}{2}x^4 - 3x^2 + \\frac{9}{2}\n\\]\n\\[\n= \\frac{1}{2}x^4 - 2x^2 + \\frac{9}{2}\n\\]\n\n---\n\n### Step 3 – Minimize\n\nTake derivative with respect to \\(x\\):\n\n\\[\n\\frac{d}{dx} D^2 = 2x^3 - 4x\n\\]\nSet equal to zero:\n\n\\[\n2x^3 - 4x = 0\n\\]\n\\[\n2x(x^2 - 2) = 0\n\\]\nSo \\(x = 0\\) or \\(x = \\pm\\sqrt{2}\\).\n\n---\n\n### Step 4 – Check values\n\nFor \\(x = 0\\):\n\n\\(y = \\frac{1}{\\sqrt{2}}(-3) = -\\frac{3}{\\sqrt{2}}\\).\n\n\\(D^2 = 0 + \\frac{9}{2} = \\frac{9}{2}\\).\n\n---\n\nFor \\(x = \\pm\\sqrt{2}\\):\n\n\\(x^2 = 2\\), so \\(y = \\frac{1}{\\sqrt{2}}(2 - 3) = -\\frac{1}{\\sqrt{2}}\\).\n\n\\(D^2 = 2 + \\frac{1}{2} = \\frac{5}{2}\\).\n\n---\n\nClearly \\(\\frac{5}{2} < \\frac{9}{2}\\), so the minimum \\(D^2 = \\frac{5}{2}\\).\n\n---\n\n### Step 5 – Distance\n\n\\(D = \\sqrt{\\frac{5}{2}} = \\frac{\\sqrt{10}}{2}\\).\n\nThis is in the form \\(\\frac{\\sqrt{a}}{b}\\) with \\(a=10\\), \\(b=2\\).\n\n10 is squarefree (since \\(10 = 2 \\cdot 5\\)).\n\n---\n\n### Step 6 – Final answer\n\n\\(a+b = 10+2 = 12\\).\n\n\\[\n\\boxed{12}\n\\]",
+    "stance_label": "12"
+   },
+   {
+    "agent_id": "s5",
+    "slot": 5,
+    "persona": "mistral",
+    "answer": "We want the smallest distance from the origin \\((0,0)\\) to a point on the curve:\n\n\\[\ny = \\frac{1}{\\sqrt{2}}(x^2 - 3)\n\\]\n\n---\n\n### Step 1 – Distance squared function\nFor a point \\((x, y)\\) on the curve, the square of the distance to the origin is:\n\n\\[\nD^2 = x^2 + y^2\n\\]\nSubstitute \\(y\\):\n\n\\[\nD^2 = x^2 + \\frac{1}{2}(x^2 - 3)^2\n\\]\n\n---\n\n### Step 2 – Expand and simplify\n\\[\nD^2 = x^2 + \\frac{1}{2}(x^4 - 6x^2 + 9)\n\\]\n\\[\n= x^2 + \\frac{1}{2}x^4 - 3x^2 + \\frac{9}{2}\n\\]\n\\[\n= \\frac{1}{2}x^4 - 2x^2 + \\frac{9}{2}\n\\]\n\n---\n\n### Step 3 – Minimize \\(D^2\\)\nLet \\(t = x^2 \\ge 0\\). Then:\n\n\\[\nf(t) = \\frac{1}{2}t^2 - 2t + \\frac{9}{2}\n\\]\nThis is a quadratic in \\(t\\), with positive leading coefficient. Vertex at \\(t = -\\frac{b}{2a}\\):\n\nHere \\(a = \\frac12\\), \\(b = -2\\):\n\n\\[\nt = -\\frac{-2}{2 \\cdot \\frac12} = \\frac{2}{1} = 2\n\\]\n\nSince \\(t = 2 \\ge 0\\), it’s valid.\n\n---\n\n### Step 4 – Minimum value\n\\[\nf(2) = \\frac12 (4) - 2(2) + \\frac{9}{2} = 2 - 4 + 4.5 = 2.5 = \\frac{5}{2}\n\\]\nSo minimal \\(D^2 = \\frac{5}{2}\\), hence minimal distance:\n\n\\[\nD_{\\min} = \\sqrt{\\frac{5}{2}} = \\frac{\\sqrt{10}}{2}\n\\]\n\n---\n\n### Step 5 – Identify \\(a\\) and \\(b\\)\nWe have \\(\\frac{\\sqrt{10}}{2}\\).  \nHere \\(a = 10\\), \\(b = 2\\), and \\(10\\) is not divisible by any square > 1 (since \\(10 = 2 \\cdot 5\\)).\n\nThus \\(a+b = 10 + 2 = 12\\).\n\n---\n\n\\[\n\\boxed{12}\n\\]",
+    "stance_label": "12"
+   },
+   {
+    "agent_id": "s6",
+    "slot": 6,
+    "persona": "deepseek",
+    "answer": "Alright, let's go through it step-by-step.\n\nWe have the curve:\n\n\\[\ny = \\frac{1}{\\sqrt{2}}(x^2 - 3)\n\\]\n\nWe want the smallest distance from the origin \\((0,0)\\) to a point \\((x, y)\\) on the curve.\n\n---\n\n### Step 1: Distance squared\nThe squared distance from the origin to a point \\((x, y)\\) is:\n\n\\[\nD^2 = x^2 + y^2\n\\]\n\nSubstitute \\(y\\):\n\n\\[\nD^2 = x^2 + \\frac{1}{2}(x^2 - 3)^2\n\\]\n\n---\n\n### Step 2: Simplify\nExpand \\((x^2 - 3)^2 = x^4 - 6x^2 + 9\\).\n\nSo:\n\n\\[\nD^2 = x^2 + \\frac{1}{2}(x^4 - 6x^2 + 9)\n\\]\n\\[\n= x^2 + \\frac{1}{2}x^4 - 3x^2 + \\frac{9}{2}\n\\]\n\\[\n= \\frac{1}{2}x^4 - 2x^2 + \\frac{9}{2}\n\\]\n\n---\n\n### Step 3: Minimize\nLet \\(u = x^2 \\ge 0\\). Then:\n\n\\[\nD^2 = \\frac{1}{2}u^2 - 2u + \\frac{9}{2}\n\\]\n\nThis is a quadratic in \\(u\\), with coefficient \\(\\frac12 > 0\\). The minimum occurs at:\n\n\\[\nu = -\\frac{b}{2a} = -\\frac{-2}{2 \\cdot (1/2)} = \\frac{2}{1} = 2\n\\]\n\nThat's fine since \\(u \\ge 0\\). So \\(x^2 = 2\\), meaning \\(x = \\pm \\sqrt{2}\\).\n\n---\n\n### Step 4: Compute minimal \\(D^2\\)\nPlug \\(u = 2\\) into \\(D^2\\):\n\n\\[\nD^2 = \\frac12 (4) - 2(2) + \\frac{9}{2}\n\\]\n\\[\n= 2 - 4 + \\frac{9}{2}\n\\]\n\\[\n= -2 + 4.5 = 2.5 = \\frac{5}{2}\n\\]\n\n---\n\n### Step 5: Distance\nSo minimal distance = \\(\\sqrt{\\frac{5}{2}} = \\frac{\\sqrt{5}}{\\sqrt{2}} = \\frac{\\sqrt{10}}{2}\\).\n\n---\n\n### Step 6: Match the form\nThey want \\(\\frac{\\sqrt{a}}{b}\\) with \\(a\\) squarefree.\n\n\\(\\frac{\\sqrt{10}}{2}\\) has \\(a = 10\\), \\(b = 2\\), and 10 is squarefree. So \\(a+b = 12\\).\n\n---\n\n\\[\n\\boxed{12}\n\\]",
+    "stance_label": "12"
+   },
+   {
+    "agent_id": "s7",
+    "slot": 7,
+    "persona": "grok",
+    "answer": "We want the smallest distance from the origin \\((0,0)\\) to a point \\((x, y)\\) on the curve  \n\n\\[\ny = \\frac{1}{\\sqrt{2}} (x^2 - 3).\n\\]\n\n---\n\n### Step 1 – Set up the distance squared\nDistance squared from origin:\n\n\\[\nD^2 = x^2 + y^2.\n\\]\n\nSubstitute \\(y\\):\n\n\\[\nD^2 = x^2 + \\frac{1}{2}(x^2 - 3)^2.\n\\]\n\n---\n\n### Step 2 – Simplify and differentiate\nExpand:\n\n\\[\nD^2 = x^2 + \\frac{1}{2}(x^4 - 6x^2 + 9) \\\\\n= x^2 + \\frac{1}{2}x^4 - 3x^2 + \\frac{9}{2} \\\\\n= \\frac{1}{2}x^4 - 2x^2 + \\frac{9}{2}.\n\\]\n\nWe’ll minimize over \\(x\\). Let \\(t = x^2 \\ge 0\\). Then:\n\n\\[\nD^2 = \\frac{1}{2}t^2 - 2t + \\frac{9}{2}.\n\\]\n\nDerivative with respect to \\(t\\):\n\n\\[\n\\frac{d}{dt}D^2 = t - 2.\n\\]\n\nSetting derivative to 0 gives \\(t = 2\\).\n\n---\n\n### Step 3 – Check the minimum\nThat’s a quadratic in \\(t\\) with positive coefficient, so \\(t=2\\) is the global minimum for \\(t \\ge 0\\).\n\nAt \\(t=2\\):\n\n\\[\nD^2 = \\frac12(4) - 2(2) + \\frac{9}{2} = 2 - 4 + 4.5 = 2.5 = \\frac{5}{2}.\n\\]\n\nThus the minimal distance is:\n\n\\[\nD = \\sqrt{\\frac{5}{2}} = \\frac{\\sqrt{10}}{2}.\n\\]\n\n---\n\n### Step 4 – Match the form\nWe have \\(\\frac{\\sqrt{10}}{2}\\). This is \\(\\frac{\\sqrt{a}}{b}\\) with \\(a=10\\), \\(b=2\\).  \nCheck: \\(10\\) is not divisible by any square greater than 1 (since \\(10 = 2\\cdot5\\)).\n\nSo \\(a+b = 10 + 2 = 12\\).\n\n---\n\n\\[\n\\boxed{12}\n\\]",
+    "stance_label": "12"
+   }
+  ],
+  "voting_ids": [
+   "s0",
+   "s1",
+   "s2",
+   "s3",
+   "s4",
+   "s5",
+   "s6",
+   "s7"
+  ]
+ }
+]

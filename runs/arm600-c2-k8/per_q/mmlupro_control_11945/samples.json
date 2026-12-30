@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:11945",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：C\n\n按 308 球面滚子轴承额定动载荷约 44000 N，将径向 2000 lb、轴向 1400 lb 折算为当量动载荷并考虑外圈旋转系数，L10 约 697 h；96% 可靠度用寿命修正系数约 0.55，得约 384 h，与 C 相符。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 474.0
+ },
+ {
+  "qid": "mmlupro:control:11945",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：C\n\n理由：按308球面滚子轴承额定动载荷、当量动载荷（含径向与推力系数）、外圈旋转系数及转速换算寿命，90%可靠度约697小时，96%可靠度按寿命修正系数约384小时，对应C。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 430.0
+ },
+ {
+  "qid": "mmlupro:control:11945",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：C\n\n理由：按308球面滚子轴承额定动载荷与当量动载荷计算，外圈旋转取载荷系数，稳态工况下基本额定寿命约697小时；96%可靠度对应寿命折减系数约0.55，得约384小时，与C一致。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 436.0
+ },
+ {
+  "qid": "mmlupro:control:11945",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：C\n\n按308球面滚子轴承额定动载荷约 C≈100 kN，计入径向与轴向当量载荷、外圈旋转系数及转速换算，得 L10 约 697 h；96%可靠度按寿命修正系数约 0.55，得约 384 h，对应 C。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 446.0
+ },
+ {
+  "qid": "mmlupro:control:11945",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:11945",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:11945",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:11945",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

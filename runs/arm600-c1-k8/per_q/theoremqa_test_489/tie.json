@@ -1,0 +1,67 @@
+{
+ "qid": "theoremqa:test:489",
+ "arm": "c1",
+ "k": 6,
+ "tie": true,
+ "tie_type": "T2",
+ "counts": [
+  {
+   "rep": "** The future value of the ordinary annuity is **$3,448.10",
+   "n": 2,
+   "idxs": [
+    0,
+    5
+   ]
+  },
+  {
+   "rep": "The future value is approximately $3,448.10",
+   "n": 2,
+   "idxs": [
+    2,
+    4
+   ]
+  },
+  {
+   "rep": "FV = \\$3,448.10",
+   "n": 1,
+   "idxs": [
+    1
+   ]
+  },
+  {
+   "rep": null,
+   "n": 1,
+   "idxs": [
+    3
+   ]
+  },
+  {
+   "rep": "The future value is $3,448.10",
+   "n": 1,
+   "idxs": [
+    6
+   ]
+  },
+  {
+   "rep": null,
+   "n": 1,
+   "idxs": [
+    7
+   ]
+  }
+ ],
+ "equiv_merges": [
+  [
+   "The future value is approximately $3,448.10",
+   "The future value is approximately $3,448.10"
+  ],
+  [
+   "** The future value of the ordinary annuity is **$3,448.10",
+   "** The future value of the ordinary annuity is **$3,448.10"
+  ]
+ ],
+ "chosen": "** The future value of the ordinary annuity is **$3,448.10",
+ "earliest_idx": 0,
+ "gold": "3448.1",
+ "tie_contains_correct": false
+}

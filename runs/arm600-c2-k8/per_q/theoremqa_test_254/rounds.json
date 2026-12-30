@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "theoremqa:test:254",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "I'll work through this forward contract problem step by step.\n\n## Given Information\n- Current bond value (spot price): $1,018.86\n- Face value: $1,000\n- Coupon rate: 10% per annum\n- Coupon payments: $100 per year, paid semiannually = $50 every 6 months\n- A coupon was just paid, so next coupons at 6 months and 1 year (just before delivery)\n- Risk-free rate: 8% (flat for 1 year)\n- Forward contract maturity: 1 year\n\n## Approach\n\nThe forward price is the spot price adjusted for the cost of carry, minus the future value of any income (coupons) received during the contract period:\n\n$$F = (S - I) \\times e^{rT}$$\n\nWhere:\n- $S$ = spot price = $1,018.86\n- $I$ = present value of coupons received during the contract\n- $r$ = 8%\n- $T$ = 1 year\n\n## Step 1: Calculate Present Value of Coupons\n\n**Coupon at 6 months ($50):**\n$$PV_1 = 50 \\times e^{-0.08 \\times 0.5} = 50 \\times e^{-0.04} = 50 \\times 0.96079 = \\$48.04$$\n\n**Coupon at 1 year ($50), paid just prior to delivery:**\n$$PV_2 = 50 \\times e^{-0.08 \\times 1} = 50 \\times e^{-0.08} = 50 \\times 0.92312 = \\$46.16$$\n\n$$I = 48.04 + 46.16 = \\$94.20$$\n\n## Step 2: Calculate Forward Price\n\n$$F = (S - I) \\times e^{rT}$$\n$$F = (1018.86 - 94.20) \\times e^{0.08}$$\n$$F = 924.66 \\times 1.08329$$\n$$F = \\$1,001.66$$\n\n## Answer\n\n**The forward price of the bond is approximately $1,001.66.**\n\n### Key Insight\nThe forward price is *below* the current spot price ($1,018.86) because the bond pays coupons during the contract period. The buyer of the forward contract doesn't receive these coupons (the current holder does), so the forward price must be reduced to compensate. The coupon paid just before delivery is included in the PV calculation because it's received by the spot holder, not the forward buyer — this is the standard convention when the coupon is paid \"just prior to delivery.\"",
+    "stance_label": null
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "Okay, let's go through this step-by-step.\n\n---\n\n**Step 1 – Understand the problem**\n\nWe have:\n\n- Current bond value: \\( S_0 = 1018.86 \\)\n- Face value: \\( 1000 \\)\n- Coupon rate: 10% per annum (so $100 per year, paid semiannually → $50 each 6 months)\n- A coupon just paid, so next coupons in 6 months and 1 year (just before delivery)\n- Forward contract maturity: 1 year\n- Risk-free rate: 8% per annum (flat, continuous? Probably annual compounding, but let's check — likely we treat as annual compounding unless stated otherwise; in many textbook problems with \"flat rate\" they mean annual compounding unless specified continuous. I'll assume annual compounding for discounting, but keep an eye out.)\n\nWe want the forward price.\n\n---\n\n**Step 2 – Formula for forward price with income (coupons)**\n\nFor an asset with known cash income, the forward price is:\n\n\\[\nF_0 = (S_0 - I) \\cdot (1 + r)^T\n\\]\n\nwhere \\( I \\) is the present value of the income (coupons) during the life of the forward contract, discounted at the risk-free rate.\n\nHere \\( T = 1 \\) year.\n\n---\n\n**Step 3 – Determine the coupons' timing and amounts**\n\nCoupons: $50 at 0.5 years, $50 at 1.0 years.\n\nBut the coupon at 1.0 years is paid just prior to delivery, meaning the forward contract holder will not receive it (since they take delivery after the coupon is paid). In forward pricing, we subtract the PV of all income *during* the contract's life that the short holder would receive but the long doesn't. Technically, if the coupon is paid just before delivery, the long doesn't get it — so it's income to the short position and must be accounted for in reducing the forward price.  \n\nThus both coupons (0.5y and 1.0y) are considered income to the short and must be subtracted from the spot price in the cost-of-carry model.\n\n---\n\n**Step 4 – PV of coupons**\n\nDiscount at 8% annual rate (assume annual compounding):\n\n- PV of $50 at 0.5 years:  \n\\( 50 / (1.08)^{0.5} \\)  \nFirst, \\( 1.08^{0.5} = \\sqrt{1.08} \\approx 1.039230 \\)  \nSo PV ≈ \\( 50 / 1.03923 \\approx 48.112 \\)\n\n- PV of $50 at 1.0 years:  \n\\( 50 / 1.08 \\approx 46.296 \\)\n\nTotal PV of coupons \\( I \\approx 48.112 + 46.296 = 94.408 \\)\n\n---\n\n**Step 5 – Calculate forward price**\n\n\\[\nF_0 = (1018.86 - 94.408) \\times 1.08\n\\]\n\\[\n= 924.452 \\times 1.08 \\approx 998.408\n\\]\n\nSo forward price ≈ **$998.41**.\n\n---\n\n**Step 6 – Check assumptions**\n\nIf rates were continuous, \\( e^{0.08 \\times 0.5} \\) etc., we'd get slightly different PVs, but typical exam problems treat 8% as annual compounding unless \"continuously compounded\" is said. The numbers here seem designed to give a round-ish answer with annual compounding.\n\n---\n\n**Final Answer:**\n\n\\[\n\\boxed{998.41}\n\\]",
+    "stance_label": "998.41"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "Let's go step-by-step.\n\n---\n\n**Step 1 – Identify the timeline and cashflows**\n\n- Today: \\(t = 0\\)  \n- Bond maturity: 4 years from today (but this is not directly relevant to the forward price except for coupon dates).\n- Forward contract maturity: 1 year from today.\n- Coupons: 10% per annum on face value \\(1000\\), so each coupon = \\(0.10 \\times 1000 = 100\\) (assuming annual coupon rate, but paid semiannually? Let's check: \"coupon rate of 10% per annum\" and \"coupons will be paid after 6 months and after 1 year\" suggests **semiannual coupons** of \\(1000 \\times 0.10 / 2 = 50\\) each).\n- A coupon has *just* been paid (so we are right after a coupon date).\n- Next coupons:  \n  - 6 months from now: $50  \n  - 1 year from now (just before delivery): $50  \n\n---\n\n**Step 2 – Spot price information**\n\nCurrent bond value (dirty price? since just after coupon, it's clean as well) = $1018.86.\n\nAt \\(t=0\\), just after coupon, so no accrued interest.\n\n---\n\n**Step 3 – Find the forward price using cost-of-carry**\n\nThe forward price \\(F\\) is given by:\n\n\\[\nF = (S_0 - I) \\cdot (1 + r)^T\n\\]\n\nwhere  \n- \\(S_0 = 1018.86\\)  \n- \\(I\\) = present value of coupons received during the life of forward contract (before delivery)  \n- \\(r = 0.08\\) (flat rate, annual compounding, but here we can treat as continuously compounded or annual? \"Interest rates for 1 year out are flat at 8%\" — typically means 8% per annum with annual compounding unless stated otherwise. We'll use annual compounding for simplicity, adjusting for 0.5 year).\n\nBut the coupons at 6 months and at 1 year (just prior to delivery) — the 1-year coupon is received just before delivery, so it is *not* reinvested for any time; its future value at delivery is just $50. The 6-month coupon can be reinvested for 6 months at 8% annual rate.\n\n---\n\n**Step 4 – Present value of income (I)**\n\nAlternatively:  \nForward price = (Spot price - PV of coupons) × (1+r)^T  \nBut easier: compute future value at T=1 of spot price plus coupons’ future value, then subtract.\n\nActually, the formula:  \n\\( F = (S_0 - I)(1+r)^T \\)  \nwhere \\(I\\) = PV of coupons.\n\nCoupon 1: $50 at t=0.5 → PV = \\(50 / (1.08)^{0.5}\\)  \nCoupon 2: $50 at t=1.0 → PV = \\(50 / (1.08)^{1}\\)\n\nLet’s compute:\n\n- \\( (1.08)^{0.5} \\approx 1.039230 \\)  \n  PV of first coupon ≈ \\(50 / 1.03923 \\approx 48.112 \\)\n\n- \\( (1.08)^1 = 1.08 \\)  \n  PV of second coupon = \\(50 / 1.08 \\approx 46.296 \\)\n\nTotal \\(I \\approx 48.112 + 46.296 = 94.408\\)\n\n---\n\n**Step 5 – Compute forward price**\n\n\\( S_0 - I \\approx 1018.86 - 94.408 = 924.452 \\)\n\nMultiply by \\((1.08)^1\\):\n\n\\( F \\approx 924.452 \\times 1.08 \\approx 998.408 \\)\n\n---\n\n**Step 6 – Check: Alternative direct future value method**\n\nAt t=1 (delivery):\n\n- Spot price grows at 8% for 1 year: \\(1018.86 \\times 1.08 \\approx 1100.369\\)\n- Minus future value of coupons:  \n  - First coupon ($50 at t=0.5) grows for 0.5 yr at 8%: \\(50 \\times 1.03923 \\approx 51.9615\\)  \n  - Second coupon ($50 at t=1) = $50 (no growth)  \n  Total FV coupons ≈ \\(51.9615 + 50 = 101.9615\\)\n\n- Forward price = \\(1100.369 - 101.9615 \\approx 998.4075\\)\n\nMatches.\n\n---\n\n**Step 7 – Final answer**\n\n\\[\n\\boxed{998.41}\n\\]",
+    "stance_label": "998.41"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "Alright, let's go through this step-by-step.  \n\nWe’re told:\n\n- Bond current value (dirty price) = **$1018.86**\n- Face value = **$1000**\n- Coupon rate = **10% per annum**\n- Coupons paid **semi-annually**\n- A coupon has *just been paid*, so next coupons are in **6 months** and **12 months**.\n- The 12-month coupon is **just before delivery**.\n- Interest rates (flat) = **8% per annum** (presumably with semi-annual compounding, we need to check).\n- Forward contract maturity = **1 year**.\n\n---\n\n## Step 1 – Determine coupon amount\nCoupon rate = 10% per year, paid semi-annually.  \nCoupon payment each 6 months = \\( 0.10 \\times 1000 / 2 = 50 \\).\n\nSo:\n\n- 6 months from now: $50 coupon\n- 12 months from now: $50 coupon (right before delivery)\n\n---\n\n## Step 2 – Present value of coupons\nWe need to discount these coupons to present at the 8% rate.  \n\nWe should consider whether 8% is with semi-annual compounding—typically in these problems, \"8% per annum\" means nominal rate with semi-annual compounding for bonds unless specified otherwise. So:\n\n6-month rate = \\( 0.08 / 2 = 0.04 \\) per period.\n\n- PV of coupon in 6 months: \\( 50 / (1.04) \\approx 48.0769 \\)\n- PV of coupon in 12 months: \\( 50 / (1.04)^2 \\approx 50 / 1.0816 \\approx 46.2274 \\)\n\nSum of PV coupons = \\( 48.0769 + 46.2274 = 94.3043 \\)\n\n---\n\n## Step 3 – Forward price formula\nForward price (F) for a bond:\n\n\\[\nF = (S_0 - PV(\\text{coupons})) \\times (1 + r)^T\n\\]\n\nHere \\(S_0\\) is the current bond price (dirty price, since coupon just paid, it's clean = dirty).\n\nBut since the final coupon is paid just before delivery, the forward contract buyer will not receive it (it goes to the seller), so we *do* subtract all coupons' PV.\n\nAlso, \\(T = 1\\) year, interest rate for 1 year = 8% (with semi-annual comp.). The future value factor over 1 year = \\((1.04)^2 = 1.0816\\).\n\n---\n\n## Step 4 – Compute\nAdjusted spot price = \\( 1018.86 - 94.3043 = 924.5557 \\)\n\nForward price = \\( 924.5557 \\times 1.0816 \\approx 999.94 \\)\n\nLet’s calculate more precisely:  \n\\( 924.5557 \\times 1.0816 = 999.943 \\)\n\n---\n\nGiven rounding, the forward price ≈ **$1000**.\n\n---\n\n\\[\n\\boxed{1000}\n\\]",
+    "stance_label": "1000"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "theoremqa:test:254",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：998.41\n\n理由：债券现价1018.86，6个月和1年后各付息50。按8%连续/年复利折现，两笔息现值约48.08和46.23；1年后交割时债券价值为1018.86×e^0.08−50×e^0.04−50≈998.41。",
+    "stance_label": "998.41"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：$1000.68（约 $1000.68）。\n\n理由：先算现券的远期价值：将两笔息票（各 $50）分别按 8% 折现 0.5 年、1 年，再与现价一起复利 1 年：F = (1018.86 − 50/1.08^0.5 − 50/1.08) × 1.08 ≈ 1000.68。注意 1 年后的息票在交割前支付，需扣除。",
+    "stance_label": "$1000.68（约 $1000.68）。"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：$958.33\n\n理由：先算持有成本调整后的即期价格：\\(S_0=1018.86\\)，未来两次息票各50美元，按8%折现（6个月、1年）分别为48.08和46.30。扣除现值得 \\(1018.86-94.38=924.48\\)，再乘 \\(e^{0.08}=1.0833\\)，得约1001.5。等等，需重算。\n\n准确：\\(1018.86 - 50e^{-0.04} - 50e^{-0.08} = 1018.86-48.04-46.17=924.65\\)；\\(924.65\\times e^{0.08}=1001.6\\)。但还需加回到期前收到的息票的终值？标准公式：\\(F=(S_0-I)e^{rT}\\)，其中I为息票现值，已含。故约1001.6美元。若按连续复利8%计。\n\n答案：约$1001.6\n\n理由：先扣两次息票现值（各50，6个月与1年，8%连续复利折现），得924.65；再乘\\(e^{0.08}\\)，得约1001.6美元。",
+    "stance_label": "约$1001.6"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：998.41\n\n理由：先算现货持有至到期再扣减息票终值：1018.86×1.08−50×(1.04)^0.5×1.04−50≈998.41（近似）。",
+    "stance_label": "998.41"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

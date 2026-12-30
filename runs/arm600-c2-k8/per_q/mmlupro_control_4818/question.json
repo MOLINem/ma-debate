@@ -1,0 +1,21 @@
+{
+ "qid": "mmlupro:control:4818",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "Which of the following most strongly indicates advances in the human intellect during the Upper Paleolithic?",
+ "choices": [
+  "construction of permanent dwellings",
+  "invention of the wheel",
+  "parietal and mobiliary art",
+  "creation of writing systems",
+  "development of pottery",
+  "domestication of plants and animals",
+  "new stone-tool technologies",
+  "acquisition of non-local raw materials",
+  "increased use of fire",
+  "changes in settlement patterns"
+ ],
+ "gold": "C",
+ "surface_domain": "history",
+ "rendered_prompt": "Which of the following most strongly indicates advances in the human intellect during the Upper Paleolithic?\n\n选项：\nA. construction of permanent dwellings\nB. invention of the wheel\nC. parietal and mobiliary art\nD. creation of writing systems\nE. development of pottery\nF. domestication of plants and animals\nG. new stone-tool technologies\nH. acquisition of non-local raw materials\nI. increased use of fire\nJ. changes in settlement patterns\n\n只回答选项字母，不要输出选项内容。"
+}

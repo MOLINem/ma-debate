@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:688",
+ "source": "theoremqa",
+ "answer_type": "choice",
+ "question": "Portfolio | Portfolio 1 | Portfolio 2 | Portfolio 3\nExpected Portfolio Return |  5.3% | 6.5% | 7.2%\nPortfolio Standard Deviation | 8.2% | 9.1% | 10.1%\n\nIf we use Roy's safety-first criterion to decide with portfolio is optimal, with a threshold return of 5%. Is portfolio 2 the optimal one? Answer True or False.",
+ "choices": null,
+ "gold": "False",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "Portfolio | Portfolio 1 | Portfolio 2 | Portfolio 3\nExpected Portfolio Return |  5.3% | 6.5% | 7.2%\nPortfolio Standard Deviation | 8.2% | 9.1% | 10.1%\n\nIf we use Roy's safety-first criterion to decide with portfolio is optimal, with a threshold return of 5%. Is portfolio 2 the optimal one? Answer True or False."
+}

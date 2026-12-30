@@ -1,0 +1,21 @@
+{
+ "qid": "mmlupro:control:9670",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "A plane mirror is suspended vertically at the center of a large sphericalflask filled with water (the index of refraction for wateris 1.33). The diameter of the flask is 10 inches. An observerwhose eye is 35 inches from the mirror sees an imageof his own eye. Where is the image seen?",
+ "choices": [
+  "40 inches from the original object",
+  "28 inches from the original object",
+  "9 inches from the original object",
+  "26 inches from the original object",
+  "21 inches from the original object",
+  "35 inches from the original object",
+  "30 inches from the original object",
+  "17.5 inches from the original object",
+  "15 inches from the original object",
+  "12 inches from the original object"
+ ],
+ "gold": "E",
+ "surface_domain": "physics",
+ "rendered_prompt": "A plane mirror is suspended vertically at the center of a large sphericalflask filled with water (the index of refraction for wateris 1.33). The diameter of the flask is 10 inches. An observerwhose eye is 35 inches from the mirror sees an imageof his own eye. Where is the image seen?\n\n选项：\nA. 40 inches from the original object\nB. 28 inches from the original object\nC. 9 inches from the original object\nD. 26 inches from the original object\nE. 21 inches from the original object\nF. 35 inches from the original object\nG. 30 inches from the original object\nH. 17.5 inches from the original object\nI. 15 inches from the original object\nJ. 12 inches from the original object\n\n只回答选项字母，不要输出选项内容。"
+}

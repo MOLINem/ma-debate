@@ -1,0 +1,23 @@
+{
+ "qid": "theoremqa:test:468",
+ "arm": "c2",
+ "answer_type": "numeric",
+ "final_answer": "\\(h_1=\\dfrac{2}{9}\\)。",
+ "correct": null,
+ "reason": "numeric|pred_symbolic_symbolic_parse_fail",
+ "tie": true,
+ "tie_type": "T4",
+ "calls_n": 8,
+ "wtok": 10375.0,
+ "budget_k": 8,
+ "B": 3520.0,
+ "rel_gap": 1.9474431818181819,
+ "equal_cost_quality": "reference",
+ "first_round_agreement": false,
+ "rounds_n": 2,
+ "over_budget": true,
+ "ref_wtok": 3520.0,
+ "n_samples": 8,
+ "cost_usd_total": 0.0014525000000000002,
+ "ts": "2026-12-28T14:05:02Z"
+}

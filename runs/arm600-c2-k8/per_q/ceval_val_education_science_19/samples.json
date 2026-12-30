@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:education_science:19",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：C\n\n民族固有特征属于文化范畴，教育依据民族文化特征来定，体现文化对教育的制约与影响。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 193.0
+ },
+ {
+  "qid": "ceval:val:education_science:19",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：C\n\n民族固有特征属于文化范畴，教育依据民族文化特征来定，体现文化对教育的制约与影响。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 193.0
+ },
+ {
+  "qid": "ceval:val:education_science:19",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：C\n\n民族固有特征属于文化范畴，教育依据民族文化特征来定，体现文化对教育的制约与影响。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 193.0
+ },
+ {
+  "qid": "ceval:val:education_science:19",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：C\n理由：民族固有特征属于文化传统与民族心理，强调教育要依民族文化特征来定，体现文化对教育的制约与影响。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 207.0
+ },
+ {
+  "qid": "ceval:val:education_science:19",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:education_science:19",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:education_science:19",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:education_science:19",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

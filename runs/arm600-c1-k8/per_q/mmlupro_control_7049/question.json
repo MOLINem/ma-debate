@@ -1,0 +1,16 @@
+{
+ "qid": "mmlupro:control:7049",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "Which of the following will increase wages for tuba makers?",
+ "choices": [
+  "A decrease in the cost of tuba-making materials",
+  "An increase in the number of graduates at tuba maker training school",
+  "An increase in the tax on tubas",
+  "An increase in the number of tuba maker training schools",
+  "An increase in the price of tubas"
+ ],
+ "gold": "E",
+ "surface_domain": "economics",
+ "rendered_prompt": "Which of the following will increase wages for tuba makers?\n\n选项：\nA. A decrease in the cost of tuba-making materials\nB. An increase in the number of graduates at tuba maker training school\nC. An increase in the tax on tubas\nD. An increase in the number of tuba maker training schools\nE. An increase in the price of tubas\n\n只回答选项字母，不要输出选项内容。"
+}

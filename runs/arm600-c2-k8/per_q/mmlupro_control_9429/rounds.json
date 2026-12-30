@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "mmlupro:control:9429",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "H",
+    "stance_label": "H"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "H",
+    "stance_label": "H"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "H",
+    "stance_label": "H"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "H",
+    "stance_label": "H"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "mmlupro:control:9429",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：H\n水变为蒸汽需吸收汽化潜热，能量被水吸收用于克服分子间作用力，而非被创造或消灭。",
+    "stance_label": "H"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：H\n\n水变成蒸汽是汽化过程，需要吸收热量（汽化潜热），因此能量被水吸收，用于克服分子间作用力使分子脱离液态。选项H最准确。",
+    "stance_label": "H"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：H\n\n水变成蒸汽需要吸收汽化潜热，能量被水吸收，用于克服分子间作用力，而非被创造或消灭。",
+    "stance_label": "H"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：H  \n水变成水蒸气需要吸收热量，能量被水吸收用于克服分子间作用力，属于吸热相变。",
+    "stance_label": "H"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "theoremqa:test:776",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "# Electron Tunneling Through a Barrier\n\n## Setting Up the Problem\n\nWe have electrons accelerated through a potential difference of 5 V, giving them kinetic energy:\n\n$$E = 5 \\text{ eV}$$\n\nThey encounter a rectangular barrier of:\n- Width: $L = 0.8 \\text{ nm} = 8 \\times 10^{-10} \\text{ m}$\n- Height: $V_0 = 10 \\text{ eV}$\n\nSince $E < V_0$, this is the classically forbidden regime — tunneling.\n\n## Transmission Probability\n\nFor a rectangular barrier with $E < V_0$, the transmission probability (in the limit of a wide/high barrier where the prefactor is approximately 1) is:\n\n$$T \\approx e^{-2\\kappa L}$$\n\nwhere the decay constant inside the barrier is:\n\n$$\\kappa = \\frac{\\sqrt{2m(V_0 - E)}}{\\hbar}$$\n\n## Calculating κ\n\nThe energy deficit is:\n$$V_0 - E = 10 - 5 = 5 \\text{ eV} = 5 \\times 1.602 \\times 10^{-19} \\text{ J} = 8.01 \\times 10^{-19} \\text{ J}$$\n\n$$\\kappa = \\frac{\\sqrt{2 \\times (9.109 \\times 10^{-31}) \\times (8.01 \\times 10^{-19})}}{1.055 \\times 10^{-34}}$$\n\n$$\\kappa = \\frac{\\sqrt{1.459 \\times 10^{-48}}}{1.055 \\times 10^{-34}} = \\frac{1.208 \\times 10^{-24}}{1.055 \\times 10^{-34}} \\approx 1.145 \\times 10^{10} \\text{ m}^{-1}$$\n\n## Calculating the Exponent\n\n$$2\\kappa L = 2 \\times (1.145 \\times 10^{10}) \\times (8 \\times 10^{-10}) = 18.32$$\n\n## Transmission Probability\n\n$$T \\approx e^{-18.32} \\approx 1.1 \\times 10^{-8}$$\n\n## More Careful Treatment\n\nUsing the full formula for a rectangular barrier:\n\n$$T = \\left[1 + \\frac{V_0^2 \\sinh^2(\\kappa L)}{4E(V_0 - E)}\\right]^{-1}$$\n\nWith $\\kappa L = 9.16$, $\\sinh(\\kappa L) \\approx \\frac{1}{2}e^{9.16} \\approx 4.75 \\times 10^{3}$, so $\\sinh^2 \\approx 2.26 \\times 10^{7}$.\n\nThe prefactor: $\\frac{V_0^2}{4E(V_0-E)} = \\frac{100}{4 \\times 5 \\times 5} = 1$\n\n$$T = \\frac{1}{1 + 2.26 \\times 10^{7}} \\approx 4.4 \\times 10^{-8}$$\n\n## Answer\n\n$$\\boxed{T \\approx 4 \\times 10^{-8}}$$\n\nRoughly **4 in 100 million** electrons tunnel through — about $4 \\times 10^{-6}\\%$. The exact value depends on whether one uses the simple exponential approximation ($\\sim 10^{-8}$) or the full prefactor-corrected formula ($\\sim 4 \\times 10^{-8}$); both give the same order of magnitude.",
+    "stance_label": "T \\approx 4 \\times 10^{-8}"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "No — I’m not ChatGPT. I’m an AI assistant, and I’ll answer the physics question directly.\n\nWe treat the barrier as a rectangular potential barrier of height \\(U_0 = 10\\ \\text{V}\\) and width \\(L = 0.8\\ \\text{nm}\\), with electrons incident after being accelerated through \\(5\\ \\text{V}\\). Their kinetic energy is therefore\n\n\\[\nE = 5\\ \\text{eV}.\n\\]\n\nSince \\(E < U_0\\), the tunneling probability in the simple WKB/rectangular-barrier approximation is\n\n\\[\nT \\approx \\exp\\!\\left[-2\\kappa L\\right],\n\\]\n\nwhere\n\n\\[\n\\kappa = \\frac{\\sqrt{2m(U_0-E)}}{\\hbar}.\n\\]\n\nHere\n\n\\[\nU_0 - E = 10\\ \\text{eV} - 5\\ \\text{eV} = 5\\ \\text{eV}.\n\\]\n\nUsing \\(m = m_e = 9.11\\times 10^{-31}\\ \\text{kg}\\),\n\n\\[\n5\\ \\text{eV} = 5(1.602\\times 10^{-19})\\ \\text{J}\n= 8.01\\times 10^{-19}\\ \\text{J}.\n\\]\n\nThen\n\n\\[\n\\kappa\n= \\frac{\\sqrt{2(9.11\\times 10^{-31})(8.01\\times 10^{-19})}}\n{1.055\\times 10^{-34}}\n\\approx 1.14\\times 10^{10}\\ \\text{m}^{-1}.\n\\]\n\nWith \\(L = 0.8\\ \\text{nm} = 8.0\\times 10^{-10}\\ \\text{m}\\),\n\n\\[\n2\\kappa L\n= 2(1.14\\times 10^{10})(8.0\\times 10^{-10})\n\\approx 18.3.\n\\]\n\nThus\n\n\\[\nT \\approx e^{-18.3}\n\\approx 1.1\\times 10^{-8}.\n\\]\n\nSo the fraction of electrons able to tunnel is approximately\n\n\\[\n\\boxed{T \\sim 10^{-8}}\n\\]\n\nor about\n\n\\[\n\\boxed{1\\times 10^{-8}}\n\\]\n\ni.e. roughly one electron in \\(10^8\\). A more exact rectangular-barrier transmission formula would give a similar order of magnitude, with a prefactor of order unity.",
+    "stance_label": "1\\times 10^{-8}"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "# Tunneling Probability Calculation\n\n## Setting Up the Problem\n\nFor electron tunneling through a rectangular barrier, the transmission probability (for \\( \\kappa W \\gg 1 \\)) is approximately:\n\n\\[\nT \\approx 16\\frac{E(V_0 - E)}{V_0^2} e^{-2\\kappa W}\n\\]\n\nwhere the decay constant inside the barrier is:\n\n\\[\n\\kappa = \\frac{\\sqrt{2m(V_0 - E)}}{\\hbar}\n\\]\n\n## Given Values\n\n- Accelerating potential: \\(V = 5\\text{ V}\\) → electron kinetic energy \\(E = 5\\text{ eV}\\)\n- Barrier height: \\(V_0 = 10\\text{ eV}\\)\n- Barrier width: \\(W = 0.8\\text{ nm} = 8 \\times 10^{-10}\\text{ m}\\)\n- Potential outside barrier: \\(0\\) (so \\(E = 5\\text{ eV}\\) is the energy inside the barrier region relative to the barrier)\n\n## Step 1: Compute \\(\\kappa\\)\n\n\\[\n\\kappa = \\frac{\\sqrt{2m(V_0 - E)}}{\\hbar}\n\\]\n\nWith \\(V_0 - E = 5\\text{ eV} = 5 \\times 1.602 \\times 10^{-19}\\text{ J} = 8.01 \\times 10^{-19}\\text{ J}\\):\n\n\\[\n\\kappa = \\frac{\\sqrt{2(9.11 \\times 10^{-31})(8.01 \\times 10^{-19})}}{1.055 \\times 10^{-34}}\n\\]\n\n\\[\n\\kappa = \\frac{\\sqrt{1.460 \\times 10^{-48}}}{1.055 \\times 10^{-34}} = \\frac{1.208 \\times 10^{-24}}{1.055 \\times 10^{-34}} \\approx 1.145 \\times 10^{10}\\text{ m}^{-1}\n\\]\n\n## Step 2: Compute \\(2\\kappa W\\)\n\n\\[\n2\\kappa W = 2(1.145 \\times 10^{10})(8 \\times 10^{-10}) = 18.32\n\\]\n\n\\[\ne^{-2\\kappa W} = e^{-18.32} \\approx 1.10 \\times 10^{-8}\n\\]\n\n## Step 3: Prefactor\n\n\\[\n16\\frac{E(V_0 - E)}{V_0^2} = 16 \\cdot \\frac{5 \\times 5}{10^2} = 16 \\times 0.25 = 4\n\\]\n\n## Step 4: Transmission Probability\n\n\\[\nT \\approx 4 \\times 1.10 \\times 10^{-8} \\approx 4.4 \\times 10^{-8}\n\\]\n\n## Answer\n\n\\[\n\\boxed{T \\approx 4 \\times 10^{-8}}\n\\]\n\nRoughly **4 in 100 million** electrons tunnel through the barrier — about \\(4.4 \\times 10^{-8}\\) as a fraction.",
+    "stance_label": "T \\approx 4 \\times 10^{-8}"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "We’re given:\n\n- Accelerating voltage: \\( V_0 = 5\\ \\text{V} \\) → electron kinetic energy \\( E = 5\\ \\text{eV} \\).\n- Barrier height: \\( U = 10\\ \\text{eV} \\).\n- Barrier width: \\( L = 0.8\\ \\text{nm} = 8\\times 10^{-10}\\ \\text{m} \\).\n- Potential outside the barrier is zero.\n\nThis is a **quantum tunneling through a rectangular barrier** problem where \\( E < U \\).\n\n---\n\n### 1. Tunneling probability (transmission coefficient) formula\nFor a rectangular barrier of height \\( U \\) and width \\( L \\) with \\( E < U \\):\n\nIn the simplest approximation (often valid for wide or high barriers):\n\n\\[\nT \\approx e^{-2\\kappa L}\n\\]\n\nwhere\n\n\\[\n\\kappa = \\frac{\\sqrt{2m(U - E)}}{\\hbar}\n\\]\n\nThis formula assumes the pre-exponential factor is close to 1, which is reasonable for a fairly wide/high barrier. But let's check.\n\nA more exact formula for a rectangular barrier:\n\n\\[\nT = \\left[ 1 + \\frac{U^2 \\sinh^2(\\kappa L)}{4E(U-E)} \\right]^{-1}\n\\]\n\n---\n\n### 2. Calculate \\(\\kappa\\)\n\nElectron rest mass \\( m = 9.11\\times 10^{-31}\\ \\text{kg} \\).\n\n\\( U - E = 10 - 5 = 5\\ \\text{eV} = 5 \\times 1.602\\times 10^{-19} = 8.01\\times 10^{-19}\\ \\text{J} \\).\n\n\\[\n\\kappa = \\frac{\\sqrt{2m(U-E)}}{\\hbar}\n\\]\n\\[\n= \\frac{\\sqrt{2(9.11\\times10^{-31})(8.01\\times10^{-19})}}{1.054\\times 10^{-34}}\n\\]\nFirst, \\( 2m(U-E) = 2 \\times 9.11\\times 10^{-31} \\times 8.01\\times 10^{-19} \\approx 1.459\\times 10^{-48} \\).\n\nSquare root: \\( \\sqrt{1.459\\times 10^{-48}} \\approx 1.208\\times 10^{-24} \\).\n\nDivide by \\( \\hbar = 1.054\\times 10^{-34} \\):\n\n\\[\n\\kappa \\approx 1.146\\times 10^{10}\\ \\text{m}^{-1}\n\\]\n\n---\n\n### 3. Compute \\(\\kappa L\\)\n\n\\( L = 0.8\\times 10^{-9} \\) m\n\n\\[\n\\kappa L \\approx (1.146\\times 10^{10})(0.8\\times 10^{-9}) \\approx 9.168\n\\]\n\n---\n\n### 4. Exact transmission formula\n\n\\( E = 5\\ \\text{eV},\\ U = 10\\ \\text{eV} \\), so \\( U/(E) = 2\\), and \\( U-E = 5\\ \\text{eV} \\).\n\nThe prefactor:\n\n\\[\n\\frac{U^2}{4E(U-E)} = \\frac{100}{4\\times 5\\times 5} = \\frac{100}{100} = 1\n\\]\n\nSo the formula simplifies to:\n\n\\[\nT = \\frac{1}{1 + \\sinh^2(\\kappa L)}\n\\]\n\nSince \\( \\sinh^2 x = \\frac{\\cosh(2x)-1}{2} \\), or simply note \\( 1 + \\sinh^2 x = \\cosh^2 x \\).\n\nThus:\n\n\\[\nT = \\frac{1}{\\cosh^2(\\kappa L)}\n\\]\n\n---\n\n### 5. Evaluate \\(\\cosh(9.168)\\)\n\n\\(\\cosh x \\approx \\frac{e^x + e^{-x}}{2}\\).  \n\\( e^{9.168} \\approx 9560\\), \\( e^{-9.168} \\) is negligible.\n\n\\(\\cosh(9.168) \\approx 4780\\).\n\n\\(\\cosh^2 \\approx (4780)^2 \\approx 2.285\\times 10^7\\).\n\nSo:\n\n\\[\nT \\approx \\frac{1}{2.285\\times 10^7} \\approx 4.38\\times 10^{-8}\n\\]\n\nThat’s the fraction transmitted.\n\n---\n\n### 6. Check approximate formula\n\n\\( T \\approx e^{-2\\kappa L} = e^{-18.336} \\approx 1.09\\times 10^{-8} \\).\n\nThe exact result is about 4 times larger due to the prefactor in the exact formula. Both are very small.\n\n---\n\n**Final answer**:\n\n\\[\n\\boxed{4.4 \\times 10^{-8}}\n\\]\n\nThis means about 1 in ",
+    "stance_label": "4.4 \\times 10^{-8}"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "theoremqa:test:776",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：约 \\(4.4\\times10^{-8}\\)（约 \\(4\\times10^{-8}\\)）。\n\n理由：电子动能 \\(E=5\\,\\mathrm{eV}\\)，势垒高 \\(U=10\\,\\mathrm{eV}\\)，宽 \\(L=0.8\\,\\mathrm{nm}\\)。用矩形势垒透射系数 \\(T\\approx16\\frac{E(U-E)}{U^2}e^{-2\\kappa L}\\)，其中 \\(\\kappa=\\sqrt{2m(U-E)}/\\hbar\\approx1.14\\times10^{10}\\,\\mathrm{m^{-1}}\\)，得 \\(T\\approx4.4\\times10^{-8}\\)。",
+    "stance_label": "约 \\(4.4\\times10^{-8}\\)（约 \\(4\\times10^{-8}\\)）。"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：\\(T \\approx 4.0\\times 10^{-8}\\)（约 \\(4\\times10^{-8}\\)）\n\n理由：势垒高 \\(V_0=10\\text{ V}\\)，电子能量 \\(E=5\\text{ eV}\\)，衰减常数 \\(\\kappa=\\sqrt{2m(V_0-E)}/\\hbar\\approx1.14\\times10^{10}\\,\\text{m}^{-1}\\)。\\(T\\approx e^{-2\\kappa L}\\)，\\(L=0.8\\,\\text{nm}\\)，得 \\(e^{-18.3}\\approx1.1\\times10^{-8}\\)；计入前置因子约 \\(3.6\\)，得 \\(T\\approx4\\times10^{-8}\\)。",
+    "stance_label": "\\(T \\approx 4.0\\times 10^{-8}\\)（约 \\(4\\times10^{-8}\\)）"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：\\(T\\approx 4.4\\times10^{-8}\\)（约 \\(4\\times10^{-8}\\)）。\n\n理由：电子动能 \\(E=5\\,\\text{eV}\\)，势垒高 \\(U=10\\,\\text{eV}\\)，\\(\\kappa=\\sqrt{2m(U-E)}/\\hbar\\approx1.14\\times10^{10}\\,\\text{m}^{-1}\\)，\\(\\kappa L\\approx9.1\\)。透射率 \\(T\\approx\\frac{16E(U-E)}{U^2}e^{-2\\kappa L}\\approx0.25\\times e^{-18.2}\\approx4.4\\times10^{-8}\\)。",
+    "stance_label": "\\(T\\approx 4.4\\times10^{-8}\\)（约 \\(4\\times10^{-8}\\)）。"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：\\(T\\approx 4\\times10^{-8}\\)（约 \\(3.9\\times10^{-8}\\)）。\n\n理由：电子能量 \\(E=5\\text{ eV}\\)，势垒高 \\(U=10\\text{ eV}\\)，宽 \\(L=0.8\\text{ nm}\\)。取 \\(\\kappa=\\sqrt{2m(U-E)}/\\hbar\\approx1.1\\times10^{10}\\,\\text{m}^{-1}\\)，\\(\\kappa L\\approx8.9\\)，透射系数 \\(T\\approx16\\frac{E(U-E)}{U^2}e^{-2\\kappa L}\\approx4\\times10^{-8}\\)。",
+    "stance_label": "\\(T\\approx 4\\times10^{-8}\\)（约 \\(3.9\\times10^{-8}\\)）。"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

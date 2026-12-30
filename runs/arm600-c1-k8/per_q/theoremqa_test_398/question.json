@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:398",
+ "source": "theoremqa",
+ "answer_type": "numeric",
+ "question": "Calculate the momentum uncertainty of an electron within the smallest diameter of a hydrogen atom in kg m/s.",
+ "choices": null,
+ "gold": "1e-24",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "Calculate the momentum uncertainty of an electron within the smallest diameter of a hydrogen atom in kg m/s."
+}

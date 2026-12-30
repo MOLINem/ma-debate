@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:middle_school_biology:8",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "正在结西瓜的植株，其吸收的水分主要用于____",
+ "choices": [
+  "光合作用",
+  "蒸腾作用",
+  "呼吸作用",
+  "吸收作用"
+ ],
+ "gold": "B",
+ "surface_domain": "middle_school_biology",
+ "rendered_prompt": "正在结西瓜的植株，其吸收的水分主要用于____\n\n选项：\nA. 光合作用\nB. 蒸腾作用\nC. 呼吸作用\nD. 吸收作用\n\n只回答选项字母，不要输出选项内容。"
+}

@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:chinese_language_and_literature:17",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "《本草纲目》的作者是____李时珍。",
+ "choices": [
+  "南宋人",
+  "明朝人",
+  "元朝人",
+  "清朝人"
+ ],
+ "gold": "B",
+ "surface_domain": "chinese_language_and_literature",
+ "rendered_prompt": "《本草纲目》的作者是____李时珍。\n\n选项：\nA. 南宋人\nB. 明朝人\nC. 元朝人\nD. 清朝人\n\n只回答选项字母，不要输出选项内容。"
+}

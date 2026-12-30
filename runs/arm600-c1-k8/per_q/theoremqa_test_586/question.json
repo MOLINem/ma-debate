@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:586",
+ "source": "theoremqa",
+ "answer_type": "symbolic",
+ "question": "Given 2 colors whose HSI representations are given as follows: (a) $(pi, 0.3,0.5)$, (b) $(0.5 pi, 0.8,0.3)$, which color is brighter?",
+ "choices": null,
+ "gold": "(a)",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "Given 2 colors whose HSI representations are given as follows: (a) $(pi, 0.3,0.5)$, (b) $(0.5 pi, 0.8,0.3)$, which color is brighter?"
+}

@@ -1,0 +1,10 @@
+{
+ "qid": "math500:calib:252",
+ "source": "math500",
+ "answer_type": "numeric",
+ "question": "What is the maximum value of $4(x + 7)(2 - x)$, over all real numbers $x$?",
+ "choices": null,
+ "gold": "81",
+ "surface_domain": "algebra",
+ "rendered_prompt": "What is the maximum value of $4(x + 7)(2 - x)$, over all real numbers $x$?"
+}

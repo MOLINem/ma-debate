@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:149",
+ "source": "theoremqa",
+ "answer_type": "numeric",
+ "question": "RS is the midsegment of trapezoid MNOP. If MN = 10x+3, RS=9x-1, and PO = 4x+7, what is the length of RS?",
+ "choices": null,
+ "gold": "26",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "RS is the midsegment of trapezoid MNOP. If MN = 10x+3, RS=9x-1, and PO = 4x+7, what is the length of RS?"
+}

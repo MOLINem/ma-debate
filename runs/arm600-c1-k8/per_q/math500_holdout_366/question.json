@@ -1,0 +1,10 @@
+{
+ "qid": "math500:holdout:366",
+ "source": "math500",
+ "answer_type": "numeric",
+ "question": "Find the modulo $7$ remainder of the sum $1+3+5+7+9+\\dots+195+197+199.$",
+ "choices": null,
+ "gold": "4",
+ "surface_domain": "number_theory",
+ "rendered_prompt": "Find the modulo $7$ remainder of the sum $1+3+5+7+9+\\dots+195+197+199.$"
+}

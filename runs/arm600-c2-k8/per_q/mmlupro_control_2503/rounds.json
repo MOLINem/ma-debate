@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "mmlupro:control:2503",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "J",
+    "stance_label": "J"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "J",
+    "stance_label": "J"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "J",
+    "stance_label": "J"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "J",
+    "stance_label": "J"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "mmlupro:control:2503",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：J\n\n理由：依据工作分析（job analysis）确定测试内容，直接保证测试题目覆盖实际工作所需的知识与技能，属于内容效度（content validity）的证据。",
+    "stance_label": "J"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：J\n\n理由：基于对50家工厂机械师岗位的工作分析来编制测验题目，属于系统抽取岗位代表性任务与知识，直接支持内容效度（content validity）。",
+    "stance_label": "J"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：J  \n基于岗位分析确定测试内容，能直接支持内容效度，即测试项目对工作内容的代表性。",
+    "stance_label": "J"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：J\n\n基于对50家工厂机械师的工作分析来编制测验题项，直接保证题目能代表该职业的工作内容，属于内容效度（content validity）。",
+    "stance_label": "J"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

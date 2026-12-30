@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:339",
+ "source": "theoremqa",
+ "answer_type": "numeric",
+ "question": "For the 3 payments of $1000 each end-of-year, with 7% rate of return, what is the present value if the first payment is made at the end of fifth year?",
+ "choices": null,
+ "gold": "2002.0781",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "For the 3 payments of $1000 each end-of-year, with 7% rate of return, what is the present value if the first payment is made at the end of fifth year?"
+}

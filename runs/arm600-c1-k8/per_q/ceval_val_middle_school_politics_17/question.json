@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:middle_school_politics:17",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "当今世界，科学技术日新月异，全球竞争不断升级，中国要把握世界的发展趋势，积极谋求自身发展，提高国际竞争力，促进发展，要把提升____放在首位。",
+ "choices": [
+  "发展质量",
+  "制造业",
+  "国防实力",
+  "传统产业"
+ ],
+ "gold": "A",
+ "surface_domain": "middle_school_politics",
+ "rendered_prompt": "当今世界，科学技术日新月异，全球竞争不断升级，中国要把握世界的发展趋势，积极谋求自身发展，提高国际竞争力，促进发展，要把提升____放在首位。\n\n选项：\nA. 发展质量\nB. 制造业\nC. 国防实力\nD. 传统产业\n\n只回答选项字母，不要输出选项内容。"
+}

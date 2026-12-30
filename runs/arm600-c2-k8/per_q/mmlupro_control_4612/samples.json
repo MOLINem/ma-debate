@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:4612",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：G\n\n理由：\\(2p_z\\) 对应 \\(l=1,m=0\\)。\\(L_z\\) 的本征值为 \\(m\\hbar=0\\)，故 \\(\\langle L_z\\rangle=0\\)、\\(\\langle L_z^2\\rangle=0\\)，所以 \\(\\Delta L_z=0\\)。",
+  "extracted": "G",
+  "extract": "answer_line",
+  "wtok": 298.0
+ },
+ {
+  "qid": "mmlupro:control:4612",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：G\n\n理由：\\(2p_z\\) 态是 \\(L_z\\) 的本征态，本征值为 \\(m\\hbar=0\\)。因此 \\(\\langle L_z\\rangle=0\\)，\\(\\langle L_z^2\\rangle=0\\)，故 \\(\\Delta L_z=0\\)。",
+  "extracted": "G",
+  "extract": "answer_line",
+  "wtok": 290.0
+ },
+ {
+  "qid": "mmlupro:control:4612",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：G  \n理由：\\(2p_z\\) 态对应 \\(m=0\\)，\\(L_z\\) 的本征值为 0，因此 \\(\\Delta L_z=0\\)。",
+  "extracted": "G",
+  "extract": "answer_line",
+  "wtok": 242.0
+ },
+ {
+  "qid": "mmlupro:control:4612",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：G\n\n2p_z 态的磁量子数 m=0，是 L_z 的本征态，故 ΔL_z=0。",
+  "extracted": "G",
+  "extract": "answer_line",
+  "wtok": 224.0
+ },
+ {
+  "qid": "mmlupro:control:4612",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "G",
+  "extracted": "G",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:4612",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "G",
+  "extracted": "G",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:4612",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "G",
+  "extracted": "G",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:4612",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "G",
+  "extracted": "G",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

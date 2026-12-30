@@ -1,0 +1,21 @@
+{
+ "qid": "mmlupro:control:9189",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "Calculate the minimum photon energy (in electron volts) required to create a real electron-positron pair. Express all numbers to four signi-ficant figures.",
+ "choices": [
+  "8.188 × 10^-14 J",
+  "9.109 × 10^-31 kg",
+  "3.096 × 10^7 eV",
+  "6.626 × 10^-34 J",
+  "5.111 × 10^5 eV",
+  "1.638 × 10^-13J",
+  "2.044 × 10^6 eV",
+  "1.602 × 10^-19 J",
+  "2.998 × 10^8m/s",
+  "1.022 × 10^6 eV"
+ ],
+ "gold": "J",
+ "surface_domain": "physics",
+ "rendered_prompt": "Calculate the minimum photon energy (in electron volts) required to create a real electron-positron pair. Express all numbers to four signi-ficant figures.\n\n选项：\nA. 8.188 × 10^-14 J\nB. 9.109 × 10^-31 kg\nC. 3.096 × 10^7 eV\nD. 6.626 × 10^-34 J\nE. 5.111 × 10^5 eV\nF. 1.638 × 10^-13J\nG. 2.044 × 10^6 eV\nH. 1.602 × 10^-19 J\nI. 2.998 × 10^8m/s\nJ. 1.022 × 10^6 eV\n\n只回答选项字母，不要输出选项内容。"
+}

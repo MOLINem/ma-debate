@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:mao_zedong_thought:2",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：D\n21世纪前10年，我国经济体制改革的核心任务是建立比较完善的社会主义市场经济体制，这是党的十五大、十六大明确提出的历史课题；A、B属发展战略与目标，C是国企改革的具体任务。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 237.0
+ },
+ {
+  "qid": "ceval:val:mao_zedong_thought:2",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：D\n\n21世纪前10年，我国经济体制改革的核心任务是建立比较完善的社会主义市场经济体制，这是党的十五大等文件明确提出的阶段性目标；其余选项或属战略举措，或属具体任务。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 229.0
+ },
+ {
+  "qid": "ceval:val:mao_zedong_thought:2",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：D\n21世纪前10年，我国经济体制改革的目标是建立比较完善的社会主义市场经济体制，这是党的十五大等文件明确提出的历史课题。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 205.0
+ },
+ {
+  "qid": "ceval:val:mao_zedong_thought:2",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：D\n本题问21世纪前10年我国经济体制必须解决好的历史课题，对应建立比较完善的社会主义市场经济体制，故选D。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 199.0
+ },
+ {
+  "qid": "ceval:val:mao_zedong_thought:2",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:mao_zedong_thought:2",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:mao_zedong_thought:2",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:mao_zedong_thought:2",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

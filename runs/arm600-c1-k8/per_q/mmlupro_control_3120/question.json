@@ -1,0 +1,21 @@
+{
+ "qid": "mmlupro:control:3120",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "In garden peas, the allele for tall plants (D) is completely dominant to the allele for dwarf plants (d) and the allele for violet flower color (W) is completely dominant to the allele for white flower color (w). In a cross between a tall violet plant, with the genotype DDWw, and a dwarf white plant, what phenotypic ratio of the progeny would be expected from this cross?",
+ "choices": [
+  "All dwarf white",
+  "1 tall violet: 2 tall white: 1 dwarf white",
+  "1 tall violet: 1 dwarf violet: 1 tall white: 1 dwarf white",
+  "All dwarf violet",
+  "1 tall violet: 1 tall white: 1 dwarf violet: 1 dwarf white",
+  "All tall violet",
+  "1 tall violet: 1 dwarf violet",
+  "2 tall violet: 1 dwarf violet: 1 dwarf white",
+  "1 tall violet: 1 dwarf white",
+  "1 tall violet: 1 tall white"
+ ],
+ "gold": "J",
+ "surface_domain": "biology",
+ "rendered_prompt": "In garden peas, the allele for tall plants (D) is completely dominant to the allele for dwarf plants (d) and the allele for violet flower color (W) is completely dominant to the allele for white flower color (w). In a cross between a tall violet plant, with the genotype DDWw, and a dwarf white plant, what phenotypic ratio of the progeny would be expected from this cross?\n\n选项：\nA. All dwarf white\nB. 1 tall violet: 2 tall white: 1 dwarf white\nC. 1 tall violet: 1 dwarf violet: 1 tall white: 1 dwarf white\nD. All dwarf violet\nE. 1 tall violet: 1 tall white: 1 dwarf violet: 1 dwarf white\nF. All tall violet\nG. 1 tall violet: 1 dwarf violet\nH. 2 tall violet: 1 dwarf violet: 1 dwarf white\nI. 1 tall violet: 1 dwarf white\nJ. 1 tall violet: 1 tall white\n\n只回答选项字母，不要输出选项内容。"
+}

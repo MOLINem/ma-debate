@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:teacher_qualification:18",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "兰兰学会走路后,就要很喜欢尝试自己穿衣、吃饭、捡东西,喜欢探索周围世界。按照埃里克森人格发展阶段理论,兰兰所处的发展阶段是____",
+ "choices": [
+  "信任对怀疑",
+  "自立对羞怯",
+  "主动感对内疚感",
+  "勤奋感对自卑感"
+ ],
+ "gold": "B",
+ "surface_domain": "teacher_qualification",
+ "rendered_prompt": "兰兰学会走路后,就要很喜欢尝试自己穿衣、吃饭、捡东西,喜欢探索周围世界。按照埃里克森人格发展阶段理论,兰兰所处的发展阶段是____\n\n选项：\nA. 信任对怀疑\nB. 自立对羞怯\nC. 主动感对内疚感\nD. 勤奋感对自卑感\n\n只回答选项字母，不要输出选项内容。"
+}

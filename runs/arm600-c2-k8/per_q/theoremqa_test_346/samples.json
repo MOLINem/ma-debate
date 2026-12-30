@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "theoremqa:test:346",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：\\(\\beta \\approx 0.999956\\)（约 \\(0.99996\\)）。\n\n理由：每核子总能量 \\(E=100\\,\\text{GeV}\\)，核子静能 \\(m_Nc^2\\approx0.938\\,\\text{GeV}\\)，故 \\(\\gamma=100/0.938\\approx106.6\\)。由 \\(\\beta=\\sqrt{1-1/\\gamma^2}\\approx1-\\frac{1}{2\\gamma^2}\\approx0.999956\\)。",
+  "extracted": "\\(\\beta \\approx 0.999956\\)（约 \\(0.99996\\)）。",
+  "extract": "answer_line",
+  "wtok": 370.0
+ },
+ {
+  "qid": "theoremqa:test:346",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：\\(\\beta \\approx 0.999956\\)。\n\n理由：每核子总能量 \\(E=100\\,\\text{GeV}\\)，核子静能约 \\(0.938\\,\\text{GeV}\\)，故 \\(\\gamma=E/mc^2\\approx106.6\\)，\\(\\beta=\\sqrt{1-1/\\gamma^2}\\approx0.999956\\)。",
+  "extracted": "\\(\\beta \\approx 0.999956\\)。",
+  "extract": "answer_line",
+  "wtok": 314.0
+ },
+ {
+  "qid": "theoremqa:test:346",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：\\(\\beta \\approx 0.999958\\)（约 \\(0.99996\\)）。\n\n理由：每核子总能量 \\(E=100\\,\\mathrm{GeV}\\)，核子静止能量 \\(mc^2\\approx0.938\\,\\mathrm{GeV}\\)，故 \\(\\gamma=100/0.938\\approx106.6\\)。由 \\(\\beta=\\sqrt{1-1/\\gamma^2}\\approx1-\\frac{1}{2\\gamma^2}\\approx0.999956\\)。",
+  "extracted": "\\(\\beta \\approx 0.999958\\)（约 \\(0.99996\\)）。",
+  "extract": "answer_line",
+  "wtok": 378.0
+ },
+ {
+  "qid": "theoremqa:test:346",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：\\(\\beta \\approx 0.999956\\)。\n\n理由：每核子总能量 \\(E=100\\,\\text{GeV}\\)，核子静能约 \\(0.938\\,\\text{GeV}\\)，故 \\(\\gamma=100/0.938\\approx106.6\\)。由 \\(\\beta=\\sqrt{1-1/\\gamma^2}\\approx0.999956\\)，与参考答案一致。",
+  "extracted": "\\(\\beta \\approx 0.999956\\)。",
+  "extract": "answer_line",
+  "wtok": 338.0
+ },
+ {
+  "qid": "theoremqa:test:346",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "# Speed of Gold Ions at RHIC\n\n## Setting Up the Problem\n\nEach gold ion has kinetic energy of **100 GeV per nucleon**. For a gold nucleus (Au-197), that's:\n\n$$E_k = 100 \\text{ GeV} \\times 197 \\approx 19{,}700 \\text{ GeV}$$\n\nThe rest mass of a gold nucleus is approximately:\n\n$$m c^2 \\approx 197 \\times 0.9315 \\text{ GeV} \\approx 183.5 \\text{ GeV}$$\n\nSince the kinetic energy vastly exceeds the rest energy, this is deeply relativistic.\n\n## Relativistic Energy Relation\n\nThe total energy is:\n\n$$E = \\gamma m c^2 = E_k + m c^2$$\n\n$$\\gamma = 1 + \\frac{E_k}{m c^2} = 1 + \\frac{100 \\text{ GeV}}{0.9315 \\text{ GeV}} \\approx 1 + 107.35 \\approx 108.35$$\n\n(Working per nucleon: $\\gamma = 1 + 100/0.9315 \\approx 108.35$.)\n\n## Finding β = v/c\n\n$$\\gamma = \\frac{1}{\\sqrt{1-\\beta^2}} \\implies \\beta = \\sqrt{1 - \\frac{1}{\\gamma^2}}$$\n\n$$\\beta = \\sqrt{1 - \\frac{1}{(108.35)^2}} = \\sqrt{1 - 8.52 \\times 10^{-5}}$$\n\n$$\\beta \\approx 1 - \\frac{1}{2}(8.52 \\times 10^{-5}) \\approx 1 - 4.26 \\times 10^{-5}$$\n\n## Result\n\n$$\\boxed{\\beta = \\frac{v}{c} \\approx 0.999957}$$\n\nThe gold ions travel at about **99.9957% of the speed of light** — roughly $2.99987 \\times 10^8$ m/s. This is why RHIC is called a *relativistic* heavy ion collider: the Lorentz factor γ ≈ 108 means the ions are extremely relativistic, and their collision produces a quark-gluon plasma.",
+  "extracted": "\\beta = \\frac{v}{c} \\approx 0.999957",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:346",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "I'm happy to help with this physics problem! (Just to be clear, I'm Claude, made by Anthropic — not ChatGPT — but I'll gladly work through the RHIC question for you.)\n\n## Setting up the problem\n\nWe're given the energy per nucleon: $E = 100\\ \\text{GeV}$ per nucleon. For a gold ion, each nucleon has rest mass energy:\n\n$$mc^2 \\approx 0.9315\\ \\text{GeV}$$\n\n(using the atomic mass unit, $1\\ \\text{u} \\approx 931.5\\ \\text{MeV}/c^2$).\n\n## Relativistic energy relation\n\nThe total energy is:\n\n$$E = \\gamma mc^2$$\n\nwhere $\\gamma = \\dfrac{1}{\\sqrt{1 - \\beta^2}}$ and $\\beta = v/c$.\n\nSo:\n\n$$\\gamma = \\frac{E}{mc^2} = \\frac{100\\ \\text{GeV}}{0.9315\\ \\text{GeV}} \\approx 107.35$$\n\n## Solving for β\n\n$$\\gamma = \\frac{1}{\\sqrt{1-\\beta^2}} \\implies \\beta = \\sqrt{1 - \\frac{1}{\\gamma^2}}$$\n\n$$\\beta = \\sqrt{1 - \\frac{1}{(107.35)^2}} = \\sqrt{1 - \\frac{1}{11524}} = \\sqrt{1 - 8.68 \\times 10^{-5}}$$\n\n$$\\beta \\approx \\sqrt{0.9999132} \\approx 0.9999566$$\n\n## Answer\n\n$$\\boxed{\\beta = \\frac{v}{c} \\approx 0.99996}$$\n\nThe gold ions travel at about **99.996% of the speed of light** — roughly $2.998 \\times 10^8\\ \\text{m/s}$, just about $13\\ \\text{km/s}$ shy of $c$.\n\n**Sanity check:** This is the classic RHIC result — at 100 GeV/nucleon, $\\gamma \\approx 107$, and the ions are ultra-relativistic, moving within a few parts in $10^5$ of lightspeed. (For comparison, the LHC at 2.5 TeV/nucleon reaches $\\gamma \\approx 2660$, i.e., $\\beta \\approx 0.99999993$.)",
+  "extracted": "\\beta = \\frac{v}{c} \\approx 0.99996",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:346",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "We need to find the speed of a gold ion in RHIC given its energy of **100 GeV per nucleon**.\n\n---\n\n**Step 1: Interpret the energy**\n\n\"100 GeV per nucleon\" means each nucleon (proton or neutron) has a total energy of 100 GeV. This is the **total energy** \\( E \\), not kinetic energy.\n\nFor a single nucleon:\n\n\\[\nE = 100 \\ \\text{GeV}\n\\]\n\nRest mass energy of a nucleon (approximately):\n\n\\[\nm c^2 \\approx 0.938 \\ \\text{GeV}\n\\]\n\n---\n\n**Step 2: Relativistic energy relation**\n\nThe total energy is:\n\n\\[\nE = \\gamma m c^2\n\\]\n\nSo:\n\n\\[\n\\gamma = \\frac{E}{m c^2} = \\frac{100}{0.938} \\approx 106.6\n\\]\n\n---\n\n**Step 3: Relate \\(\\gamma\\) to speed**\n\n\\[\n\\gamma = \\frac{1}{\\sqrt{1 - \\beta^2}}\n\\]\nwhere \\(\\beta = v/c\\).\n\nSolve for \\(\\beta\\):\n\n\\[\n\\beta = \\sqrt{1 - \\frac{1}{\\gamma^2}}\n\\]\n\n\\[\n\\gamma^2 \\approx (106.6)^2 \\approx 11363.6\n\\]\n\n\\[\n\\frac{1}{\\gamma^2} \\approx 8.80 \\times 10^{-5}\n\\]\n\n\\[\n\\beta = \\sqrt{1 - 8.80 \\times 10^{-5}} \\approx 1 - 4.40 \\times 10^{-5}\n\\]\n\n---\n\n**Step 4: Final result**\n\n\\[\n\\beta \\approx 0.999956\n\\]\n\nSo the speed is about **99.9956% of the speed of light**.\n\n---\n\n\\[\n\\boxed{0.999956}\n\\]",
+  "extracted": "0.999956",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:346",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "Alright, let’s go step-by-step.\n\n---\n\nWe are told:\n\n- Gold ions have **energy 100 GeV per nucleon**.\n- We want their speed as a fraction of the speed of light \\( c \\).\n- The energy given is presumably **kinetic energy** per nucleon?  \n  In heavy-ion physics, when they say \"energy of the gold ions is 100 GeV per nucleon,\" they usually mean **total energy per nucleon** in the center-of-mass frame for each beam? Actually, for RHIC, each gold beam is 100 GeV per nucleon **total energy** (including rest mass). Let’s clarify:\n\nAt RHIC, the beam energy is quoted as \\( \\sqrt{s_{NN}} = 200 \\) GeV, meaning each beam has 100 GeV per nucleon. That 100 GeV per nucleon is **total energy** (kinetic + rest mass energy) for a nucleon in the lab frame (fixed target equivalent would differ, but here it's collider mode: each beam 100 GeV per nucleon total energy).\n\nSo for a nucleon:  \n\\( E = 100 \\) GeV total energy.  \nRest mass energy of a nucleon \\( m c^2 \\approx 0.938 \\) GeV.\n\n---\n\n### Step 1: Relativistic energy relation\n\\[\nE = \\gamma m c^2\n\\]\nSo:\n\\[\n\\gamma = \\frac{E}{m c^2} = \\frac{100}{0.938}\n\\]\n\\[\n\\gamma \\approx 106.6\n\\]\n\n---\n\n### Step 2: Find \\( \\beta = v/c \\)\nWe have:\n\\[\n\\gamma = \\frac{1}{\\sqrt{1 - \\beta^2}}\n\\]\nSo:\n\\[\n\\beta = \\sqrt{1 - \\frac{1}{\\gamma^2}}\n\\]\n\\[\n\\beta \\approx \\sqrt{1 - \\frac{1}{(106.6)^2}}\n\\]\n\\[\n\\frac{1}{\\gamma^2} \\approx \\frac{1}{11363.56} \\approx 8.80 \\times 10^{-5}\n\\]\nSo:\n\\[\n\\beta \\approx \\sqrt{1 - 8.80 \\times 10^{-5}}\n\\]\n\\[\n\\beta \\approx 1 - 4.40 \\times 10^{-5}\n\\]\n\nThus:\n\\[\n\\beta \\approx 0.999956\n\\]\n\n---\n\n### Step 3: Express as fraction of \\( c \\)\nSpeed \\( v \\approx 0.999956\\,c\\).\n\nThat is \\( 99.9956\\% \\) of the speed of light.\n\n---\n\n\\[\n\\boxed{0.999956}\n\\]",
+  "extracted": "0.999956",
+  "extract": "boxed",
+  "wtok": 0.0
+ }
+]

@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:teacher_qualification:34",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：B\n\n理由：规律为前两项相乘再加1：1×7+1=8，7×8+1=57，8×57+1=457，57×457+1=26050。故空缺为457。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 252.0
+ },
+ {
+  "qid": "ceval:val:teacher_qualification:34",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：B\n\n规律：前两项相乘再加1。1×7+1=8，7×8+1=57，8×57+1=457，57×457+1=26050。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 238.0
+ },
+ {
+  "qid": "ceval:val:teacher_qualification:34",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：B\n\n理由：相邻两项关系为：7=1×7，8=7+1，57=8×7+1，下一项=57×8+1=457，验证26050=457×57+1，符合规律。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 258.0
+ },
+ {
+  "qid": "ceval:val:teacher_qualification:34",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：B\n\n规律：前两项之积再加1等于下一项。1×7+1=8，7×8+1=57，8×57+1=457，57×457+1=26050，故空缺为457。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 256.0
+ },
+ {
+  "qid": "ceval:val:teacher_qualification:34",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:teacher_qualification:34",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:teacher_qualification:34",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:teacher_qualification:34",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

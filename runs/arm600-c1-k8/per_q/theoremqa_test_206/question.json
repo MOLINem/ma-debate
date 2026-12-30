@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:206",
+ "source": "theoremqa",
+ "answer_type": "choice",
+ "question": "Consider a probability density $p_x(x)$ defined over a continuous variable x, and suppose that we make a nonlinear change of variable using $x = g(y)$. The location $\\hat{y}$ of the maximum of the density in $y$ is not in general related to the location $\\hat{x}$ of the maximum of the density over x by the simple functional relation $\\hat{x} = g(\\hat{y})$.",
+ "choices": null,
+ "gold": "True",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "Consider a probability density $p_x(x)$ defined over a continuous variable x, and suppose that we make a nonlinear change of variable using $x = g(y)$. The location $\\hat{y}$ of the maximum of the density in $y$ is not in general related to the location $\\hat{x}$ of the maximum of the density over x by the simple functional relation $\\hat{x} = g(\\hat{y})$."
+}

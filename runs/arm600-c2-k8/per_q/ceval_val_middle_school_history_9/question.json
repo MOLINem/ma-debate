@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:middle_school_history:9",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "清代皇帝在北京西郊建造的中西合璧的皇家园林──圆明园是在中____被____毁掉的。",
+ "choices": [
+  "鸦片战争、英国",
+  "第二次鸦片战争、英国和法国",
+  "甲午中日战争、日本",
+  "八国联军侵华战争、八国"
+ ],
+ "gold": "B",
+ "surface_domain": "middle_school_history",
+ "rendered_prompt": "清代皇帝在北京西郊建造的中西合璧的皇家园林──圆明园是在中____被____毁掉的。\n\n选项：\nA. 鸦片战争、英国\nB. 第二次鸦片战争、英国和法国\nC. 甲午中日战争、日本\nD. 八国联军侵华战争、八国\n\n只回答选项字母，不要输出选项内容。"
+}

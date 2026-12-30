@@ -1,0 +1,20 @@
+{
+ "qid": "ceval:val:accountant:47",
+ "arm": "c2",
+ "answer_type": "choice",
+ "final_answer": "D",
+ "correct": true,
+ "reason": "choice|exact",
+ "tie": false,
+ "tie_type": null,
+ "calls_n": 8,
+ "wtok": 1503.0,
+ "budget_k": 8,
+ "B": 3520.0,
+ "rel_gap": 0.5730113636363636,
+ "equal_cost_quality": "out_of_tolerance",
+ "first_round_agreement": true,
+ "rounds_n": 2,
+ "over_budget": false,
+ "ts": "2026-12-28T06:59:51Z"
+}

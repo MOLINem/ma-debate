@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "theoremqa:test:543",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：\\(\\boxed{\\dfrac12}\\)\n\n理由：\\(e^{x^4/2}=1+\\frac{x^4}{2}+o(x^4)\\)，\\(\\cos(x^2)=1-\\frac{x^4}{2}+o(x^4)\\)。相减得 \\(x^4+o(x^4)\\)，除以 \\(x^4\\) 后极限为 \\(1\\)。\n\n（更正：相减应为 \\(\\frac{x^4}{2}+\\frac{x^4}{2}=x^4\\)，故极限为 \\(1\\)，不是 \\(\\frac12\\)。）\n\n答案：\\(\\boxed{1}\\)\n\n理由：\\(e^{x^4/2}=1+\\frac{x^4}{2}+o(x^4)\\)，\\(\\cos(x^2)=1-\\frac{x^4}{2}+o(x^4)\\)，相减得 \\(x^4+o(x^4)\\)，除以 \\(x^4\\) 得极限 \\(1\\)。",
+  "extracted": "1",
+  "extract": "boxed",
+  "wtok": 518.0
+ },
+ {
+  "qid": "theoremqa:test:543",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：\\(\\boxed{\\frac{3}{4}}\\)\n\n理由：\\(e^{x^4/2}=1+\\frac{x^4}{2}+o(x^4)\\)，\\(\\cos(x^2)=1-\\frac{x^4}{2}+o(x^4)\\)，相减得 \\(x^4+o(x^4)\\)，除以 \\(x^4\\) 后极限为 \\(1\\)。等等——重新核对：\\(e^{x^4/2}-\\cos(x^2)=\\frac{x^4}{2}+\\frac{x^4}{2}=x^4\\)，故极限为 \\(1\\)。\n\n更正：答案：\\(\\boxed{1}\\)。理由：\\(e^{x^4/2}=1+\\frac{x^4}{2}+o(x^4)\\)，\\(\\cos(x^2)=1-\\frac{x^4}{2}+o(x^4)\\)，两者相减为 \\(x^4+o(x^4)\\)，除以 \\(x^4\\) 得 \\(1+o(1)\\to1\\)。",
+  "extracted": "1",
+  "extract": "boxed",
+  "wtok": 558.0
+ },
+ {
+  "qid": "theoremqa:test:543",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：\\(\\boxed{\\frac12}\\)\n\n理由：由泰勒展开，\\(e^{x^4/2}=1+\\frac{x^4}{2}+o(x^4)\\)，\\(\\cos(x^2)=1-\\frac{x^4}{2}+o(x^4)\\)。相减得 \\(x^4+o(x^4)\\)，除以 \\(x^4\\) 后极限为 \\(1\\)。",
+  "extracted": "\\frac12",
+  "extract": "boxed",
+  "wtok": 284.0
+ },
+ {
+  "qid": "theoremqa:test:543",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：\\(\\boxed{1}\\)\n\n理由：令 \\(t=x^2\\)，则原式化为 \\(\\lim_{t\\to0}\\frac{e^{t^2/2}-\\cos t}{t^2}\\)。由泰勒展开 \\(e^{t^2/2}=1+\\frac{t^2}{2}+O(t^4)\\)，\\(\\cos t=1-\\frac{t^2}{2}+O(t^4)\\)，相减得 \\(t^2+O(t^4)\\)，除以 \\(t^2\\) 后极限为 \\(1\\)。",
+  "extracted": "1",
+  "extract": "boxed",
+  "wtok": 348.0
+ },
+ {
+  "qid": "theoremqa:test:543",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "Alright, let's go step-by-step.\n\nWe want:\n\n\\[\n\\lim_{x \\to 0} \\frac{e^{x^4/2} - \\cos(x^2)}{x^4}\n\\]\n\n---\n\n## Step 1: Expand \\( e^{x^4/2} \\) with Taylor series\n\nThe Taylor series for \\( e^u \\) around \\( u = 0 \\) is:\n\n\\[\ne^u = 1 + u + \\frac{u^2}{2!} + \\cdots\n\\]\n\nLet \\( u = \\frac{x^4}{2} \\). Then:\n\n\\[\ne^{x^4/2} = 1 + \\frac{x^4}{2} + \\frac{1}{2!} \\left( \\frac{x^4}{2} \\right)^2 + \\cdots\n\\]\n\nSince \\( (x^4)^2 = x^8 \\), the second-order term is \\( \\frac{x^8}{8} \\), which is \\( o(x^4) \\) as \\( x \\to 0 \\).  \nSo to order \\( x^4 \\):\n\n\\[\ne^{x^4/2} = 1 + \\frac{x^4}{2} + o(x^4)\n\\]\n\n---\n\n## Step 2: Expand \\( \\cos(x^2) \\) with Taylor series\n\nWe know:\n\n\\[\n\\cos t = 1 - \\frac{t^2}{2!} + \\frac{t^4}{4!} - \\cdots\n\\]\n\nLet \\( t = x^2 \\). Then \\( t^2 = x^4 \\), \\( t^4 = x^8 \\), etc.\n\nSo:\n\n\\[\n\\cos(x^2) = 1 - \\frac{x^4}{2} + \\frac{x^8}{24} - \\cdots\n\\]\n\nTo order \\( x^4 \\):\n\n\\[\n\\cos(x^2) = 1 - \\frac{x^4}{2} + o(x^4)\n\\]\n\n---\n\n## Step 3: Subtract the two expansions\n\nWe have:\n\n\\[\ne^{x^4/2} - \\cos(x^2) = \\left( 1 + \\frac{x^4}{2} + o(x^4) \\right) - \\left( 1 - \\frac{x^4}{2} + o(x^4) \\right)\n\\]\n\nThe constant terms cancel: \\( 1 - 1 = 0 \\).\n\nThe \\( x^4 \\) terms: \\( \\frac{x^4}{2} - \\left( -\\frac{x^4}{2} \\right) = \\frac{x^4}{2} + \\frac{x^4}{2} = x^4 \\).\n\nSo:\n\n\\[\ne^{x^4/2} - \\cos(x^2) = x^4 + o(x^4)\n\\]\n\n---\n\n## Step 4: Divide by \\( x^4 \\) and take the limit\n\n\\[\n\\frac{e^{x^4/2} - \\cos(x^2)}{x^4} = \\frac{x^4 + o(x^4)}{x^4} = 1 + o(1)\n\\]\n\nAs \\( x \\to 0 \\), \\( o(1) \\to 0 \\), so the limit is:\n\n\\[\n\\boxed{1}\n\\]",
+  "extracted": "1",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:543",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "Alright — let’s go step-by-step.\n\nWe want:\n\n\\[\n\\lim_{x \\to 0} \\frac{e^{x^4/2} - \\cos(x^2)}{x^4}.\n\\]\n\n---\n\n## Step 1 – Use Taylor expansions around 0\n\nWe know the standard expansions:\n\n1. For \\( e^u \\):\n\n\\[\ne^u = 1 + u + \\frac{u^2}{2!} + \\cdots\n\\]\n\nHere \\(u = \\frac{x^4}{2}\\), so:\n\n\\[\ne^{x^4/2} = 1 + \\frac{x^4}{2} + \\frac{1}{2} \\cdot \\left(\\frac{x^4}{2}\\right)^2 + \\cdots\n\\]\nThe next term is of order \\(x^8\\), so:\n\n\\[\ne^{x^4/2} = 1 + \\frac{x^4}{2} + O(x^8).\n\\]\n\n2. For \\( \\cos(v) \\):\n\n\\[\n\\cos v = 1 - \\frac{v^2}{2!} + \\frac{v^4}{4!} - \\cdots\n\\]\n\nHere \\(v = x^2\\), so:\n\n\\[\n\\cos(x^2) = 1 - \\frac{x^4}{2} + \\frac{x^8}{24} - \\cdots\n\\]\nWe can write:\n\n\\[\n\\cos(x^2) = 1 - \\frac{x^4}{2} + O(x^8).\n\\]\n\n---\n\n## Step 2 – Subtract\n\n\\[\ne^{x^4/2} - \\cos(x^2) = \\left[1 + \\frac{x^4}{2} + O(x^8)\\right] - \\left[1 - \\frac{x^4}{2} + O(x^8)\\right].\n\\]\n\nThe constant terms cancel, and we get:\n\n\\[\n\\frac{x^4}{2} - \\left(-\\frac{x^4}{2}\\right) = \\frac{x^4}{2} + \\frac{x^4}{2} = x^4.\n\\]\n\nAlso, the \\(O(x^8)\\) terms remain \\(O(x^8)\\).\n\nSo:\n\n\\[\ne^{x^4/2} - \\cos(x^2) = x^4 + O(x^8).\n\\]\n\n---\n\n## Step 3 – Divide by \\(x^4\\)\n\n\\[\n\\frac{e^{x^4/2} - \\cos(x^2)}{x^4} = \\frac{x^4 + O(x^8)}{x^4} = 1 + O(x^4).\n\\]\n\n---\n\n## Step 4 – Take the limit\n\nAs \\(x \\to 0\\), the \\(O(x^4)\\) term goes to 0, so:\n\n\\[\n\\lim_{x \\to 0} \\frac{e^{x^4/2} - \\cos(x^2)}{x^4} = 1.\n\\]\n\n---\n\n\\[\n\\boxed{1}\n\\]",
+  "extracted": "1",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:543",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "Alright, let's go through this step-by-step using Taylor’s approximation theorem.\n\nWe want:\n\n\\[\n\\lim_{x \\to 0} \\frac{e^{x^4/2} - \\cos(x^2)}{x^4}\n\\]\n\n---\n\n**Step 1 – Expand \\( e^{x^4/2} \\) about \\( x = 0 \\)**\n\nWe know the expansion:\n\n\\[\ne^u = 1 + u + \\frac{u^2}{2!} + \\cdots\n\\]\n\nLet \\( u = \\frac{x^4}{2} \\).\n\nThen:\n\n\\[\ne^{x^4/2} = 1 + \\frac{x^4}{2} + \\frac{1}{2!} \\left( \\frac{x^4}{2} \\right)^2 + \\cdots\n\\]\n\nThe second-order term is \\( \\frac{x^8}{8} \\), which is \\( o(x^4) \\) as \\( x \\to 0 \\).\n\nSo:\n\n\\[\ne^{x^4/2} = 1 + \\frac{x^4}{2} + o(x^4)\n\\]\n\n---\n\n**Step 2 – Expand \\( \\cos(x^2) \\) about \\( x = 0 \\)**\n\nWe know:\n\n\\[\n\\cos t = 1 - \\frac{t^2}{2!} + \\frac{t^4}{4!} - \\cdots\n\\]\n\nLet \\( t = x^2 \\).\n\nThen:\n\n\\[\n\\cos(x^2) = 1 - \\frac{x^4}{2} + \\frac{x^8}{24} - \\cdots\n\\]\n\nAgain, the \\( x^8 \\) term is \\( o(x^4) \\) as \\( x \\to 0 \\).\n\nSo:\n\n\\[\n\\cos(x^2) = 1 - \\frac{x^4}{2} + o(x^4)\n\\]\n\n---\n\n**Step 3 – Subtract the two expansions**\n\n\\[\ne^{x^4/2} - \\cos(x^2) = \\left[1 + \\frac{x^4}{2} + o(x^4)\\right] - \\left[1 - \\frac{x^4}{2} + o(x^4)\\right]\n\\]\n\nThe constants cancel, and:\n\n\\[\n\\frac{x^4}{2} + \\frac{x^4}{2} = x^4\n\\]\n\nSo:\n\n\\[\ne^{x^4/2} - \\cos(x^2) = x^4 + o(x^4)\n\\]\n\n---\n\n**Step 4 – Divide by \\( x^4 \\) and take the limit**\n\n\\[\n\\frac{e^{x^4/2} - \\cos(x^2)}{x^4} = \\frac{x^4 + o(x^4)}{x^4} = 1 + \\frac{o(x^4)}{x^4}\n\\]\n\nAs \\( x \\to 0 \\), \\( \\frac{o(x^4)}{x^4} \\to 0 \\).\n\nThus the limit is \\( 1 \\).\n\n---\n\n\\[\n\\boxed{1}\n\\]",
+  "extracted": "1",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:543",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "Alright, let's go step-by-step.\n\nWe want:\n\n\\[\n\\lim_{x \\to 0} \\frac{e^{x^4/2} - \\cos(x^2)}{x^4}\n\\]\n\n---\n\n## Step 1 – Idea\nBoth \\( e^{x^4/2} \\) and \\( \\cos(x^2) \\) are close to 1 for small \\(x\\). However, they differ starting at certain powers of \\(x\\). The denominator is \\(x^4\\), so we should expand the numerator to at least order \\(x^4\\).\n\n---\n\n## Step 2 – Expand \\(e^{x^4/2}\\)\nRecall:\n\\[\ne^u = 1 + u + \\frac{u^2}{2!} + \\cdots\n\\]\nLet \\(u = \\frac{x^4}{2}\\). Then:\n\\[\ne^{x^4/2} = 1 + \\frac{x^4}{2} + \\frac{(x^4/2)^2}{2!} + \\cdots\n\\]\nThe next term is \\(\\frac{x^8}{8} + \\cdots\\), which is \\(O(x^8)\\).\n\nSo:\n\\[\ne^{x^4/2} = 1 + \\frac{x^4}{2} + O(x^8)\n\\]\n\n---\n\n## Step 3 – Expand \\(\\cos(x^2)\\)\nRecall:\n\\[\n\\cos t = 1 - \\frac{t^2}{2!} + \\frac{t^4}{4!} - \\cdots\n\\]\nLet \\(t = x^2\\). Then \\(t^2 = x^4\\):\n\n\\[\n\\cos(x^2) = 1 - \\frac{x^4}{2} + \\frac{x^8}{24} - \\cdots\n\\]\nSo:\n\\[\n\\cos(x^2) = 1 - \\frac{x^4}{2} + O(x^8)\n\\]\n\n---\n\n## Step 4 – Subtract\nWe compute:\n\\[\ne^{x^4/2} - \\cos(x^2) = \\left[1 + \\frac{x^4}{2} + O(x^8)\\right] - \\left[1 - \\frac{x^4}{2} + O(x^8)\\right]\n\\]\nThe constants cancel: \\(1 - 1 = 0\\).\n\nThe \\(x^4\\) terms: \\(\\frac{x^4}{2} - \\left(-\\frac{x^4}{2}\\right) = \\frac{x^4}{2} + \\frac{x^4}{2} = x^4\\).\n\nThe \\(O(x^8)\\) terms remain \\(O(x^8)\\).\n\nSo:\n\\[\ne^{x^4/2} - \\cos(x^2) = x^4 + O(x^8)\n\\]\n\n---\n\n## Step 5 – Divide by \\(x^4\\)\n\\[\n\\frac{e^{x^4/2} - \\cos(x^2)}{x^4} = \\frac{x^4 + O(x^8)}{x^4} = 1 + O(x^4)\n\\]\nAs \\(x \\to 0\\), the \\(O(x^4)\\) term goes to 0.\n\n---\n\n## Step 6 – Conclusion\n\\[\n\\lim_{x \\to 0} \\frac{e^{x^4/2} - \\cos(x^2)}{x^4} = 1\n\\]\n\n\\[\n\\boxed{1}\n\\]",
+  "extracted": "1",
+  "extract": "boxed",
+  "wtok": 0.0
+ }
+]

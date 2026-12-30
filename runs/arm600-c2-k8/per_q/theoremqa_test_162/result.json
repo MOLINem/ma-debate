@@ -1,0 +1,23 @@
+{
+ "qid": "theoremqa:test:162",
+ "arm": "c2",
+ "answer_type": "choice",
+ "final_answer": "。因为 \\(x_1(t)\\) 是实奇函数（\\(\\sin\\omega_0 t\\) 为奇，区间对称），其傅里叶变换为纯虚函数（奇对称的虚部），故为虚数。",
+ "correct": null,
+ "reason": "choice|gold_parse_fail",
+ "tie": true,
+ "tie_type": "T4",
+ "calls_n": 8,
+ "wtok": 4916.0,
+ "budget_k": 8,
+ "B": 3520.0,
+ "rel_gap": 0.3965909090909091,
+ "equal_cost_quality": "reference",
+ "first_round_agreement": false,
+ "rounds_n": 2,
+ "over_budget": true,
+ "ref_wtok": 3520.0,
+ "n_samples": 8,
+ "cost_usd_total": 0.0006882400000000001,
+ "ts": "2026-12-28T13:49:14Z"
+}

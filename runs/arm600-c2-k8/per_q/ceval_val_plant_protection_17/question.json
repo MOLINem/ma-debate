@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:plant_protection:17",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "下列哪种元素的缺素症表现为植物叶尖积累过多的脲，严重出现坏死?____",
+ "choices": [
+  "Ni",
+  "Mn",
+  "Fe",
+  "Ca"
+ ],
+ "gold": "A",
+ "surface_domain": "plant_protection",
+ "rendered_prompt": "下列哪种元素的缺素症表现为植物叶尖积累过多的脲，严重出现坏死?____\n\n选项：\nA. Ni\nB. Mn\nC. Fe\nD. Ca\n\n只回答选项字母，不要输出选项内容。"
+}

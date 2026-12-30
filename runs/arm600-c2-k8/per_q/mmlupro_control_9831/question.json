@@ -1,0 +1,21 @@
+{
+ "qid": "mmlupro:control:9831",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "A radioactive sample has a half-life of 1 hour. If we start with 1.000 gram of it at noon, how much remains at 3:00 pm?",
+ "choices": [
+  "0.25 g",
+  "0.9375 g",
+  "0.50 g",
+  "0.75 g",
+  "0.375 g",
+  "0.000625 g",
+  "1.00 g",
+  "0.1875 g",
+  "0.125 g",
+  "0.0625 g"
+ ],
+ "gold": "I",
+ "surface_domain": "physics",
+ "rendered_prompt": "A radioactive sample has a half-life of 1 hour. If we start with 1.000 gram of it at noon, how much remains at 3:00 pm?\n\n选项：\nA. 0.25 g\nB. 0.9375 g\nC. 0.50 g\nD. 0.75 g\nE. 0.375 g\nF. 0.000625 g\nG. 1.00 g\nH. 0.1875 g\nI. 0.125 g\nJ. 0.0625 g\n\n只回答选项字母，不要输出选项内容。"
+}

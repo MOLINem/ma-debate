@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:discrete_mathematics:9",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "已知一棵树T中有度为5，4，3，2的顶点各一个，其余为树叶顶点，T的树叶顶点数为哪项？____",
+ "choices": [
+  "8",
+  "7",
+  "6",
+  "5"
+ ],
+ "gold": "A",
+ "surface_domain": "discrete_mathematics",
+ "rendered_prompt": "已知一棵树T中有度为5，4，3，2的顶点各一个，其余为树叶顶点，T的树叶顶点数为哪项？____\n\n选项：\nA. 8\nB. 7\nC. 6\nD. 5\n\n只回答选项字母，不要输出选项内容。"
+}

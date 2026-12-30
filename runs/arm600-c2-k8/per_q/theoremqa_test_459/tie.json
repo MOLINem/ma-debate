@@ -1,0 +1,42 @@
+{
+ "qid": "theoremqa:test:459",
+ "arm": "c2",
+ "k": 4,
+ "tie": true,
+ "tie_type": "T4",
+ "counts": [
+  {
+   "rep": "约 1.756",
+   "n": 1,
+   "idxs": [
+    0
+   ]
+  },
+  {
+   "rep": "\\(x_3 \\approx 0.2368\\)。",
+   "n": 1,
+   "idxs": [
+    1
+   ]
+  },
+  {
+   "rep": "约 **1.062**（按标准 Müller 法迭代两次得 \\(x_3\\approx1.0620\\)）。",
+   "n": 1,
+   "idxs": [
+    2
+   ]
+  },
+  {
+   "rep": "\\(x_3\\approx 0.444\\)（约 \\(0.4437\\)）。",
+   "n": 1,
+   "idxs": [
+    3
+   ]
+  }
+ ],
+ "equiv_merges": [],
+ "chosen": "约 1.756",
+ "earliest_idx": 0,
+ "gold": "3.2",
+ "tie_contains_correct": false
+}

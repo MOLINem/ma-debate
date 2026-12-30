@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:2140",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：A\n团体成员间的保密义务主要靠自觉与荣誉制度约束，法律通常只约束治疗师而非成员，故非州法或联邦法强制。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 259.0
+ },
+ {
+  "qid": "mmlupro:control:2140",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：A\n团体成员间的保密义务主要靠成员自觉遵守的“诚信制度”，法律一般不直接强制约束成员个人，故A最准确。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 253.0
+ },
+ {
+  "qid": "mmlupro:control:2140",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：A\n团体成员间的保密无法由法律强制，主要靠成员的自觉与承诺（honor system）；法律约束的是治疗师而非成员。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 253.0
+ },
+ {
+  "qid": "mmlupro:control:2140",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：A\n团体成员间的保密义务主要靠成员自律与荣誉制度，法律通常只约束治疗师，难以强制成员。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 245.0
+ },
+ {
+  "qid": "mmlupro:control:2140",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:2140",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:2140",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:2140",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:11342",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：C\n湿球温度15.55°C对应约60°F，干球温度通常高几度；常压空气下由湿球估干球约18°C，符合C。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 243.0
+ },
+ {
+  "qid": "mmlupro:control:11342",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：C\n湿球温度15.55°C对应约60°F，干空气吹拂下干湿球温差约4°F左右，干球约18°C，与C吻合。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 243.0
+ },
+ {
+  "qid": "mmlupro:control:11342",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：D\n湿球温度15.55°C对应约60°F，干湿球温差显示空气较干燥，查湿球-干球换算表，干球约45.75°C（约114°F），故选D。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 261.0
+ },
+ {
+  "qid": "mmlupro:control:11342",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：C\n湿球温度15.55°C对应约60°F，干空气在常压吹拂下，干球温度通常比湿球高约几度；按湿球温升估算干球约18°C（约64.4°F），符合选项C。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 281.0
+ },
+ {
+  "qid": "mmlupro:control:11342",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:11342",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:11342",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:11342",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

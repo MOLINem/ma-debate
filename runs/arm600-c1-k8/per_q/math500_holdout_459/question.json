@@ -1,0 +1,10 @@
+{
+ "qid": "math500:holdout:459",
+ "source": "math500",
+ "answer_type": "symbolic",
+ "question": "Fake gold bricks are made by covering concrete cubes with gold paint, so the cost of the paint is proportional to their surface area while the cost of the concrete is proportional to their volume.  If a 1 inch cube costs $\\$1.30$ to make while a 2 inch cube costs $\\$6.80$, then how much would a 3 inch cube cost?",
+ "choices": null,
+ "gold": "\\$18.90",
+ "surface_domain": "algebra",
+ "rendered_prompt": "Fake gold bricks are made by covering concrete cubes with gold paint, so the cost of the paint is proportional to their surface area while the cost of the concrete is proportional to their volume.  If a 1 inch cube costs $\\$1.30$ to make while a 2 inch cube costs $\\$6.80$, then how much would a 3 inch cube cost?"
+}

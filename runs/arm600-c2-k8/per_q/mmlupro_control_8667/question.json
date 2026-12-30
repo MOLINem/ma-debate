@@ -1,0 +1,21 @@
+{
+ "qid": "mmlupro:control:8667",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "Which of the following is a correct statement?",
+ "choices": [
+  "The probability of a Type II error does not depend on the probability of a Type I error.",
+  "The probability of a Type II error is always equal to the significance level α.",
+  "When you choose a significance level α, you're setting the probability of a Type I error to exactly α.",
+  "In conducting a hypothesis test, it is possible to simultaneously make both a Type I and a Type II error.",
+  "If you increase the sample size, the probability of a Type I error decreases.",
+  "A Type I error will result if one incorrectly assumes the data are normally distributed.",
+  "The probability of a Type I error does not depend on the probability of a Type II error.",
+  "A Type II error will result if one incorrectly assumes the data are normally distributed.",
+  "A Type I error is less serious than a Type II error.",
+  "A Type II error is always less likely to occur than a Type I error."
+ ],
+ "gold": "C",
+ "surface_domain": "math",
+ "rendered_prompt": "Which of the following is a correct statement?\n\n选项：\nA. The probability of a Type II error does not depend on the probability of a Type I error.\nB. The probability of a Type II error is always equal to the significance level α.\nC. When you choose a significance level α, you're setting the probability of a Type I error to exactly α.\nD. In conducting a hypothesis test, it is possible to simultaneously make both a Type I and a Type II error.\nE. If you increase the sample size, the probability of a Type I error decreases.\nF. A Type I error will result if one incorrectly assumes the data are normally distributed.\nG. The probability of a Type I error does not depend on the probability of a Type II error.\nH. A Type II error will result if one incorrectly assumes the data are normally distributed.\nI. A Type I error is less serious than a Type II error.\nJ. A Type II error is always less likely to occur than a Type I error.\n\n只回答选项字母，不要输出选项内容。"
+}

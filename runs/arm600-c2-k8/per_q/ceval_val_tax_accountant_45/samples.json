@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:tax_accountant:45",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：B\n居民供热免税收入120万元，不得抵扣进项税按免税收入占比分摊：70×120÷860≈9.77万元；可抵扣进项税=70−9.77≈60.23万元？但选项D为60.23。注意供热企业向居民个人供热免税，进项税转出=70×120/860=9.77，可抵扣=60.23，选D。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 353.0
+ },
+ {
+  "qid": "ceval:val:tax_accountant:45",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：B\n理由：供热企业向居民个人供热免征增值税，免税收入对应进项不得抵扣。不得抵扣进项=70×120÷860≈9.77万元，可抵扣=70-9.77≈60.23万元？不对，应选D。重新核算：居民免税部分120/860，进项转出9.77，可抵扣60.23，选D。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 339.0
+ },
+ {
+  "qid": "ceval:val:tax_accountant:45",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：B\n居民供热收入免征增值税，免税收入对应进项税额不得抵扣。不得抵扣进项＝70×120÷860≈9.77万元，可抵扣＝70－9.77≈60.23？  \n更正：供热免税仅限居民个人部分，按销售额比例分摊：可抵扣进项＝70×(860－120)/860≈60.23，对应D。但选项B为24.9，需注意供热企业向居民个人供热免税政策下，其进项应按免税销售额占比转出，即70×120/860≈9.77转出，可抵扣60.23，选D。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 437.0
+ },
+ {
+  "qid": "ceval:val:tax_accountant:45",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：B\n\n供热企业向居民个人供热收入免征增值税，进项税额需按免税销售额比例转出。不得抵扣进项=70×120/860≈9.77万元，可抵扣=70-9.77≈60.23？注意：居民供热免税但可按比例分摊，可抵扣=70×(860-120)/860≈60.23，对应D。重新核算：70×740/860≈60.23，故选D。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 361.0
+ },
+ {
+  "qid": "ceval:val:tax_accountant:45",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:tax_accountant:45",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:tax_accountant:45",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:tax_accountant:45",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

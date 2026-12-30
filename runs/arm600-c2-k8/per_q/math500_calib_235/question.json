@@ -1,0 +1,10 @@
+{
+ "qid": "math500:calib:235",
+ "source": "math500",
+ "answer_type": "symbolic",
+ "question": "Compute: $0.\\overline{7}-0.\\overline{4}+0.\\overline{2}$. Express your answer as a common fraction.",
+ "choices": null,
+ "gold": "\\frac 59",
+ "surface_domain": "prealgebra",
+ "rendered_prompt": "Compute: $0.\\overline{7}-0.\\overline{4}+0.\\overline{2}$. Express your answer as a common fraction."
+}

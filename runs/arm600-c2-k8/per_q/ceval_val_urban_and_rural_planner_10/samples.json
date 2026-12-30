@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:urban_and_rural_planner:10",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：B  \n应县佛宫寺释迦塔（应县木塔）高约67.31米，是现存世界上最高的木塔，其他选项均非木塔或高度不及。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 219.0
+ },
+ {
+  "qid": "ceval:val:urban_and_rural_planner:10",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：B\n应县佛宫寺释迦塔（应县木塔）高约67米，是现存最高、最古老的木结构塔。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 201.0
+ },
+ {
+  "qid": "ceval:val:urban_and_rural_planner:10",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：B\n\n山西应县佛宫寺释迦塔（应县木塔）高约67.31米，是现存最高、最古老的纯木结构楼阁式塔。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 215.0
+ },
+ {
+  "qid": "ceval:val:urban_and_rural_planner:10",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：B\n应县佛宫寺释迦塔（应县木塔）高约67.31米，是中国现存最高、最古老的纯木结构楼阁式塔。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 213.0
+ },
+ {
+  "qid": "ceval:val:urban_and_rural_planner:10",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:urban_and_rural_planner:10",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:urban_and_rural_planner:10",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:urban_and_rural_planner:10",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

@@ -1,0 +1,21 @@
+{
+ "qid": "mmlupro:control:3561",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "Assume that all gases are perfect and that data refer to 298.15 K unless otherwise stated. Calculate the total change in entropy, when a sample of nitrogen gas of mass $14 \\mathrm{~g}$ at $298 \\mathrm{~K}$ and $1.00 \\mathrm{bar}$ doubles its volume in an isothermal irreversible expansion against $p_{\\mathrm{ex}}=0$.",
+ "choices": [
+  "+6.3$\\mathrm{J} \\mathrm{K}^{-1}$",
+  "+4.2$\\mathrm{J} \\mathrm{K}^{-1}$",
+  "+0.75$\\mathrm{J} \\mathrm{K}^{-1}$",
+  "+5.8$\\mathrm{J} \\mathrm{K}^{-1}$",
+  "+3.6$\\mathrm{J} \\mathrm{K}^{-1}$",
+  "+1.5$\\mathrm{J} \\mathrm{K}^{-1}$",
+  "+8.4$\\mathrm{J} \\mathrm{K}^{-1}$",
+  "+7.2$\\mathrm{J} \\mathrm{K}^{-1}$",
+  "+2.9$\\mathrm{J} \\mathrm{K}^{-1}$",
+  "+1.2$\\mathrm{J} \\mathrm{K}^{-1}$"
+ ],
+ "gold": "I",
+ "surface_domain": "chemistry",
+ "rendered_prompt": "Assume that all gases are perfect and that data refer to 298.15 K unless otherwise stated. Calculate the total change in entropy, when a sample of nitrogen gas of mass $14 \\mathrm{~g}$ at $298 \\mathrm{~K}$ and $1.00 \\mathrm{bar}$ doubles its volume in an isothermal irreversible expansion against $p_{\\mathrm{ex}}=0$.\n\n选项：\nA. +6.3$\\mathrm{J} \\mathrm{K}^{-1}$\nB. +4.2$\\mathrm{J} \\mathrm{K}^{-1}$\nC. +0.75$\\mathrm{J} \\mathrm{K}^{-1}$\nD. +5.8$\\mathrm{J} \\mathrm{K}^{-1}$\nE. +3.6$\\mathrm{J} \\mathrm{K}^{-1}$\nF. +1.5$\\mathrm{J} \\mathrm{K}^{-1}$\nG. +8.4$\\mathrm{J} \\mathrm{K}^{-1}$\nH. +7.2$\\mathrm{J} \\mathrm{K}^{-1}$\nI. +2.9$\\mathrm{J} \\mathrm{K}^{-1}$\nJ. +1.2$\\mathrm{J} \\mathrm{K}^{-1}$\n\n只回答选项字母，不要输出选项内容。"
+}

@@ -1,0 +1,94 @@
+{
+ "label": "c1_wrong",
+ "n": 600,
+ "base_rate": 0.32166666666666666,
+ "auc_oof": 0.8388690150348181,
+ "brier": 0.14055608291002286,
+ "features": [
+  "max_share",
+  "top2_gap",
+  "n_classes",
+  "entropy",
+  "frac_none",
+  "tie",
+  "first4_share",
+  "wtok_mean",
+  "wtok_std",
+  "qlen",
+  "has_choices",
+  "at_choice",
+  "at_numeric",
+  "at_symbolic",
+  "src_ceval",
+  "src_math500",
+  "src_mmlupro",
+  "src_theoremqa",
+  "b4_ok",
+  "b4_conf_high",
+  "b4_agrees_c1",
+  "b35_seen",
+  "b35_agrees_c1"
+ ],
+ "threshold_table": [
+  {
+   "tau": 0.1,
+   "rate": 0.695,
+   "precision": 0.4364508393285372,
+   "recall": 0.9430051813471503
+  },
+  {
+   "tau": 0.2,
+   "rate": 0.47333333333333333,
+   "precision": 0.5387323943661971,
+   "recall": 0.7927461139896373
+  },
+  {
+   "tau": 0.3,
+   "rate": 0.3433333333333333,
+   "precision": 0.6504854368932039,
+   "recall": 0.694300518134715
+  },
+  {
+   "tau": 0.4,
+   "rate": 0.285,
+   "precision": 0.7309941520467836,
+   "recall": 0.6476683937823834
+  },
+  {
+   "tau": 0.5,
+   "rate": 0.245,
+   "precision": 0.7687074829931972,
+   "recall": 0.5854922279792746
+  },
+  {
+   "tau": 0.6,
+   "rate": 0.21333333333333335,
+   "precision": 0.796875,
+   "recall": 0.5284974093264249
+  },
+  {
+   "tau": 0.7,
+   "rate": 0.185,
+   "precision": 0.8288288288288288,
+   "recall": 0.47668393782383417
+  },
+  {
+   "tau": 0.8,
+   "rate": 0.14,
+   "precision": 0.8928571428571429,
+   "recall": 0.38860103626943004
+  },
+  {
+   "tau": "rule:disagree(max_share<1)",
+   "rate": 0.29833333333333334,
+   "precision": 0.6424581005586593,
+   "recall": 0.5958549222797928
+  },
+  {
+   "tau": "rule:4b_disagrees_c1",
+   "rate": 0.645,
+   "precision": 0.42377260981912146,
+   "recall": 0.8497409326424871
+  }
+ ]
+}

@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "theoremqa:test:423",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：9.0\n\n理由：每次衰变放两个γ光子，总发射率 \\(2\\times3.0\\times10^{14}=6.0\\times10^{14}\\) s⁻¹。球面面积 \\(4\\pi r^2=4\\pi(4.0)^2\\approx201\\) m²，入射率 \\(=6.0\\times10^{14}\\times0.30/201\\approx9.0\\times10^{11}\\) s⁻¹，故 X≈9.0。",
+  "extracted": "9.0",
+  "extract": "answer_line",
+  "wtok": 376.0
+ },
+ {
+  "qid": "theoremqa:test:423",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：9.0\n\n理由：每次衰变放 2 个 γ 光子，总发射率 \\(2\\times3.0\\times10^{14}=6.0\\times10^{14}\\,\\text{s}^{-1}\\)。距源 4.0 m 处球面面积 \\(4\\pi(4.0)^2\\approx201\\,\\text{m}^2\\)，落在 0.30 m² 上的通量率 \\(=6.0\\times10^{14}\\times0.30/201\\approx8.96\\times10^{11}\\,\\text{s}^{-1}\\approx9.0\\times10^{11}\\)，故 X=9.0。",
+  "extracted": "9.0",
+  "extract": "answer_line",
+  "wtok": 442.0
+ },
+ {
+  "qid": "theoremqa:test:423",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：9.0\n\n理由：每次衰变放两个γ光子，总发射率 \\(2S=6.0\\times10^{14}\\,\\mathrm{s^{-1}}\\)。4.0 m处球面面积 \\(4\\pi r^2=201\\,\\mathrm{m^2}\\)，入射患者面积0.30 m²的比例为 \\(0.30/201\\)。入射率 \\(=6.0\\times10^{14}\\times0.30/201\\approx8.96\\times10^{11}\\,\\mathrm{s^{-1}}\\)，故 \\(X\\approx9.0\\)。",
+  "extracted": "9.0",
+  "extract": "answer_line",
+  "wtok": 408.0
+ },
+ {
+  "qid": "theoremqa:test:423",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：9.0\n\n理由：每次衰变发射 2 个 γ 光子，总发射率 \\(2\\times3.0\\times10^{14}=6.0\\times10^{14}\\) s⁻¹。球面积 \\(4\\pi r^2=4\\pi(4.0)^2\\approx201.1\\ \\mathrm{m^2}\\)，患者面积 0.30 m² 所占比例约 \\(0.30/201.1\\)。入射率约 \\(6.0\\times10^{14}\\times0.30/201.1\\approx8.95\\times10^{11}\\) s⁻¹，故 \\(X\\approx9.0\\)。",
+  "extracted": "9.0",
+  "extract": "answer_line",
+  "wtok": 448.0
+ },
+ {
+  "qid": "theoremqa:test:423",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "We are given:\n\n- Source activity: \\( A = 3.0 \\times 10^{14} \\, \\text{Bq} \\)  \n- Each disintegration emits **two** gamma rays (1.1 MeV and 1.3 MeV) — so **2 gamma photons per decay**.  \n- Patient area: \\( a = 0.30 \\, \\text{m}^2 \\)  \n- Distance from source: \\( r = 4.0 \\, \\text{m} \\)  \n- We want the rate of gamma rays **incident on the patient**, expressed as \\( X \\times 10^{11} \\, \\text{Bq} \\) (though technically it's photons/s, not Bq).\n\n---\n\n### Step 1: Total gamma emission rate\nEach decay gives 2 gammas, so:\n\n\\[\nR_{\\text{emit}} = 2 \\times 3.0 \\times 10^{14} = 6.0 \\times 10^{14} \\, \\text{gamma/s}\n\\]\n\n---\n\n### Step 2: Fraction intercepted by patient\nAssuming isotropic emission, the gammas spread over a sphere of radius \\( r = 4.0 \\, \\text{m} \\).\n\nSphere area:\n\n\\[\n4\\pi r^2 = 4\\pi (4.0)^2 = 4\\pi \\times 16 = 64\\pi \\approx 201.06 \\, \\text{m}^2\n\\]\n\nFraction hitting patient:\n\n\\[\nf = \\frac{0.30}{201.06} \\approx 1.492 \\times 10^{-3}\n\\]\n\n---\n\n### Step 3: Incident rate\n\\[\nR_{\\text{incident}} = (6.0 \\times 10^{14}) \\times (1.492 \\times 10^{-3})\n\\]\n\\[\nR_{\\text{incident}} \\approx 8.95 \\times 10^{11} \\, \\text{gamma/s}\n\\]\n\n---\n\n### Step 4: Express as \\( X \\times 10^{11} \\)\n\\[\nX \\approx 8.95\n\\]\n\nIf we round to 2 significant figures (given 3.0, 0.30, 4.0), we get:\n\n\\[\n\\boxed{9.0}\n\\]",
+  "extracted": "9.0",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:423",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "Alright — let's go step by step.\n\n---\n\n**Step 1: Understand the setup**\n\nWe have:\n\n- Source activity: \\( A = 3.0 \\times 10^{14} \\, \\text{Bq} \\)  \n  (meaning \\( 3.0\\times 10^{14} \\) disintegrations per second)\n- Each disintegration emits **two gamma rays**:  \n  One at 1.1 MeV and one at 1.3 MeV → **2 gamma photons per decay**\n- Patient area: \\( 0.30 \\, \\text{m}^2 \\)\n- Distance from source: \\( r = 4.0 \\, \\text{m} \\)\n\nWe want the **rate of gamma rays incident on the patient area** (in Bq, meaning photons per second hitting that area).\n\n---\n\n**Step 2: Total gamma emission rate**\n\nGamma emission rate:\n\n\\[\nR_\\gamma = A \\times 2\n\\]\n\\[\nR_\\gamma = (3.0 \\times 10^{14}) \\times 2 = 6.0 \\times 10^{14} \\, \\text{photons/s}\n\\]\n\nThis is emitted **isotropically** in all directions.\n\n---\n\n**Step 3: Flux at distance \\( r \\)**\n\nAt distance \\( r \\), the photons are spread over a sphere of area:\n\n\\[\n4\\pi r^2 = 4\\pi (4.0)^2 = 4\\pi \\times 16 = 64\\pi \\, \\text{m}^2\n\\]\n\nSo flux (photons per unit area per second):\n\n\\[\n\\Phi = \\frac{R_\\gamma}{4\\pi r^2} = \\frac{6.0 \\times 10^{14}}{64\\pi}\n\\]\n\nNumerically:\n\n\\[\n\\Phi \\approx \\frac{6.0 \\times 10^{14}}{201.06} \\approx 2.984 \\times 10^{12} \\, \\text{photons/(m}^2\\cdot\\text{s)}\n\\]\n\n---\n\n**Step 4: Rate incident on patient's area**\n\nPatient area \\( A_p = 0.30 \\, \\text{m}^2\\).\n\nAssuming the area is perpendicular to the radiation (worst-case? actually best-case for maximum rate — but problem seems to want just this product):\n\n\\[\n\\text{Rate} = \\Phi \\times A_p\n\\]\n\\[\n= (2.984 \\times 10^{12}) \\times 0.30\n\\]\n\\[\n\\approx 8.95 \\times 10^{11} \\, \\text{photons/s}\n\\]\n\n---\n\n**Step 5: Matching the given form**\n\nThey say the rate is \\( X \\times 10^{11} \\, \\text{Bq} \\).  \nWe have \\( 8.95 \\times 10^{11} \\), so:\n\n\\[\nX \\approx 8.95\n\\]\n\nThey probably expect rounding to **9.0** or so.\n\n---\n\n**Step 6: Check possible assumptions**\n\n- They didn’t specify the area orientation relative to source — but typical simple physics problem takes it as facing the source. That’s what we did.\n- They gave energies (1.1 and 1.3 MeV) but since we only need count rate, energy is irrelevant here (unless they wanted dose, but they didn’t).\n- Two gammas per disintegration → we used that.\n\n---\n\n**Final answer**:\n\n\\[\n\\boxed{9.0}\n\\]",
+  "extracted": "9.0",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:423",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "We want the rate of gamma rays **incident** on the patient.  \n\n---\n\n**Step 1 – Source activity and gamma emission rate**\n\nSource activity:  \n\\[\nA = 3.0 \\times 10^{14} \\ \\text{Bq}\n\\]  \nEach disintegration emits 2 gamma rays (1.1 MeV and 1.3 MeV). So total gamma emission rate:\n\n\\[\nR_{\\text{emit}} = 2 \\times 3.0\\times 10^{14} \n= 6.0 \\times 10^{14} \\ \\gamma/\\text{s}\n\\]\n\n---\n\n**Step 2 – Fraction hitting patient**\n\nAssuming isotropic emission, at distance \\( r = 4.0\\ \\text{m} \\), the gammas are spread over a sphere of area:\n\n\\[\n4\\pi r^2 = 4\\pi (4.0)^2 = 4\\pi (16) = 64\\pi \\ \\text{m}^2\n\\]\n\\[\n64\\pi \\approx 201.06\\ \\text{m}^2\n\\]\n\nThe patient’s cross-sectional area (perpendicular to the beam direction) is \\( 0.30 \\ \\text{m}^2 \\).\n\nFraction intercepted:\n\n\\[\nf = \\frac{0.30}{201.06} \\approx 1.492 \\times 10^{-3}\n\\]\n\n---\n\n**Step 3 – Rate incident on patient**\n\n\\[\nR_{\\text{incident}} = f \\times R_{\\text{emit}} \n= (1.492\\times 10^{-3}) \\times (6.0\\times 10^{14})\n\\]\n\\[\n\\approx 8.95 \\times 10^{11} \\ \\gamma/\\text{s}\n\\]\n\n---\n\n**Step 4 – Express in form \\( X \\times 10^{11} \\)**\n\n\\[\n8.95 \\times 10^{11} = X \\times 10^{11} \\implies X \\approx 8.95\n\\]\n\nIf we’re keeping significant figures consistent with the data (2 sig figs for 4.0 m and 0.30 m²), then:\n\n\\[\nX \\approx 9.0\n\\]\n\n---\n\n\\[\n\\boxed{9.0}\n\\]",
+  "extracted": "9.0",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:423",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "Let's go step-by-step.\n\n---\n\n**Step 1: Understand the source activity and photon emission**\n\nThe source activity is:\n\n\\[\nA = 3.0 \\times 10^{14} \\ \\text{Bq}\n\\]\n\nEach disintegration emits **two** gamma rays (1.1 MeV and 1.3 MeV), so the total gamma emission rate is:\n\n\\[\n\\text{Gamma rate} = 2 \\times 3.0 \\times 10^{14} = 6.0 \\times 10^{14} \\ \\text{γ/s}\n\\]\n\n---\n\n**Step 2: Geometry – fraction of gamma rays hitting the patient**\n\nThe patient is at \\( r = 4.0\\ \\text{m} \\) from the source.  \nThe area of the patient facing the source is \\( a = 0.30\\ \\text{m}^2 \\).\n\nAssuming isotropic emission, the gamma rays spread over a sphere of area:\n\n\\[\n4\\pi r^2 = 4\\pi (4.0)^2 = 4\\pi \\times 16 \\approx 201.06\\ \\text{m}^2\n\\]\n\nFraction of emitted gamma rays hitting the patient:\n\n\\[\nf = \\frac{0.30}{201.06} \\approx 1.492 \\times 10^{-3}\n\\]\n\n---\n\n**Step 3: Rate of gamma rays incident on the patient**\n\nGamma rate incident:\n\n\\[\n\\text{Rate} = (6.0 \\times 10^{14}) \\times (1.492 \\times 10^{-3})\n\\]\n\\[\n\\text{Rate} \\approx 8.95 \\times 10^{11} \\ \\text{γ/s}\n\\]\n\n---\n\n**Step 4: Compare with given form \\( X \\times 10^{11} \\)**\n\nWe have:\n\n\\[\n8.95 \\times 10^{11} = X \\times 10^{11}\n\\]\nSo:\n\n\\[\nX \\approx 8.95\n\\]\n\nSince the problem likely expects a simple number, maybe they intend **9.0** (rounding), but in the format \\(X \\times 10^{11}\\) Bq, \\(X\\) would be around **8.95**, or **8.9** or **9.0** depending on rounding.\n\nGiven physics problems often round to 2 significant figures here, \\(X \\approx 9.0\\).\n\n---\n\n\\[\n\\boxed{9.0}\n\\]",
+  "extracted": "9.0",
+  "extract": "boxed",
+  "wtok": 0.0
+ }
+]

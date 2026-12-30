@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:11824",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：A\n\n理由：空气 k=Cp/Cv≈1.536，R≈1.103 kJ/(kg·K)。等熵关系算得临界压比约0.58，故15 bar未壅塞、12 bar已壅塞。由连续方程与能量方程得 a) ṁ≈3.42 kg/s、V≈295 m/s；b) 壅塞 ṁ≈3.48 kg/s、V≈335 m/s，与A吻合。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 723.0
+ },
+ {
+  "qid": "mmlupro:control:11824",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：A\n\n理由：按等熵关系及临界压力比约0.528判断，15 Bar、12 Bar均高于临界出口压力，喷嘴出口压力等于背压；由能量方程求出口速度，再用连续方程求质量流量，结果约为a) 3.42 kg/s、295 m/s；b) 3.48 kg/s、335 m/s。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 669.0
+ },
+ {
+  "qid": "mmlupro:control:11824",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：A\n\nCp=32 kJ/(kmol·K)÷29≈1.103 kJ/(kg·K)，R≈0.287，γ≈1.354。按等熵关系求各压比下温度与音速，出口速度v=√(2Cp(T0−T))，密度由ρ=p/(RT)得，ṁ=ρAv。p_e=15 Bar得约3.42 kg/s、295 m/s；p_e=12 Bar得约3.48 kg/s、335 m/s，与A相符。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 747.0
+ },
+ {
+  "qid": "mmlupro:control:11824",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：A\n\n理由：按等熵关系与能量方程计算，出口压力15 Bar时约得3.42 kg/s、295 m/s；12 Bar时约得3.48 kg/s、335 m/s，与A一致。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 611.0
+ },
+ {
+  "qid": "mmlupro:control:11824",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:11824",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:11824",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:11824",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

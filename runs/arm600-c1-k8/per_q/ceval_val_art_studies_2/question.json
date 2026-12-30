@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:art_studies:2",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "____不是古典主义戏剧的代表人物。",
+ "choices": [
+  "高乃依",
+  "拉辛",
+  "莎士比",
+  "莫里哀"
+ ],
+ "gold": "C",
+ "surface_domain": "art_studies",
+ "rendered_prompt": "____不是古典主义戏剧的代表人物。\n\n选项：\nA. 高乃依\nB. 拉辛\nC. 莎士比\nD. 莫里哀\n\n只回答选项字母，不要输出选项内容。"
+}

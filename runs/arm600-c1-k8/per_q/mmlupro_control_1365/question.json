@@ -1,0 +1,21 @@
+{
+ "qid": "mmlupro:control:1365",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "Berg offered to sell a parcel of land to Jones for $75,000 cash. The offer was in writing on March 1 and made by sending an e-mail to Jones' web site. Jones responded by mailing a letter on March 10 which stated \"I accept but would like to request that I can pay $25,000 in three equal installments over the next three years.\" Berg received the letter on March 15. A contract was",
+ "choices": [
+  "Not formed because the addition of the three year request was, in effect, a rejection.",
+  "Formed on March 10.",
+  "Formed on March 1.",
+  "Not formed because Jones' response was a counter-offer.",
+  "Not formed because the installment request constitutes a new offer.",
+  "Formed on March 15, but not binding due to the installment request.",
+  "Not formed because Jones' addition of the three year payment request was a condition that Berg had to agree should be included.",
+  "Formed on Match 15.",
+  "Formed but invalid because the offer was made via e-mail.",
+  "Not formed because Jones' response was not immediate."
+ ],
+ "gold": "H",
+ "surface_domain": "law",
+ "rendered_prompt": "Berg offered to sell a parcel of land to Jones for $75,000 cash. The offer was in writing on March 1 and made by sending an e-mail to Jones' web site. Jones responded by mailing a letter on March 10 which stated \"I accept but would like to request that I can pay $25,000 in three equal installments over the next three years.\" Berg received the letter on March 15. A contract was\n\n选项：\nA. Not formed because the addition of the three year request was, in effect, a rejection.\nB. Formed on March 10.\nC. Formed on March 1.\nD. Not formed because Jones' response was a counter-offer.\nE. Not formed because the installment request constitutes a new offer.\nF. Formed on March 15, but not binding due to the installment request.\nG. Not formed because Jones' addition of the three year payment request was a condition that Berg had to agree should be included.\nH. Formed on Match 15.\nI. Formed but invalid because the offer was made via e-mail.\nJ. Not formed because Jones' response was not immediate.\n\n只回答选项字母，不要输出选项内容。"
+}

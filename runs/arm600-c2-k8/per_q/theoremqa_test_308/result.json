@@ -1,0 +1,23 @@
+{
+ "qid": "theoremqa:test:308",
+ "arm": "c2",
+ "answer_type": "numeric",
+ "final_answer": "收敛。",
+ "correct": null,
+ "reason": "numeric|prose_ambiguous",
+ "tie": true,
+ "tie_type": "T4",
+ "calls_n": 8,
+ "wtok": 5698.0,
+ "budget_k": 8,
+ "B": 3520.0,
+ "rel_gap": 0.61875,
+ "equal_cost_quality": "reference",
+ "first_round_agreement": false,
+ "rounds_n": 2,
+ "over_budget": true,
+ "ref_wtok": 3520.0,
+ "n_samples": 8,
+ "cost_usd_total": 0.00079772,
+ "ts": "2026-12-28T13:57:40Z"
+}

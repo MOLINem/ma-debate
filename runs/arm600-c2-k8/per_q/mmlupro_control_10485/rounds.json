@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "mmlupro:control:10485",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "I",
+    "stance_label": "I"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "I",
+    "stance_label": "I"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "I",
+    "stance_label": "I"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "I",
+    "stance_label": "I"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "mmlupro:control:10485",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：I\nRoBERTa 预训练语料约 160GB，BERT 约 16GB，确实约 10 倍，Statement 1 真。ResNeXt 论文（2017）及 2018 常见实现用 ReLU，而非 tanh，Statement 2 假。",
+    "stance_label": "I"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：I\n\nRoBERTa 预训练语料约 160GB，BERT 约 16GB，约为 10 倍，Statement 1 为真。ResNeXt（2018）通常用 ReLU，而非 tanh，Statement 2 为假。",
+    "stance_label": "I"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：I\n理由：RoBERTa 使用约160GB语料，是BERT约16GB的约10倍，故陈述1真；ResNeXt在2018年通常用ReLU而非tanh，故陈述2假。",
+    "stance_label": "I"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：I\nRoBERTa 预训练语料约 160GB，BERT 约 16GB，前者约为后者 10 倍，陈述1真。ResNeXt 常规使用 ReLU 而非 tanh，陈述2假。",
+    "stance_label": "I"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

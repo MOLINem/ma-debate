@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:education_science:13",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "罗杰斯提出的学习动机理论是____。",
+ "choices": [
+  "需要层次论",
+  "强化理论",
+  "自我效能感理论",
+  "自由学习理论"
+ ],
+ "gold": "D",
+ "surface_domain": "education_science",
+ "rendered_prompt": "罗杰斯提出的学习动机理论是____。\n\n选项：\nA. 需要层次论\nB. 强化理论\nC. 自我效能感理论\nD. 自由学习理论\n\n只回答选项字母，不要输出选项内容。"
+}

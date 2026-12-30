@@ -1,0 +1,23 @@
+{
+ "qid": "math500:holdout:352",
+ "arm": "c2",
+ "answer_type": "symbolic",
+ "final_answer": "\\(11+11\\sqrt5\\)。",
+ "correct": null,
+ "reason": "symbolic|symbolic_parse_fail",
+ "tie": true,
+ "tie_type": "T4",
+ "calls_n": 8,
+ "wtok": 13486.0,
+ "budget_k": 8,
+ "B": 3520.0,
+ "rel_gap": 2.83125,
+ "equal_cost_quality": "reference",
+ "first_round_agreement": false,
+ "rounds_n": 2,
+ "over_budget": true,
+ "ref_wtok": 3520.0,
+ "n_samples": 8,
+ "cost_usd_total": 0.001823528,
+ "ts": "2026-12-28T13:22:10Z"
+}

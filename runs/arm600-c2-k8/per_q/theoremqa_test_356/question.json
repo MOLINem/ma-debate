@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:356",
+ "source": "theoremqa",
+ "answer_type": "numeric",
+ "question": "Find the number of integers n, 1 ≤ n ≤ 25 such that n^2 + 3n + 2 is divisible by 6.",
+ "choices": null,
+ "gold": "13",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "Find the number of integers n, 1 ≤ n ≤ 25 such that n^2 + 3n + 2 is divisible by 6."
+}

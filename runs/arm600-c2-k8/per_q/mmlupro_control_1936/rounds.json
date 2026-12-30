@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "mmlupro:control:1936",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "I",
+    "stance_label": "I"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "I",
+    "stance_label": "I"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "I",
+    "stance_label": "I"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "I",
+    "stance_label": "I"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "mmlupro:control:1936",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：I\n\n理由：拍卖“无保留价”时，拍卖人不得撤回已开拍的物品，须将拍品卖给最高出价人；女子以100美元应价后，男子拒绝成交并撤拍构成违约。",
+    "stance_label": "I"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：I\n\n理由：无保留拍卖中，拍卖人一旦将物品交付拍卖，即不得撤回；最高应价者成立合同。男子宣布无保留却因出价低而撤走钢琴，构成违约，女子可胜诉。",
+    "stance_label": "I"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：I\n\n理由：无保留拍卖中，拍卖人一旦将物品交付拍卖，即不得撤回，除非无人应价；女子已作出最高应价，拍卖人却因嫌价低而撤拍，构成违约，故女子胜诉。",
+    "stance_label": "I"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：I\n\n理由：拍卖明示“无保留价”，依UCC规则，拍卖人不得在无保留价拍卖中撤回拍品；女士的最高应价即成立合同，故其可诉违约。",
+    "stance_label": "I"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

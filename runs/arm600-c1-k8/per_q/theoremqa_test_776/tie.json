@@ -1,0 +1,67 @@
+{
+ "qid": "theoremqa:test:776",
+ "arm": "c1",
+ "k": 6,
+ "tie": true,
+ "tie_type": "T2",
+ "counts": [
+  {
+   "rep": "T \\approx 4.4 \\times 10^{-8}",
+   "n": 2,
+   "idxs": [
+    0,
+    5
+   ]
+  },
+  {
+   "rep": "T \\approx 4 \\times 10^{-8}",
+   "n": 2,
+   "idxs": [
+    2,
+    6
+   ]
+  },
+  {
+   "rep": "T \\approx 4 \\times 10^{-8} \\approx 5 \\times 10^{-8}",
+   "n": 1,
+   "idxs": [
+    1
+   ]
+  },
+  {
+   "rep": "1.1 \\times 10^{-8}",
+   "n": 1,
+   "idxs": [
+    3
+   ]
+  },
+  {
+   "rep": null,
+   "n": 1,
+   "idxs": [
+    4
+   ]
+  },
+  {
+   "rep": "4.4\\times 10^{-8}",
+   "n": 1,
+   "idxs": [
+    7
+   ]
+  }
+ ],
+ "equiv_merges": [
+  [
+   "T \\approx 4.4 \\times 10^{-8}",
+   "T \\approx 4.4 \\times 10^{-8}"
+  ],
+  [
+   "T \\approx 4 \\times 10^{-8}",
+   "T \\approx 4 \\times 10^{-8}"
+  ]
+ ],
+ "chosen": "T \\approx 4.4 \\times 10^{-8}",
+ "earliest_idx": 0,
+ "gold": "4.1e-08",
+ "tie_contains_correct": false
+}

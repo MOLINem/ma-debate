@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:discrete_mathematics:2",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "对于集合A上的二元关系R，若$B\\subseteq A$，$C\\subseteq A$，$R\\uparrow\\ B$代表关系R在集合B上受限，则下列是正确的____",
+ "choices": [
+  "$R[B\\cap C]=R[B]\\cap R[C]$",
+  "$R[B]-R[C]=R[B-C]$",
+  "$B\\subseteq A\\Leftrightarrow R[B]\\subseteq R[A]$",
+  "$R\\uparrow(B\\cup C)=R\\uparrow B\\cup R\\uparrow C$"
+ ],
+ "gold": "D",
+ "surface_domain": "discrete_mathematics",
+ "rendered_prompt": "对于集合A上的二元关系R，若$B\\subseteq A$，$C\\subseteq A$，$R\\uparrow\\ B$代表关系R在集合B上受限，则下列是正确的____\n\n选项：\nA. $R[B\\cap C]=R[B]\\cap R[C]$\nB. $R[B]-R[C]=R[B-C]$\nC. $B\\subseteq A\\Leftrightarrow R[B]\\subseteq R[A]$\nD. $R\\uparrow(B\\cup C)=R\\uparrow B\\cup R\\uparrow C$\n\n只回答选项字母，不要输出选项内容。"
+}

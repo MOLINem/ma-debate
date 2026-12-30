@@ -1,0 +1,20 @@
+{
+ "qid": "mmlupro:control:3723",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "Chemical reactions can be classified as either heterogeneous or homogeneous. Which of the following equations below is best classified as a heterogeneous reaction?",
+ "choices": [
+  "2C2H2(g) + 5O2(g) → 4CO2(g) + 2H2O(g)",
+  "C2H2(g) + 5N2O(g) → CO2(g) + H2O(g) + 5N2(g)",
+  "C2H5OH(aq) + O2(aq) → HC2H3O2(aq) + H2O(aq)",
+  "C(s) + H2O(g) → H2(g) + CO(g)",
+  "N2(g) + 3H2(g) → 2NH3(g)",
+  "2H2(g) + O2(g) → 2H2O(g)",
+  "2CO(g) + O2(g) → 2CO2(g)",
+  "2H2O2(aq) → 2H2O(l) + O2(g)",
+  "CH4(g) + 2O2(g) → CO2(g) + 2H2O(g)"
+ ],
+ "gold": "D",
+ "surface_domain": "chemistry",
+ "rendered_prompt": "Chemical reactions can be classified as either heterogeneous or homogeneous. Which of the following equations below is best classified as a heterogeneous reaction?\n\n选项：\nA. 2C2H2(g) + 5O2(g) → 4CO2(g) + 2H2O(g)\nB. C2H2(g) + 5N2O(g) → CO2(g) + H2O(g) + 5N2(g)\nC. C2H5OH(aq) + O2(aq) → HC2H3O2(aq) + H2O(aq)\nD. C(s) + H2O(g) → H2(g) + CO(g)\nE. N2(g) + 3H2(g) → 2NH3(g)\nF. 2H2(g) + O2(g) → 2H2O(g)\nG. 2CO(g) + O2(g) → 2CO2(g)\nH. 2H2O2(aq) → 2H2O(l) + O2(g)\nI. CH4(g) + 2O2(g) → CO2(g) + 2H2O(g)\n\n只回答选项字母，不要输出选项内容。"
+}

@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:urban_and_rural_planner:43",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "为了定量分析采取某项措施对于减少城市污染的效果，所开发的系统属于____",
+ "choices": [
+  "决策支持系统",
+  "事务管理系统",
+  "管理信息系统",
+  "专家系统"
+ ],
+ "gold": "B",
+ "surface_domain": "urban_and_rural_planner",
+ "rendered_prompt": "为了定量分析采取某项措施对于减少城市污染的效果，所开发的系统属于____\n\n选项：\nA. 决策支持系统\nB. 事务管理系统\nC. 管理信息系统\nD. 专家系统\n\n只回答选项字母，不要输出选项内容。"
+}

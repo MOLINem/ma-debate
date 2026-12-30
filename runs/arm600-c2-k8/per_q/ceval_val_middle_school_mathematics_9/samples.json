@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:middle_school_mathematics:9",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：B\n理由：B是三角形内角和定理，恒真。A需两直线平行才成立；C应为外角等于不相邻两内角之和；D同角的余角相等而非互补。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 227.0
+ },
+ {
+  "qid": "ceval:val:middle_school_mathematics:9",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：B  \n理由：三角形内角和恒为180°是真命题。A缺少两直线平行条件；C应为外角等于不相邻两内角之和；D同角的余角相等而非互补。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 225.0
+ },
+ {
+  "qid": "ceval:val:middle_school_mathematics:9",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：B\n\n理由：三角形内角和恒为180°。A缺少“两直线平行”条件；C应为外角等于不相邻两内角之和；D同角的余角相等而非互补。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 225.0
+ },
+ {
+  "qid": "ceval:val:middle_school_mathematics:9",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：B\n理由：三角形内角和恒为180°，是真命题。A缺“两直线平行”条件；C应为等于不相邻两内角之和；D同角的余角相等而非互补。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 225.0
+ },
+ {
+  "qid": "ceval:val:middle_school_mathematics:9",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:middle_school_mathematics:9",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:middle_school_mathematics:9",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:middle_school_mathematics:9",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

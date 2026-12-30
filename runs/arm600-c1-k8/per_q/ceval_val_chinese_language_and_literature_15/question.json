@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:chinese_language_and_literature:15",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "剧作家____被誉为“中国十六世纪的莎士比亚”。",
+ "choices": [
+  "关汉卿",
+  "白朴",
+  "汤显祖",
+  "马致远"
+ ],
+ "gold": "C",
+ "surface_domain": "chinese_language_and_literature",
+ "rendered_prompt": "剧作家____被誉为“中国十六世纪的莎士比亚”。\n\n选项：\nA. 关汉卿\nB. 白朴\nC. 汤显祖\nD. 马致远\n\n只回答选项字母，不要输出选项内容。"
+}

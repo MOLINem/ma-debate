@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "theoremqa:test:616",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：是。\n\n理由：由高斯引理，计算 \\(10k\\bmod 19\\)（\\(k=1,\\dots,9\\)）中大于 \\(19/2\\) 的个数。依次为 \\(10,1,11,2,12,3,13,4,14\\)，其中大于 \\(9.5\\) 的有 \\(10,11,12,13,14\\)，共 5 个，为奇数，故 \\(\\left(\\frac{10}{19}\\right)=-1\\)。所以 10 不是二次剩余。",
+  "extracted": "。",
+  "extract": "answer_line",
+  "wtok": 332.0
+ },
+ {
+  "qid": "theoremqa:test:616",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：是。用高斯引理，取 \\(a=10\\)，考察 \\(10,20,30,\\dots,90\\) 模 \\(19\\) 的最小正剩余：\\(10,1,11,2,12,3,13,4,14\\)。其中大于 \\(19/2\\) 的有 \\(10,11,12,13,14\\)，共 5 个，为奇数，故 \\(\\left(\\frac{10}{19}\\right)=-1\\)。\n\n更正：按高斯引理，奇数个“大剩余”意味着非二次剩余，故 10 不是模 19 的二次剩余。",
+  "extracted": "。用高斯引理，取 \\(a=10\\)，考察 \\(10,20,30,\\dots,90\\) 模 \\(19\\) 的最小正剩余：\\(10,1,11,2,12,3,13,4,14\\)。其中大于 \\(19/2\\) 的有 \\(10,11,12,13,14\\)，共 5 个，为奇数，故 \\(\\left(\\frac{10}{19}\\right)=-1\\)。",
+  "extract": "answer_line",
+  "wtok": 377.0
+ },
+ {
+  "qid": "theoremqa:test:616",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：是，10 是模 19 的二次剩余。\n\n理由：Gauss 引理中取 \\(a=10\\)，考察 \\(10k\\bmod 19\\)（\\(k=1,\\dots,9\\)）中大于 \\(19/2\\) 的个数。计算得余数 \\(10,1,11,2,12,3,13,4,14\\)，其中大于 9.5 的有 \\(10,11,12,13,14\\) 共 5 个，为奇数，故 \\(\\left(\\frac{10}{19}\\right)=-1\\)，即不是二次剩余。",
+  "extracted": "，10 是模 19 的二次剩余。",
+  "extract": "answer_line",
+  "wtok": 379.0
+ },
+ {
+  "qid": "theoremqa:test:616",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：Yes，10 是模 19 的二次剩余。\n\n理由：用高斯引理，取 \\(a=10\\)。计算 \\(10k\\bmod 19\\)（\\(k=1,\\dots,9\\)）中大于 \\(19/2\\) 的个数：\\(10,1,11,2,12,3,13,4,14\\)，大于9.5的有 \\(10,11,12,13,14\\)，共5个。\\((-1)^5=-1\\)，故 \\(\\left(\\frac{10}{19}\\right)=-1\\)？等等，需重算：10·1=10>9.5；10·2=20≡1；10·3=30≡11>9.5；10·4=40≡2；10·5=50≡12>9.5；10·6=60≡3；10·7=70≡13>9.5；10·8=80≡4；10·9=90≡14>9.5。共5个，符号为−1，所以10是非二次剩余。答案应为No。",
+  "extracted": "Yes，10 是模 19 的二次剩余。",
+  "extract": "answer_line",
+  "wtok": 591.0
+ },
+ {
+  "qid": "theoremqa:test:616",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "Yes — I'm Claude. Let's work through whether \\(10\\) is a quadratic residue modulo \\(19\\) using **Gauss's Lemma**.\n\n### Gauss's Lemma (statement)\nLet \\(p\\) be an odd prime and \\(a\\) an integer with \\(p \\nmid a\\). Consider the least positive residues of\n\n\\[\na, 2a, 3a, \\dots, \\left(\\frac{p-1}{2}\\right)a \\pmod p.\n\\]\n\nLet \\(n\\) be the number of these residues that exceed \\(p/2\\). Then\n\n\\[\n\\left(\\frac{a}{p}\\right) = (-1)^n.\n\\]\n\nSo \\(a\\) is a quadratic residue mod \\(p\\) iff \\(n\\) is even.\n\n---\n\nHere \\(p = 19\\), \\(a = 10\\), and \\((p-1)/2 = 9\\).\n\nWe compute the least positive residues of \\(10k \\pmod{19}\\) for \\(k = 1, 2, \\dots, 9\\):\n\n\\[\n\\begin{aligned}\n10 \\cdot 1 &= 10 \\equiv 10 \\pmod{19}\\\\\n10 \\cdot 2 &= 20 \\equiv 1 \\pmod{19}\\\\\n10 \\cdot 3 &= 30 \\equiv 11 \\pmod{19}\\\\\n10 \\cdot 4 &= 40 \\equiv 2 \\pmod{19}\\\\\n10 \\cdot 5 &= 50 \\equiv 12 \\pmod{19}\\\\\n10 \\cdot 6 &= 60 \\equiv 3 \\pmod{19}\\\\\n10 \\cdot 7 &= 70 \\equiv 13 \\pmod{19}\\\\\n10 \\cdot 8 &= 80 \\equiv 4 \\pmod{19}\\\\\n10 \\cdot 9 &= 90 \\equiv 14 \\pmod{19}.\n\\end{aligned}\n\\]\n\nSo the residues are:\n\n\\[\n10,\\ 1,\\ 11,\\ 2,\\ 12,\\ 3,\\ 13,\\ 4,\\ 14.\n\\]\n\nNow \\(p/2 = 9.5\\). Count how many of these residues exceed \\(9.5\\):\n\n- \\(10 > 9.5\\) ✓\n- \\(1\\) ✗\n- \\(11 > 9.5\\) ✓\n- \\(2\\) ✗\n- \\(12 > 9.5\\) ✓\n- \\(3\\) ✗\n- \\(13 > 9.5\\) ✓\n- \\(4\\) ✗\n- \\(14 > 9.5\\) ✓\n\nThat gives \\(n = 5\\), which is odd.\n\nTherefore, by Gauss's Lemma,\n\n\\[\n\\left(\\frac{10}{19}\\right) = (-1)^5 = -1.\n\\]\n\nSo **\\(10\\) is not a quadratic residue modulo \\(19\\)**.\n\nQuick check: the quadratic residues mod \\(19\\) are\n\\[\n1^2,2^2,\\dots,9^2 \\equiv 1,4,9,16,6,17,11,7,5,\n\\]\nand \\(10\\) is indeed not among them.",
+  "extracted": null,
+  "extract": "no_answer_line",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:616",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "Alright — let's go through this step-by-step using **Gauss's Lemma**.\n\n---\n\n## Step 1 – Recall Gauss's Lemma\n\nFor an odd prime \\( p \\) and an integer \\( a \\) not divisible by \\( p \\), let \\( n \\) be the number of integers in the set\n\n\\[\na, 2a, 3a, \\dots, \\frac{p-1}{2}a\n\\]\n\nwhose least positive residues modulo \\( p \\) are greater than \\( p/2 \\).\n\nThen:\n\n- If \\( n \\) is even, \\( a \\) is a quadratic residue modulo \\( p \\).\n- If \\( n \\) is odd, \\( a \\) is a quadratic non-residue modulo \\( p \\).\n\n---\n\n## Step 2 – Set up for \\( p = 19 \\), \\( a = 10 \\)\n\nHere \\( p = 19 \\), so \\(\\frac{p-1}{2} = 9\\). We consider:\n\n\\[\n10, 20, 30, 40, 50, 60, 70, 80, 90\n\\]\nmodulo 19.\n\n---\n\n## Step 3 – Compute least positive residues modulo 19\n\n- \\(10 \\bmod 19 = 10\\)\n- \\(20 \\bmod 19 = 1\\)\n- \\(30 \\bmod 19 = 11\\)\n- \\(40 \\bmod 19 = 2\\)\n- \\(50 \\bmod 19 = 12\\)\n- \\(60 \\bmod 19 = 3\\)\n- \\(70 \\bmod 19 = 13\\)\n- \\(80 \\bmod 19 = 4\\)\n- \\(90 \\bmod 19 = 14\\)\n\nSo the residues are:\n\n\\[\n10, 1, 11, 2, 12, 3, 13, 4, 14\n\\]\n\n---\n\n## Step 4 – Count how many exceed \\( p/2 = 9.5 \\)\n\nNumbers greater than 9.5:  \n10 (yes), 1 (no), 11 (yes), 2 (no), 12 (yes), 3 (no), 13 (yes), 4 (no), 14 (yes).\n\nCount = 5.\n\n---\n\n## Step 5 – Apply Gauss's Lemma\n\n\\( n = 5 \\) is odd ⇒ 10 is a **quadratic non-residue** modulo 19.\n\n---\n\n\\[\n\\boxed{\\text{No}}\n\\]",
+  "extracted": "\\text{No}",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:616",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "Alright, let's go step-by-step.\n\n---\n\n## Step 1: Restating the problem\nWe want to know if \\(10\\) is a quadratic residue modulo \\(19\\).  \nWe'll use **Gauss's Lemma**.\n\nGauss's Lemma says:  \nFor an odd prime \\(p\\) and an integer \\(a\\) not divisible by \\(p\\), let \\(n\\) be the number of integers in the set  \n\\[\na, 2a, 3a, \\dots, \\frac{p-1}{2}a\n\\]  \nwhose least positive residues modulo \\(p\\) are greater than \\(p/2\\).  \nThen  \n\\[\n\\left(\\frac{a}{p}\\right) = (-1)^n.\n\\]  \nIf \\(n\\) is even, \\(a\\) is a quadratic residue; if odd, it's a non-residue.\n\n---\n\n## Step 2: Apply Gauss's Lemma for \\(p = 19\\), \\(a = 10\\)\nHere \\(p = 19\\), so \\((p-1)/2 = 9\\).  \nWe look at \\(a, 2a, ..., 9a\\) modulo 19.\n\nCompute least positive residues mod 19:\n\n1. \\(1\\times 10 = 10\\) → residue 10\n2. \\(2\\times 10 = 20\\) ≡ 1 mod 19 → residue 1\n3. \\(3\\times 10 = 30\\) ≡ 11 mod 19 → residue 11\n4. \\(4\\times 10 = 40\\) ≡ 2 mod 19 → residue 2\n5. \\(5\\times 10 = 50\\) ≡ 12 mod 19 → residue 12\n6. \\(6\\times 10 = 60\\) ≡ 3 mod 19 → residue 3\n7. \\(7\\times 10 = 70\\) ≡ 13 mod 19 → residue 13\n8. \\(8\\times 10 = 80\\) ≡ 4 mod 19 → residue 4\n9. \\(9\\times 10 = 90\\) ≡ 14 mod 19 → residue 14\n\n---\n\n## Step 3: Count how many exceed \\(p/2 = 9.5\\)\nResidues greater than 9.5:\n\n- 10 (>9.5) ✔\n- 1 (no)\n- 11 ✔\n- 2 (no)\n- 12 ✔\n- 3 (no)\n- 13 ✔\n- 4 (no)\n- 14 ✔\n\nWe have: 10, 11, 12, 13, 14 → **5 numbers** greater than 9.5.  \nSo \\(n = 5\\), which is odd.\n\n---\n\n## Step 4: Conclusion from Gauss's Lemma\nSince \\(n\\) is odd,  \n\\[\n\\left(\\frac{10}{19}\\right) = (-1)^5 = -1.\n\\]  \nSo 10 is **not** a quadratic residue modulo 19.\n\n---\n\n\\[\n\\boxed{\\text{No}}\n\\]",
+  "extracted": "\\text{No}",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:616",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "Alright, let's go through this carefully.\n\nWe want to know if \\(10\\) is a quadratic residue modulo \\(19\\).  \nWe'll use **Gauss's Lemma**.\n\n---\n\n## Step 1 – Recall Gauss's Lemma\n\nGauss's Lemma says:  \nLet \\(p\\) be an odd prime, and \\(a\\) an integer not divisible by \\(p\\). Consider the set\n\n\\[\nS = \\left\\{ a, 2a, 3a, \\dots, \\frac{p-1}{2} a \\right\\}\n\\]\nand reduce each element modulo \\(p\\) to the least positive residue.  \nLet \\(n\\) be the number of these residues that are greater than \\(p/2\\).\n\nThen:\n\n\\[\n\\left( \\frac{a}{p} \\right) = (-1)^n\n\\]\n\nwhere \\(\\left( \\frac{a}{p} \\right)\\) is the Legendre symbol.\n\n---\n\n## Step 2 – Apply to \\(p=19\\), \\(a=10\\)\n\nHere, \\(p = 19\\), so \\((p-1)/2 = 9\\).\n\nWe list \\(a, 2a, \\dots, 9a\\):\n\n- \\(1\\cdot 10 = 10 \\equiv 10 \\pmod{19}\\)\n- \\(2\\cdot 10 = 20 \\equiv 1 \\pmod{19}\\)\n- \\(3\\cdot 10 = 30 \\equiv 11 \\pmod{19}\\)\n- \\(4\\cdot 10 = 40 \\equiv 2 \\pmod{19}\\)\n- \\(5\\cdot 10 = 50 \\equiv 12 \\pmod{19}\\)\n- \\(6\\cdot 10 = 60 \\equiv 3 \\pmod{19}\\)\n- \\(7\\cdot 10 = 70 \\equiv 13 \\pmod{19}\\)\n- \\(8\\cdot 10 = 80 \\equiv 4 \\pmod{19}\\)\n- \\(9\\cdot 10 = 90 \\equiv 14 \\pmod{19}\\)\n\nSo the residues are:  \n\\(10, 1, 11, 2, 12, 3, 13, 4, 14\\).\n\n---\n\n## Step 3 – Count those greater than \\(19/2 = 9.5\\)\n\nList with check:\n\n- 10 > 9.5 → yes (1)\n- 1 → no\n- 11 → yes (2)\n- 2 → no\n- 12 → yes (3)\n- 3 → no\n- 13 → yes (4)\n- 4 → no\n- 14 → yes (5)\n\nSo \\(n = 5\\).\n\n---\n\n## Step 4 – Conclusion from Gauss's Lemma\n\n\\[\n\\left( \\frac{10}{19} \\right) = (-1)^5 = -1\n\\]\n\nSo 10 is **not** a quadratic residue modulo 19.\n\n---\n\n\\[\n\\boxed{\\text{No}}\n\\]",
+  "extracted": "\\text{No}",
+  "extract": "boxed",
+  "wtok": 0.0
+ }
+]

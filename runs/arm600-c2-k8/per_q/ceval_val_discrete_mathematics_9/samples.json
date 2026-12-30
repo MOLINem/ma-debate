@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:discrete_mathematics:9",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：A\n\n理由：树中非叶顶点共4个，度数之和为5+4+3+2=14。设叶顶点数为x，则总度数=14+x=2(n−1)，其中n=x+4，得14+x=2(x+3)，解得x=8。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 266.0
+ },
+ {
+  "qid": "ceval:val:discrete_mathematics:9",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：A\n\n理由：设树叶数为x。树中总度数=2(n-1)，其中n=1+1+1+1+x=x+4。非叶顶点度数和=5+4+3+2=14，故14+x=2(x+4-1)=2(x+3)，解得x=8。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 280.0
+ },
+ {
+  "qid": "ceval:val:discrete_mathematics:9",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：A\n\n树中非叶顶点共4个，度数之和=5+4+3+2=14。设叶顶点数为x，则总度数=14+x=2(4+x-1)，解得x=8。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 236.0
+ },
+ {
+  "qid": "ceval:val:discrete_mathematics:9",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：A\n\n理由：设树叶数为 x。树的总度数等于 2(n−1)，且 n=x+4。非叶顶点度数和为 5+4+3+2=14，总度数为 14+x。于是 14+x=2(x+4−1)=2x+6，解得 x=8。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 280.0
+ },
+ {
+  "qid": "ceval:val:discrete_mathematics:9",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:discrete_mathematics:9",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:discrete_mathematics:9",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:discrete_mathematics:9",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

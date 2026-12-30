@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:550",
+ "source": "theoremqa",
+ "answer_type": "numeric",
+ "question": "In a Gigabit Ethernet LAN, the average size of a frame is 1000 bytes. If a noise of 2ms occurs on the LAN, how many frames are destroyed?",
+ "choices": null,
+ "gold": "250",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "In a Gigabit Ethernet LAN, the average size of a frame is 1000 bytes. If a noise of 2ms occurs on the LAN, how many frames are destroyed?"
+}

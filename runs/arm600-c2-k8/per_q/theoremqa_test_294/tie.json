@@ -1,0 +1,42 @@
+{
+ "qid": "theoremqa:test:294",
+ "arm": "c2",
+ "k": 4,
+ "tie": true,
+ "tie_type": "T4",
+ "counts": [
+  {
+   "rep": "No",
+   "n": 1,
+   "idxs": [
+    0
+   ]
+  },
+  {
+   "rep": "不是。该系统含有反馈项 \\(0.5y[n-1]\\)，其系统函数为 \\(H(z)=\\frac{1-z^{-2}}{1+0.5z^{-1}}\\)，冲激响应无限长，因此是 IIR 滤波器而非 FIR。",
+   "n": 1,
+   "idxs": [
+    1
+   ]
+  },
+  {
+   "rep": "不是 FIR 滤波器。该差分方程含输出项 \\(0.5y[n-1]\\)，即反馈项，系统函数分母为 \\(1+0.5z^{-1}\\)，冲激响应无限长，属于 IIR 系统。",
+   "n": 1,
+   "idxs": [
+    2
+   ]
+  },
+  {
+   "rep": "No，该系统不是 FIR 滤波器。",
+   "n": 1,
+   "idxs": [
+    3
+   ]
+  }
+ ],
+ "equiv_merges": [],
+ "chosen": "No",
+ "earliest_idx": 0,
+ "gold": "False",
+ "tie_contains_correct": false
+}

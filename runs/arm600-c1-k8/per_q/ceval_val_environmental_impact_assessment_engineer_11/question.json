@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:environmental_impact_assessment_engineer:11",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "水温观测频次，应每间隔____h观测一次水温，统计计算日平均水温。",
+ "choices": [
+  "2",
+  "4",
+  "6",
+  "8"
+ ],
+ "gold": "C",
+ "surface_domain": "environmental_impact_assessment_engineer",
+ "rendered_prompt": "水温观测频次，应每间隔____h观测一次水温，统计计算日平均水温。\n\n选项：\nA. 2\nB. 4\nC. 6\nD. 8\n\n只回答选项字母，不要输出选项内容。"
+}

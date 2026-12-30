@@ -34,3 +34,19 @@ docs/thesis/
 *.pdf
 # ---- 论文手稿（不进公开仓库）----
 docs/PAPER_*.md
+
+# ---- 旁路：天禧（异质对照，仅本地记录，git 上线必须剔除）----
+runs/probe_tianxi/
+runs/**/tianxi/
+**/*tianxi*
+
+# ---- 本地记忆（不推）----
+MEMORY.md
+
+# ---- 大文件：新池全量（30MB，可由 data/raw 重建）----
+data/new_pool.jsonl
+
+
+# ---- 嵌套的旧 clone（自带 .git，别一起推）----
+ma-debate/
+

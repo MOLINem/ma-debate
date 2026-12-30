@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "theoremqa:test:67",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "True.\n\nIf such an ordering exists, then every directed edge goes from a lower-numbered node to a higher-numbered node (since no edge goes to a lower-numbered node). Along any directed path, node numbers must strictly increase. Therefore a directed cycle would require returning to the starting node, which would mean its number is strictly greater than itself — impossible. So the graph is acyclic.",
+    "stance_label": null
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "True.\n\nIf such an ordering exists, then every edge goes from a lower-numbered node to a higher-numbered node (or stays within the same level, but since it's an ordered numbering, edges go to higher numbers). Any directed cycle would require following edges and eventually returning to a node with a lower or equal number, which contradicts the property that edges only go to higher-numbered nodes. Therefore, no directed cycles can exist.",
+    "stance_label": null
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "True.\n\nIf such an ordering exists, then every directed edge goes from a lower-numbered node to a higher-numbered node. A directed cycle would require following edges around and returning to the starting node, which would mean the node numbers strictly increase along the cycle and then return to the start — impossible. So no directed cycles can exist.",
+    "stance_label": null
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "True.\n\nThis is essentially the topological ordering characterization of a DAG (directed acyclic graph). If the nodes can be ordered so that every edge goes from a lower-numbered node to a higher-numbered node, then along any directed path the numbers strictly increase. A directed cycle would require returning to the starting node, which would mean the number strictly increases all the way around and comes back to itself — impossible. So no directed cycles exist.\n\n(Conversely, if there are no directed cycles, such an ordering exists — that's the standard topological sort theorem.)",
+    "stance_label": null
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "theoremqa:test:67",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：True.\n\n理由：该排序即拓扑序。若存在有向环，沿环每条边都须从低编号指向高编号，绕一圈会推出某节点编号严格大于自身，矛盾，故无有向环。",
+    "stance_label": "True."
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：True。\n\n理由：按该编号，每条有向边都从低编号指向高编号，沿路径编号严格递增，不可能回到起点，故无有向环。这正是拓扑排序的刻画。",
+    "stance_label": "True。"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：True。\n\n若存在这样的编号，使每条有向边都不指向更小编号的节点，则沿任一有向路径编号严格递增；若有有向环，回到起点时编号须既增大又等于自身，矛盾。故无有向环。",
+    "stance_label": "True。"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：True。\n\n若存在这种编号，则每条有向边都从较小编号指向较大编号（或同号），沿边编号严格递增，不可能回到起点形成有向环。",
+    "stance_label": "True。"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:957",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：G\n理由：合同含“完全满意”保证，艺术家须证明质量达标或买方违约。G自认因手伤未能在期限内完成令买方满意的作品，等于承认履行有瑕疵，对追偿最不利；其余多为抗辩买方主观不满或解释迟延。",
+  "extracted": "G",
+  "extract": "answer_line",
+  "wtok": 509.0
+ },
+ {
+  "qid": "mmlupro:control:957",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：G\n\n理由：合同明确约定“画作质量须完全令人满意”，艺术家须对结果负责。以自己手伤、时间不足为由解释质量不达标，等于承认未按约履行，反而帮助对方证明违约，对索款最不利。",
+  "extracted": "G",
+  "extract": "answer_line",
+  "wtok": 497.0
+ },
+ {
+  "qid": "mmlupro:control:957",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：G\n\n理由：合同含“完全满意”条款，属满意度条件；艺术家主张违约须证明对方违约或自己免责。G承认自己因手伤未能按时且未达满意质量，属自认履行有瑕疵，对原告最不利；其余多为质疑买方或解释迟延。",
+  "extracted": "G",
+  "extract": "answer_line",
+  "wtok": 513.0
+ },
+ {
+  "qid": "mmlupro:control:957",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：G\n理由：合同含“保证质量完全令人满意”条款，艺术家须证明自己已履行或对方不合理拒收。G承认因手伤未能按时且未达满意质量，等于自认违约，对追偿最不利，其余多为可争辩的抗辩。",
+  "extracted": "G",
+  "extract": "answer_line",
+  "wtok": 507.0
+ },
+ {
+  "qid": "mmlupro:control:957",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "G",
+  "extracted": "G",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:957",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "G",
+  "extracted": "G",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:957",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "G",
+  "extracted": "G",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:957",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "G",
+  "extracted": "G",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

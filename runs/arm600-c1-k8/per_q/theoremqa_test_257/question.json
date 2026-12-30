@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:257",
+ "source": "theoremqa",
+ "answer_type": "choice",
+ "question": "A distribution represented by a directed tree can be written as an equivalent distribution over the corresponding undirected tree. True or false?",
+ "choices": null,
+ "gold": "True",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "A distribution represented by a directed tree can be written as an equivalent distribution over the corresponding undirected tree. True or false?"
+}

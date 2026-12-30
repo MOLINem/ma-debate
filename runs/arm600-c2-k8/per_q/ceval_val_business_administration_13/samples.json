@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:business_administration:13",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：B  \n理由：甲边际贡献=20−12=8，乙=30−15=15；加权边际贡献率=(8×10+15×15)/(20×10+30×15)=305/650≈46.9%，不是46，故B不正确。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 306.0
+ },
+ {
+  "qid": "ceval:val:business_administration:13",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：A\n\n边际贡献率：甲=(20−12)/20=40%，乙=(30−15)/30=50%；加权=(10×20×40%+15×30×50%)/(200+450)=56%，故A正确、B错误（“不正确”选B？）。注意销售成本已含于变动成本口径，需按题设；盈亏临界点销售额=100/56%≈178.6万元，非213，C亦错。若单选，最明显错误为B。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 406.0
+ },
+ {
+  "qid": "ceval:val:business_administration:13",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：B\n理由：甲单位边际贡献=20-12-10=-2，乙=30-15-12=3；总边际贡献=-2×10+3×15=25万元，销售额=20×10+30×15=650万元，加权平均边际贡献率≈3.85%，非46%，故B不正确。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 334.0
+ },
+ {
+  "qid": "ceval:val:business_administration:13",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：B\n理由：甲单位边际贡献=20−12−10=−2元，乙=30−15−12=3元；总边际贡献=10×(−2)+15×3=25万元，销售额=10×20+15×30=650万元，边际贡献率≈3.85%，故A、B均不对，但题目问“不正确”，需结合其余选项判断。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 360.0
+ },
+ {
+  "qid": "ceval:val:business_administration:13",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:business_administration:13",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:business_administration:13",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:business_administration:13",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:high_school_biology:3",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：A\n相对性状须为同种生物同一性状的不同表现，②符合；性状分离是杂种后代同时出现显性和隐性性状，⑥符合。①③非同一性状或不同物种，④为显性现象，⑤为不完全显性。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 315.0
+ },
+ {
+  "qid": "ceval:val:high_school_biology:3",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：A\n相对性状是同种生物同一性状的不同表现，②符合；⑥白毛兔杂交出现灰毛兔属于性状分离。①③非同一性状或不同物种，④⑤为杂交表现，非性状分离。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 301.0
+ },
+ {
+  "qid": "ceval:val:high_school_biology:3",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：A  \n相对性状是②同种生物同一性状的不同表现；⑥白毛兔后代出现灰毛兔属于性状分离。①③非同一性状或不同物种，④为显性现象，⑤为不完全显性。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 303.0
+ },
+ {
+  "qid": "ceval:val:high_school_biology:3",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：A\n相对性状是同种生物同一性状的不同表现，②符合；⑥白毛兔杂交后代出现灰毛兔，属于性状分离。①③非同一性状或不同物种，④⑤为显性表现或中间遗传，不属于性状分离。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 313.0
+ },
+ {
+  "qid": "ceval:val:high_school_biology:3",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:high_school_biology:3",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:high_school_biology:3",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:high_school_biology:3",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

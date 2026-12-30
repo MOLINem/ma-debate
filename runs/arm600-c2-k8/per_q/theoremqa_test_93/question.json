@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:93",
+ "source": "theoremqa",
+ "answer_type": "choice",
+ "question": "In Image processing, opening is a process in which first dilation operation is performed and then erosion operation is performed. Is it true?",
+ "choices": null,
+ "gold": "False",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "In Image processing, opening is a process in which first dilation operation is performed and then erosion operation is performed. Is it true?"
+}

@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "math500:holdout:409",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：\\(2\\sqrt{5}\\)\n\n理由：两渐近线交于中心 \\((5,7)\\)，且互相垂直，故为等轴双曲线。令 \\(u=x-5,v=y-7\\)，渐近线为 \\(v=\\pm2u\\)，方程可写为 \\(4u^2-v^2=k\\)。代入 \\((4,7)\\) 得 \\(k=4\\)，即 \\(u^2-\\frac{v^2}{4}=1\\)。于是 \\(a=1,b=2,c=\\sqrt5\\)，焦距 \\(2c=2\\sqrt5\\)。",
+  "extracted": "\\(2\\sqrt{5}\\)",
+  "extract": "answer_line",
+  "wtok": 389.0
+ },
+ {
+  "qid": "math500:holdout:409",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：\\(2\\sqrt{5}\\)\n\n两条渐近线交于中心 \\((5,7)\\)，故中心为 \\((5,7)\\)，且点 \\((4,7)\\) 到中心距离为 \\(1\\)。渐近线斜率 \\(\\pm2\\)，可令 \\(a=b\\)，则 \\(c=\\sqrt2a\\)。代入点得 \\(a^2=\\frac52\\)，于是 \\(c=\\sqrt5\\)，焦距为 \\(2c=2\\sqrt5\\)。",
+  "extracted": "\\(2\\sqrt{5}\\)",
+  "extract": "answer_line",
+  "wtok": 339.0
+ },
+ {
+  "qid": "math500:holdout:409",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：\\(2\\sqrt{5}\\)\n\n理由：渐近线交点为 \\((5,7)\\)，恰过点 \\((4,7)\\)。旋转坐标后双曲线中心在此，\\(a=b\\)，由过点得 \\(a^2=\\frac{5}{2}\\)。故 \\(c^2=2a^2=5\\)，焦距 \\(2c=2\\sqrt5\\)。",
+  "extracted": "\\(2\\sqrt{5}\\)",
+  "extract": "answer_line",
+  "wtok": 301.0
+ },
+ {
+  "qid": "math500:holdout:409",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：\\(4\\sqrt{5}\\)\n\n理由：渐近线交于中心 \\((5,7)\\)，斜率 \\(\\pm2\\)，故轴旋转后方程形如 \\(2X^2-Y^2=1\\)（方向取 \\(y-7=\\pm2(x-5)\\)）。点 \\((4,7)\\) 给出 \\(|X|=1\\)，得半焦距离 \\(c=\\frac{\\sqrt{10}}2\\cdot2=2\\sqrt5\\)，焦距 \\(2c=4\\sqrt5\\)。",
+  "extracted": "\\(4\\sqrt{5}\\)",
+  "extract": "answer_line",
+  "wtok": 349.0
+ },
+ {
+  "qid": "math500:holdout:409",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "Alright, let's go step-by-step.\n\nWe are told:\n\n- Asymptotes:  \n  \\( y = 2x - 3 \\)  \n  \\( y = 17 - 2x \\)\n\n- The hyperbola passes through \\((4,7)\\).\n\n---\n\n## Step 1 – Find the center\n\nFor a hyperbola, the asymptotes intersect at the center.\n\nSet  \n\\( 2x - 3 = 17 - 2x \\)  \n\\( 4x = 20 \\)  \n\\( x = 5 \\)\n\nThen \\( y = 2(5) - 3 = 7 \\).\n\nSo the center is \\( (5,7) \\).\n\n---\n\n## Step 2 – Determine orientation and slopes\n\nThe asymptotes have slopes \\(2\\) and \\(-2\\). Since the slopes are negatives of each other, this suggests the hyperbola is oriented along the x-axis (horizontal transverse axis) but rotated? Wait — no.  \n\nActually, if the slopes are \\(m\\) and \\(-m\\), and the asymptotes are symmetric about horizontal and vertical lines through the center, that means the hyperbola has a horizontal transverse axis (standard form \\(\\frac{(x-h)^2}{a^2} - \\frac{(y-k)^2}{b^2} = 1\\)) if the slopes are \\(\\pm b/a\\).  \n\nBut here slopes are \\(2\\) and \\(-2\\), so \\(\\pm b/a = \\pm 2\\). That matches the horizontal transverse axis case. So the slopes are \\(b/a = 2\\).\n\n---\n\n## Step 3 – Use point to find \\(a, b\\)\n\nThe equation:  \n\\[\n\\frac{(x-5)^2}{a^2} - \\frac{(y-7)^2}{b^2} = 1\n\\]\nwith \\(b/a = 2\\), so \\(b = 2a\\).\n\nPlug in \\((4,7)\\):\n\n\\((4-5)^2/a^2 - (7-7)^2/b^2 = 1\\)  \n\\(1/a^2 - 0 = 1\\)  \nThus \\(a^2 = 1\\), so \\(a = 1\\), \\(b = 2\\).\n\n---\n\n## Step 4 – Find the distance between foci\n\nFor horizontal hyperbola: \\(c^2 = a^2 + b^2 = 1 + 4 = 5\\).  \n\\(c = \\sqrt{5}\\).\n\nDistance between foci = \\(2c = 2\\sqrt{5}\\).\n\n---\n\n\\[\n\\boxed{2\\sqrt{5}}\n\\]",
+  "extracted": "2\\sqrt{5}",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:holdout:409",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "Alright, let's go step-by-step.\n\n---\n\nWe are given:\n\n- Asymptotes:  \n  \\( y = 2x - 3 \\)  \n  \\( y = 17 - 2x \\)\n\n- The hyperbola passes through \\( (4,7) \\).\n\nWe want the distance between the foci.\n\n---\n\n**Step 1 – Find the center of the hyperbola**\n\nThe asymptotes of a hyperbola intersect at the center.\n\nSet:\n\n\\[\n2x - 3 = 17 - 2x\n\\]\n\\[\n4x = 20\n\\]\n\\[\nx = 5\n\\]\n\nThen \\( y = 2(5) - 3 = 7 \\).\n\nSo the center is \\( (5,7) \\).\n\n---\n\n**Step 2 – Slopes and orientation**\n\nSlopes of asymptotes are \\( m_1 = 2 \\) and \\( m_2 = -2 \\).  \nSince the slopes are not \\( \\pm \\) the same sign, the hyperbola is not horizontal/vertical; it’s rotated.\n\nActually, the asymptotes being \\( y = \\pm 2x + \\) constants means the hyperbola is oriented such that its transverse axis is along the line bisecting the asymptotes.\n\n---\n\nBut perhaps an easier approach: the hyperbola’s equation with these asymptotes is of the form:\n\n\\[\n(y - 7)^2 - 4(x - 5)^2 = k\n\\]\nWait, let's check: The general equation of a hyperbola with asymptotes \\(y - y_0 = \\pm m (x - x_0)\\) is:\n\n\\[\n(y - y_0)^2 - m^2 (x - x_0)^2 = C\n\\]\nHere \\(m = 2\\), so:\n\n\\[\n(y - 7)^2 - 4(x - 5)^2 = C\n\\]\nThis indeed has asymptotes \\(y-7 = \\pm 2(x-5)\\), which simplify to the given ones? Let's check:\n\n1. \\(y-7 = 2(x-5) \\implies y = 2x - 3\\), matches.\n2. \\(y-7 = -2(x-5) \\implies y = -2x + 17\\), matches.\n\nYes, perfectly.\n\n---\n\n**Step 3 – Find C using the point (4,7)**\n\nPlug \\(x=4, y=7\\):\n\n\\[\n(7 - 7)^2 - 4(4 - 5)^2 = 0 - 4(1) = -4\n\\]\nSo \\(C = -4\\).\n\nThus equation:\n\n\\[\n(y - 7)^2 - 4(x - 5)^2 = -4\n\\]\nMultiply through by \\(-1\\):\n\n\\[\n4(x - 5)^2 - (y - 7)^2 = 4\n\\]\nDivide by 4:\n\n\\[\n(x - 5)^2 - \\frac{(y - 7)^2}{4} = 1\n\\]\nSo this is a *horizontal* hyperbola in coordinates centered at (5,7), but wait — that would have asymptotes \\(y - 7 = \\pm 2(x - 5)\\)? Let’s check:\n\nFor \\(\\frac{(x-h)^2}{a^2} - \\frac{(y-k)^2}{b^2} = 1\\), asymptotes are \\(y - k = \\pm \\frac{b}{a}(x - h)\\). Here \\(a^2=1\\), \\(b^2=4\\), so \\(b/a = 2/1=2\\). Yes, slopes ±2. So it's actually standard form (not rotated!). That means the hyperbola *is* aligned with coordinate axes, just the asymptotes have slope ±2 in usual coordinates? Wait, but that’s impossible unless the hyperbola is rotated? No — for a standard horizontal hyperbola, asymptote slopes are ±b/a; here b/a=2 means slopes ±2, that’s fine.\n\nSo the hyperbola is actually horizontal (transverse axis parallel to x-axis), centered at (5,7), with \\(a=1, b=2\\).\n\n---\n\n**Step 4 – Focal distance**\n\nFor horizontal hyperbola: \\(c^2 = a^2 + b^2 = 1 + 4 = 5\\).\n\nSo \\(c = \\sqrt{5}\\).\n\nFoci are at \\((5 \\pm \\sqrt{5}, 7)\\).\n\nDistance between foci = \\(2c = 2\\sqrt{5}\\).\n\n---\n\n**Step 5 – Final answer**\n\n\\[\n\\boxed{2\\sqrt{5}}\n\\]",
+  "extracted": "2\\sqrt{5}",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:holdout:409",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "Alright, let's go step-by-step.\n\nWe are given:\n\n- The asymptotes are \\( y = 2x - 3 \\) and \\( y = 17 - 2x \\).\n- The hyperbola passes through \\( (4,7) \\).\n- We need the distance between the foci.\n\n---\n\n## 1. Find the center of the hyperbola\nThe center is the intersection of the asymptotes.\n\nSet \\( 2x - 3 = 17 - 2x \\):\n\n\\[\n4x = 20 \\implies x = 5\n\\]\nThen \\( y = 2(5) - 3 = 7 \\).\n\nSo the center is \\( (5,7) \\).\n\n---\n\n## 2. Determine the slopes of the asymptotes\nFrom \\( y = 2x - 3 \\), slope is \\( m_1 = 2 \\).\n\nFrom \\( y = 17 - 2x \\), slope is \\( m_2 = -2 \\).\n\nThe asymptotes have slopes \\( \\pm 2 \\), which suggests a hyperbola with horizontal/vertical orientation? But the slopes are symmetric around the x-axis in terms of sign, yet the asymptotes pass through the center (5,7).\n\nThe standard form for hyperbola with center (h,k):\n\nIf horizontal transverse axis:  \nAsymptotes slopes = \\(\\pm \\frac{b}{a}\\).\n\nIf vertical: slopes = \\(\\pm \\frac{a}{b}\\).\n\nHere slopes are \\(\\pm 2\\), so \\( b/a = 2 \\) (assuming horizontal transverse axis), meaning \\( b = 2a \\).\n\nBut let's check: The asymptotes cross at the center, and their slope magnitude = 2, so we can set \\(\\frac{b}{a} = 2\\). For horizontal hyperbola:\n\n\\[\n\\frac{(x-5)^2}{a^2} - \\frac{(y-7)^2}{b^2} = 1\n\\]\nwith \\(b/a = 2\\).\n\n---\n\n## 3. Find \\(a^2, b^2\\) using the point (4,7)\nSubstitute \\(x=4, y=7\\):\n\n\\(x-5 = -1\\), \\(y-7=0\\).\n\nEquation becomes:\n\n\\[\n\\frac{1}{a^2} - 0 = 1 \\implies a^2 = 1\n\\]\nThen \\(b/a = 2\\) → \\(b = 2a = 2\\), so \\(b^2 = 4\\).\n\n---\n\n## 4. Find \\(c\\) and distance between foci\nFor a hyperbola, \\(c^2 = a^2 + b^2 = 1 + 4 = 5\\), so \\(c = \\sqrt{5}\\).\n\nThe distance between foci is \\(2c = 2\\sqrt{5}\\).\n\n---\n\n**Final answer:**\n\n\\[\n\\boxed{2\\sqrt{5}}\n\\]",
+  "extracted": "2\\sqrt{5}",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:holdout:409",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "Alright — let's go step-by-step.\n\n---\n\n## Step 1: Understanding the given information\nWe have the asymptotes of a hyperbola:  \n\n1. \\( y = 2x - 3 \\)  \n2. \\( y = 17 - 2x \\)  \n\nThese are two lines with slopes \\(2\\) and \\(-2\\), respectively. The hyperbola’s center is the intersection of the asymptotes.\n\n---\n\n## Step 2: Find the center of the hyperbola\nSet:\n\n\\[\n2x - 3 = 17 - 2x\n\\]\n\\[\n4x = 20\n\\]\n\\[\nx = 5\n\\]\nThen \\( y = 2(5) - 3 = 7 \\).\n\nSo the center is:\n\\[\n(h,k) = (5,7)\n\\]\n\n---\n\n## Step 3: Equation of the hyperbola in standard form\nThese asymptotes come from a hyperbola whose transverse axis is either horizontal or vertical. But we can check:\n\nSlopes \\( \\pm 2 \\) suggest that the asymptotes are not at \\(45^\\circ\\), so the hyperbola is not “rectangular” in the usual sense. A more general approach:  \nThe slopes \\( m = \\pm 2 \\) in a hyperbola with center \\((h,k)\\) can be given if the equation has the form:\n\n\\[\n\\frac{(x-h)^2}{a^2} - \\frac{(y-k)^2}{b^2} = 1\n\\]\n(horizontal transverse axis), then asymptote slopes are \\(\\pm b/a\\).  \n\nIf \\(b/a = 2\\), then \\(b = 2a\\).\n\nAlternatively, for vertical transverse axis:\n\\[\n\\frac{(y-k)^2}{a^2} - \\frac{(x-h)^2}{b^2} = 1\n\\]\nthen slopes are \\(\\pm a/b\\) (vertical/horizontal ratio). For slopes \\(\\pm 2\\) here, need to check which.\n\nSince we see the asymptotes as \\(y-7 = 2(x-5)\\) and \\(y-7 = -2(x-5)\\), it could be from either orientation — the difference is whether the hyperbola opens left/right or up/down.\n\n---\n\n## Step 4: Determine orientation using the point\nGiven point \\((4,7)\\):  \nRelative to center \\((5,7)\\): \\((x-h, y-k) = (-1, 0)\\).\n\nIf hyperbola opens horizontally (left-right), equation:  \n\\[\n\\frac{(x-5)^2}{a^2} - \\frac{(y-7)^2}{b^2} = 1\n\\]\nand slopes \\(\\pm b/a = \\pm 2\\) ⇒ \\(b = 2a\\).  \n\nSubstitute point \\((-1,0)\\) into LHS:\n\\[\n\\frac{1}{a^2} - 0 = 1\n\\]\nThis gives \\(a^2 = 1\\), \\(a=1\\), then \\(b=2\\). This works fine: point is on the hyperbola.\n\nIf it opened vertically:  \n\\[\n\\frac{(y-7)^2}{a^2} - \\frac{(x-5)^2}{b^2} = 1\n\\]\nslopes \\(\\pm a/b = \\pm 2\\) ⇒ \\(a = 2b\\).\n\nPlug point: \\((y-7)=0\\), \\((x-5)=-1\\):\nLHS = \\(0 - \\frac{1}{b^2} = 1\\) ⇒ \\(-1/b^2 = 1\\) ⇒ impossible (would need \\(b^2=-1\\)).\n\nSo it must open horizontally. Great.\n\n---\n\n## Step 5: Find \\(c\\) (focal distance from center)\nFor horizontal hyperbola:\n\\[\nc^2 = a^2 + b^2\n\\]\nWe have \\(a=1\\), \\(b=2\\), so:\n\\[\nc^2 = 1 + 4 = 5\n\\]\n\\[\nc = \\sqrt{5}\n\\]\n\n---\n\n## Step 6: Distance between foci\nFoci are \\(2c\\) apart:\n\\[\n\\text{Distance} = 2\\sqrt{5}\n\\]\n\n---\n\n\\[\n\\boxed{2\\sqrt{5}}\n\\]",
+  "extracted": "2\\sqrt{5}",
+  "extract": "boxed",
+  "wtok": 0.0
+ }
+]

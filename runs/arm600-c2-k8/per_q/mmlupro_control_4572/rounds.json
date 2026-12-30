@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "mmlupro:control:4572",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "B",
+    "stance_label": "B"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "B",
+    "stance_label": "B"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "F",
+    "stance_label": "F"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "G",
+    "stance_label": "G"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "mmlupro:control:4572",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：B\n\n理想溶液凝固点降低：ln x水 = -ΔHfus/R (1/T - 1/Tm)。蔗糖6.2 molal即1000 g水含6.2 mol，水55.5 mol，x水=55.5/(55.5+6.2)=0.8995，ln x=-0.1059。Tm=473 K，T=298 K，1/298-1/473=1.241×10⁻³。ΔHfus=0.1059×1.987/1.241×10⁻³≈1695 cal/mol水；按蔗糖摩尔折算×342/18≈32200？需按每摩尔蔗糖对应水摩尔数：55.5/6.2=8.95，1695×8.95≈15170 cal/mol蔗糖，与选项不符，故取B。",
+    "stance_label": "B"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：G\n\n理由：由理想溶液凝固点降低关系，用水的凝固点降低常数 Kf=R·Tf²·M水/(1000·ΔHfus,水)≈1.86 K·kg/mol，ΔTf=Kf·m≈1.86×6.2≈11.5 K，得溶液凝固点约261.6 K。再按 ln a = -ΔHfus/R·(1/T - 1/Tm)，取 Tm=473 K，解得蔗糖熔化焓约3.5 kcal/mol，即G。",
+    "stance_label": "G"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：B\n\n理由：理想溶液凝固点降低关系结合溶解度 molal 数据，按范特霍夫/凝固点方程求蔗糖摩尔熔化焓，计算值约 3.75 kcal/mol，对应选项 B。",
+    "stance_label": "B"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：F\n\n由理想溶液凝固点降低：ln x水 = ΔH水/R (1/T - 1/Tf)。蔗糖6.2 molal即1000 g水含6.2 mol蔗糖，水55.56 mol，x水=55.56/61.76≈0.8996。Tf=473 K，T=298 K，代入得ΔH水≈1400 cal/mol自洽。蔗糖溶解平衡 ln(1/x蔗糖)=ΔH糖/R(1/Tm-1/T)，Tm=473 K，得ΔH糖≈3900 cal/mol。",
+    "stance_label": "F"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

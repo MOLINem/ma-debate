@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:12185",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：F\n\n电阻 \\(R=\\rho L/A\\)，其中 \\(A=(1/2)(4)/144=1/72\\ \\mathrm{ft^2}\\)，得 \\(R\\approx0.054\\Omega\\)，功率 \\(P=V^2/R\\approx2667\\ \\mathrm{Btu/hr}\\)。按一维导热（宽向散热，忽略端面），中心与表面温差 \\(\\Delta T=q'''w^2/(8k)\\approx49°F\\)，故中心约 \\(1500+49=1549°F\\)。",
+  "extracted": "F",
+  "extract": "answer_line",
+  "wtok": 535.0
+ },
+ {
+  "qid": "mmlupro:control:12185",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：F\n\n电阻 R=ρL/A≈1.25e-4×2.5/(0.5/12×4/12)≈0.00225 Ω，功率≈12²/R≈64 kW，均匀内热源。一维稳态导热：ΔT=q'''·(b/2)²/(2k)，厚向半厚 0.25 in，算得中心比表面高约 49°F，1500+49≈1549°F。",
+  "extracted": "F",
+  "extract": "answer_line",
+  "wtok": 511.0
+ },
+ {
+  "qid": "mmlupro:control:12185",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：F\n\n理由：电阻 \\(R=\\rho L/A\\)，得功率约 \\(1.51\\times10^4\\) Btu/hr，体积发热率约 \\(3.6\\times10^4\\) Btu/hr-ft³。一维稳态热传导 \\(\\Delta T=q'''t^2/(8k)\\approx49^\\circ F\\)，中心温度约 \\(1500+49=1549^\\circ F\\)。",
+  "extracted": "F",
+  "extract": "answer_line",
+  "wtok": 479.0
+ },
+ {
+  "qid": "mmlupro:control:12185",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：F\n\n电流沿长度方向，截面积 A=0.5×4/12=1/6 ft²，L=2.5 ft。R=ρL/A=1.25e-4×2.5×6=1.875e-3 Ω，P=12²/R=76.8 kW=262000 Btu/hr。单位体积发热 q=P/(A·L)，横向一维导热：ΔT=q·(b/2)²/(2k)，b=4/12 ft，得温升约49°F，中心约1549°F。",
+  "extracted": "F",
+  "extract": "answer_line",
+  "wtok": 557.0
+ },
+ {
+  "qid": "mmlupro:control:12185",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "F",
+  "extracted": "F",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:12185",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "F",
+  "extracted": "F",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:12185",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "F",
+  "extracted": "F",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:12185",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "F",
+  "extracted": "F",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

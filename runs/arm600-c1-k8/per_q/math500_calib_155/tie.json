@@ -1,0 +1,59 @@
+{
+ "qid": "math500:calib:155",
+ "arm": "c1",
+ "k": 2,
+ "tie": true,
+ "tie_type": "T3",
+ "counts": [
+  {
+   "rep": "\\frac{1}{4}",
+   "n": 4,
+   "idxs": [
+    0,
+    2,
+    3,
+    5
+   ]
+  },
+  {
+   "rep": "\\frac14",
+   "n": 4,
+   "idxs": [
+    1,
+    4,
+    6,
+    7
+   ]
+  }
+ ],
+ "equiv_merges": [
+  [
+   "\\frac{1}{4}",
+   "\\frac{1}{4}"
+  ],
+  [
+   "\\frac{1}{4}",
+   "\\frac{1}{4}"
+  ],
+  [
+   "\\frac14",
+   "\\frac14"
+  ],
+  [
+   "\\frac{1}{4}",
+   "\\frac{1}{4}"
+  ],
+  [
+   "\\frac14",
+   "\\frac14"
+  ],
+  [
+   "\\frac14",
+   "\\frac14"
+  ]
+ ],
+ "chosen": "\\frac{1}{4}",
+ "earliest_idx": 0,
+ "gold": "\\frac{1}{4}",
+ "tie_contains_correct": true
+}

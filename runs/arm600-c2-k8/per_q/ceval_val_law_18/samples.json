@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:law:18",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：A、C\n\n按份共有人份额按出资额确定；甲、丙擅自抵押属无权处分，丁不知情且已登记，善意取得抵押权；戊可向机动车一方主张赔偿，非只能找甲；约定3年内不得分割，不得随时请求分割。",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 367.0
+ },
+ {
+  "qid": "ceval:val:law:18",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：AC\n\n理由：按份共有人份额依出资额确定，A对；共有物管理约定不明，处分及重大事项应经全体共有人同意，甲丙擅自抵押，但丁不知情且已登记，善意取得抵押权，C对；戊可向机动车一方及交强险主张，非只能找甲，B错；约定3年内不得分割，D错。",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 416.0
+ },
+ {
+  "qid": "ceval:val:law:18",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：AC\n\n理由：按出资额确定份额，A正确；共有物处分须经三分之二以上份额同意，甲丙合计70%已达标，且丁不知情并登记，可善意取得抵押权，C正确；戊可要求甲赔偿，也可基于运行利益向共有人主张，B错；约定3年内不得分割，D错。",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 398.0
+ },
+ {
+  "qid": "ceval:val:law:18",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：A、C\n\n理由：按份共有份额无约定时按出资额确定，A正确；共有物抵押属处分，须经三分之二以上份额同意，甲丙份额合计70%已足，且丁善意并登记，取得抵押权，C正确；戊可请求机动车一方赔偿，B错；约定3年内不得分割，D错。",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 400.0
+ },
+ {
+  "qid": "ceval:val:law:18",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "A C",
+  "extracted": null,
+  "extract": "no_answer_line",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:law:18",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:law:18",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "A、C",
+  "extracted": null,
+  "extract": "no_answer_line",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:law:18",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "A、C",
+  "extracted": null,
+  "extract": "no_answer_line",
+  "wtok": 0.0
+ }
+]

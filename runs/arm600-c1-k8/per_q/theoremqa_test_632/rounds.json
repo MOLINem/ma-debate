@@ -1,0 +1,75 @@
+[
+ {
+  "qid": "theoremqa:test:632",
+  "round": 1,
+  "arm": "c1",
+  "positions": [
+   {
+    "agent_id": "s0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "# Future Value Calculation\n\n**Formula:** FV = PV × (1 + r)^n\n\nWhere:\n- PV = $1,000\n- r = 8% = 0.08\n- n = 3 years\n\n**Calculation:**\n- FV = $1,000 × (1.08)^3\n- FV = $1,000 × 1.259712\n- **FV = $1,259.71**\n\nThe future value of the investment is **$1,259.71**, meaning you'd earn **$259.71** in interest over the 3 years.",
+    "stance_label": null
+   },
+   {
+    "agent_id": "s1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "The future value of a $1,000 investment at 8% compounded annually for 3 years is calculated using the compound interest formula:\n\n\\[\nFV = P(1 + r)^n\n\\]\n\nWhere:\n- \\(P = 1{,}000\\)\n- \\(r = 0.08\\)\n- \\(n = 3\\)\n\n\\[\nFV = 1{,}000(1.08)^3 = 1{,}000 \\times 1.259712 = 1{,}259.71\n\\]\n\n**The future value is approximately $1,259.71.**",
+    "stance_label": null
+   },
+   {
+    "agent_id": "s2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "# Future Value Calculation\n\n**Formula:** FV = P(1 + r)ⁿ\n\nWhere:\n- P = $1,000 (principal)\n- r = 8% = 0.08 (annual interest rate)\n- n = 3 years\n\n**Calculation:**\n\nFV = 1,000 × (1 + 0.08)³\nFV = 1,000 × (1.08)³\nFV = 1,000 × 1.259712\nFV = **$1,259.71**\n\n**Step-by-step breakdown:**\n- Year 1: $1,000 × 1.08 = $1,080.00\n- Year 2: $1,080 × 1.08 = $1,166.40\n- Year 3: $1,166.40 × 1.08 = **$1,259.71**\n\nThe future value of the investment after 3 years is **$1,259.71** (a gain of $259.71).",
+    "stance_label": null
+   },
+   {
+    "agent_id": "s3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "Alright, let's go step-by-step.\n\nWe are given:\n\n- Principal \\( P = 1000 \\) dollars\n- Annual interest rate \\( r = 8\\% = 0.08 \\)\n- Time \\( t = 3 \\) years\n- Compounded annually, so \\( n = 1 \\) per year\n\nThe compound interest formula is:\n\n\\[\nFV = P \\left(1 + \\frac{r}{n}\\right)^{n t}\n\\]\n\nSince it's compounded annually, \\( n = 1 \\):\n\n\\[\nFV = 1000 \\left(1 + 0.08\\right)^3\n\\]\n\n\\[\nFV = 1000 (1.08)^3\n\\]\n\nFirst, calculate \\( 1.08^3 \\):\n\n- \\( 1.08^2 = 1.1664 \\)\n- Multiply by 1.08 again: \\( 1.1664 \\times 1.08 = 1.259712 \\)\n\nNow multiply by 1000:\n\n\\[\nFV = 1000 \\times 1.259712 = 1259.712\n\\]\n\nSo the future value is approximately:\n\n\\[\n\\boxed{1259.71}\n\\]",
+    "stance_label": "1259.71"
+   },
+   {
+    "agent_id": "s4",
+    "slot": 4,
+    "persona": "llama",
+    "answer": "Alright, let's go step-by-step.\n\nWe are given:\n\n- Principal (\\( P \\)) = $1,000  \n- Annual interest rate (\\( r \\)) = 8% = 0.08  \n- Time (\\( t \\)) = 3 years  \n- Compounded annually, so \\( n = 1 \\) per year.\n\nThe compound interest formula is:\n\n\\[\nFV = P \\left(1 + \\frac{r}{n}\\right)^{nt}\n\\]\n\nSince it's compounded annually, \\( n = 1 \\), so:\n\n\\[\nFV = 1000 \\times (1 + 0.08)^{3}\n\\]\n\nFirst, compute \\( 1.08^3 \\):\n\n- \\( 1.08^2 = 1.1664 \\)  \n- \\( 1.1664 \\times 1.08 = 1.259712 \\)\n\nNow multiply by principal:\n\n\\[\nFV = 1000 \\times 1.259712 = 1259.712\n\\]\n\nSo the future value is approximately:\n\n\\[\n\\boxed{1259.71}\n\\]",
+    "stance_label": "1259.71"
+   },
+   {
+    "agent_id": "s5",
+    "slot": 5,
+    "persona": "mistral",
+    "answer": "Alright, let's go step-by-step.\n\nWe are given:\n\n- Principal (\\( P \\)) = $1,000  \n- Annual interest rate (\\( r \\)) = 8% = 0.08  \n- Time (\\( t \\)) = 3 years  \n- Compounded annually, so \\( n = 1 \\) per year.\n\nThe compound interest formula is:\n\n\\[\nFV = P \\left(1 + \\frac{r}{n}\\right)^{nt}\n\\]\n\nSince it's compounded annually, \\( n = 1 \\):\n\n\\[\nFV = 1000 \\times (1 + 0.08)^{3}\n\\]\n\\[\nFV = 1000 \\times (1.08)^{3}\n\\]\n\nFirst, calculate \\( 1.08^3 \\):\n\n- \\( 1.08^2 = 1.1664 \\)  \n- \\( 1.1664 \\times 1.08 = 1.259712 \\)\n\nNow multiply by 1000:\n\n\\[\nFV = 1000 \\times 1.259712 = 1259.712\n\\]\n\nSo the future value is:\n\n\\[\n\\boxed{1259.71}\n\\]",
+    "stance_label": "1259.71"
+   },
+   {
+    "agent_id": "s6",
+    "slot": 6,
+    "persona": "deepseek",
+    "answer": "To find the future value of a $1,000 investment at 8% compounded annually for 3 years, we use the compound interest formula:\n\n\\[\nFV = P(1 + r)^n\n\\]\n\nWhere:\n- \\( P = 1000 \\) (principal)\n- \\( r = 0.08 \\) (annual interest rate)\n- \\( n = 3 \\) (years)\n\n\\[\nFV = 1000(1.08)^3\n\\]\n\nFirst, calculate \\((1.08)^3\\):\n\n\\[\n1.08^2 = 1.1664\n\\]\n\\[\n1.08^3 = 1.1664 \\times 1.08 = 1.259712\n\\]\n\nNow multiply by 1000:\n\n\\[\nFV = 1000 \\times 1.259712 = 1259.712\n\\]\n\nSo the future value is:\n\n\\[\n\\boxed{\\$1,259.71}\n\\]\n\n(rounded to the nearest cent)",
+    "stance_label": "\\$1,259.71"
+   },
+   {
+    "agent_id": "s7",
+    "slot": 7,
+    "persona": "grok",
+    "answer": "Alright, let’s go step-by-step.  \n\nWe are given:  \n- Principal (\\(P\\)) = $1,000  \n- Annual interest rate (\\(r\\)) = 8% = 0.08  \n- Time (\\(t\\)) = 3 years  \n- Compounded annually → \\(n = 1\\)  \n\nThe compound interest formula is:  \n\n\\[\nFV = P \\left(1 + \\frac{r}{n}\\right)^{nt}\n\\]  \n\nSince \\(n = 1\\), this simplifies to:  \n\n\\[\nFV = P(1 + r)^t\n\\]  \n\nSubstitute the values:  \n\n\\[\nFV = 1000(1 + 0.08)^3\n\\]  \n\\[\nFV = 1000(1.08)^3\n\\]  \n\nFirst, calculate \\(1.08^3\\):  \n- \\(1.08^2 = 1.1664\\)  \n- \\(1.1664 \\times 1.08 = 1.259712\\)  \n\nNow multiply by 1000:  \n\n\\[\nFV = 1000 \\times 1.259712 = 1259.712\n\\]  \n\nSo the future value is:  \n\n\\[\n\\boxed{1259.71}\n\\]",
+    "stance_label": "1259.71"
+   }
+  ],
+  "voting_ids": [
+   "s0",
+   "s1",
+   "s2",
+   "s3",
+   "s4",
+   "s5",
+   "s6",
+   "s7"
+  ]
+ }
+]

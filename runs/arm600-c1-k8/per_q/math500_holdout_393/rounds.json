@@ -1,0 +1,75 @@
+[
+ {
+  "qid": "math500:holdout:393",
+  "round": 1,
+  "arm": "c1",
+  "positions": [
+   {
+    "agent_id": "s0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "We’re told \\( F = m a \\).\n\nJen and Jack throw with the same force:\n\n\\[\nF_J = F_K\n\\]\n\nSo:\n\n\\[\nm_J a_J = m_K a_K\n\\]\n\nWe want the ratio \\( \\frac{a_J}{a_K} \\):\n\n\\[\n\\frac{a_J}{a_K} = \\frac{m_K}{m_J}\n\\]\n\nGiven:\n\n- \\( m_J = 200\\text{ g} \\)\n- \\( m_K = 150\\text{ g} \\)\n\nThus:\n\n\\[\n\\frac{a_J}{a_K} = \\frac{150}{200} = \\frac{3}{4}\n\\]\n\n\\[\n\\boxed{\\frac{3}{4}}\n\\]",
+    "stance_label": "\\frac{3}{4}"
+   },
+   {
+    "agent_id": "s1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "Let's go step-by-step.\n\nWe have \\( F = m \\cdot a \\).  \nJen and Jack throw with the same force, so:\n\n\\[\nm_J \\cdot a_J = m_K \\cdot a_K\n\\]\n\nWhere:\n\n- \\( m_J = 200 \\, \\text{g} \\) (softball)\n- \\( m_K = 150 \\, \\text{g} \\) (baseball)\n\nThe problem asks for the ratio of acceleration of Jen's ball to Jack's, i.e.:\n\n\\[\n\\frac{a_J}{a_K}\n\\]\n\nFrom \\( m_J a_J = m_K a_K \\):\n\n\\[\na_J = \\frac{m_K}{m_J} a_K\n\\]\n\nSo:\n\n\\[\n\\frac{a_J}{a_K} = \\frac{m_K}{m_J} = \\frac{150}{200} = \\frac{3}{4}\n\\]\n\nThus the ratio is:\n\n\\[\n\\boxed{\\frac{3}{4}}\n\\]",
+    "stance_label": "\\frac{3}{4}"
+   },
+   {
+    "agent_id": "s2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "We know the formula:\n\n\\[\nF = m a\n\\]\n\nJen wants to throw with the same force as Jack.\n\nLet:\n\n- \\( m_J = 200 \\text{ g} \\) (softball)\n- \\( m_K = 150 \\text{ g} \\) (baseball)\n- \\( F_J = F_K = F \\)\n\nFor Jen's ball:\n\n\\[\nF = m_J a_J \\quad\\Rightarrow\\quad a_J = \\frac{F}{m_J}\n\\]\n\nFor Jack's ball:\n\n\\[\nF = m_K a_K \\quad\\Rightarrow\\quad a_K = \\frac{F}{m_K}\n\\]\n\nThe ratio of accelerations:\n\n\\[\n\\frac{a_J}{a_K} = \\frac{F/m_J}{F/m_K} = \\frac{m_K}{m_J}\n\\]\n\nSo:\n\n\\[\n\\frac{a_J}{a_K} = \\frac{150}{200} = \\frac{3}{4}\n\\]\n\nThis is already in lowest terms.\n\n\\[\n\\boxed{\\frac{3}{4}}\n\\]",
+    "stance_label": "\\frac{3}{4}"
+   },
+   {
+    "agent_id": "s3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "We are told \\( F = ma \\).  \n\nJen wants the force to be the same as Jack’s:  \n\\[\nF_J = F_K\n\\]  \n\nThis means:  \n\\[\nm_J a_J = m_K a_K\n\\]  \n\nWe want the ratio of Jen’s acceleration to Jack’s acceleration:  \n\\[\n\\frac{a_J}{a_K} = \\frac{m_K}{m_J}\n\\]  \n\nGiven:  \n- Softball (Jen’s ball): \\( m_J = 200 \\text{ g} \\)  \n- Baseball (Jack’s ball): \\( m_K = 150 \\text{ g} \\)  \n\nSubstitute:  \n\\[\n\\frac{a_J}{a_K} = \\frac{150}{200} = \\frac{3}{4}\n\\]  \n\nThe ratio of acceleration of Jen’s ball to Jack’s is:\n\n\\[\n\\boxed{\\frac{3}{4}}\n\\]",
+    "stance_label": "\\frac{3}{4}"
+   },
+   {
+    "agent_id": "s4",
+    "slot": 4,
+    "persona": "llama",
+    "answer": "We know from Newton's second law:  \n\n\\[\nF = m a\n\\]\n\nJen and Jack throw with the **same force**:  \n\n\\[\nm_{\\text{softball}} \\cdot a_{\\text{Jen}} = m_{\\text{baseball}} \\cdot a_{\\text{Jack}}\n\\]\n\nLet \\(a_J\\) = acceleration of Jen’s softball, \\(a_K\\) = acceleration of Jack’s baseball.\n\nGiven:\n\n- \\(m_{\\text{softball}} = 200 \\, \\text{g}\\)\n- \\(m_{\\text{baseball}} = 150 \\, \\text{g}\\)\n\nThe equation becomes:\n\n\\[\n200 \\, a_J = 150 \\, a_K\n\\]\n\nWe want the ratio \\( \\frac{a_J}{a_K} \\):\n\n\\[\n\\frac{a_J}{a_K} = \\frac{150}{200} = \\frac{3}{4}\n\\]\n\nSo the ratio of acceleration of Jen’s ball to Jack’s is:\n\n\\[\n\\boxed{\\frac{3}{4}}\n\\]",
+    "stance_label": "\\frac{3}{4}"
+   },
+   {
+    "agent_id": "s5",
+    "slot": 5,
+    "persona": "mistral",
+    "answer": "We are told that \\(F = ma\\).\n\nJen and Jack use the same force, so:\n\n\\[\nm_{\\text{Jen}} a_{\\text{Jen}} = m_{\\text{Jack}} a_{\\text{Jack}}\n\\]\n\nWe want the ratio:\n\n\\[\n\\frac{a_{\\text{Jen}}}{a_{\\text{Jack}}} = \\frac{m_{\\text{Jack}}}{m_{\\text{Jen}}}\n\\]\n\nGiven:\n\n- \\(m_{\\text{Jen}} = 200\\text{ g}\\)\n- \\(m_{\\text{Jack}} = 150\\text{ g}\\)\n\nSo:\n\n\\[\n\\frac{a_{\\text{Jen}}}{a_{\\text{Jack}}} = \\frac{150}{200} = \\frac{3}{4}\n\\]\n\n\\[\n\\boxed{\\frac{3}{4}}\n\\]",
+    "stance_label": "\\frac{3}{4}"
+   },
+   {
+    "agent_id": "s6",
+    "slot": 6,
+    "persona": "deepseek",
+    "answer": "We know that \\( F = ma \\).  \n\nJen and Jack use the same force, so:\n\n\\[\nm_J a_J = m_K a_K\n\\]\n\nWe want the ratio \\( \\frac{a_J}{a_K} \\):\n\n\\[\n\\frac{a_J}{a_K} = \\frac{m_K}{m_J}\n\\]\n\nGiven:\n- \\( m_J = 200 \\, \\text{g} \\)\n- \\( m_K = 150 \\, \\text{g} \\)\n\n\\[\n\\frac{a_J}{a_K} = \\frac{150}{200} = \\frac{3}{4}\n\\]\n\nSo the ratio of acceleration of Jen's ball to Jack's is:\n\n\\[\n\\boxed{\\frac{3}{4}}\n\\]",
+    "stance_label": "\\frac{3}{4}"
+   },
+   {
+    "agent_id": "s7",
+    "slot": 7,
+    "persona": "grok",
+    "answer": "We know the formula:  \n\n\\[\nF = m \\cdot a\n\\]\n\nJen and Jack throw with the same force, so:\n\n\\[\nm_J \\cdot a_J = m_K \\cdot a_K\n\\]\n\nWhere:  \n- \\(m_J = 200\\) g (Jen’s softball)  \n- \\(m_K = 150\\) g (Jack’s baseball)  \n\nWe are looking for:\n\n\\[\n\\frac{a_J}{a_K}\n\\]\n\nFrom the equation:\n\n\\[\na_J = \\frac{F}{m_J}, \\quad a_K = \\frac{F}{m_K}\n\\]\n\nTherefore:\n\n\\[\n\\frac{a_J}{a_K} = \\frac{\\frac{F}{m_J}}{\\frac{F}{m_K}} = \\frac{m_K}{m_J}\n\\]\n\nSo:\n\n\\[\n\\frac{a_J}{a_K} = \\frac{150}{200} = \\frac{3}{4}\n\\]\n\nThe ratio in lowest terms is:\n\n\\[\n\\boxed{\\frac{3}{4}}\n\\]",
+    "stance_label": "\\frac{3}{4}"
+   }
+  ],
+  "voting_ids": [
+   "s0",
+   "s1",
+   "s2",
+   "s3",
+   "s4",
+   "s5",
+   "s6",
+   "s7"
+  ]
+ }
+]

@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:355",
+ "source": "theoremqa",
+ "answer_type": "numeric",
+ "question": "What is the smallest number of vertices in a graph that guarantees the existence of a clique of size 3 or an independent set of size 2?",
+ "choices": null,
+ "gold": "3",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "What is the smallest number of vertices in a graph that guarantees the existence of a clique of size 3 or an independent set of size 2?"
+}

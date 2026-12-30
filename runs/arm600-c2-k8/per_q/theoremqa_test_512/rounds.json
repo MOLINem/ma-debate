@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "theoremqa:test:512",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "We need to compute\n\n\\[\n\\oint_C \\frac{dz}{z (z-2)^2}\n\\]\nwhere \\( C \\) is the circle \\( |z-2|=1 \\) oriented positively (counterclockwise).\n\n---\n\n### Step 1 – Identify singularities\nThe integrand \n\\[\nf(z) = \\frac{1}{z (z-2)^2}\n\\]\nhas singularities at:\n- \\( z = 0 \\) (simple pole)\n- \\( z = 2 \\) (double pole)\n\n---\n\n### Step 2 – Which singularities lie inside \\(C\\)?\nThe curve \\(C\\) is a circle centered at \\(2\\) with radius \\(1\\).  \nThe point \\(z=2\\) is at the center, so it is inside.  \nThe point \\(z=0\\) is at distance \\(2\\) from \\(z=2\\), so it is outside.\n\nThus only the pole at \\(z=2\\) contributes.\n\n---\n\n### Step 3 – Use residue theorem\nWe need the residue at \\(z=2\\) for a double pole.\n\nFor a double pole at \\(z=a\\), \n\\[\n\\text{Res}(f,a) = \\lim_{z\\to a} \\frac{d}{dz} \\left[ (z-a)^2 f(z) \\right]\n\\]\nHere \\(a=2\\), so:\n\\[\n(z-2)^2 f(z) = \\frac{1}{z}\n\\]\nDifferentiate: \n\\[\n\\frac{d}{dz} \\left( \\frac{1}{z} \\right) = -\\frac{1}{z^2}\n\\]\nEvaluate at \\(z=2\\):\n\\[\n-\\frac{1}{4}\n\\]\nSo residue at \\(2\\) is \\(-\\frac14\\).\n\n---\n\n### Step 4 – Apply residue theorem\n\\[\n\\oint_C f(z) \\, dz = 2\\pi i \\times \\left( -\\frac14 \\right) = -\\frac{\\pi i}{2}\n\\]\nSo the value is \\(A i\\) with \\(A = -\\frac{\\pi}{2}\\).\n\n---\n\n### Step 5 – Final answer\n\\[\n\\boxed{-\\frac{\\pi}{2}}\n\\]",
+    "stance_label": "-\\frac{\\pi}{2}"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "Alright, let's go step-by-step.\n\nWe want to compute:\n\n\\[\n\\oint_C \\frac{1}{z (z-2)^2} \\, dz\n\\]\nwhere \\( C \\) is the circle \\( |z - 2| = 1 \\) oriented positively (counterclockwise).\n\n---\n\n### Step 1 – Identify the singularities\nThe integrand has:\n- \\( z = 0 \\) (simple pole),\n- \\( z = 2 \\) (pole of order 2).\n\n---\n\n### Step 2 – Which singularities are inside \\(C\\)?\nThe circle is centered at \\( z = 2\\), radius \\(1\\).  \nSo points inside satisfy \\( |z - 2| < 1 \\).\n\n- \\(z = 2\\) is at the center, so it's inside.\n- \\(z = 0\\) is at distance \\(2\\) from \\(2\\) (since \\(|0-2|=2\\)), so it's outside the circle.\n\nSo only \\(z = 2\\) is inside.\n\n---\n\n### Step 3 – Use residue theorem\nThe integral is \\( 2\\pi i \\) times the residue at \\(z = 2\\).\n\n---\n\n### Step 4 – Compute residue at \\(z = 2\\) (pole of order 2)\nFormula for residue at a pole of order \\(m\\):\n\\[\n\\text{Res}(f, z_0) = \\frac{1}{(m-1)!} \\lim_{z \\to z_0} \\frac{d^{m-1}}{dz^{m-1}} \\left[ (z-z_0)^m f(z) \\right]\n\\]\n\nHere \\(m=2\\), \\(z_0 = 2\\), \\(f(z) = \\frac{1}{z (z-2)^2}\\).\n\nMultiply by \\((z-2)^2\\):\n\\[\n(z-2)^2 f(z) = \\frac{1}{z}\n\\]\n\nWe take derivative of \\(\\frac{1}{z}\\):\n\\[\n\\frac{d}{dz} \\left( \\frac{1}{z} \\right) = -\\frac{1}{z^2}\n\\]\n\nEvaluate at \\(z=2\\):\n\\[\n-\\frac{1}{4}\n\\]\n\nResidue = \\(-\\frac14\\).\n\n---\n\n### Step 5 – Compute integral\n\\[\n\\oint_C \\frac{1}{z (z-2)^2} \\, dz = 2\\pi i \\times \\left(-\\frac14\\right) = -\\frac{\\pi i}{2}\n\\]\n\n---\n\n### Step 6 – Match with given form \\(Ai\\)\nWe have \\(-\\frac{\\pi}{2} i\\), so \\(A = -\\frac{\\pi}{2}\\).\n\n---\n\n\\[\n\\boxed{-\\frac{\\pi}{2}}\n\\]",
+    "stance_label": "-\\frac{\\pi}{2}"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "Alright, let's go step-by-step.\n\nWe are given:\n\n\\[\n\\int_C \\frac{dz}{z (z-2)^2}\n\\]\nwhere \\( C \\) is the circle \\( |z - 2| = 1 \\).\n\n---\n\n## Step 1 – Identify singularities\n\nThe integrand has singularities where the denominator is zero:\n\n- \\( z = 0 \\): simple pole (since power is 1).\n- \\( z = 2 \\): pole of order 2.\n\n---\n\n## Step 2 – Which singularities lie inside \\( C \\)?\n\nThe contour \\( C \\) is a circle centered at \\( z=2 \\) with radius 1.\n\n- Distance from \\( 2 \\) to \\( 0 \\) is 2, which is greater than radius 1, so \\( z=0 \\) is outside \\( C \\).\n- \\( z=2 \\) is the center of the circle, inside \\( C \\).\n\nThus only \\( z = 2 \\) is inside the contour.\n\n---\n\n## Step 3 – Residue at \\( z = 2 \\)\n\nSince \\( z=2 \\) is a pole of order 2, the residue is:\n\n\\[\n\\text{Res}(f, 2) = \\lim_{z \\to 2} \\frac{d}{dz} \\left[ (z-2)^2 \\cdot \\frac{1}{z(z-2)^2} \\right]\n\\]\nThat simplifies the function to \\( 1/z \\) inside the limit:\n\n\\[\n= \\lim_{z \\to 2} \\frac{d}{dz} \\left( \\frac{1}{z} \\right)\n= \\lim_{z \\to 2} -\\frac{1}{z^2} = -\\frac{1}{4}\n\\]\n\n---\n\n## Step 4 – Apply residue theorem\n\nThe integral is \\( 2\\pi i \\) times the sum of residues inside \\( C \\).\n\nOnly residue is at \\( z=2 \\), which is \\( -1/4 \\).\n\nSo:\n\n\\[\n\\int_C \\frac{dz}{z(z-2)^2} = 2\\pi i \\cdot \\left( -\\frac14 \\right) = -\\frac{\\pi i}{2}\n\\]\n\n---\n\n## Step 5 – Interpret the answer given as \\( Ai \\)\n\nThe problem says the answer is \\( A i \\) with \\( i \\) the imaginary unit. We have:\n\n\\[\n-\\frac{\\pi i}{2} = A i\n\\]\nSo \\( A = -\\frac{\\pi}{2} \\).\n\n---\n\n\\[\n\\boxed{-\\frac{\\pi}{2}}\n\\]",
+    "stance_label": "-\\frac{\\pi}{2}"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "Alright, let's work through the problem step-by-step.\n\nWe are given:\n\n\\[\n\\int_C \\frac{dz}{z (z-2)^2}\n\\]\nwhere \\( C \\) is the circle \\( |z - 2| = 1 \\).\n\n---\n\n## Step 1 – Understanding the contour\nThe contour is a circle centered at \\( z = 2 \\) with radius 1. It passes through \\( z = 1 \\) and \\( z = 3 \\) on the real axis. \n\nWe must check which singularities of the integrand lie inside the contour.\n\nThe integrand is \n\\[\n\\frac{1}{z (z - 2)^2}.\n\\]\nSingularities:\n- \\( z = 0 \\): simple pole.\n- \\( z = 2 \\): double pole.\n\n---\n\n## Step 2 – Which singularities are inside?\nCenter of circle = \\( 2 \\), radius = 1.  \nThe distance from \\( z = 2 \\) to \\( z = 0 \\) is 2, which is greater than 1 ⇒ \\( z = 0 \\) is outside the contour.\n\nThe point \\( z = 2 \\) is exactly the center, so definitely inside.\n\nThus only \\( z = 2 \\) is inside.\n\n---\n\n## Step 3 – Applying Cauchy’s residue theorem\nWe need the residue at \\( z = 2 \\) only.\n\nSince \\( z = 2 \\) is a double pole, the residue is:\n\\[\n\\text{Res}(f, 2) = \\lim_{z \\to 2} \\frac{d}{dz} \\left[ (z-2)^2 f(z) \\right]\n\\]\nHere \\( f(z) = \\frac{1}{z (z-2)^2} \\), so \n\\[\n(z-2)^2 f(z) = \\frac{1}{z}.\n\\]\n\n---\n\n## Step 4 – Compute derivative and limit\nDerivative of \\( 1/z \\) is \\( -1/z^2 \\).\n\nEvaluate at \\( z=2 \\):\n\\[\n\\text{Res}(f, 2) = -\\frac{1}{2^2} = -\\frac14.\n\\]\n\n---\n\n## Step 5 – Apply residue theorem\nThe integral over C (counterclockwise assumed) is \\( 2\\pi i \\times (\\text{sum of residues inside}) \\):\n\n\\[\n\\int_C \\frac{dz}{z (z-2)^2} = 2\\pi i \\left( -\\frac14 \\right) = -\\frac{\\pi i}{2}.\n\\]\n\n---\n\n## Step 6 – Identify \\( A \\)\nThey say the answer is \\( A i \\) (with \\( i \\) the imaginary unit).  \nOur result is \\( -\\frac{\\pi}{2} i \\), so \\( A = -\\frac{\\pi}{2} \\).\n\n---\n\n\\[\n\\boxed{-\\frac{\\pi}{2}}\n\\]",
+    "stance_label": "-\\frac{\\pi}{2}"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "theoremqa:test:512",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：\\(A=-\\frac{\\pi}{2}\\)\n\n理由：被积函数在 \\(C:|z-2|=1\\) 内仅有二阶极点 \\(z=2\\)，\\(z=0\\) 在圆外。由留数定理，积分 \\(=2\\pi i\\,\\mathrm{Res}_{z=2}\\frac1{z(z-2)^2}\\)。令 \\(g(z)=1/z\\)，则留数 \\(=g'(2)=-1/4\\)，故积分 \\(=-2\\pi i/4=-\\frac{\\pi}{2}i\\)，所以 \\(A=-\\frac{\\pi}{2}\\)。",
+    "stance_label": "\\(A=-\\frac{\\pi}{2}\\)"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：\\(-\\frac{\\pi}{2}\\)\n\n理由：圆 \\(|z-2|=1\\) 内仅有二阶极点 \\(z=2\\)，\\(z=0\\) 在圆外。留数为 \\(\\left.\\frac{d}{dz}\\frac1z\\right|_{z=2}=-\\frac14\\)。积分 \\(=2\\pi i(-\\frac14)=-\\frac{\\pi}{2}i\\)，故 \\(A=-\\frac{\\pi}{2}\\)。",
+    "stance_label": "\\(-\\frac{\\pi}{2}\\)"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：\\(-\\frac{\\pi}{2}\\)\n\n理由：令 \\(w=z-2\\)，则 \\(z=w+2\\)，圆 \\(|w|=1\\)。被积函数为 \\(\\frac{1}{(w+2)w^2}\\)。在 \\(w=0\\) 展开 \\(\\frac1{w+2}=\\frac12-\\frac w4+\\cdots\\)，故留数为 \\(-\\frac14\\)。积分 \\(=2\\pi i\\cdot(-\\frac14)=-\\frac{\\pi}{2}i\\)，所以 \\(A=-\\frac{\\pi}{2}\\)。",
+    "stance_label": "\\(-\\frac{\\pi}{2}\\)"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：\\(A=-\\dfrac{\\pi}{2}\\)\n\n理由：圆 \\(|z-2|=1\\) 内只有二阶极点 \\(z=2\\)，\\(z=0\\) 在圆外。留数\n\\[\n\\operatorname{Res}_{z=2}\\frac1{z(z-2)^2}=\\left.\\frac{d}{dz}\\frac1z\\right|_{z=2}=-\\frac14.\n\\]\n故积分 \\(=2\\pi i\\cdot(-\\frac14)=-\\frac{\\pi i}{2}\\)，所以 \\(A=-\\frac{\\pi}{2}\\)。",
+    "stance_label": "\\(A=-\\dfrac{\\pi}{2}\\)"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

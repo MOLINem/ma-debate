@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:middle_school_biology:15",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "果酒的制作需要____",
+ "choices": [
+  "酵母菌",
+  "乳酸菌",
+  "霉菌",
+  "醋酸菌"
+ ],
+ "gold": "A",
+ "surface_domain": "middle_school_biology",
+ "rendered_prompt": "果酒的制作需要____\n\n选项：\nA. 酵母菌\nB. 乳酸菌\nC. 霉菌\nD. 醋酸菌\n\n只回答选项字母，不要输出选项内容。"
+}

@@ -1,0 +1,75 @@
+[
+ {
+  "qid": "theoremqa:test:257",
+  "round": 1,
+  "arm": "c1",
+  "positions": [
+   {
+    "agent_id": "s0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "**True.**\n\nA distribution that factorizes according to a directed tree (a Bayesian network whose underlying graph is a tree) can be represented as an equivalent distribution over the corresponding undirected tree — i.e., it is a decomposable graphical model on that tree.\n\nReasoning sketch: In a directed tree, each node has exactly one parent (except the root). The joint distribution factorizes as\n\n$$P(X) = \\prod_i P(X_i \\mid X_{\\text{pa}(i)}).$$\n\nThe moral graph of a directed tree is the undirected tree itself (no node has two parents, so no \"marrying\" adds edges beyond those already present). Since the moral graph is chordal (a tree is trivially chordal) and the cliques are just the edges $\\{X_i, X_{\\text{pa}(i)}\\}$, the same distribution factorizes over the undirected tree as\n\n$$P(X) = \\prod_{i} \\frac{P(X_i, X_{\\text{pa}(i)})}{P(X_{\\text{pa}(i)})} \\cdot \\prod_{\\text{root}} P(X_{\\text{root}}),$$\n\nwhich is exactly the undirected tree factorization. So the directed-tree distribution is representable as an undirected-tree (Markov random field) distribution.",
+    "stance_label": null
+   },
+   {
+    "agent_id": "s1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "True.\n\nA directed tree (a Bayesian network whose underlying graph is a tree) defines a joint distribution that factorizes as a product over edges of conditional probabilities. Any such distribution can be re-expressed as a Markov random field on the corresponding undirected tree using the standard conversion: the joint can be written as a product of node potentials and edge potentials (or equivalently, clique potentials over the edges and singletons), because on a tree the factorization is consistent — the directed conditional probabilities can be reorganized into symmetric pairwise factors times unary factors.\n\nFormally, if the directed tree has root r and each node v has parent pa(v), then\n\nP(x) = ∏_v P(x_v | x_pa(v)) = ∏_v φ_v(x_v) ∏_{(u,v)∈E} ψ_{uv}(x_u, x_v)\n\nfor suitable nonnegative potentials, which is exactly an undirected tree-structured distribution. The converse also holds (any undirected tree distribution can be oriented to give a directed tree representation), so the two classes coincide on trees.",
+    "stance_label": null
+   },
+   {
+    "agent_id": "s2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "True.\n\nAny distribution that factorizes according to a directed tree (a Bayesian network whose underlying graph is a tree) can be represented as a Markov random field on the corresponding undirected tree. The key point is that a directed tree has no \"colliders\" (no node with two parents), so the directed factorization\n\n$$P(X) = \\prod_i P(X_i \\mid \\mathrm{pa}(X_i))$$\n\ncan be re-expressed as a product of pairwise potentials over the undirected edges (times node potentials), yielding an equivalent undirected tree distribution. Equivalently, the directed tree is a perfect directed map (D-map) for the undirected tree, and chordal graphs make directed-to-undirected conversion lossless. Since trees are chordal, no independence information is lost in the conversion.",
+    "stance_label": null
+   },
+   {
+    "agent_id": "s3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "True. A directed tree (with a DAG structure where each node has at most one parent) induces a factorization of the joint distribution that is Markov-equivalent to the corresponding undirected tree factorization. The joint distribution can be re-expressed in terms of undirected tree potentials (node and edge factors) via the standard conversion between directed and undirected graphical models on chordal/tree structures.",
+    "stance_label": null
+   },
+   {
+    "agent_id": "s4",
+    "slot": 4,
+    "persona": "llama",
+    "answer": "True.\n\nAny distribution that factorizes according to a directed tree (a Bayesian network whose underlying graph is a tree) can be represented as an equivalent distribution over the corresponding undirected tree (a Markov random field / undirected graphical model). This is because a directed tree is a special case of a decomposable (chordal) graph, and for such graphs the directed and undirected factorizations are equivalent — you can convert the conditional probability factors into clique potentials on the undirected tree without losing expressiveness.",
+    "stance_label": null
+   },
+   {
+    "agent_id": "s5",
+    "slot": 5,
+    "persona": "mistral",
+    "answer": "True.  \n\nA directed tree (for example, a Bayesian network whose underlying graph is a tree) can be converted into an equivalent undirected tree representation, typically as a Markov random field or via factorization over cliques/separators. The directed factorization corresponds to an undirected factorization on the same tree structure (with appropriate normalization), so the represented distribution is the same.",
+    "stance_label": null
+   },
+   {
+    "agent_id": "s6",
+    "slot": 6,
+    "persona": "deepseek",
+    "answer": "True.\n\nAny distribution that factors according to a directed tree (a Bayesian network whose underlying graph is a tree) can be represented as an equivalent distribution over the corresponding undirected tree (a Markov random field on the undirected tree). This is because a tree has no cycles, so the directed factorization can be re-expressed in undirected form using the same tree structure — typically by converting each directed edge into an undirected pairwise potential (or by using the moralized graph, which for a tree is just the tree itself, since no node has two parents that would need to be married).\n\nMore precisely: if the directed tree has root \\(r\\) and each node \\(i\\) has parent \\(\\mathrm{pa}(i)\\), the joint is\n\\[\np(x) = p(x_r)\\prod_{i\\neq r} p(x_i \\mid x_{\\mathrm{pa}(i)}).\n\\]\nSince the underlying undirected graph is a tree, this distribution satisfies the undirected tree Markov property, and can be written as a product of pairwise potentials on edges (times a single-node potential), i.e., as a distribution over the corresponding undirected tree.\n\nSo the statement is **true**.",
+    "stance_label": null
+   },
+   {
+    "agent_id": "s7",
+    "slot": 7,
+    "persona": "grok",
+    "answer": "True.\n\nA directed tree (for example, a Bayesian network whose underlying graph is a tree) represents a joint distribution that factorizes according to the directed edges. The same joint distribution can be re-expressed using the corresponding undirected tree — this is the basis of the equivalence between directed and undirected tree-structured graphical models (e.g., via the Hammersley–Clifford theorem / converting to a junction tree). The moralization of a directed tree adds edges between parents of a common child, but in a tree each node has at most one parent, so no additional edges are created; the undirected tree captures the same factorization.\n\nSo the statement is **true**.",
+    "stance_label": null
+   }
+  ],
+  "voting_ids": [
+   "s0",
+   "s1",
+   "s2",
+   "s3",
+   "s4",
+   "s5",
+   "s6",
+   "s7"
+  ]
+ }
+]

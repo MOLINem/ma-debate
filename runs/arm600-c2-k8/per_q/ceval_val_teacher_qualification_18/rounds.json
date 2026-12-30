@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "ceval:val:teacher_qualification:18",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "B",
+    "stance_label": "B"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "B",
+    "stance_label": "B"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "B",
+    "stance_label": "B"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "B",
+    "stance_label": "B"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "ceval:val:teacher_qualification:18",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：B\n\n兰兰处于幼儿期（约1.5—3岁），学会走路后热衷自己穿衣、吃饭、探索，正是埃里克森理论中“自主对羞怯（自立对羞怯）”阶段，通过自主行动获得自主感。",
+    "stance_label": "B"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：B\n理由：兰兰处于幼儿期（约1.5—3岁），学会走路后热衷自己穿衣、吃饭、探索，正是埃里克森“自主对羞怯”阶段，培养自主性。",
+    "stance_label": "B"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：B\n理由：埃里克森认为1.5—3岁儿童通过自主穿衣、吃饭、探索等发展自主性，若受挫则产生羞怯怀疑，即“自立对羞怯”。",
+    "stance_label": "B"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：B\n\n理由：埃里克森认为1～3岁儿童通过自己穿衣、吃饭、探索等获得自主感，若受挫则产生羞怯怀疑，即“自主对羞怯”（自立对羞怯）。",
+    "stance_label": "B"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

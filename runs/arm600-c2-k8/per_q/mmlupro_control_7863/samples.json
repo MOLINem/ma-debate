@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:7863",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：D\n\n理由：分子分母分别为 \\(1+e^{i2x}\\) 与 \\(1+e^{-i2x}\\)，其比为 \\(e^{i2x}\\)。故原式为 \\(e^{i60x}=e^{i\\pi}=-1\\)。等等，\\(x=\\pi/60\\)，\\(30\\cdot2x=\\pi\\)，结果应为 \\(-1\\)，即 E。修正：答案：E。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 376.0
+ },
+ {
+  "qid": "mmlupro:control:7863",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：D\n\n令 \\(x=\\pi/60\\)，则 \\(2x=\\pi/30\\)。分子 \\(1+e^{i2x}\\)，分母 \\(1+e^{-i2x}\\)，比值 \\(=e^{i2x}\\)。其30次方 \\(=e^{i60x}=e^{i\\pi}=-1\\)。等等，需重新核对：比值为 \\(e^{i 2x}\\)，\\(30\\)次方为 \\(e^{i60x}=e^{i\\pi}=-1\\)，对应选项 E。故答案应为 E。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 436.0
+ },
+ {
+  "qid": "mmlupro:control:7863",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：D\n\n令 \\(a=1+\\cos 2x\\)，\\(b=\\sin 2x\\)，则原式为 \\(\\left(\\frac{a+ib}{a-ib}\\right)^{30}\\)。因 \\(a,b\\) 为实数，括号内为单位复数 \\(e^{2i\\theta}\\)，其中 \\(\\tan\\theta=b/a=\\tan x\\)（用半角公式 \\(a=2\\cos^2x,\\ b=2\\sin x\\cos x\\)），故 \\(\\theta=x\\)。于是整体为 \\(e^{60ix}=e^{i\\pi}= -1\\)？需重算：\\(\\frac{a+ib}{a-ib}=e^{2ix}\\)，30 次方为 \\(e^{60ix}=e^{i\\pi}=-1\\)。\n\n等等，\\(x=\\pi/60\\)，\\(60x=\\pi\\)，结果为 \\(-1\\)，对应选项 E。但 \\(a=1+\\cos2x\\) 与 \\(b=\\sin2x\\) 满足 \\(a+ib=2\\cos x(\\cos x+i\\sin x)=2\\cos x\\,e^{ix}\\)，故比值为 \\(e^{2ix}\\)，30 次方 \\(e^{60ix}=e^{i\\pi}=-1\\)。答案应为 E。\n\n答案：E",
+  "extracted": "E",
+  "extract": "answer_line",
+  "wtok": 732.0
+ },
+ {
+  "qid": "mmlupro:control:7863",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：D\n\n理由：分子分母分别为 \\(1+e^{i2x}\\) 与 \\(1+e^{-i2x}\\)，比值为 \\(e^{i2x}\\)。其 30 次方为 \\(e^{i60x}\\)，代入 \\(x=\\pi/60\\) 得 \\(e^{i\\pi}=-1\\)？不对，应选 E。\n\n更正：比值 = \\(e^{i2x}\\)，30 次方 = \\(e^{i60x}=e^{i\\pi}=-1\\)，故选 E。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 422.0
+ },
+ {
+  "qid": "mmlupro:control:7863",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:7863",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:7863",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:7863",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

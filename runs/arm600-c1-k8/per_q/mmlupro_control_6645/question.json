@@ -1,0 +1,21 @@
+{
+ "qid": "mmlupro:control:6645",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "A race car attempting to jump a series of 8 buses is set up on a flat track with a ramp at the end. Engineers assigned to the project have determined that, in order to jump the buses, the car must reach a velocity of 130 km/h. If the distance of the track is 50m, at what rate must the car accelerate to reach this velocity?",
+ "choices": [
+  "26 m/s^2",
+  "22 m/s^2",
+  "10 m/s^2",
+  "20 m/s^2",
+  "17 m/s^2",
+  "15 m/s^2",
+  "7 m/s^2",
+  "13 m/s^2",
+  "18 m/s^2",
+  "30 m/s^2"
+ ],
+ "gold": "H",
+ "surface_domain": "health",
+ "rendered_prompt": "A race car attempting to jump a series of 8 buses is set up on a flat track with a ramp at the end. Engineers assigned to the project have determined that, in order to jump the buses, the car must reach a velocity of 130 km/h. If the distance of the track is 50m, at what rate must the car accelerate to reach this velocity?\n\n选项：\nA. 26 m/s^2\nB. 22 m/s^2\nC. 10 m/s^2\nD. 20 m/s^2\nE. 17 m/s^2\nF. 15 m/s^2\nG. 7 m/s^2\nH. 13 m/s^2\nI. 18 m/s^2\nJ. 30 m/s^2\n\n只回答选项字母，不要输出选项内容。"
+}

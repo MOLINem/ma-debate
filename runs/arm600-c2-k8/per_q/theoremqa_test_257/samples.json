@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "theoremqa:test:257",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：True。在正分布假设下，有向树与其无向骨架是马尔可夫等价的，能表示相同的联合分布集合；无向树上的因子分解可对应到有向树的条件概率分解。",
+  "extracted": "True。在正分布假设下，有向树与其无向骨架是马尔可夫等价的，能表示相同的联合分布集合；无向树上的因子分解可对应到有向树的条件概率分解。",
+  "extract": "answer_line",
+  "wtok": 233.0
+ },
+ {
+  "qid": "theoremqa:test:257",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：True。有向树对应的无向树是道德图（moral graph），因每个节点至多一个父节点，道德化不添加边，故有向树分解分布可等价写成无向树上的因子分解分布。",
+  "extracted": "True。有向树对应的无向树是道德图（moral graph），因每个节点至多一个父节点，道德化不添加边，故有向树分解分布可等价写成无向树上的因子分解分布。",
+  "extract": "answer_line",
+  "wtok": 228.0
+ },
+ {
+  "qid": "theoremqa:test:257",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：True。\n\n有向树对应的无向树骨架保留了同样的条件独立结构（无 v-structure，因每个节点至多一个父节点），故二者马尔可夫等价，可表示同一分布；但需注意有向树参数化要求每条边方向一致地给出条件概率，且分布为正时等价成立。",
+  "extracted": "True。",
+  "extract": "answer_line",
+  "wtok": 278.0
+ },
+ {
+  "qid": "theoremqa:test:257",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：True。\n\n有向树（每个节点至多一个父节点）对应的联合分布可沿无向树分解为各节点对其父节点的条件概率之积，而条件概率可改写为无向树上的成对势函数与边际项的乘积，因此等价于一个无向树上的分布（需正分布或适当处理零概率）。",
+  "extracted": "True。",
+  "extract": "answer_line",
+  "wtok": 285.0
+ },
+ {
+  "qid": "theoremqa:test:257",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "True.\n\nAny distribution that factorizes according to a directed tree (a Bayesian network whose underlying graph is a tree) can be represented as a distribution over the corresponding undirected tree (a Markov random field / undirected graphical model). \n\nThe key idea: a directed tree defines a joint distribution\n\\[\np(x) = \\prod_i p(x_i \\mid x_{\\mathrm{pa}(i)})\n\\]\nwhich factorizes over edges (each node with its parent). This can be rewritten as a product of pairwise potentials over the undirected edges (times normalization), which is exactly the form of a tree-structured undirected graphical model. Since the undirected tree is chordal (no cycles), the directed and undirected representations are equivalent — the directed tree is a special case of a decomposable/chordal undirected model, and the moral graph of a directed tree is just the underlying undirected tree itself (no additional fill-in edges are needed because each node has at most one parent).\n\nSo the statement is **true**.",
+  "extracted": null,
+  "extract": "no_answer_line",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:257",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "False.\n\nA distribution represented by a directed tree (i.e., a Bayesian network whose DAG is a directed tree) is **not** generally equivalent to a distribution over the corresponding undirected tree when interpreted as a Markov random field (undirected graphical model).\n\nKey points:\n\n- A directed tree defines a **Bayesian network** factorization:  \n  \\(P(X) = \\prod_i P(X_i \\mid X_{\\text{pa}(i)})\\), where each node has at most one parent.\n- The corresponding undirected tree (ignoring edge directions) defines a **Markov random field** factorization over cliques (edges):  \n  \\(P(X) \\propto \\prod_{(i,j)\\in E} \\psi_{ij}(X_i, X_j) \\prod_i \\phi_i(X_i)\\).\n\nThese are different model classes:\n\n- Every directed tree distribution is Markov with respect to the undirected tree (the moral graph of a directed tree is the undirected tree itself, since no node has two parents — so no “marrying” adds edges). So the **conditional independencies** are the same.\n- However, **equivalence of the represented distribution** requires more than matching independencies. A directed tree distribution may not factorize as a pairwise MRF on the undirected tree in general — actually, for a tree, any distribution that is Markov w.r.t. the undirected tree *does* factorize as a product of pairwise potentials (this is the Hammersley–Clifford theorem for trees). So in that specific sense, a directed tree distribution **is** representable as an undirected tree MRF.\n\nWait — let me reconsider. For a **tree** (no cycles), the Hammersley–Clifford theorem says a positive distribution is Markov w.r.t. the undirected tree iff it factorizes over the maximal cliques (edges and singletons). A directed tree distribution is Markov w.r.t. the undirected tree (same separations), and if positive, it factorizes over the undirected tree. So the distribution *can* be written as an undirected tree distribution.\n\nSo the statement is **true** — with the caveat of positivity (or the standard assumption that we're dealing with positive distributions). For a directed tree, the moral graph equals the undirected skeleton, so the directed factorization and the undirected factorization represent the same set of distributions (given positivity).\n\n**Answer: True** (assuming positive distributions; the directed tree and its undirected skeleton are Markov equivalent and represent the same distributions).",
+  "extracted": "True** (assuming positive distributions; the directed tree and its undirected skeleton are Markov equivalent and represent the same distributions).",
+  "extract": "answer_line",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:257",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "False.\n\nA distribution represented by a directed tree is not, in general, equivalent to a distribution over the corresponding undirected tree.\n\nThe key distinction:\n\n- **Directed tree (Bayesian network):** Each node has a conditional distribution given its parent. The joint factors as  \n  \\[\n  P(X_1,\\dots,X_n)=\\prod_i P(X_i \\mid \\mathrm{pa}(X_i)).\n  \\]\n  This can represent any distribution consistent with the directed acyclic structure — including distributions where the moral graph (which adds edges between parents sharing a child) is needed for factorization.\n\n- **Undirected tree (Markov random field):** The joint factors over cliques (edges and nodes) of the undirected tree:\n  \\[\n  P(X)=\\frac{1}{Z}\\prod_{C}\\psi_C(X_C).\n  \\]\n  This is a much more restrictive class — it requires the distribution to factorize according to the undirected tree structure (with no moralization).\n\nThe issue is that converting a directed tree to an undirected tree requires **moralization**: if a node has multiple parents, those parents must be connected by an edge in the undirected graph. In a directed *tree*, each node has at most one parent, so no moral edges are added — but the resulting undirected graph is still a tree, and the factorization is preserved. So for a directed **tree** specifically (each node has at most one parent), the conversion *does* work: the directed tree's joint distribution factorizes over the undirected tree's edges.\n\nHowever, the statement as given is generally considered **false** in the standard graphical models literature because:\n\n1. The equivalence only holds for directed trees (not directed acyclic graphs generally), and the question says \"directed tree\" — so this part is fine.\n2. But even for directed trees, the *undirected* representation requires that the distribution be a Markov random field on the undirected tree, which it is — so actually it **is** true for directed trees.\n\nLet me reconsider. For a directed tree where each node has exactly one parent (except the root), the joint is:\n\\[\nP(X) = P(X_{\\text{root}})\\prod_{i\\neq \\text{root}} P(X_i \\mid X_{\\mathrm{pa}(i)}).\n\\]\nThis factorizes as a product of pairwise potentials over the edges of the undirected tree (plus a unary potential at the root). That is exactly a valid factorization for an undirected tree MRF. So the distribution *can* be represented over the undirected tree.\n\n**Therefore the statement is True** — for a directed tree (where each node has at most one parent), the distribution can indeed be written as an equivalent distribution over the corresponding undirected tree, because no moralization edges are needed.",
+  "extracted": null,
+  "extract": "no_answer_line",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:257",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "True. A directed tree (a DAG whose underlying undirected graph is a tree, with edges oriented consistently—e.g., away from a root) defines a factorization of a joint distribution that is Markov with respect to the corresponding undirected tree. The same distribution can be represented as an undirected graphical model (Markov random field) on that tree, since the directed factorization and the undirected tree-structured factorization encode the same conditional independencies.",
+  "extracted": null,
+  "extract": "no_answer_line",
+  "wtok": 0.0
+ }
+]

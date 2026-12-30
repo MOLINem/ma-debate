@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:337",
+ "source": "theoremqa",
+ "answer_type": "numeric",
+ "question": "Given the following spot rates:\n1-year spot rate: 5%;\n2-year spot rate: 6%.\n Determine the one-year forward rate (between 0 and 1) one year from today.",
+ "choices": null,
+ "gold": "0.070095",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "Given the following spot rates:\n1-year spot rate: 5%;\n2-year spot rate: 6%.\n Determine the one-year forward rate (between 0 and 1) one year from today."
+}

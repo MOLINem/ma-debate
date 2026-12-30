@@ -1,0 +1,53 @@
+{
+ "total_raw": 49569,
+ "total_unique": 47590,
+ "per_source_raw": {
+  "math": 5000,
+  "gpqa": 448,
+  "gsm8k": 1319,
+  "logiqa": 1302,
+  "agieval": 8267,
+  "bbh": 6511,
+  "olympiadbench": 2673,
+  "cmmlu": 11917,
+  "mmlupro": 12102,
+  "aime": 30
+ },
+ "per_source_unique": {
+  "math": 5000,
+  "gpqa": 448,
+  "gsm8k": 1319,
+  "logiqa-en": 651,
+  "logiqa-zh": 651,
+  "agieval": 6495,
+  "bbh": 6507,
+  "olympiadbench": 2672,
+  "cmmlu": 11874,
+  "mmlupro": 11943,
+  "aime": 30
+ },
+ "by_answer_type": {
+  "numeric": 5062,
+  "symbolic": 3959,
+  "choice": 29913,
+  "text": 6623,
+  "choice_multi": 2033
+ },
+ "by_source_xtype": {
+  "agieval|choice": 4346,
+  "agieval|choice_multi": 2033,
+  "agieval|text": 116,
+  "aime|numeric": 30,
+  "bbh|text": 6507,
+  "cmmlu|choice": 11874,
+  "gpqa|choice": 448,
+  "gsm8k|numeric": 1319,
+  "logiqa-en|choice": 651,
+  "logiqa-zh|choice": 651,
+  "math|numeric": 3196,
+  "math|symbolic": 1804,
+  "mmlupro|choice": 11943,
+  "olympiadbench|numeric": 517,
+  "olympiadbench|symbolic": 2155
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:170",
+ "source": "theoremqa",
+ "answer_type": "symbolic",
+ "question": "Given 2 colors whose HSI representations are given as follows: which color looks closer to blue? (a) Color 1: $(\\pi, 0.3,0.5)$, (b) Color 2: $(0.5 \\pi, 0.8,0.3)$",
+ "choices": null,
+ "gold": "(a)",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "Given 2 colors whose HSI representations are given as follows: which color looks closer to blue? (a) Color 1: $(\\pi, 0.3,0.5)$, (b) Color 2: $(0.5 \\pi, 0.8,0.3)$"
+}

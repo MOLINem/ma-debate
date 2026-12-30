@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:1244",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：I\n\n理由：禁令请求属衡平法救济，无陪审团权，应先由法院审理；反诉损害赔偿属普通法请求，有陪审团权。依先衡平后普通原则，法院先审禁令，再就反诉剩余争点交陪审团审理。",
+  "extracted": "I",
+  "extract": "answer_line",
+  "wtok": 677.0
+ },
+ {
+  "qid": "mmlupro:control:1244",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：I\n\n理由：永久禁令属衡平救济，无陪审权，应先由法院审理；反索赔为普通法损害赔偿，有陪审权，应后由陪审团审理。先决的衡平问题由法官裁决，但不得约束后续陪审团对损害赔偿争点的认定。",
+  "extracted": "I",
+  "extract": "answer_line",
+  "wtok": 677.0
+ },
+ {
+  "qid": "mmlupro:control:1244",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：I\n\n永久禁令属衡平救济，无陪审权，应先行审理；其事实认定对后续陪审审理不具约束力，随后就反诉损害赔偿进行陪审审理。",
+  "extracted": "I",
+  "extract": "answer_line",
+  "wtok": 633.0
+ },
+ {
+  "qid": "mmlupro:control:1244",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：I\n理由：衡平法上的禁令请求属非陪审团审理事项，可先审；但反诉的损害赔偿请求属普通法事项，有陪审权。先审禁令时的事实认定不能约束后诉陪审团，否则剥夺陪审权。",
+  "extracted": "I",
+  "extract": "answer_line",
+  "wtok": 665.0
+ },
+ {
+  "qid": "mmlupro:control:1244",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "I",
+  "extracted": "I",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:1244",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "I",
+  "extracted": "I",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:1244",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "I",
+  "extracted": "I",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:1244",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "I",
+  "extracted": "I",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

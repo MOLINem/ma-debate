@@ -1,0 +1,10 @@
+{
+ "qid": "math500:calib:104",
+ "source": "math500",
+ "answer_type": "numeric",
+ "question": "The graphs of $x^2 + y^2 + 6x - 24y + 72 = 0$ and $x^2 - y^2 + 6x + 16y - 46 = 0$ intersect at four points.  Compute the sum of the distances from these four points to the point $(-3,2).$",
+ "choices": null,
+ "gold": "40",
+ "surface_domain": "intermediate_algebra",
+ "rendered_prompt": "The graphs of $x^2 + y^2 + 6x - 24y + 72 = 0$ and $x^2 - y^2 + 6x + 16y - 46 = 0$ intersect at four points.  Compute the sum of the distances from these four points to the point $(-3,2).$"
+}

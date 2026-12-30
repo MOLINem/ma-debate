@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:729",
+ "source": "theoremqa",
+ "answer_type": "numeric",
+ "question": "If z = \\frac{1 + e^{-2x}}{x + tan(12x)}, what's the derivative of $\\frac{\\partial z}{\\partial x}$ at $x = 1$.",
+ "choices": null,
+ "gold": "-153.59",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "If z = \\frac{1 + e^{-2x}}{x + tan(12x)}, what's the derivative of $\\frac{\\partial z}{\\partial x}$ at $x = 1$."
+}

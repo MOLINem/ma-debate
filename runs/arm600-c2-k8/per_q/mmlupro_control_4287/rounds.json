@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "mmlupro:control:4287",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "C",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "F",
+    "stance_label": "F"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "C",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "F",
+    "stance_label": "F"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "mmlupro:control:4287",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：C\nAntilog₁₀(0.8762−2)=10^(−1.1238)≈0.0752，对应选项C。",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：C\n理由：Antilog₁₀(0.8762 − 2) = 10^(−1.1238) ≈ 0.0752，对应选项 C。",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：F\n\nAntilog₁₀(0.8762 - 2) = 10^(0.8762 - 2) = 10^0.8762 × 10^(-2)。10^0.8762 ≈ 7.52，故结果 ≈ 7.52 × 0.01 = 0.0752？需核对：10^0.8762 ≈ 7.52，乘以10^-2得0.0752，对应C。但选项F为0.00752。正确计算：10^0.8762≈7.52，×10^-2=0.0752，选C。",
+    "stance_label": "F"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：F\n\n0.8762 - 2 = -1.1238，antilog₁₀(-1.1238) = 10^(-1.1238) ≈ 0.0752；但查表法通常将 0.8762-2 视为尾数 0.8762、首数 -2，得 10^0.8762 × 10^(-2) ≈ 7.52×10^(-2)=0.0752。C 为 0.0752，而 F 为 0.00752（首数 -3），故应选 C。",
+    "stance_label": "F"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

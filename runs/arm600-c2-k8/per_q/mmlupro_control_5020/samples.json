@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:5020",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：H\n\n理由：19世纪末西部农民因铁路垄断、高利贷、银行与公司权力膨胀而陷入债务困境，组织起来要求改革，直接推动了平民党崛起。",
+  "extracted": "H",
+  "extract": "answer_line",
+  "wtok": 694.0
+ },
+ {
+  "qid": "mmlupro:control:5020",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：H\n\n理由：19世纪末农民深受铁路垄断、银行信贷与通货紧缩之害，企业权力扩张激起乡村改革诉求，直接推动平民党兴起。",
+  "extracted": "H",
+  "extract": "answer_line",
+  "wtok": 686.0
+ },
+ {
+  "qid": "mmlupro:control:5020",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：H\n\n理由：材料抨击资本家、公司、银行、托拉斯等“控制势力”掠夺民众，正反映19世纪末农民因企业权力与银行利益膨胀而发起政治改革运动，这是人民党兴起的最直接原因。",
+  "extracted": "H",
+  "extract": "answer_line",
+  "wtok": 718.0
+ },
+ {
+  "qid": "mmlupro:control:5020",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：H\n\n理由：材料控诉资本家、公司、银行、托拉斯等控制两党，忽视民众疾苦，正反映企业权力与银行利益膨胀激起西部农民改革诉求，故H最直接。",
+  "extracted": "H",
+  "extract": "answer_line",
+  "wtok": 708.0
+ },
+ {
+  "qid": "mmlupro:control:5020",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "H",
+  "extracted": "H",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:5020",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "H",
+  "extracted": "H",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:5020",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "H",
+  "extracted": "H",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:5020",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "H",
+  "extracted": "H",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

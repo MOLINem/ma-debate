@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "math500:calib:263",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：15\n\n理由：设外角为 \\(x\\)，则内角为 \\(6.5x\\)。内外角互补，故 \\(x+6.5x=180^\\circ\\)，得 \\(x=24^\\circ\\)。正多边形外角和为 \\(360^\\circ\\)，边数为 \\(360/24=15\\)。",
+  "extracted": "15",
+  "extract": "answer_line",
+  "wtok": 247.0
+ },
+ {
+  "qid": "math500:calib:263",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：15\n\n设外角为 \\(x\\)，则内角为 \\(6.5x\\)。内外角互补：\\(x+6.5x=180^\\circ\\)，得 \\(x=24^\\circ\\)。正多边形外角和为 \\(360^\\circ\\)，边数 \\(=360/24=15\\)。",
+  "extracted": "15",
+  "extract": "answer_line",
+  "wtok": 243.0
+ },
+ {
+  "qid": "math500:calib:263",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：15\n\n理由：设外角为 \\(x\\)，则内角为 \\(6.5x\\)。内外角互补：\\(x+6.5x=180^\\circ\\)，得 \\(x=24^\\circ\\)。正多边形外角和为 \\(360^\\circ\\)，边数 \\(=360/24=15\\)。",
+  "extracted": "15",
+  "extract": "answer_line",
+  "wtok": 247.0
+ },
+ {
+  "qid": "math500:calib:263",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：15\n\n理由：设外角为 \\(x\\)，则内角为 \\(6.5x\\)，且内外角互补：\\(x+6.5x=180^\\circ\\)，得 \\(x=24^\\circ\\)。外角和为 \\(360^\\circ\\)，边数 \\(=360/24=15\\)。",
+  "extracted": "15",
+  "extract": "answer_line",
+  "wtok": 245.0
+ },
+ {
+  "qid": "math500:calib:263",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "Alright, let's go step-by-step.\n\n---\n\n**Step 1: Recall the relationship between interior and exterior angles**\n\nFor any polygon, an interior angle and its corresponding exterior angle are supplementary:\n\n\\[\n\\text{Interior} + \\text{Exterior} = 180^\\circ\n\\]\n\n---\n\n**Step 2: Set up the equation based on the problem**\n\nThe problem says:\n\n> The measure of an interior angle is 6.5 times the measure of an exterior angle.\n\nLet the exterior angle be \\( x \\).\n\nThen the interior angle is \\( 6.5x \\).\n\nFrom the supplementary relationship:\n\n\\[\n6.5x + x = 180\n\\]\n\n---\n\n**Step 3: Solve for \\( x \\)**\n\n\\[\n7.5x = 180\n\\]\n\\[\nx = \\frac{180}{7.5} = 24\n\\]\n\nSo the exterior angle is \\( 24^\\circ \\).\n\n---\n\n**Step 4: Relate exterior angle to the number of sides**\n\nFor a regular polygon, the sum of all exterior angles is \\( 360^\\circ \\). If each exterior angle is \\( 24^\\circ \\), the number of sides \\( n \\) is:\n\n\\[\nn = \\frac{360}{24} = 15\n\\]\n\n---\n\n**Step 5: Conclusion**\n\nThe polygon has:\n\n\\[\n\\boxed{15}\n\\]",
+  "extracted": "15",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:calib:263",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "Alright, let’s go step-by-step.\n\n---\n\nWe’re told:  \nIn a regular polygon,  \n**Interior angle = 6.5 × Exterior angle.**\n\n---\n\n### Step 1 – Relationship between interior and exterior angles\nFor any polygon, an interior angle and its corresponding exterior angle are supplementary:\n\n\\[\n\\text{Interior} + \\text{Exterior} = 180^\\circ\n\\]\n\nLet the exterior angle be \\( x \\).  \nThen the interior angle is \\( 6.5x \\).\n\n---\n\n### Step 2 – Set up the equation\nFrom the supplementary relationship:\n\n\\[\n6.5x + x = 180\n\\]\n\n\\[\n7.5x = 180\n\\]\n\n---\n\n### Step 3 – Solve for \\( x \\)\n\\[\nx = \\frac{180}{7.5} = 24\n\\]\n\nSo the exterior angle is \\( 24^\\circ \\).\n\n---\n\n### Step 4 – Find the number of sides\nFor a regular polygon, the sum of exterior angles is \\( 360^\\circ \\), so:\n\n\\[\n\\text{Number of sides} = \\frac{360}{24} = 15\n\\]\n\n---\n\n### Step 5 – Conclusion\nThe polygon has **15 sides**.\n\n\\[\n\\boxed{15}\n\\]",
+  "extracted": "15",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:calib:263",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "Let's go step-by-step.\n\n---\n\n**Step 1: Recall the relationship between interior and exterior angles**\n\nIn any polygon, an interior angle and its corresponding exterior angle (when the sides are extended) add up to \\(180^\\circ\\) because they are supplementary.\n\nLet:\n\n- \\(I\\) = measure of an interior angle  \n- \\(E\\) = measure of an exterior angle  \n\nThen:\n\n\\[\nI + E = 180\n\\]\n\n---\n\n**Step 2: Use the given condition**\n\nThe problem says the interior angle is \\(6.5\\) times the exterior angle:\n\n\\[\nI = 6.5E\n\\]\n\n---\n\n**Step 3: Substitute into the sum equation**\n\nFrom \\(I + E = 180\\):\n\n\\[\n6.5E + E = 180\n\\]\n\\[\n7.5E = 180\n\\]\n\\[\nE = \\frac{180}{7.5} = 24\n\\]\n\nSo each exterior angle is \\(24^\\circ\\).\n\n---\n\n**Step 4: Find the number of sides**\n\nFor a regular polygon, the sum of all exterior angles is \\(360^\\circ\\).  \nNumber of sides \\(n\\) is:\n\n\\[\nn = \\frac{360}{E} = \\frac{360}{24} = 15\n\\]\n\n---\n\n**Step 5: Conclusion**\n\nThe polygon has:\n\n\\[\n\\boxed{15}\n\\]",
+  "extracted": "15",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:calib:263",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "Let's go step-by-step.\n\n---\n\n**Step 1: Recall the relationship between interior and exterior angles**  \nIn a regular polygon, each exterior angle and its corresponding interior angle add up to \\( 180^\\circ \\).\n\nLet the measure of the exterior angle be \\( x \\).  \nThen the interior angle is \\( 180 - x \\).\n\n---\n\n**Step 2: Use the given ratio**  \nWe’re told the interior angle is 6.5 times the exterior angle:\n\n\\[\n180 - x = 6.5x\n\\]\n\n---\n\n**Step 3: Solve for \\( x \\)**  \n\\[\n180 = 6.5x + x\n\\]\n\\[\n180 = 7.5x\n\\]\n\\[\nx = \\frac{180}{7.5} = 24\n\\]\n\nSo the exterior angle is \\( 24^\\circ \\).\n\n---\n\n**Step 4: Find the number of sides**  \nFor a regular polygon, the sum of exterior angles is \\( 360^\\circ \\), so:\n\n\\[\n\\text{Number of sides} = \\frac{360}{24} = 15\n\\]\n\n---\n\n**Final Answer:**\n\\[\n\\boxed{15}\n\\]",
+  "extracted": "15",
+  "extract": "boxed",
+  "wtok": 0.0
+ }
+]

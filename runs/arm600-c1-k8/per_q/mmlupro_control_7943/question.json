@@ -1,0 +1,21 @@
+{
+ "qid": "mmlupro:control:7943",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "As punishment for bad behavior during recess, Mrs. Busywork asked her class to multiply 10 by $\\frac{1}{3}$ five times. John, however, notices that it is possible to multiply 10 by a single fraction and still get the same answer as the other students. What is this single fraction?",
+ "choices": [
+  "\\frac{1}{243}",
+  "\\frac{1}{2}",
+  "\\frac{1}{729}",
+  "\\frac{1}{100}",
+  "\\frac{1}{3}",
+  "\\frac{1}{27}",
+  "\\frac{1}{68}",
+  "\\frac{1}{64}",
+  "\\frac{1}{125}",
+  "\\frac{1}{81}"
+ ],
+ "gold": "A",
+ "surface_domain": "math",
+ "rendered_prompt": "As punishment for bad behavior during recess, Mrs. Busywork asked her class to multiply 10 by $\\frac{1}{3}$ five times. John, however, notices that it is possible to multiply 10 by a single fraction and still get the same answer as the other students. What is this single fraction?\n\n选项：\nA. \\frac{1}{243}\nB. \\frac{1}{2}\nC. \\frac{1}{729}\nD. \\frac{1}{100}\nE. \\frac{1}{3}\nF. \\frac{1}{27}\nG. \\frac{1}{68}\nH. \\frac{1}{64}\nI. \\frac{1}{125}\nJ. \\frac{1}{81}\n\n只回答选项字母，不要输出选项内容。"
+}

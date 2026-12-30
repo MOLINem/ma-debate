@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "math500:holdout:320",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：\\(-\\frac{24}{25}\\)\n\n理由：图中 \\(S,P,Q\\) 共线且 \\(PS\\) 与 \\(PQ\\) 反向，故 \\(\\angle RPS=180^\\circ-\\angle RPQ\\)。因此  \n\\(\\cos\\angle RPS=-\\cos\\angle RPQ=-\\sqrt{1-\\left(\\frac7{25}\\right)^2}=-\\frac{24}{25}\\)。",
+  "extracted": "\\(-\\frac{24}{25}\\)",
+  "extract": "answer_line",
+  "wtok": 383.0
+ },
+ {
+  "qid": "math500:holdout:320",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：\\(-\\frac{24}{25}\\)\n\n理由：由图知 \\(P,S,Q\\) 共线且 \\(S\\) 在 \\(P\\) 左侧，故 \\(\\angle RPS=180^\\circ-\\angle RPQ\\)。所以 \\(\\cos\\angle RPS=-\\cos\\angle RPQ=-\\frac{24}{25}\\)，因为 \\(\\sin\\angle RPQ=\\frac7{25}\\)。",
+  "extracted": "\\(-\\frac{24}{25}\\)",
+  "extract": "answer_line",
+  "wtok": 381.0
+ },
+ {
+  "qid": "math500:holdout:320",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：\\(-\\frac{24}{25}\\)\n\n理由：由图，\\(S,P,Q\\) 共线且 \\(P\\) 在 \\(S,Q\\) 之间，故 \\(\\angle RPS\\) 与 \\(\\angle RPQ\\) 互补。于是 \\(\\cos\\angle RPS=-\\cos\\angle RPQ\\)。由 \\(\\sin\\angle RPQ=\\frac7{25}\\) 且为锐角，得 \\(\\cos\\angle RPQ=\\frac{24}{25}\\)，所以结果为 \\(-\\frac{24}{25}\\)。",
+  "extracted": "\\(-\\frac{24}{25}\\)",
+  "extract": "answer_line",
+  "wtok": 435.0
+ },
+ {
+  "qid": "math500:holdout:320",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：\\(-\\frac{24}{25}\\)\n\n理由：由图可知 \\(P,Q,S\\) 共线且 \\(S\\) 在 \\(P\\) 的左侧，所以 \\(\\angle RPS=180^\\circ-\\angle RPQ\\)。因此\n\\[\n\\cos\\angle RPS=-\\cos\\angle RPQ=-\\sqrt{1-\\left(\\frac7{25}\\right)^2}=-\\frac{24}{25}.\n\\]",
+  "extracted": "\\(-\\frac{24}{25}\\)",
+  "extract": "answer_line",
+  "wtok": 389.0
+ },
+ {
+  "qid": "math500:holdout:320",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "Let's go step-by-step.\n\n---\n\nWe are given:\n\n- \\( \\sin \\angle RPQ = \\frac{7}{25} \\).\n- From the diagram: \\( P \\) is the vertex, \\( Q \\) is to the right along the horizontal, \\( S \\) is to the left along the same horizontal, and \\( R \\) is above \\( P \\), making angle \\( RPQ \\) between \\( PR \\) and \\( PQ \\).\n- We want \\( \\cos \\angle RPS \\).\n\n---\n\n### Step 1 – Understand the angles\nPoint \\( Q \\) is on the positive x-axis from \\( P \\), \\( S \\) is on the negative x-axis from \\( P \\).  \nThus \\( Q \\) and \\( S \\) are on opposite sides of \\( P \\) along the same line.  \nSo \\( \\angle QPS = 180^\\circ \\).\n\nThe angle \\( RPQ \\) is between \\( PR \\) and \\( PQ \\), given with sine \\( 7/25 \\).  \nThe angle \\( RPS \\) is between \\( PR \\) and \\( PS \\).\n\n---\n\n### Step 2 – Relationship between the angles\nSince \\( Q, P, S \\) are collinear with \\( P \\) in the middle, \\( \\angle QPS = 180^\\circ \\).\n\nAlso, \\( \\angle RPS + \\angle RPQ = 180^\\circ \\) because \\( PS \\) and \\( PQ \\) are opposite rays.\n\nSo:\n\\[\n\\angle RPS = 180^\\circ - \\angle RPQ.\n\\]\n\n---\n\n### Step 3 – Cosine of supplementary angle\nWe know:\n\\[\n\\sin \\theta = \\frac{7}{25}\n\\]\nwhere \\( \\theta = \\angle RPQ \\).\n\nFrom the diagram, \\( \\theta \\) is acute (since \\( R \\) is above the x-axis and \\( Q \\) is to the right, the angle is between 0 and 90°).\n\nThus \\( \\cos \\theta = \\sqrt{1 - (7/25)^2} = \\sqrt{1 - 49/625} = \\sqrt{576/625} = 24/25\\).\n\n---\n\n### Step 4 – Find \\( \\cos(180^\\circ - \\theta) \\)\nWe have:\n\\[\n\\cos(180^\\circ - \\theta) = -\\cos \\theta = -\\frac{24}{25}.\n\\]\n\nSo:\n\\[\n\\cos \\angle RPS = -\\frac{24}{25}.\n\\]\n\n---\n\n\\[\n\\boxed{-\\frac{24}{25}}\n\\]",
+  "extracted": "-\\frac{24}{25}",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:holdout:320",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "Let's go step-by-step.\n\n---\n\nWe are told:\n\n- \\(\\sin \\angle RPQ = \\frac{7}{25}\\)\n- In the diagram: points \\(S, P, Q\\) are collinear (S to the left of P, Q to the right), so \\(SPQ\\) is a straight line with \\(P\\) in between.\n- \\(R\\) is positioned so that \\(\\angle RPQ\\) is some acute angle with sine \\(7/25\\).\n\nWe want \\(\\cos \\angle RPS\\).\n\n---\n\n**Step 1 – Interpret the geometry**\n\nFrom the diagram:\n\n- \\(S\\) is to the left of \\(P\\) along the horizontal line.\n- \\(Q\\) is to the right of \\(P\\) along the same line.\n- \\(R\\) is above the horizontal, to the right of \\(P\\), such that \\(\\angle RPQ\\) is measured from ray \\(PQ\\) (pointing right) to ray \\(PR\\).\n\nSince \\(S\\) is on the opposite side of \\(P\\) from \\(Q\\), the ray \\(PS\\) points left, which is exactly opposite to ray \\(PQ\\).\n\n---\n\n**Step 2 – Relationship between \\(\\angle RPQ\\) and \\(\\angle RPS\\)**\n\nAngles \\(\\angle RPQ\\) and \\(\\angle RPS\\) are supplementary because \\(S, P, Q\\) are collinear with \\(P\\) between \\(S\\) and \\(Q\\).\n\nSo:\n\n\\[\n\\angle RPS = 180^\\circ - \\angle RPQ\n\\]\n\n---\n\n**Step 3 – Cosine of supplementary angle**\n\nRecall: \\(\\cos(180^\\circ - \\theta) = -\\cos \\theta\\).\n\nWe have \\(\\sin\\theta = \\frac{7}{25}\\) for \\(\\theta = \\angle RPQ\\).\n\nSince \\(0 < \\theta < 90^\\circ\\) (as per the picture), \\(\\cos\\theta > 0\\).\n\nFrom Pythagorean identity:\n\n\\[\n\\cos\\theta = \\sqrt{1 - \\left(\\frac{7}{25}\\right)^2} = \\sqrt{1 - \\frac{49}{625}} = \\sqrt{\\frac{576}{625}} = \\frac{24}{25}\n\\]\n\nThus:\n\n\\[\n\\cos\\angle RPS = \\cos(180^\\circ - \\theta) = -\\frac{24}{25}\n\\]\n\n---\n\n**Step 4 – Final answer**\n\n\\[\n\\boxed{-\\frac{24}{25}}\n\\]",
+  "extracted": "-\\frac{24}{25}",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:holdout:320",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "Let's go through it step-by-step.\n\n---\n\nWe are told:  \n\\[\n\\sin \\angle RPQ = \\frac{7}{25}.\n\\]\n\nLooking at the diagram:\n\n- \\(P\\) is at \\((0,0)\\).\n- \\(Q\\) is at \\((2,0)\\), so \\(PQ\\) is along the positive x-axis.\n- \\(S\\) is at \\((-2,0)\\), so \\(S\\), \\(P\\), and \\(Q\\) are collinear, with \\(P\\) in the middle.\n- \\(R\\) is above \\(P\\), rotated from the positive x-axis so that \\(\\angle RPQ\\) is the angle between \\(PR\\) and \\(PQ\\).\n\nThe angle \\(\\angle RPQ\\) is the angle at \\(P\\), between \\(PR\\) and \\(PQ\\). That's the same as the rotation angle given in the `rotate` command.\n\n---\n\n### Step 1: Interpret the angle\nWe know for \\(\\angle RPQ\\):\n\\[\n\\sin \\theta = \\frac{7}{25}.\n\\]\nSince this is less than 1 and positive, \\(\\theta\\) is in the first quadrant.\n\nFor a right triangle with opposite side 7, hypotenuse 25, the adjacent side is:\n\\[\n\\sqrt{25^2 - 7^2} = \\sqrt{625 - 49} = \\sqrt{576} = 24.\n\\]\nSo:\n\\[\n\\cos \\theta = \\frac{24}{25}.\n\\]\n\nThis \\(\\theta\\) is \\(\\angle RPQ\\).\n\n---\n\n### Step 2: Find \\(\\angle RPS\\)\nPoints \\(S\\) and \\(Q\\) are on opposite sides of \\(P\\) along the same line. So \\(PS\\) is in the negative x-direction from \\(P\\).\n\nIf \\(PQ\\) is at \\(0^\\circ\\) and \\(PR\\) is at \\(\\theta\\) (above PQ), then \\(PS\\) is at \\(180^\\circ\\) from PQ.\n\nAngle \\(\\angle RPS\\) is the angle at \\(P\\) between \\(PR\\) and \\(PS\\).\n\n---\n\n### Step 3: Determine \\(\\angle RPS\\) in degrees or radians\nMeasured from \\(PS\\) (pointing left, 180°) to \\(PR\\) (pointing at angle \\(\\theta\\) above right):\n\nThe smaller angle between them is \\(180^\\circ - \\theta\\).\n\nActually, careful: \\(PR\\) is in first quadrant; \\(PS\\) is along negative x-axis (angle 180°).  \nThe interior angle at \\(P\\) between \\(PR\\) and \\(PS\\) will be \\(180^\\circ - \\theta\\) if we go the short way? Let's check.\n\nDraw:  \n- \\(PQ\\) points right (0°).\n- \\(PR\\) points up-right at angle \\(\\theta\\) (about 16.26° since sin = 7/25).\n- \\(PS\\) points left (180°).\n\nAngle between \\(PR\\) (16.26°) and \\(PS\\) (180°) is \\(180° - 16.26° = 163.74°\\). But angles in geometry problems are usually ≤ 180°, and this is less than 180°, so that's correct. But maybe they mean the smaller angle? Well, \\(163.74°\\) is the interior angle of triangle RPS, or actually in quadrilateral? Wait, R, P, S: P is vertex. The two rays are PR and PS. The angle between them the short way around is \\(180° - \\theta\\)? No, let's check: difference is \\(180 - 16.26 = 163.74\\) indeed. But the smaller angle between two rays is always ≤ 180°, so this is fine — it’s just large.\n\nBut maybe they want \\(\\cos\\) of that. We can use:\n\n---\n\n### Step 4: Use cosine of \\(180^\\circ - \\theta\\)\n\\[\n\\cos(180^\\circ - \\theta) = -\\cos\\theta.\n\\]\nWe found \\(\\cos\\theta = \\frac{24}{25}\\).\n\nThus:\n\\[\n\\cos\\angle RPS = -\\frac{24}{25}.\n\\]\n\n---\n\nBut let's verify: Could \\(\\angle RPS\\) be \\(\\theta + 180^\\circ\\)? That would be > 180°, not possible for an interior angle. So indeed we take \\(180^\\circ - \\theta\\).\n\nSign check: angle RPS is obtuse (since >90°), so cosine negative. Yes.\n\n---\n\n\\[\n\\boxed{-\\frac{24}{25}}\n\\]",
+  "extracted": "-\\frac{24}{25}",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:holdout:320",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "We know that \\( \\sin \\angle RPQ = \\frac{7}{25} \\).  \nIn the diagram, \\( P \\) is at the origin, \\( Q \\) is on the positive x-axis, \\( S \\) is on the negative x-axis, and \\( R \\) is in the first quadrant such that \\( \\angle RPQ \\) has that sine value.\n\nStep 1: Understand the reference triangle for \\( \\angle RPQ \\).\n\n- Let \\( \\theta = \\angle RPQ \\).\n- We know \\( \\sin\\theta = \\frac{7}{25} \\).\n- In a right triangle with hypotenuse \\( 25 \\) and opposite side \\( 7 \\), the adjacent side would be \\( \\sqrt{25^2 - 7^2} = \\sqrt{625 - 49} = \\sqrt{576} = 24 \\).\n- Thus, \\( \\cos\\theta = \\frac{24}{25} \\).\n\nSince \\( R \\) is in the first quadrant relative to \\( P \\) at the origin, \\( \\theta\\) is acute, so \\( \\cos\\theta = 24/25 \\) is positive.\n\nStep 2: Finding \\( \\cos \\angle RPS \\).\n\n- Points \\( S, P, Q \\) lie on a straight line (the x-axis), with \\( S \\) on the negative side.\n- So \\( \\angle RPS \\) is the angle at \\( P \\) between segment \\( PR \\) and segment \\( PS\\), where \\( PS \\) points in the negative x-direction.\n- The angle \\(\\angle RPQ = \\theta\\) is from the positive x-axis (PQ) to PR.\n- The angle from the negative x-axis (PS) to PR is \\(180^\\circ - \\theta\\) in the counterclockwise direction, but we measure the smaller angle between PS and PR.\n\nActually, PS points *left*, PR points up and right. The angle between them (vertex P) is:\n\nFrom PS (pointing at 180°) to PR (at angle θ from positive x-axis) — smaller angle is \\(180^\\circ - \\theta\\).\n\nBut the cosine of this angle is \\( \\cos(180^\\circ - \\theta) = -\\cos\\theta = -\\frac{24}{25} \\).\n\nWait: check geometry. If θ = arcsin(7/25) ≈ 16.26°, then 180° − θ ≈ 163.74°, cosine ≈ −0.96 = −24/25. Yes.\n\nStep 3: Final answer:\n\n\\[\n\\boxed{-\\frac{24}{25}}\n\\]",
+  "extracted": "-\\frac{24}{25}",
+  "extract": "boxed",
+  "wtok": 0.0
+ }
+]

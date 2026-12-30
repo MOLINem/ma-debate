@@ -1,0 +1,42 @@
+{
+ "qid": "theoremqa:test:578",
+ "arm": "c2",
+ "k": 4,
+ "tie": true,
+ "tie_type": "T4",
+ "counts": [
+  {
+   "rep": "No。",
+   "n": 1,
+   "idxs": [
+    0
+   ]
+  },
+  {
+   "rep": "No。该曲线不是直线。直线参数化要求各分量对 t 均为一次函数（或常数），而这里含 t²、t³ 项；且 r'(t)=[-12t²,10t,27t²] 方向随 t 变化，不恒定，故不是直线。",
+   "n": 1,
+   "idxs": [
+    1
+   ]
+  },
+  {
+   "rep": "不是直线。",
+   "n": 1,
+   "idxs": [
+    2
+   ]
+  },
+  {
+   "rep": "不参数化一条直线。",
+   "n": 1,
+   "idxs": [
+    3
+   ]
+  }
+ ],
+ "equiv_merges": [],
+ "chosen": "No。",
+ "earliest_idx": 0,
+ "gold": "False",
+ "tie_contains_correct": false
+}

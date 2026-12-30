@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:college_economics:45",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：C、D\n\n序数效用论对偏好的基本假设包括完备性、传递性和不饱和性（单调性）。边际效用递减属于基数效用论的分析工具，货币边际效用不变也是基数效用论的假设，故不选A、B。",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 237.0
+ },
+ {
+  "qid": "ceval:val:college_economics:45",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：C, D\n\n序数效用论假设偏好具有完备性、传递性（C）和不饱和性（D）；边际效用递减与货币边际效用不变属于基数效用论相关假设，不是序数偏好的基本公理。",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 229.0
+ },
+ {
+  "qid": "ceval:val:college_economics:45",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：C、D\n\n序数效用论对偏好的假设包括完备性、传递性（C）和不饱和性（D）；边际效用递减与货币边际效用不变属于基数效用论或特定分析假设。",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 219.0
+ },
+ {
+  "qid": "ceval:val:college_economics:45",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：C、D\n\n序数效用论对偏好的基本假设包括完备性、传递性（C）和不饱和性（D）；边际效用递减属于基数效用论的分析工具，货币边际效用不变是分析消费者剩余等时的假定，不属于序数效用论的偏好假设。",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 247.0
+ },
+ {
+  "qid": "ceval:val:college_economics:45",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "C, D",
+  "extracted": null,
+  "extract": "no_answer_line",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:college_economics:45",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "C、D",
+  "extracted": null,
+  "extract": "no_answer_line",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:college_economics:45",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "C、D",
+  "extracted": null,
+  "extract": "no_answer_line",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:college_economics:45",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "C、D",
+  "extracted": null,
+  "extract": "no_answer_line",
+  "wtok": 0.0
+ }
+]

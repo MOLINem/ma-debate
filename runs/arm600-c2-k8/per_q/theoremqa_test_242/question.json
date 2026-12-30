@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:242",
+ "source": "theoremqa",
+ "answer_type": "numeric",
+ "question": "Let G_n(s) be the probability generating function of the size Z_n of the n-th generation of a branching process, where Z_0=1 and var(Z_1)>0. Let H_n be the inverse function of the function G_n, viewed as a function on the interval [0, 1].  Is M_n= {H_n(s)}^{Z_n} defines a martingale with respect to the sequence Z? Return 1 for yes and 0 for no.",
+ "choices": null,
+ "gold": "1.0",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "Let G_n(s) be the probability generating function of the size Z_n of the n-th generation of a branching process, where Z_0=1 and var(Z_1)>0. Let H_n be the inverse function of the function G_n, viewed as a function on the interval [0, 1].  Is M_n= {H_n(s)}^{Z_n} defines a martingale with respect to the sequence Z? Return 1 for yes and 0 for no."
+}

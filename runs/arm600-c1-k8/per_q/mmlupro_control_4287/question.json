@@ -1,0 +1,21 @@
+{
+ "qid": "mmlupro:control:4287",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "Find Antilog_10 0.8762 - 2.",
+ "choices": [
+  "8.762",
+  "0.8762",
+  "0.0752",
+  "0.8752",
+  "1.752",
+  "0.00752",
+  "752",
+  "0.752",
+  "7.52",
+  "75.2"
+ ],
+ "gold": "C",
+ "surface_domain": "chemistry",
+ "rendered_prompt": "Find Antilog_10 0.8762 - 2.\n\n选项：\nA. 8.762\nB. 0.8762\nC. 0.0752\nD. 0.8752\nE. 1.752\nF. 0.00752\nG. 752\nH. 0.752\nI. 7.52\nJ. 75.2\n\n只回答选项字母，不要输出选项内容。"
+}

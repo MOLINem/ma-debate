@@ -1,0 +1,42 @@
+{
+ "qid": "theoremqa:test:511",
+ "arm": "c2",
+ "k": 4,
+ "tie": true,
+ "tie_type": "T4",
+ "counts": [
+  {
+   "rep": "\\(5\\cdot 6^5\\cdot 8^2=3{,}732{,}480\\)。",
+   "n": 1,
+   "idxs": [
+    0
+   ]
+  },
+  {
+   "rep": "\\(35280\\)。",
+   "n": 1,
+   "idxs": [
+    1
+   ]
+  },
+  {
+   "rep": "3240",
+   "n": 1,
+   "idxs": [
+    2
+   ]
+  },
+  {
+   "rep": "26460",
+   "n": 1,
+   "idxs": [
+    3
+   ]
+  }
+ ],
+ "equiv_merges": [],
+ "chosen": "\\(5\\cdot 6^5\\cdot 8^2=3{,}732{,}480\\)。",
+ "earliest_idx": 0,
+ "gold": "320",
+ "tie_contains_correct": false
+}

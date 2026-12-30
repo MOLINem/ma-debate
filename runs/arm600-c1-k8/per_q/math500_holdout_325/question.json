@@ -1,0 +1,10 @@
+{
+ "qid": "math500:holdout:325",
+ "source": "math500",
+ "answer_type": "numeric",
+ "question": "A cylindrical beaker is 8 cm high and has a radius of 3 cm. How many such beakers of water will it take to fill a spherical tank of radius 6 cm?",
+ "choices": null,
+ "gold": "4",
+ "surface_domain": "geometry",
+ "rendered_prompt": "A cylindrical beaker is 8 cm high and has a radius of 3 cm. How many such beakers of water will it take to fill a spherical tank of radius 6 cm?"
+}

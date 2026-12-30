@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:high_school_mathematics:0",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：C\n\n\\(A=\\{x|0<x<2\\}\\)，故\\(\\complement_R A=(-\\infty,0]\\cup[2,+\\infty)\\)；\\(B=\\{x|x>1\\}\\)。交集为\\([2,+\\infty)\\)，选C。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 301.0
+ },
+ {
+  "qid": "ceval:val:high_school_mathematics:0",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：C\n\n\\(A=(0,2)\\)，故\\(\\complement_R A=(-\\infty,0]\\cup[2,+\\infty)\\)；\\(B=(1,+\\infty)\\)。交集为\\([2,+\\infty)\\)，选C。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 295.0
+ },
+ {
+  "qid": "ceval:val:high_school_mathematics:0",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：C\n\n由 \\(x^2-2x<0\\) 得 \\(A=(0,2)\\)，故 \\(\\complement_R A=(-\\infty,0]\\cup[2,+\\infty)\\)。由 \\(\\log_2 x>0\\) 得 \\(B=(1,+\\infty)\\)。两者交集为 \\([2,+\\infty)\\)，选 C。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 343.0
+ },
+ {
+  "qid": "ceval:val:high_school_mathematics:0",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：C  \n由 \\(x^2-2x<0\\) 得 \\(0<x<2\\)，故 \\(\\complement_R A=(-\\infty,0]\\cup[2,+\\infty)\\)；由 \\(\\log_2 x>0\\) 得 \\(x>1\\)，即 \\(B=(1,+\\infty)\\)。两者交集为 \\([2,+\\infty)\\)。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 349.0
+ },
+ {
+  "qid": "ceval:val:high_school_mathematics:0",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:high_school_mathematics:0",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:high_school_mathematics:0",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:high_school_mathematics:0",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

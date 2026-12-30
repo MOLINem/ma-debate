@@ -1,0 +1,21 @@
+{
+ "qid": "mmlupro:control:9912",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "A 2.4 kilowatt generator delivers 10 amperes. At what potential difference does the generator operate?",
+ "choices": [
+  "260 volts",
+  "280 volts",
+  "220 volts",
+  "240 volts",
+  "320 volts",
+  "200 volts",
+  "150 volts",
+  "300 volts",
+  "180 volts",
+  "400 volts"
+ ],
+ "gold": "D",
+ "surface_domain": "physics",
+ "rendered_prompt": "A 2.4 kilowatt generator delivers 10 amperes. At what potential difference does the generator operate?\n\n选项：\nA. 260 volts\nB. 280 volts\nC. 220 volts\nD. 240 volts\nE. 320 volts\nF. 200 volts\nG. 150 volts\nH. 300 volts\nI. 180 volts\nJ. 400 volts\n\n只回答选项字母，不要输出选项内容。"
+}

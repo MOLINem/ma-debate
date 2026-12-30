@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "math500:calib:235",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：\\(\\frac{5}{9}\\)\n\n理由：\\(0.\\overline{7}=\\frac79\\)，\\(0.\\overline{4}=\\frac49\\)，\\(0.\\overline{2}=\\frac29\\)。所以 \\(\\frac79-\\frac49+\\frac29=\\frac{5}{9}\\)。",
+  "extracted": "\\(\\frac{5}{9}\\)",
+  "extract": "answer_line",
+  "wtok": 237.0
+ },
+ {
+  "qid": "math500:calib:235",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：\\(\\frac{5}{9}\\)\n\n理由：\\(0.\\overline{7}=\\frac79\\)，\\(0.\\overline{4}=\\frac49\\)，\\(0.\\overline{2}=\\frac29\\)。因此 \\(\\frac79-\\frac49+\\frac29=\\frac{7-4+2}{9}=\\frac59\\)。",
+  "extracted": "\\(\\frac{5}{9}\\)",
+  "extract": "answer_line",
+  "wtok": 251.0
+ },
+ {
+  "qid": "math500:calib:235",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：\\(\\frac{5}{9}\\)\n\n理由：\\(0.\\overline{7}=\\frac79\\)，\\(0.\\overline{4}=\\frac49\\)，\\(0.\\overline{2}=\\frac29\\)。因此 \\(\\frac79-\\frac49+\\frac29=\\frac{5}{9}\\)。",
+  "extracted": "\\(\\frac{5}{9}\\)",
+  "extract": "answer_line",
+  "wtok": 237.0
+ },
+ {
+  "qid": "math500:calib:235",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：\\(\\frac{5}{9}\\)\n\n理由：\\(0.\\overline{7}=\\frac79\\)，\\(0.\\overline{4}=\\frac49\\)，\\(0.\\overline{2}=\\frac29\\)。因此 \\(\\frac79-\\frac49+\\frac29=\\frac{5}{9}\\)。",
+  "extracted": "\\(\\frac{5}{9}\\)",
+  "extract": "answer_line",
+  "wtok": 237.0
+ },
+ {
+  "qid": "math500:calib:235",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "Let's go step by step.\n\n---\n\n**Step 1: Convert each repeating decimal to a fraction.**\n\n- \\(0.\\overline{7} = \\frac{7}{9}\\)\n\n- \\(0.\\overline{4} = \\frac{4}{9}\\)\n\n- \\(0.\\overline{2} = \\frac{2}{9}\\)\n\n---\n\n**Step 2: Perform the arithmetic.**\n\nWe have:\n\n\\[\n\\frac{7}{9} - \\frac{4}{9} + \\frac{2}{9}\n\\]\n\nSince all denominators are the same, we can combine numerators:\n\n\\[\n\\frac{7 - 4 + 2}{9} = \\frac{5}{9}\n\\]\n\n---\n\n**Step 3: Conclusion**\n\nThe result is already in simplest form.\n\n\\[\n\\boxed{\\frac{5}{9}}\n\\]",
+  "extracted": "\\frac{5}{9}",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:calib:235",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "Alright, let's go step-by-step.\n\n---\n\nWe are given:\n\n\\[\n0.\\overline{7} - 0.\\overline{4} + 0.\\overline{2}\n\\]\n\nHere the overline means the digit repeats forever.\n\n**Step 1: Convert each repeating decimal to a fraction.**\n\nFor \\(0.\\overline{7}\\):\n\nLet \\(x = 0.\\overline{7}\\).\n\nThen \\(10x = 7.\\overline{7}\\).\n\nSubtracting:\n\n\\[\n10x - x = 7.\\overline{7} - 0.\\overline{7}\n\\]\n\\[\n9x = 7\n\\]\n\\[\nx = \\frac{7}{9}\n\\]\n\nSo \\(0.\\overline{7} = \\frac{7}{9}\\).\n\n---\n\nFor \\(0.\\overline{4}\\):\n\nSimilarly, \\(x = 0.\\overline{4}\\) gives \\(9x = 4\\), so \\(x = \\frac{4}{9}\\).\n\n---\n\nFor \\(0.\\overline{2}\\):\n\n\\(x = 0.\\overline{2}\\) gives \\(9x = 2\\), so \\(x = \\frac{2}{9}\\).\n\n---\n\n**Step 2: Perform the arithmetic.**\n\n\\[\n\\frac{7}{9} - \\frac{4}{9} + \\frac{2}{9}\n\\]\n\nCombine numerators over the common denominator 9:\n\n\\[\n\\frac{7 - 4 + 2}{9} = \\frac{5}{9}\n\\]\n\n---\n\n**Step 3: Final answer:**\n\n\\[\n\\boxed{\\frac{5}{9}}\n\\]",
+  "extracted": "\\frac{5}{9}",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:calib:235",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "Alright, let’s go step-by-step.\n\n---\n\n**Step 1: Convert repeating decimals to fractions**\n\nA repeating decimal like \\(0.\\overline{7}\\) means \\(0.777...\\), which equals \\(\\frac{7}{9}\\).\n\nSimilarly:\n\\[\n0.\\overline{4} = \\frac{4}{9}\n\\]\n\\[\n0.\\overline{2} = \\frac{2}{9}\n\\]\n\n---\n\n**Step 2: Perform the arithmetic**\n\nWe have:\n\\[\n\\frac{7}{9} - \\frac{4}{9} + \\frac{2}{9}\n\\]\n\nSince all have the same denominator:\n\\[\n\\frac{7 - 4 + 2}{9} = \\frac{5}{9}\n\\]\n\n---\n\n**Step 3: Final answer**\n\n\\[\n\\boxed{\\frac{5}{9}}\n\\]",
+  "extracted": "\\frac{5}{9}",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:calib:235",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "Alright, let's go step-by-step.\n\n---\n\nWe have:  \n\\[\n0.\\overline{7} - 0.\\overline{4} + 0.\\overline{2}\n\\]\nwhere the bar means the digit repeats forever.\n\n---\n\n### Step 1: Convert each repeating decimal to a fraction\n\nWe know the standard trick:\n\nFor a single repeating digit \\( d \\):  \n\\[\n0.\\overline{d} = \\frac{d}{9}\n\\]\n\n---\n\nSo:\n\n\\[\n0.\\overline{7} = \\frac{7}{9}\n\\]\n\\[\n0.\\overline{4} = \\frac{4}{9}\n\\]\n\\[\n0.\\overline{2} = \\frac{2}{9}\n\\]\n\n---\n\n### Step 2: Perform the arithmetic\n\n\\[\n\\frac{7}{9} - \\frac{4}{9} + \\frac{2}{9}\n\\]\n\nSince they have the same denominator, we combine numerators:\n\n\\[\n\\frac{7 - 4 + 2}{9} = \\frac{5}{9}\n\\]\n\n---\n\n### Step 3: Final answer\n\n\\[\n\\boxed{\\frac{5}{9}}\n\\]",
+  "extracted": "\\frac{5}{9}",
+  "extract": "boxed",
+  "wtok": 0.0
+ }
+]

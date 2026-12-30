@@ -1,0 +1,70 @@
+{
+ "qid": "theoremqa:test:478",
+ "arm": "c1",
+ "k": 8,
+ "tie": true,
+ "tie_type": "T2",
+ "counts": [
+  {
+   "rep": "### Step 6 -",
+   "n": 1,
+   "idxs": [
+    0
+   ]
+  },
+  {
+   "rep": "First sum =  \\sum_{m=1}^\\infty e^{-(",
+   "n": 1,
+   "idxs": [
+    1
+   ]
+  },
+  {
+   "rep": null,
+   "n": 1,
+   "idxs": [
+    2
+   ]
+  },
+  {
+   "rep": null,
+   "n": 1,
+   "idxs": [
+    3
+   ]
+  },
+  {
+   "rep": "Let  t = 1-x , small",
+   "n": 1,
+   "idxs": [
+    4
+   ]
+  },
+  {
+   "rep": "The sum  \\sum_{m=1}^",
+   "n": 1,
+   "idxs": [
+    5
+   ]
+  },
+  {
+   "rep": "## Step 7 - Approximate sum near  x",
+   "n": 1,
+   "idxs": [
+    6
+   ]
+  },
+  {
+   "rep": null,
+   "n": 1,
+   "idxs": [
+    7
+   ]
+  }
+ ],
+ "equiv_merges": [],
+ "chosen": "### Step 6 -",
+ "earliest_idx": 0,
+ "gold": "0.73575888",
+ "tie_contains_correct": false
+}

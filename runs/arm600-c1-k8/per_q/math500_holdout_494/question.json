@@ -1,0 +1,10 @@
+{
+ "qid": "math500:holdout:494",
+ "source": "math500",
+ "answer_type": "symbolic",
+ "question": "Let $S$ be the set of points $(a,b)$ with $0 \\le a,$ $b \\le 1$ such that the equation\n\\[x^4 + ax^3 - bx^2 + ax + 1 = 0\\]has at least one real root.  Determine the area of the graph of $S.$",
+ "choices": null,
+ "gold": "\\frac{1}{4}",
+ "surface_domain": "intermediate_algebra",
+ "rendered_prompt": "Let $S$ be the set of points $(a,b)$ with $0 \\le a,$ $b \\le 1$ such that the equation\n\\[x^4 + ax^3 - bx^2 + ax + 1 = 0\\]has at least one real root.  Determine the area of the graph of $S.$"
+}

@@ -1,0 +1,21 @@
+{
+ "qid": "mmlupro:control:2180",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "Name and describe four types of reliability.",
+ "choices": [
+  "Content validity, criterion validity, construct validity, face validity",
+  "Test-retest, internal consistency, inter-rater, content validity",
+  "Alternate form, inter-rater, construct validity, criterion-related validity",
+  "Test-retest, split-half, inter-rater, test validity",
+  "Test-retest, inter-rater, intra-rater, predictive validity",
+  "Split-half, inter-rater, internal consistency, external validity",
+  "Test-retest, internal consistency, content validity, concurrent validity",
+  "The four types of reliability are test-retest, split-half, alternate or parallel form, and scorer reliabilities.",
+  "Split-half, scorer reliability, face validity, concurrent validity",
+  "Test-retest, scorer reliability, predictive validity, construct validity"
+ ],
+ "gold": "H",
+ "surface_domain": "psychology",
+ "rendered_prompt": "Name and describe four types of reliability.\n\n选项：\nA. Content validity, criterion validity, construct validity, face validity\nB. Test-retest, internal consistency, inter-rater, content validity\nC. Alternate form, inter-rater, construct validity, criterion-related validity\nD. Test-retest, split-half, inter-rater, test validity\nE. Test-retest, inter-rater, intra-rater, predictive validity\nF. Split-half, inter-rater, internal consistency, external validity\nG. Test-retest, internal consistency, content validity, concurrent validity\nH. The four types of reliability are test-retest, split-half, alternate or parallel form, and scorer reliabilities.\nI. Split-half, scorer reliability, face validity, concurrent validity\nJ. Test-retest, scorer reliability, predictive validity, construct validity\n\n只回答选项字母，不要输出选项内容。"
+}

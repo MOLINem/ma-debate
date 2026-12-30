@@ -1,0 +1,42 @@
+{
+ "qid": "theoremqa:test:93",
+ "arm": "c2",
+ "k": 4,
+ "tie": true,
+ "tie_type": "T4",
+ "counts": [
+  {
+   "rep": "不是，该说法错误。开运算（opening）是先进行腐蚀（erosion），再进行膨胀（dilation）；先膨胀后腐蚀的是闭运算（closing）。",
+   "n": 1,
+   "idxs": [
+    0
+   ]
+  },
+  {
+   "rep": "否。Opening 是先腐蚀后膨胀，先膨胀后腐蚀的是 closing。题目把顺序说反了，因此该说法不成立。",
+   "n": 1,
+   "idxs": [
+    1
+   ]
+  },
+  {
+   "rep": "不是真的。开运算（opening）是先进行腐蚀（erosion）操作，再进行膨胀（dilation）操作；而先膨胀后腐蚀是闭运算（closing）。题目把顺序说反了。",
+   "n": 1,
+   "idxs": [
+    2
+   ]
+  },
+  {
+   "rep": "不是，该说法错误。开运算（opening）是先腐蚀（erosion）后膨胀（dilation）；先膨胀后腐蚀是闭运算（closing）。",
+   "n": 1,
+   "idxs": [
+    3
+   ]
+  }
+ ],
+ "equiv_merges": [],
+ "chosen": "不是，该说法错误。开运算（opening）是先进行腐蚀（erosion），再进行膨胀（dilation）；先膨胀后腐蚀的是闭运算（closing）。",
+ "earliest_idx": 0,
+ "gold": "False",
+ "tie_contains_correct": false
+}

@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "mmlupro:control:2838",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "A",
+    "stance_label": "A"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "A",
+    "stance_label": "A"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "A",
+    "stance_label": "A"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "A",
+    "stance_label": "A"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "mmlupro:control:2838",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：A\n\n理由：F₁中存活黄鼠为杂合子Y^l y^L（占1/2），非黄鼠为纯合子y^L y^L（占1/4），Y^l Y^l死亡。故A正确。",
+    "stance_label": "A"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：A\n\n理由：黄鼠为杂合子Y^l y^L，互交后Y^lY^l胚胎致死，存活黄鼠为Y^l y^L，非黄鼠为y^L y^L，比例2:1。",
+    "stance_label": "A"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：A\n\n理由：F₁中Y^lY^l死亡，存活黄色为杂合Y^ly^L，非黄色为y^Ly^L；比例2黄:1非黄符合显性纯合致死。",
+    "stance_label": "A"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：A\n\n理由：F₁中存活黄鼠为杂合子Y^l y^L，占2/4；非黄鼠为y^L y^L，占1/4；Y^lY^l致死。故黄鼠为Y^l y^L，非黄鼠为y^L y^L。",
+    "stance_label": "A"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

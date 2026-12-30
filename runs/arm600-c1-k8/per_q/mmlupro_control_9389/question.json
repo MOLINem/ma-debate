@@ -1,0 +1,21 @@
+{
+ "qid": "mmlupro:control:9389",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "A force of 2000 dynes produced an acceleration of 500 cen-timeters per second^2. What was the mass of the object accelerated?",
+ "choices": [
+  "1 gm",
+  "7 gm",
+  "8 gm",
+  "10 gm",
+  "6 gm",
+  "4 gm",
+  "3 gm",
+  "9 gm",
+  "5 gm",
+  "2 gm"
+ ],
+ "gold": "F",
+ "surface_domain": "physics",
+ "rendered_prompt": "A force of 2000 dynes produced an acceleration of 500 cen-timeters per second^2. What was the mass of the object accelerated?\n\n选项：\nA. 1 gm\nB. 7 gm\nC. 8 gm\nD. 10 gm\nE. 6 gm\nF. 4 gm\nG. 3 gm\nH. 9 gm\nI. 5 gm\nJ. 2 gm\n\n只回答选项字母，不要输出选项内容。"
+}

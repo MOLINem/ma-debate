@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:115",
+ "source": "theoremqa",
+ "answer_type": "symbolic",
+ "question": "Given $V_s = 5V$, $R_1 = 480 \\Omega$, $R_2 = 320 \\Omega$, and $R_3 = 200 \\Omega$, find the power dissipated by the 3 resistors $P_1, P_2, P_3$ in the figure. Represent your answer as a list [$P_1, P_2, P_3$] in the unit of mW.",
+ "choices": null,
+ "gold": "[51.2, 78.15, 125.0]",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "Given $V_s = 5V$, $R_1 = 480 \\Omega$, $R_2 = 320 \\Omega$, and $R_3 = 200 \\Omega$, find the power dissipated by the 3 resistors $P_1, P_2, P_3$ in the figure. Represent your answer as a list [$P_1, P_2, P_3$] in the unit of mW."
+}

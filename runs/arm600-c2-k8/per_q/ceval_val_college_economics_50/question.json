@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:college_economics:50",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "某股票的β值为1.8，股票市场报酬率是10%，市场无风险报酬率为6%。按照资本资产定价模型，该股票的预期报酬率是____。",
+ "choices": [
+  "0.122",
+  "0.132",
+  "0.142",
+  "0.152"
+ ],
+ "gold": "B",
+ "surface_domain": "college_economics",
+ "rendered_prompt": "某股票的β值为1.8，股票市场报酬率是10%，市场无风险报酬率为6%。按照资本资产定价模型，该股票的预期报酬率是____。\n\n选项：\nA. 0.122\nB. 0.132\nC. 0.142\nD. 0.152\n\n只回答选项字母，不要输出选项内容。"
+}

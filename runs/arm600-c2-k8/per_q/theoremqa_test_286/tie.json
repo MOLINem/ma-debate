@@ -1,0 +1,42 @@
+{
+ "qid": "theoremqa:test:286",
+ "arm": "c2",
+ "k": 4,
+ "tie": true,
+ "tie_type": "T4",
+ "counts": [
+  {
+   "rep": "λ ≈ 1.11 × 10³ nm（约 1110 nm）。",
+   "n": 1,
+   "idxs": [
+    0
+   ]
+  },
+  {
+   "rep": "约 1110 nm（≈1.11 μm）。",
+   "n": 1,
+   "idxs": [
+    1
+   ]
+  },
+  {
+   "rep": "约 1107 nm（≈1.11 μm）。",
+   "n": 1,
+   "idxs": [
+    2
+   ]
+  },
+  {
+   "rep": "约 1110 nm（约 1.11×10³ nm）。",
+   "n": 1,
+   "idxs": [
+    3
+   ]
+  }
+ ],
+ "equiv_merges": [],
+ "chosen": "λ ≈ 1.11 × 10³ nm（约 1110 nm）。",
+ "earliest_idx": 0,
+ "gold": "1130.0",
+ "tie_contains_correct": false
+}

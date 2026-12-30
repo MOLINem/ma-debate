@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "math500:calib:269",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：6\n\n理由：共有 4 个位置，选择其中 2 个放 IMO 奖牌，其余放 IPhO 奖牌，故排列数为 \\(\\binom{4}{2}=6\\)。同种奖牌不可区分，因此不乘内部排列。",
+  "extracted": "6",
+  "extract": "answer_line",
+  "wtok": 229.0
+ },
+ {
+  "qid": "math500:calib:269",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：6\n\n理由：共有4枚奖牌，其中2枚IMO相同、2枚IPhO相同，排列数为 \\(\\frac{4!}{2!2!}=6\\)。也可列举为：IIPP、IPIP、IPPI、PIIP、PIPI、PPII。",
+  "extracted": "6",
+  "extract": "answer_line",
+  "wtok": 237.0
+ },
+ {
+  "qid": "math500:calib:269",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：6\n\n这是 4 件物品的排列，其中 2 枚 IMO 奖牌彼此不可区分，2 枚 IPhO 奖牌彼此不可区分，因此不同排列数为  \n\\(\\frac{4!}{2!\\,2!}=6\\)。",
+  "extracted": "6",
+  "extract": "answer_line",
+  "wtok": 227.0
+ },
+ {
+  "qid": "math500:calib:269",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：6\n\n理由：共有4枚奖牌，其中2枚IMO相同、2枚IPhO相同，排列数为 \\(\\frac{4!}{2!2!}=6\\)。也可枚举为：两枚IMO相邻的有3种，不相邻的有3种，共6种。",
+  "extracted": "6",
+  "extract": "answer_line",
+  "wtok": 233.0
+ },
+ {
+  "qid": "math500:calib:269",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "Let's go step-by-step.\n\nWe have:\n\n- 2 indistinguishable IMO gold medals (call them \\( I \\))\n- 2 indistinguishable IPhO gold medals (call them \\( P \\))\n\nWe want to arrange all 4 medals in a row.\n\n---\n\n### Step 1 – Total number of arrangements without restrictions\nIf all 4 medals were distinct, we would have \\(4! = 24\\) permutations.\n\nHowever, the IMO medals are identical to each other, and the IPhO medals are identical to each other.\n\n---\n\n### Step 2 – Adjust for indistinguishability\nWe divide by the factorial of the number of identical items:\n\n- 2 identical IMO medals → divide by \\(2!\\)\n- 2 identical IPhO medals → divide by \\(2!\\)\n\nSo the number of distinct arrangements is:\n\n\\[\n\\frac{4!}{2! \\cdot 2!} = \\frac{24}{2 \\cdot 2} = \\frac{24}{4} = 6\n\\]\n\n---\n\n### Step 3 – Check by listing\nThe sequences are:\n\n1. I I P P\n2. I P I P\n3. I P P I\n4. P I I P\n5. P I P I\n6. P P I I\n\nThat’s indeed 6 distinct sequences.\n\n---\n\n\\[\n\\boxed{6}\n\\]",
+  "extracted": "6",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:calib:269",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "We have 4 medals total: 2 identical IMO gold medals and 2 identical IPhO gold medals.\n\nThis is a permutations with indistinguishable items problem.  \nThe number of distinct arrangements is:\n\n\\[\n\\frac{4!}{2! \\cdot 2!} = \\frac{24}{4} = 6\n\\]\n\nSo the answer is:\n\n\\[\n\\boxed{6}\n\\]",
+  "extracted": "6",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:calib:269",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "Let's carefully go through the problem.\n\nWe have:\n\n- 2 indistinguishable **IMO gold medals**\n- 2 indistinguishable **IPhO gold medals**\n- Total: 4 medals in a row.\n\n---\n\n### Step 1 – Restating the problem\nWe want the number of distinct arrangements of the sequence: IMO, IMO, IPhO, IPhO in a row, where medals of the same type are indistinguishable.\n\n---\n\n### Step 2 – Recognizing the type of problem\nThis is a permutations-with-repetition problem. The number of distinct arrangements of \\( n \\) objects where there are repetitions is given by:\n\n\\[\n\\frac{n!}{n_1! \\cdot n_2! \\cdots}\n\\]\n\nHere \\( n = 4 \\), \\( n_1 = 2 \\) (IMO), \\( n_2 = 2 \\) (IPhO).\n\n---\n\n### Step 3 – Calculation\n\n\\[\n\\frac{4!}{2! \\cdot 2!} = \\frac{24}{2 \\cdot 2} = \\frac{24}{4} = 6\n\\]\n\n---\n\n### Step 4 – Check by listing\nThe arrangements can be listed by choosing positions for the two IMO medals (the rest will be IPhO):\n\nPositions for IMO:  \n(1,2), (1,3), (1,4), (2,3), (2,4), (3,4) → 6 combinations.\n\nIndeed, 6 distinct arrangements.\n\n---\n\n\\[\n\\boxed{6}\n\\]",
+  "extracted": "6",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:calib:269",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "Alright, let's go step-by-step.\n\nWe have:\n\n- 2 identical IMO gold medals (call them \\(I\\))\n- 2 identical IPhO gold medals (call them \\(P\\))\n\nSo we're arranging 4 items total, where there’s repetition: **IIPP** in some order.\n\n---\n\n### Step 1 – Possible arrangements if all were distinct\nIf all 4 medals were distinct, the number of arrangements would be:\n\n\\[\n4! = 24\n\\]\n\n---\n\n### Step 2 – Adjust for identical items\nWe divide by the factorial of the number of identical items for each type.\n\nWe have 2 identical \\(I\\)'s and 2 identical \\(P\\)'s:\n\n\\[\n\\frac{4!}{2! \\cdot 2!} = \\frac{24}{2 \\cdot 2} = \\frac{24}{4} = 6\n\\]\n\n---\n\n### Step 3 – Interpretation\nThe result 6 makes sense — the distinct patterns are:\n\n1. IIPP\n2. IPIP\n3. IPPI\n4. PIIP\n5. PIPI\n6. PPII\n\n---\n\n\\[\n\\boxed{6}\n\\]",
+  "extracted": "6",
+  "extract": "boxed",
+  "wtok": 0.0
+ }
+]

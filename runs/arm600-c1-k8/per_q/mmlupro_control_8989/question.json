@@ -1,0 +1,21 @@
+{
+ "qid": "mmlupro:control:8989",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "Identify a solution for the equation 5x − 5 = −10 from the given numbers.",
+ "choices": [
+  "-2",
+  "-5",
+  "−4",
+  "0",
+  "2",
+  "1",
+  "−6",
+  "−1",
+  "-7",
+  "−3"
+ ],
+ "gold": "H",
+ "surface_domain": "math",
+ "rendered_prompt": "Identify a solution for the equation 5x − 5 = −10 from the given numbers.\n\n选项：\nA. -2\nB. -5\nC. −4\nD. 0\nE. 2\nF. 1\nG. −6\nH. −1\nI. -7\nJ. −3\n\n只回答选项字母，不要输出选项内容。"
+}

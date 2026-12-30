@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "math500:calib:252",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：81  \n理由：令 \\(y=x+7\\)，则 \\(2-x=9-y\\)，原式为 \\(4y(9-y)=36y-4y^2\\)。这是开口向下的二次函数，顶点在 \\(y=\\frac{9}{2}\\)，最大值为 \\(4\\cdot\\frac{9}{2}\\cdot\\frac{9}{2}=81\\)。",
+  "extracted": "81",
+  "extract": "answer_line",
+  "wtok": 256.0
+ },
+ {
+  "qid": "math500:calib:252",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：81\n\n理由：令 \\(f(x)=4(x+7)(2-x)\\)。这是开口向下的二次函数，两根为 \\(-7\\) 和 \\(2\\)，最大值在两根中点 \\(x=\\frac{-7+2}{2}=-\\frac52\\) 处取得。此时 \\(x+7=\\frac92\\)，\\(2-x=\\frac92\\)，故最大值为 \\(4\\cdot\\frac92\\cdot\\frac92=81\\)。",
+  "extracted": "81",
+  "extract": "answer_line",
+  "wtok": 280.0
+ },
+ {
+  "qid": "math500:calib:252",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：81\n\n理由：展开为 \\(4(-x^2-5x+14)\\)。二次函数开口向下，顶点在 \\(x=-\\frac{5}{2}\\) 处，代入得 \\(4\\left(\\frac{3}{2}\\right)\\left(\\frac{9}{2}\\right)=81\\)。",
+  "extracted": "81",
+  "extract": "answer_line",
+  "wtok": 228.0
+ },
+ {
+  "qid": "math500:calib:252",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：81  \n理由：令 \\(t=x+7\\)，则 \\(2-x=9-t\\)，原式为 \\(4t(9-t)=4\\left(\\frac{81}{4}-(t-\\frac92)^2\\right)=81-4(t-\\frac92)^2\\le 81\\)。当 \\(t=\\frac92\\)，即 \\(x=-\\frac52\\) 时取到最大值 81。",
+  "extracted": "81",
+  "extract": "answer_line",
+  "wtok": 270.0
+ },
+ {
+  "qid": "math500:calib:252",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "We want to maximize:\n\n\\[\nf(x) = 4(x + 7)(2 - x)\n\\]\n\n---\n\n### Step 1 – Expand the expression\nFirst, expand the product:\n\\[\n(x + 7)(2 - x) = 2x - x^2 + 14 - 7x = -x^2 - 5x + 14\n\\]\nMultiply by 4:\n\\[\nf(x) = -4x^2 - 20x + 56\n\\]\n\n---\n\n### Step 2 – Recognize it's a downward-opening parabola\nThe coefficient of \\(x^2\\) is \\(-4 < 0\\), so the parabola opens downward, meaning the vertex is the maximum.\n\n---\n\n### Step 3 – Find the vertex\nFor a quadratic \\(ax^2 + bx + c\\), the x-coordinate of the vertex is:\n\\[\nx = -\\frac{b}{2a} = -\\frac{-20}{2(-4)} = \\frac{20}{-8} = -\\frac{5}{2}\n\\]\n\n---\n\n### Step 4 – Evaluate \\(f(x)\\) at \\(x = -\\frac{5}{2}\\)\nWe can plug into the original factored form:\n\\[\nx + 7 = -\\frac{5}{2} + 7 = -\\frac{5}{2} + \\frac{14}{2} = \\frac{9}{2}\n\\]\n\\[\n2 - x = 2 + \\frac{5}{2} = \\frac{4}{2} + \\frac{5}{2} = \\frac{9}{2}\n\\]\nSo:\n\\[\nf\\left(-\\frac{5}{2}\\right) = 4 \\cdot \\frac{9}{2} \\cdot \\frac{9}{2} = 4 \\cdot \\frac{81}{4} = 81\n\\]\n\n---\n\n### Step 5 – Conclusion\nThe maximum value is \\(81\\).\n\n\\[\n\\boxed{81}\n\\]",
+  "extracted": "81",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:calib:252",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "Alright, let's go through this step-by-step.  \n\nWe want to find the maximum value of:\n\n\\[\nf(x) = 4(x + 7)(2 - x)\n\\]\n\n---\n\n**Step 1: Expand the expression**  \nFirst, let's expand:\n\n\\[\n(x + 7)(2 - x) = 2x - x^2 + 14 - 7x\n\\]\n\\[\n= -x^2 - 5x + 14\n\\]\n\nMultiply by 4:\n\n\\[\nf(x) = -4x^2 - 20x + 56\n\\]\n\n---\n\n**Step 2: Recognize it's a downward-opening parabola**  \nThe coefficient of \\(x^2\\) is \\(-4\\), which is negative — so the parabola opens downward, meaning the vertex will give the maximum value.\n\n---\n\n**Step 3: Find vertex x-coordinate**  \nFor a quadratic \\(ax^2 + bx + c\\), the vertex is at:\n\n\\[\nx = -\\frac{b}{2a}\n\\]\n\nHere, \\(a = -4\\), \\(b = -20\\):\n\n\\[\nx = -\\frac{-20}{2(-4)} = \\frac{20}{-8} = -\\frac{5}{2}\n\\]\n\n---\n\n**Step 4: Find the maximum value**  \nNow plug \\(x = -\\frac{5}{2}\\) back into the original factored form:\n\nFirst compute \\(x + 7\\):\n\n\\[\n-\\frac{5}{2} + 7 = -\\frac{5}{2} + \\frac{14}{2} = \\frac{9}{2}\n\\]\n\nAnd \\(2 - x\\):\n\n\\[\n2 - \\left(-\\frac{5}{2}\\right) = 2 + \\frac{5}{2} = \\frac{4}{2} + \\frac{5}{2} = \\frac{9}{2}\n\\]\n\nSo:\n\n\\[\n(x+7)(2-x) = \\frac{9}{2} \\cdot \\frac{9}{2} = \\frac{81}{4}\n\\]\n\nMultiply by 4:\n\n\\[\nf\\left(-\\frac{5}{2}\\right) = 4 \\cdot \\frac{81}{4} = 81\n\\]\n\n---\n\n**Step 5: Conclusion**  \nThe maximum value is \\(81\\).\n\n\\[\n\\boxed{81}\n\\]",
+  "extracted": "81",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:calib:252",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "Alright, let's go step-by-step.\n\nWe want to find the maximum value of  \n\n\\[\n4(x + 7)(2 - x)\n\\]\nfor real \\( x \\).\n\n---\n\n### Step 1 – Recognize the structure\n\nThe expression is \\(4(x+7)(2-x)\\). The part \\((x+7)(2-x)\\) is a quadratic in \\(x\\) that opens downward, since the coefficient of \\(x^2\\) is negative.\n\n---\n\n### Step 2 – Expand (optionally)\n\nWe can expand to see the quadratic clearly:\n\n\\[\n(x+7)(2 - x) = 2x + 14 - x^2 - 7x\n\\]\n\\[\n= -x^2 - 5x + 14\n\\]\n\nMultiply by 4:\n\n\\[\n4(-x^2 - 5x + 14) = -4x^2 - 20x + 56\n\\]\n\n---\n\n### Step 3 – Find the vertex\n\nFor a quadratic \\(ax^2 + bx + c\\) with \\(a < 0\\), the maximum is at \\(x = -\\frac{b}{2a}\\).\n\nHere: \\(a = -4\\), \\(b = -20\\).\n\n\\[\nx = -\\frac{-20}{2(-4)} = \\frac{20}{-8} = -2.5\n\\]\n\n---\n\n### Step 4 – Evaluate at \\(x = -2.5\\)\n\nFirst compute \\((x+7)(2-x)\\):\n\n- \\(x+7 = -2.5 + 7 = 4.5\\)\n- \\(2 - x = 2 - (-2.5) = 4.5\\)\n\nProduct: \\(4.5 \\times 4.5 = 20.25\\).\n\nMultiply by 4:\n\n\\[\n4 \\times 20.25 = 81\n\\]\n\n---\n\n### Step 5 – Conclusion\n\nThe maximum value is \\(81\\).\n\n\\[\n\\boxed{81}\n\\]",
+  "extracted": "81",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:calib:252",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "Alright, let's go step-by-step.\n\nWe want to find the maximum value of:\n\n\\[\n4(x + 7)(2 - x)\n\\]\n\n---\n\n### Step 1 – Recognize the structure\nWe have a quadratic expression in factored form. Let’s expand or analyze it.\n\nLet:\n\\[\nf(x) = 4(x + 7)(2 - x)\n\\]\n\n---\n\n### Step 2 – Expand\nFirst, expand \\((x + 7)(2 - x)\\):\n\n\\[\n(x + 7)(2 - x) = 2x - x^2 + 14 - 7x\n\\]\n\\[\n= -x^2 - 5x + 14\n\\]\n\nMultiply by 4:\n\n\\[\nf(x) = -4x^2 - 20x + 56\n\\]\n\n---\n\n### Step 3 – Identify it’s a downward-opening parabola\nThe coefficient of \\(x^2\\) is \\(-4\\), so the parabola opens downward, meaning the vertex will give the maximum value.\n\n---\n\n### Step 4 – Find the vertex\nFor a quadratic \\( ax^2 + bx + c \\), the x-coordinate of the vertex is \\(x = -\\frac{b}{2a}\\).\n\nHere \\(a = -4\\), \\(b = -20\\):\n\n\\[\nx = -\\frac{-20}{2(-4)} = \\frac{20}{-8} = -2.5\n\\]\n\n---\n\n### Step 5 – Evaluate \\(f(x)\\) at \\(x = -2.5\\)\n\nFirst, \\((x+7) = (-2.5 + 7) = 4.5\\)  \n\\((2 - x) = 2 - (-2.5) = 4.5\\)\n\nSo:\n\\[\nf(-2.5) = 4 \\times 4.5 \\times 4.5\n\\]\n\\[\n= 4 \\times 20.25 = 81\n\\]\n\n---\n\n### Step 6 – Check\nSince it’s a downward parabola, this is indeed the maximum.\n\n---\n\n\\[\n\\boxed{81}\n\\]",
+  "extracted": "81",
+  "extract": "boxed",
+  "wtok": 0.0
+ }
+]

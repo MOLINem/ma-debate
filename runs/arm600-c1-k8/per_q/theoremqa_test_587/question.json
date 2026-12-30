@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:587",
+ "source": "theoremqa",
+ "answer_type": "numeric",
+ "question": "If p is a prime number and a is an integer, what is (a^p  - a) mod p?",
+ "choices": null,
+ "gold": "0",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "If p is a prime number and a is an integer, what is (a^p  - a) mod p?"
+}

@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "mmlupro:control:4612",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "G",
+    "stance_label": "G"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "G",
+    "stance_label": "G"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "G",
+    "stance_label": "G"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "G",
+    "stance_label": "G"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "mmlupro:control:4612",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：G\n\n理由：\\(2p_z\\) 对应 \\(l=1,m=0\\)。\\(L_z\\) 的本征值为 \\(m\\hbar=0\\)，故 \\(\\langle L_z\\rangle=0\\)、\\(\\langle L_z^2\\rangle=0\\)，所以 \\(\\Delta L_z=0\\)。",
+    "stance_label": "G"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：G\n\n理由：\\(2p_z\\) 态是 \\(L_z\\) 的本征态，本征值为 \\(m\\hbar=0\\)。因此 \\(\\langle L_z\\rangle=0\\)，\\(\\langle L_z^2\\rangle=0\\)，故 \\(\\Delta L_z=0\\)。",
+    "stance_label": "G"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：G  \n理由：\\(2p_z\\) 态对应 \\(m=0\\)，\\(L_z\\) 的本征值为 0，因此 \\(\\Delta L_z=0\\)。",
+    "stance_label": "G"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：G\n\n2p_z 态的磁量子数 m=0，是 L_z 的本征态，故 ΔL_z=0。",
+    "stance_label": "G"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

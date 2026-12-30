@@ -64,3 +64,14 @@ LLR_delta = log( Beta.pdf(cs; a1,b1) / Beta.pdf(cs; a0,b0) )
 - 干扰项：1 轮独立立场，**不进 voting_ids**，标签进覆盖表
 
 理由：若配额给 K（如 50），成本模型直接崩，top-K 路由的全部收益消失（见 PRIORITY 推论 2）。
+
+---
+
+## F-5 ~ F-8　口径 v1.1 新增冻结项（2026-12-28，对应 docs/PREREG.md）
+
+- **F-5 加权 token 与预算**：`wtok = in_tokens + 2 × out_tokens`；`B_k = k × 440`，k∈{1,4,8}，主检验 k=8；cache_hit 不减免。
+- **F-6 等预算判据**：`|cost(C1) − cost(C2)| × 7.2 ≤ 0.05 元` 即算相同（相对 5%/10% 只作参考）。
+- **F-7 判定**：主指标 Δ=acc(C2)−acc(C1)（ITT，None 记 0）；bootstrap 10k 95% CI；δ=3pt 两侧对称（CI 全>+δ→C2 优；全<−δ→C1 优；全落(−δ,+δ)→等效；跨→不可判）；SPRT 只记录不判定。
+- **F-8 平票**：先按 `core/judge.py` 等价类**按出现顺序**贪心归并，仍平取**最早出现**者；`ties.jsonl` 留全票明细（T1–T4）。
+
+> 这四条来自预注册，改任一即换口径（走 CHANGELOG）。

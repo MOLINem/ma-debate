@@ -1,0 +1,75 @@
+[
+ {
+  "qid": "theoremqa:test:527",
+  "round": 1,
+  "arm": "c1",
+  "positions": [
+   {
+    "agent_id": "s0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "Yes, that's correct.\n\n\\[\n\\cos\\left(\\frac{\\pi}{8}\\right)=\\frac{\\sqrt{2+\\sqrt{2}}}{2}\n\\]\n\nThis follows from the half-angle formula:\n\n\\[\n\\cos\\left(\\frac{\\theta}{2}\\right)=\\sqrt{\\frac{1+\\cos\\theta}{2}}\n\\]\n\nTaking \\(\\theta=\\frac{\\pi}{4}\\), we get\n\n\\[\n\\cos\\left(\\frac{\\pi}{8}\\right)\n=\\sqrt{\\frac{1+\\cos(\\pi/4)}{2}}\n=\\sqrt{\\frac{1+\\frac{\\sqrt2}{2}}{2}}\n=\\sqrt{\\frac{2+\\sqrt2}{4}}\n=\\frac{\\sqrt{2+\\sqrt2}}{2}.\n\\]\n\nSo yes, the equality holds.",
+    "stance_label": null
+   },
+   {
+    "agent_id": "s1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "Yes.  \n\n\\[\n\\cos\\left(\\frac{\\pi}{8}\\right)=\\frac{\\sqrt{2+\\sqrt{2}}}{2}\n\\]\n\nThis follows from the half-angle identity:\n\n\\[\n\\cos\\left(\\frac{\\theta}{2}\\right)=\\sqrt{\\frac{1+\\cos\\theta}{2}}\n\\]\n\nTaking \\(\\theta=\\frac{\\pi}{4}\\), we get\n\n\\[\n\\cos\\left(\\frac{\\pi}{8}\\right)\n=\\sqrt{\\frac{1+\\cos(\\pi/4)}{2}}\n=\\sqrt{\\frac{1+\\frac{\\sqrt2}{2}}{2}}\n=\\sqrt{\\frac{2+\\sqrt2}{4}}\n=\\frac{\\sqrt{2+\\sqrt2}}{2}.\n\\]\n\nSo yes, the equality is correct.",
+    "stance_label": null
+   },
+   {
+    "agent_id": "s2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "Yes.  \n\n\\[\n\\cos\\left(\\frac{\\pi}{8}\\right)=\\frac{\\sqrt{2+\\sqrt{2}}}{2}\n\\]\n\nThis follows from the half-angle identity:\n\n\\[\n\\cos\\left(\\frac{\\theta}{2}\\right)=\\sqrt{\\frac{1+\\cos\\theta}{2}}\n\\]\n\nTaking \\(\\theta=\\frac{\\pi}{4}\\), we get:\n\n\\[\n\\cos\\left(\\frac{\\pi}{8}\\right)\n=\\sqrt{\\frac{1+\\cos(\\pi/4)}{2}}\n=\\sqrt{\\frac{1+\\frac{\\sqrt2}{2}}{2}}\n=\\sqrt{\\frac{2+\\sqrt2}{4}}\n=\\frac{\\sqrt{2+\\sqrt2}}{2}.\n\\]",
+    "stance_label": null
+   },
+   {
+    "agent_id": "s3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "Yes, that’s correct:\n\n\\[\n\\cos\\left(\\frac{\\pi}{8}\\right)=\\frac{\\sqrt{2+\\sqrt{2}}}{2}.\n\\]\n\nThis follows from the half-angle formula:\n\n\\[\n\\cos\\left(\\frac{\\theta}{2}\\right)=\\sqrt{\\frac{1+\\cos\\theta}{2}}\n\\]\n\nwith \\(\\theta=\\frac{\\pi}{4}\\), since \\(\\cos(\\pi/4)=\\frac{\\sqrt{2}}{2}\\):\n\n\\[\n\\cos\\left(\\frac{\\pi}{8}\\right)\n=\\sqrt{\\frac{1+\\frac{\\sqrt{2}}{2}}{2}}\n=\\sqrt{\\frac{2+\\sqrt{2}}{4}}\n=\\frac{\\sqrt{2+\\sqrt{2}}}{2}.\n\\]",
+    "stance_label": null
+   },
+   {
+    "agent_id": "s4",
+    "slot": 4,
+    "persona": "llama",
+    "answer": "Yes, that’s correct.\n\n\\[\n\\cos\\left(\\frac{\\pi}{8}\\right)=\\frac{\\sqrt{2+\\sqrt{2}}}{2}\n\\]\n\nThis follows from the half-angle identity:\n\n\\[\n\\cos\\left(\\frac{\\theta}{2}\\right)=\\sqrt{\\frac{1+\\cos\\theta}{2}}\n\\]\n\nwith \\(\\theta=\\frac{\\pi}{4}\\), since \\(\\cos(\\pi/4)=\\frac{\\sqrt{2}}{2}\\):\n\n\\[\n\\cos\\left(\\frac{\\pi}{8}\\right)\n=\\sqrt{\\frac{1+\\frac{\\sqrt{2}}{2}}{2}}\n=\\sqrt{\\frac{2+\\sqrt{2}}{4}}\n=\\frac{\\sqrt{2+\\sqrt{2}}}{2}.\n\\]",
+    "stance_label": null
+   },
+   {
+    "agent_id": "s5",
+    "slot": 5,
+    "persona": "mistral",
+    "answer": "Yes, \\(\\cos(\\pi/8) = \\dfrac{\\sqrt{2+\\sqrt{2}}}{2}\\).\n\nThis follows from the half-angle formula:\n\n\\[\n\\cos\\left(\\frac{\\theta}{2}\\right) = \\sqrt{\\frac{1+\\cos\\theta}{2}}\n\\]\n\nTaking \\(\\theta = \\pi/4\\), we have \\(\\cos(\\pi/4) = \\frac{\\sqrt{2}}{2}\\), so:\n\n\\[\n\\cos\\left(\\frac{\\pi}{8}\\right)\n= \\sqrt{\\frac{1+\\frac{\\sqrt{2}}{2}}{2}}\n= \\sqrt{\\frac{2+\\sqrt{2}}{4}}\n= \\frac{\\sqrt{2+\\sqrt{2}}}{2}.\n\\]\n\nSo yes, the equality is correct.",
+    "stance_label": null
+   },
+   {
+    "agent_id": "s6",
+    "slot": 6,
+    "persona": "deepseek",
+    "answer": "Yes.  \n\n\\[\n\\cos\\left(\\frac{\\pi}{8}\\right)=\\frac{\\sqrt{2+\\sqrt{2}}}{2}\n\\]\n\nThis follows from the half-angle identity:\n\n\\[\n\\cos\\left(\\frac{\\theta}{2}\\right)=\\sqrt{\\frac{1+\\cos\\theta}{2}}\n\\]\n\nwith \\(\\theta=\\frac{\\pi}{4}\\), since \\(\\cos(\\pi/4)=\\frac{\\sqrt2}{2}\\). Then\n\n\\[\n\\cos\\left(\\frac{\\pi}{8}\\right)\n=\\sqrt{\\frac{1+\\frac{\\sqrt2}{2}}{2}}\n=\\sqrt{\\frac{2+\\sqrt2}{4}}\n=\\frac{\\sqrt{2+\\sqrt2}}{2}.\n\\]\n\nSo the equality is correct.",
+    "stance_label": null
+   },
+   {
+    "agent_id": "s7",
+    "slot": 7,
+    "persona": "grok",
+    "answer": "Yes — that’s correct.\n\n\\[\n\\cos\\left(\\frac{\\pi}{8}\\right)=\\frac{\\sqrt{2+\\sqrt{2}}}{2}\n\\]\n\nThis follows from the half-angle identity:\n\n\\[\n\\cos\\left(\\frac{\\theta}{2}\\right)=\\sqrt{\\frac{1+\\cos\\theta}{2}}\n\\]\n\nTaking \\(\\theta=\\frac{\\pi}{4}\\), so \\(\\cos\\theta=\\frac{\\sqrt2}{2}\\):\n\n\\[\n\\cos\\left(\\frac{\\pi}{8}\\right)\n=\\sqrt{\\frac{1+\\frac{\\sqrt2}{2}}{2}}\n=\\sqrt{\\frac{2+\\sqrt2}{4}}\n=\\frac{\\sqrt{2+\\sqrt2}}{2}.\n\\]\n\nSo yes, \\(\\cos(\\pi/8)=\\dfrac{\\sqrt{2+\\sqrt{2}}}{2}\\).",
+    "stance_label": null
+   }
+  ],
+  "voting_ids": [
+   "s0",
+   "s1",
+   "s2",
+   "s3",
+   "s4",
+   "s5",
+   "s6",
+   "s7"
+  ]
+ }
+]

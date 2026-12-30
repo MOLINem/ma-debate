@@ -1,0 +1,15 @@
+{
+ "qid": "mmlupro:control:10445",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "Mergesort works by splitting a list of n numbers in half, sorting each half recursively, and merging the two halves. Which of the following data structures will allow mergesort to work in O(n log n) time?\nI. A singly linked list\nII. A doubly linked list\nIII. An array",
+ "choices": [
+  "nan",
+  "III only",
+  "I and II only",
+  "I, II, and III"
+ ],
+ "gold": "D",
+ "surface_domain": "computer science",
+ "rendered_prompt": "Mergesort works by splitting a list of n numbers in half, sorting each half recursively, and merging the two halves. Which of the following data structures will allow mergesort to work in O(n log n) time?\nI. A singly linked list\nII. A doubly linked list\nIII. An array\n\n选项：\nA. nan\nB. III only\nC. I and II only\nD. I, II, and III\n\n只回答选项字母，不要输出选项内容。"
+}

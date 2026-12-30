@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "mmlupro:control:3120",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "J",
+    "stance_label": "J"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "J",
+    "stance_label": "J"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "J",
+    "stance_label": "J"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "J",
+    "stance_label": "J"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "mmlupro:control:3120",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：J\n\nDDWw × ddww：后代全为 Dd（高），Ww 与 ww 各占 1/2，故为 1 高紫 : 1 高白。",
+    "stance_label": "J"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：J\n\nDDWw × ddww：子代高/矮比为 Dd 全为高；花色 Ww×ww 得 1 紫:1 白。故为 1 高紫:1 高白。",
+    "stance_label": "J"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：J\n\nDDWw × ddww：后代全为Dd（高）。Ww×ww → 1/2 Ww（紫）、1/2 ww（白），故高紫:高白=1:1。",
+    "stance_label": "J"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：J\n理由：DDWw × ddww，后代高矮全为 Dd（高）；花色 Ww×ww 得 1 紫:1 白，故表型为 1 高紫:1 高白。",
+    "stance_label": "J"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

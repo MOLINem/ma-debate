@@ -1,0 +1,10 @@
+{
+ "qid": "math500:calib:160",
+ "source": "math500",
+ "answer_type": "numeric",
+ "question": "The product of two consecutive positive even integers is 288. What is the greater of the two integers?",
+ "choices": null,
+ "gold": "18",
+ "surface_domain": "number_theory",
+ "rendered_prompt": "The product of two consecutive positive even integers is 288. What is the greater of the two integers?"
+}

@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:mao_zedong_thought:17",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "毛泽东思想开始形成是在____",
+ "choices": [
+  "国民革命时期",
+  "土地革命战争时期",
+  "解放战争时期",
+  "抗日战争时期"
+ ],
+ "gold": "B",
+ "surface_domain": "mao_zedong_thought",
+ "rendered_prompt": "毛泽东思想开始形成是在____\n\n选项：\nA. 国民革命时期\nB. 土地革命战争时期\nC. 解放战争时期\nD. 抗日战争时期\n\n只回答选项字母，不要输出选项内容。"
+}

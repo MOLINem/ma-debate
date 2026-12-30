@@ -1,0 +1,15 @@
+{
+ "qid": "mmlupro:control:11624",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "Choose an appropriate driving chain for a 7 hp motor shaft which runs at 500 rpm and has to drive an engine at 300 rpm. The center distance is approximately 30 in. and the number of teeth on the driving and the driven sprockets are 20 and 30, respectively.",
+ "choices": [
+  "Double-strand no. 50 chain",
+  "Triple-strand no. 50 chain",
+  "Triple-strand no. 60 chain",
+  "Single-strand no. 50 chain"
+ ],
+ "gold": "B",
+ "surface_domain": "engineering",
+ "rendered_prompt": "Choose an appropriate driving chain for a 7 hp motor shaft which runs at 500 rpm and has to drive an engine at 300 rpm. The center distance is approximately 30 in. and the number of teeth on the driving and the driven sprockets are 20 and 30, respectively.\n\n选项：\nA. Double-strand no. 50 chain\nB. Triple-strand no. 50 chain\nC. Triple-strand no. 60 chain\nD. Single-strand no. 50 chain\n\n只回答选项字母，不要输出选项内容。"
+}

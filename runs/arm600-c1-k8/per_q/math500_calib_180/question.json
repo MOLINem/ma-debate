@@ -1,0 +1,10 @@
+{
+ "qid": "math500:calib:180",
+ "source": "math500",
+ "answer_type": "numeric",
+ "question": "How many positive two-digit integers are factors of both 100 and 150?",
+ "choices": null,
+ "gold": "3",
+ "surface_domain": "prealgebra",
+ "rendered_prompt": "How many positive two-digit integers are factors of both 100 and 150?"
+}

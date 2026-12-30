@@ -1,0 +1,23 @@
+{
+ "qid": "theoremqa:test:799",
+ "arm": "c2",
+ "answer_type": "numeric",
+ "final_answer": "0",
+ "correct": true,
+ "reason": "numeric|exact",
+ "tie": false,
+ "tie_type": null,
+ "calls_n": 8,
+ "wtok": 2395.0,
+ "budget_k": 8,
+ "B": 3520.0,
+ "rel_gap": 0.3196022727272727,
+ "equal_cost_quality": "reference",
+ "first_round_agreement": false,
+ "rounds_n": 2,
+ "over_budget": false,
+ "ref_wtok": 3520.0,
+ "n_samples": 8,
+ "cost_usd_total": 0.00033530000000000007,
+ "ts": "2026-12-28T14:19:50Z"
+}

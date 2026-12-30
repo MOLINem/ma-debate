@@ -1,0 +1,10 @@
+{
+ "qid": "math500:holdout:334",
+ "source": "math500",
+ "answer_type": "numeric",
+ "question": "If $a+b=8$, $b+c=-3$, and $a+c= -5$, what is the value of the product $abc$?",
+ "choices": null,
+ "gold": "-120",
+ "surface_domain": "algebra",
+ "rendered_prompt": "If $a+b=8$, $b+c=-3$, and $a+c= -5$, what is the value of the product $abc$?"
+}

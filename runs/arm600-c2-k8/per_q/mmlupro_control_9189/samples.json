@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:9189",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：J\n\n理由：电子静能约0.511 MeV，产生一对正负电子至少需要2×0.511 MeV≈1.022 MeV=1.022×10^6 eV，对应选项J。",
+  "extracted": "J",
+  "extract": "answer_line",
+  "wtok": 339.0
+ },
+ {
+  "qid": "mmlupro:control:9189",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：J\n\n理由：电子静质量约 0.511 MeV/c²，产生一对正负电子需至少 2×0.511 MeV ≈ 1.022 MeV = 1.022×10⁶ eV，对应选项 J。",
+  "extracted": "J",
+  "extract": "answer_line",
+  "wtok": 351.0
+ },
+ {
+  "qid": "mmlupro:control:9189",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：J\n\n理由：电子静质量约9.109×10^-31 kg，对应静能约8.188×10^-14 J≈5.11×10^5 eV；产生正负电子对至少需两倍，即约1.022×10^6 eV，故选J。",
+  "extracted": "J",
+  "extract": "answer_line",
+  "wtok": 375.0
+ },
+ {
+  "qid": "mmlupro:control:9189",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：J\n\n理由：电子静质量能 m_e c² ≈ 0.5110 MeV，产生一对正负电子至少需 2m_e c² ≈ 1.022 MeV = 1.022 × 10^6 eV，对应选项 J。",
+  "extracted": "J",
+  "extract": "answer_line",
+  "wtok": 359.0
+ },
+ {
+  "qid": "mmlupro:control:9189",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "J",
+  "extracted": "J",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:9189",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "J",
+  "extracted": "J",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:9189",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "J",
+  "extracted": "J",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:9189",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "J",
+  "extracted": "J",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:6967",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：C\n\n理由：对墨西哥商品的外部需求下降，会减少外汇市场上用外币兑换比索的需求，使比索需求曲线左移。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 254.0
+ },
+ {
+  "qid": "mmlupro:control:6967",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：C\n理由：国际对墨西哥纺织品需求下降，会减少外汇市场上对墨西哥比索的需求，使比索需求曲线左移；其余选项均使比索需求增加或不变。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 274.0
+ },
+ {
+  "qid": "mmlupro:control:6967",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：C\n\n理由：对墨西哥商品的外国需求下降，会减少外国人为购买墨西哥商品而兑换比索的需求，使比索需求曲线左移。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 260.0
+ },
+ {
+  "qid": "mmlupro:control:6967",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：C\n\n理由：对墨西哥纺织品国际需求下降，会减少外国对墨西哥出口品的需求，从而减少对墨西哥比索的需求，使需求曲线左移。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 262.0
+ },
+ {
+  "qid": "mmlupro:control:6967",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:6967",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:6967",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:6967",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

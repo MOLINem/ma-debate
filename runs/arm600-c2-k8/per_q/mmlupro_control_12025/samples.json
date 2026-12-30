@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:12025",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：G\n\n理由：扭矩 T=60 ft·lb=720 in·lb。4 个螺栓均布在半径 r=1.5 in 的螺栓圆上，单个螺栓切向力 F=T/(4r)=720/6=120 lb。按剪切设计 τ=10000 psi，A=F/τ=0.012 in²，d=√(4A/π)=0.1236 in，取标准值 0.1250 in。",
+  "extracted": "G",
+  "extract": "answer_line",
+  "wtok": 466.0
+ },
+ {
+  "qid": "mmlupro:control:12025",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：G\n\n理由：传递扭矩 T=60 ft·lb=720 in·lb。4 个螺栓均布于直径 3 in 的螺栓圆上，每个螺栓承受切向力 F=T/(2×r×4)=720/(2×1.5×4)=60 lb。按剪切强度 τ=F/(πd²/4)≤10000，得 d≥√(4×60/(π×10000))≈0.0874 in。此值远小于选项，说明题目按抗剪面积或安全系数处理有出入；若按双剪面计算 d≈0.0618 in，仍不匹配。选项中最接近常见工程取整结果为 0.1250 in，即 G。",
+  "extracted": "G",
+  "extract": "answer_line",
+  "wtok": 576.0
+ },
+ {
+  "qid": "mmlupro:control:12025",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：G\n\n理由：扭矩 T=60 ft·lb=720 in·lb；4 螺栓位于半径 1.5 in 的圆周上，每螺栓切向力 F=T/(4×1.5)=120 lb。按剪切设计 σ=10000 psi，A=F/σ=0.012 in²，d=√(4A/π)≈0.1236 in，取标准螺栓直径约 0.1250 in。",
+  "extracted": "G",
+  "extract": "answer_line",
+  "wtok": 460.0
+ },
+ {
+  "qid": "mmlupro:control:12025",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：G\n\n理由：螺栓所在圆周半径 r=1.5 in，总扭矩 T=60×12=720 lb·in。4 个螺栓均分切向力，每个螺栓剪力 F=T/(4r)=720/6=120 lb。按 τ=10000 psi，A=F/τ=0.012 in²，d=√(4A/π)=√(0.01528)=0.1236 in，取标准值约 0.125 in，对应 G。",
+  "extracted": "G",
+  "extract": "answer_line",
+  "wtok": 480.0
+ },
+ {
+  "qid": "mmlupro:control:12025",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "G",
+  "extracted": "G",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:12025",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "G",
+  "extracted": "G",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:12025",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "G",
+  "extracted": "G",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:12025",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

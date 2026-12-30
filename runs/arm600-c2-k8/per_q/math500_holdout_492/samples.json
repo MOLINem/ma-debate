@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "math500:holdout:492",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：\\(y=-2x\\)\n\n理由：投影为零意味着 \\(\\mathbf v\\) 与 \\((2,1)\\) 正交，即 \\(2x+y=0\\)，所以 \\(y=-2x\\)。",
+  "extracted": "\\(y=-2x\\)",
+  "extract": "answer_line",
+  "wtok": 239.0
+ },
+ {
+  "qid": "math500:holdout:492",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：\\(y=-2x\\)\n\n理由：投影为零表示 \\(\\mathbf v\\) 与 \\((2,1)\\) 正交，即 \\(2x+y=0\\)，所以 \\(y=-2x\\)。",
+  "extracted": "\\(y=-2x\\)",
+  "extract": "answer_line",
+  "wtok": 239.0
+ },
+ {
+  "qid": "math500:holdout:492",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：y = -2x\n\n理由：投影为零说明 \\(\\mathbf v\\) 与 \\(\\begin{pmatrix}2\\\\1\\end{pmatrix}\\) 垂直。设 \\(\\mathbf v=(x,y)\\)，则 \\(2x+y=0\\)，即 \\(y=-2x\\)。",
+  "extracted": "y = -2x",
+  "extract": "answer_line",
+  "wtok": 267.0
+ },
+ {
+  "qid": "math500:holdout:492",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：y = -2x\n\n理由：投影为零说明 \\(\\mathbf v\\) 与 \\((2,1)\\) 垂直，故 \\(2x+y=0\\)，即 \\(y=-2x\\)。",
+  "extracted": "y = -2x",
+  "extract": "answer_line",
+  "wtok": 239.0
+ },
+ {
+  "qid": "math500:holdout:492",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "Alright, let's go through this step by step.\n\nWe want all vectors \\(\\mathbf{v} = \\begin{pmatrix} x \\\\ y \\end{pmatrix}\\) such that\n\n\\[\n\\operatorname{proj}_{\\begin{pmatrix} 2 \\\\ 1 \\end{pmatrix}} \\mathbf{v} = \\begin{pmatrix} 0 \\\\ 0 \\end{pmatrix}.\n\\]\n\n---\n\n**Step 1: Recall projection formula**\n\nThe projection of \\(\\mathbf{v}\\) onto \\(\\mathbf{u}\\) is:\n\n\\[\n\\operatorname{proj}_{\\mathbf{u}} \\mathbf{v} = \\frac{\\mathbf{v} \\cdot \\mathbf{u}}{\\mathbf{u} \\cdot \\mathbf{u}} \\mathbf{u}.\n\\]\n\nHere \\(\\mathbf{u} = \\begin{pmatrix} 2 \\\\ 1 \\end{pmatrix}\\).\n\n---\n\n**Step 2: Set the projection to zero**\n\nFor the projection to be the zero vector, we need:\n\n\\[\n\\frac{\\mathbf{v} \\cdot \\mathbf{u}}{\\mathbf{u} \\cdot \\mathbf{u}} = 0.\n\\]\n\nSince \\(\\mathbf{u} \\cdot \\mathbf{u} = 2^2 + 1^2 = 5 \\neq 0\\), the condition reduces to:\n\n\\[\n\\mathbf{v} \\cdot \\mathbf{u} = 0.\n\\]\n\n---\n\n**Step 3: Write the dot product equation**\n\n\\[\n\\mathbf{v} \\cdot \\mathbf{u} = 2x + 1y = 0.\n\\]\n\nSo:\n\n\\[\n2x + y = 0.\n\\]\n\n---\n\n**Step 4: Interpret as a line in \\(xy\\)-plane**\n\nThe equation \\(2x + y = 0\\) can be rewritten as:\n\n\\[\ny = -2x.\n\\]\n\nThis is a line through the origin with slope \\(-2\\) and \\(y\\)-intercept \\(0\\).\n\n---\n\n**Step 5: Final answer**\n\nThe equation in the required form is:\n\n\\[\n\\boxed{y = -2x}\n\\]",
+  "extracted": "y = -2x",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:holdout:492",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "Alright, let's go step-by-step.\n\nWe are given:\n\n\\[\n\\operatorname{proj}_{\\begin{pmatrix} 2 \\\\ 1 \\end{pmatrix}} \\mathbf{v} = \\begin{pmatrix} 0 \\\\ 0 \\end{pmatrix}\n\\]\n\n---\n\n### Step 1 – Recall the projection formula\nThe projection of a vector \\(\\mathbf{v}\\) onto a vector \\(\\mathbf{u}\\) is\n\n\\[\n\\operatorname{proj}_{\\mathbf{u}} \\mathbf{v} = \\frac{\\mathbf{v} \\cdot \\mathbf{u}}{\\mathbf{u} \\cdot \\mathbf{u}} \\mathbf{u}\n\\]\n\nHere, \\(\\mathbf{u} = \\begin{pmatrix} 2 \\\\ 1 \\end{pmatrix}\\).\n\n---\n\n### Step 2 – Condition for zero projection\nWe want:\n\n\\[\n\\frac{\\mathbf{v} \\cdot \\mathbf{u}}{\\mathbf{u} \\cdot \\mathbf{u}} \\mathbf{u} = \\begin{pmatrix} 0 \\\\ 0 \\end{pmatrix}\n\\]\n\nSince \\(\\mathbf{u} \\neq \\mathbf{0}\\), it must be that:\n\n\\[\n\\mathbf{v} \\cdot \\mathbf{u} = 0\n\\]\n\n---\n\n### Step 3 – Dot product equation\nLet \\(\\mathbf{v} = \\begin{pmatrix} x \\\\ y \\end{pmatrix}\\). Then:\n\n\\[\n\\mathbf{v} \\cdot \\mathbf{u} = 2x + 1y = 0\n\\]\n\nSo the condition is:\n\n\\[\n2x + y = 0\n\\]\n\n---\n\n### Step 4 – Equation of the line\nThe set of such \\(\\mathbf{v}\\) lies on the line \\(2x + y = 0\\). In slope-intercept form:\n\n\\[\ny = -2x\n\\]\n\nHere \\(m = -2, b = 0\\).\n\n---\n\n\\[\n\\boxed{y = -2x}\n\\]",
+  "extracted": "y = -2x",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:holdout:492",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "Let’s go step-by-step.\n\nWe are given:\n\n\\[\n\\operatorname{proj}_{\\begin{pmatrix} 2 \\\\ 1 \\end{pmatrix}} \\mathbf{v} = \\begin{pmatrix} 0 \\\\ 0 \\end{pmatrix}.\n\\]\n\n---\n\n### Step 1: Recall the projection formula\nThe projection of vector \\(\\mathbf{v}\\) onto vector \\(\\mathbf{u}\\) is:\n\n\\[\n\\operatorname{proj}_{\\mathbf{u}} \\mathbf{v} = \\frac{\\mathbf{v} \\cdot \\mathbf{u}}{\\mathbf{u} \\cdot \\mathbf{u}} \\mathbf{u}.\n\\]\n\nWe are told this projection is the zero vector.\n\n---\n\n### Step 2: Interpret what that means\nThe projection is zero if and only if \\(\\mathbf{v} \\cdot \\mathbf{u} = 0\\). That means \\(\\mathbf{v}\\) is orthogonal to \\(\\mathbf{u}\\).\n\nHere \\(\\mathbf{u} = \\begin{pmatrix} 2 \\\\ 1 \\end{pmatrix}\\).\n\nSo the condition is:\n\n\\[\n\\mathbf{v} \\cdot \\begin{pmatrix} 2 \\\\ 1 \\end{pmatrix} = 0.\n\\]\n\n---\n\n### Step 3: Write in coordinates\nLet \\(\\mathbf{v} = \\begin{pmatrix} x \\\\ y \\end{pmatrix}\\).\n\nThen the dot product condition is:\n\n\\[\n2x + 1y = 0.\n\\]\n\nThat is:\n\n\\[\n2x + y = 0.\n\\]\n\n---\n\n### Step 4: Solve for \\(y\\)\n\\[\ny = -2x.\n\\]\n\nThis is a line through the origin with slope \\(-2\\) and intercept \\(0\\).\n\n---\n\n### Step 5: Final answer in required form\n\\[\n\\boxed{y = -2x}\n\\]",
+  "extracted": "y = -2x",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:holdout:492",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "Alright, let's go step-by-step.\n\nWe’re tasked with finding the set of vectors \\(\\mathbf{v} = \\begin{pmatrix} x \\\\ y \\end{pmatrix}\\) such that the projection of \\(\\mathbf{v}\\) onto \\(\\begin{pmatrix} 2 \\\\ 1 \\end{pmatrix}\\) is the zero vector.\n\n---\n\n### Step 1: Recall the projection formula\n\nThe projection of \\(\\mathbf{v}\\) onto \\(\\mathbf{u}\\) is given by:\n\n\\[\n\\text{proj}_{\\mathbf{u}} \\mathbf{v} = \\frac{\\mathbf{v} \\cdot \\mathbf{u}}{\\mathbf{u} \\cdot \\mathbf{u}} \\mathbf{u}\n\\]\n\nHere:\n\\[\n\\mathbf{u} = \\begin{pmatrix} 2 \\\\ 1 \\end{pmatrix},\\quad \\mathbf{v} = \\begin{pmatrix} x \\\\ y \\end{pmatrix}.\n\\]\n\n---\n\n### Step 2: Condition for zero projection\n\nIf the projection is zero vector, we must have:\n\\[\n\\frac{\\mathbf{v} \\cdot \\mathbf{u}}{\\mathbf{u} \\cdot \\mathbf{u}} = 0\n\\]\nSince \\(\\mathbf{u} \\cdot \\mathbf{u} \\neq 0\\), this means:\n\n\\[\n\\mathbf{v} \\cdot \\mathbf{u} = 0.\n\\]\n\n---\n\n### Step 3: Compute the dot product\n\n\\[\n\\mathbf{v} \\cdot \\mathbf{u} = 2x + 1y = 2x + y.\n\\]\n\nSo the condition is:\n\\[\n2x + y = 0.\n\\]\n\n---\n\n### Step 4: Interpret in terms of a line\n\nThe set of all \\((x, y)\\) satisfying \\(2x + y = 0\\) is:\n\n\\[\ny = -2x.\n\\]\n\nThat is a line through the origin with slope \\(-2\\) and \\(y\\)-intercept \\(0\\).\n\n---\n\n### Step 5: Final answer in the required form\n\nThe equation is:\n\n\\[\n\\boxed{y = -2x}\n\\]",
+  "extracted": "y = -2x",
+  "extract": "boxed",
+  "wtok": 0.0
+ }
+]

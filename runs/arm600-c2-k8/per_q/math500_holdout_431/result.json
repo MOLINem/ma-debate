@@ -1,0 +1,23 @@
+{
+ "qid": "math500:holdout:431",
+ "arm": "c2",
+ "answer_type": "symbolic",
+ "final_answer": "\\(\\left[\\dfrac{\\pi^2}{8},\\ \\dfrac{5\\pi^2}{4}\\right]\\)",
+ "correct": null,
+ "reason": "symbolic|symbolic_parse_fail",
+ "tie": false,
+ "tie_type": null,
+ "calls_n": 8,
+ "wtok": 9343.0,
+ "budget_k": 8,
+ "B": 3520.0,
+ "rel_gap": 1.6542613636363637,
+ "equal_cost_quality": "reference",
+ "first_round_agreement": false,
+ "rounds_n": 2,
+ "over_budget": true,
+ "ref_wtok": 3520.0,
+ "n_samples": 8,
+ "cost_usd_total": 0.00130802,
+ "ts": "2026-12-28T13:26:45Z"
+}

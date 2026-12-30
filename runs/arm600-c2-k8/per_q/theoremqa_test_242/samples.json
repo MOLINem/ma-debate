@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "theoremqa:test:242",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：0  \n理由：H_n 是 G_n 在 [0,1] 上的反函数，但题中 M_n={H_n(s)}^{Z_n} 的指数是 Z_n；通常鞅是 G_n(s)^{Z_n} 或 H_n(s) 形式，需核对条件期望。该构造一般不对，且 H_n 未必在全区间存在反函数。",
+  "extracted": "0",
+  "extract": "answer_line",
+  "wtok": 359.0
+ },
+ {
+  "qid": "theoremqa:test:242",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：1  \n理由：给定第n代信息，\\(G_n(H_n(s))=s\\)，且后代生成函数复合满足\\(G_{n+1}=G_n\\circ G_1\\)。于是\\(E[H_n(s)^{Z_{n+1}}\\mid Z_n]=H_n(s)^{Z_n}G_1(H_n(s))=H_{n+1}(s)^{Z_n}\\)，非负可积，故为鞅。",
+  "extracted": "1",
+  "extract": "answer_line",
+  "wtok": 379.0
+ },
+ {
+  "qid": "theoremqa:test:242",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：0\n\n理由：\\(M_n=H_n(s)^{Z_n}\\) 一般不是关于 \\(Z_n\\) 的鞅。鞅性要求条件期望满足 \\(E[M_{n+1}\\mid \\mathcal F_n]=M_n\\)，而 \\(H_n\\) 与 \\(H_{n+1}\\) 的复合关系给出的是反向或不同参数的变换，不能保证该等式对任意 \\(s\\) 成立；且 \\(Z_n\\) 信息不足以直接推出所需条件期望。",
+  "extracted": "0",
+  "extract": "answer_line",
+  "wtok": 384.0
+ },
+ {
+  "qid": "theoremqa:test:242",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：1\n\n理由：由分支过程性质，给定第 n 代个体数 Z_n，其后代第 m 代大小是 Z_n 个独立同分布副本之和，故条件期望 E[s^{Z_{n+1}} | Z_n] = G_1(s)^{Z_n}，从而 E[H_{n+1}(s)^{Z_{n+1}} | Z_n] = H_n(s)^{Z_n}，即 {H_n(s)^{Z_n}} 是关于 Z 的鞅。",
+  "extracted": "1",
+  "extract": "answer_line",
+  "wtok": 409.0
+ },
+ {
+  "qid": "theoremqa:test:242",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "Let's go step-by-step.\n\nWe have a Galton–Watson branching process:\n\n- \\( Z_0 = 1 \\).\n- \\( G_n(s) \\) is the probability generating function (PGF) of \\( Z_n \\).\n- \\( H_n \\) is the inverse function of \\( G_n \\) on \\([0,1]\\).\n- We consider \\( M_n = \\{H_n(s)\\}^{Z_n} \\) for some fixed \\( s \\in [0,1] \\).\n\nWe want to check if \\( M_n \\) is a martingale with respect to the natural filtration of \\( Z_n \\).\n\n---\n\n### Step 1 – Understanding \\( G_n \\) and \\( H_n \\)\n\nFor a branching process, \\( G_n(s) = \\mathbb{E}[s^{Z_n}] \\).  \nAlso, \\( G_{n+1}(s) = G_n(G_1(s)) \\), due to the branching property.\n\nSince \\( G_n \\) is increasing and continuous on \\([0,1]\\), and \\( G_n(1) = 1 \\), \\( G_n(0) = P(Z_n=0) \\), the inverse \\( H_n \\) exists on the range of \\( G_n \\). However, \\( H_n \\) is only well-defined on \\([G_n(0), 1]\\), but the problem states \"viewed as a function on [0,1]\" — possibly meaning we extend or restrict appropriately. Often in such martingale problems, \\( H_n(s) \\) is defined for \\( s \\in [0,1] \\) as the unique \\( t \\) such that \\( G_n(t) = s \\) if \\( s \\ge G_n(0) \\), and 0 otherwise.\n\n---\n\n### Step 2 – Martingale property check\n\nWe want \\( \\mathbb{E}[M_{n+1} \\mid \\mathcal{F}_n] = M_n \\).\n\nWe have \\( M_n = H_n(s)^{Z_n} \\).\n\nCondition on \\( Z_n \\). Given \\( Z_n = k \\), \\( Z_{n+1} \\) is sum of \\( k \\) i.i.d. copies of \\( Z_1 \\). So:\n\n\\[\n\\mathbb{E}[M_{n+1} \\mid Z_n = k] = \\mathbb{E}[ H_{n+1}(s)^{Z_{n+1}} \\mid Z_n = k] \n= \\left( \\mathbb{E}[ H_{n+1}(s)^{Z_1} ] \\right)^k.\n\\]\n\nBut \\( \\mathbb{E}[ t^{Z_1} ] = G_1(t) \\).  \nSo:\n\n\\[\n\\mathbb{E}[ H_{n+1}(s)^{Z_1} ] = G_1(H_{n+1}(s)).\n\\]\n\n---\n\n### Step 3 – Relating \\( H_{n+1} \\) and \\( H_n \\)\n\nWe know \\( G_{n+1} = G_n \\circ G_1 \\).  \nIf \\( G_{n+1}(u) = s \\), then \\( G_n(G_1(u)) = s \\), so \\( G_1(u) = H_n(s) \\), meaning \\( u = H_1(H_n(s)) \\).\n\nThus \\( H_{n+1}(s) = H_1(H_n(s)) \\).\n\nBut for \\( H_1 \\) (inverse of \\( G_1 \\)), we have \\( G_1(H_1(x)) = x \\).\n\nSo:\n\n\\[\nG_1(H_{n+1}(s)) = G_1(H_1(H_n(s))) = H_n(s).\n\\]\n\n---\n\n### Step 4 – Continuing the expectation\n\nGiven \\( Z_n = k \\):\n\n\\[\n\\mathbb{E}[M_{n+1} \\mid Z_n = k] = (H_n(s))^k = M_n.\n\\]\n\nSince this holds for each \\( k \\), we have:\n\n\\[\n\\mathbb{E}[M_{n+1} \\mid \\mathcal{F}_n] = M_n.\n\\]\n\nSo it looks like a martingale.\n\n---\n\n### Step 5 – Possible caveat\n\nCheck integrability: \\( 0 \\le H_n(s) \\le 1 \\) for \\( s \\in [0,1] \\), so \\( M_n \\in [0,1] \\), bounded, hence integrable. Good.\n\nAlso need \\( M_n \\) to be \\( \\mathcal{F}_n \\)-measurable — yes, since it's a function of \\( Z_n \\).\n\nThus \\( M_n \\) is indeed a martingale.\n\n---\n\n**Final answer:**  \n\\[\n\\boxed{1}\n\\]",
+  "extracted": "1",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:242",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "Alright, let's go step-by-step.\n\nFirst, we have a branching process:\n\n- \\( Z_0 = 1 \\)\n- \\( Z_n \\) is the size of the \\(n\\)-th generation.\n- \\( G_n(s) \\) is the probability generating function of \\( Z_n \\).\n- We define \\( H_n \\) as the inverse function of \\( G_n \\) on \\([0,1]\\).\n- The proposed martingale is \\( M_n = \\{H_n(s)\\}^{Z_n} \\), for a fixed \\(s\\).\n\n---\n\n### Step 1 – Understanding the setup\nThe pgf \\( G_n(s) = \\mathbb{E}[s^{Z_n}] \\).\n\n\\(H_n\\) is the inverse of \\(G_n\\) as a function on \\([0,1]\\). That means:\n\\[\nG_n(H_n(s)) = s\n\\]\nfor \\(s \\in [0,1]\\).\n\nAlso, the branching property tells us:\n\\[\nG_{n+1}(s) = G_n(G_1(s)) = G_1(G_n(s))\n\\]\n(commutativity holds for iterates in this setting).\n\nFrom this, \\(H_{n+1}(s) = H_1(H_n(s))\\) or equivalently \\(H_n(H_1(s))\\), depending on composition order. Let's check:\n\nSince \\(G_{n+1} = G_n \\circ G_1\\), then\n\\[\nH_{n+1} = (G_n \\circ G_1)^{-1} = G_1^{-1} \\circ G_n^{-1} = H_1 \\circ H_n\n\\]\nSo \\(H_{n+1}(s) = H_1(H_n(s))\\).\n\n---\n\n### Step 2 – Martingale property check\nWe need \\(\\mathbb{E}[M_{n+1} \\mid Z_0,\\dots,Z_n] = M_n\\).\n\nGiven \\(Z_n\\), the next generation \\(Z_{n+1}\\) is sum of \\(Z_n\\) i.i.d. offspring variables with pgf \\(G_1\\). So:\n\\[\n\\mathbb{E}[s^{Z_{n+1}} \\mid Z_n] = [G_1(s)]^{Z_n}.\n\\]\n\nOur \\(M_{n+1} = [H_{n+1}(s)]^{Z_{n+1}} = [H_1(H_n(s))]^{Z_{n+1}}\\).\n\nTake conditional expectation:\n\\[\n\\mathbb{E}[M_{n+1} \\mid Z_n] = \\mathbb{E}\\left( [H_1(H_n(s))]^{Z_{n+1}} \\mid Z_n \\right)\n= [G_1(H_1(H_n(s)))]^{Z_n}.\n\\]\nBut \\(G_1(H_1(x)) = x\\) since \\(H_1\\) is inverse of \\(G_1\\).\n\nSo \\(G_1(H_1(H_n(s))) = H_n(s)\\).\n\nThus:\n\\[\n\\mathbb{E}[M_{n+1} \\mid Z_n] = [H_n(s)]^{Z_n} = M_n.\n\\]\n\nSo it **is** a martingale.\n\n---\n\n### Step 3 – Possible catch\nWe must ensure \\(H_n(s)\\) is well-defined. \\(G_n\\) is strictly increasing on \\([0,1]\\) if \\(\\text{Var}(Z_1) > 0\\) and not degenerate. For \\(s \\in [0,1)\\), \\(G_n(s) < 1\\) unless \\(s=1\\) or the process is trivial. So inverse exists on \\([0,1]\\) except possibly at \\(s=1\\) where \\(H_n(1)=1\\). The formula works there trivially. So no problem.\n\nAlso \\(M_n\\) is nonnegative and bounded for \\(s\\in[0,1]\\), so no integrability issue.\n\n---\n\nThus the answer is:\n\n\\[\n\\boxed{1}\n\\]",
+  "extracted": "1",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:242",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "Let's go through it step by step.\n\nWe have a Galton–Watson branching process with \\( Z_0 = 1 \\), and \\( G_n(s) \\) is the probability generating function (PGF) of \\( Z_n \\). The sequence of PGFs satisfies:\n\n\\[\nG_{n+1}(s) = G_n(G_1(s)) = G_1(G_n(s)).\n\\]\n\nAlso, \\( H_n \\) is the inverse function of \\( G_n \\) on \\([0,1]\\).\n\nWe are told:\n\n\\[\nM_n = \\{H_n(s)\\}^{Z_n}.\n\\]\n\nWe want to know if \\( M_n \\) is a martingale with respect to the filtration generated by \\( Z_0, Z_1, \\dots, Z_n \\).\n\n---\n\n**Step 1 – Understanding \\( H_n \\)**\n\nSince \\(G_n\\) is a PGF of a branching process, for \\(s \\in [0,1]\\) it is strictly increasing unless the process is degenerate (but here \\(\\mathrm{Var}(Z_1) > 0\\), so non-degenerate). Thus \\(H_n\\) is well-defined on \\([0,1]\\).\n\n---\n\n**Step 2 – Conditional expectation**\n\nWe need \\(E[M_{n+1} \\mid Z_0, \\dots, Z_n] = M_n\\).\n\nGiven \\(Z_n\\), \\(Z_{n+1}\\) is the sum of \\(Z_n\\) i.i.d. offspring variables with PGF \\(G_1\\). So:\n\n\\[\nE\\big[ t^{Z_{n+1}} \\mid Z_n \\big] = (G_1(t))^{Z_n}.\n\\]\n\nTherefore:\n\n\\[\nE[M_{n+1} \\mid Z_n] = E\\big[ \\{H_{n+1}(s)\\}^{Z_{n+1}} \\mid Z_n \\big]\n= \\big( G_1(H_{n+1}(s)) \\big)^{Z_n}.\n\\]\n\n---\n\n**Step 3 – Relating \\(G_1\\) and \\(H_{n+1}\\)**\n\nRecall \\(G_{n+1}(s) = G_n(G_1(s)) = G_1(G_n(s))\\).\n\nIf \\(G_{n+1}(s) = t\\), then \\(s = H_{n+1}(t)\\). So \\(G_1(G_n(H_{n+1}(t))) = t\\).\n\nThus \\(G_n(H_{n+1}(t)) = H_1(t)\\).\n\nBut we want \\(G_1(H_{n+1}(s))\\).\n\nSince \\(G_{n+1} = G_1 \\circ G_n\\), then \\(H_{n+1} = H_n \\circ H_1\\).\n\nSo:\n\n\\[\nG_1(H_{n+1}(s)) = G_1(H_n(H_1(s))).\n\\]\n\nIs that \\(H_n(s)\\)? Let's check: We need \\(G_1(H_{n+1}(s)) = H_n(s)\\) for martingale property.\n\nFrom \\(G_{n+1}(H_{n+1}(s)) = s\\):\n\n\\(G_1(G_n(H_{n+1}(s))) = s\\). Let \\(u = G_n(H_{n+1}(s))\\), then \\(G_1(u) = s\\), so \\(u = H_1(s)\\). So \\(G_n(H_{n+1}(s)) = H_1(s)\\).\n\nApply \\(H_n\\) to both sides: \\(H_{n+1}(s) = H_n(H_1(s))\\).\n\nNow \\(G_1(H_{n+1}(s)) = G_1(H_n(H_1(s)))\\). But \\(G_1\\) and \\(H_n\\) don’t commute in general. So it's not necessarily equal to \\(H_n(s)\\). Instead:\n\nIf we apply \\(G_n\\) to both sides of \\(G_1(H_{n+1}(s)) = ?\\), we can't directly simplify because of composition order.\n\nLet’s test: \\(G_n(G_1(H_{n+1}(s))) = G_{n+1}(H_{n+1}(s)) = s\\).  \nSo \\(G_1(H_{n+1}(s))\\) is the value \\(x\\) such that \\(G_n(x) = s\\), i.e., \\(x = H_n(s)\\).\n\nYes! That works:  \n\\(G_n( G_1(H_{n+1}(s)) ) = s\\) ⇒ \\(G_1(H_{n+1}(s)) = H_n(s)\\).\n\n---\n\n**Step 4 – Conclusion for martingale property**\n\nSo:\n\n\\[\nE[M_{n+1} \\mid Z_n] = (H_n(s))^{Z_n} = M_n.\n\\]\n\nThus \\(M_n\\) is indeed a martingale.\n\n---\n\n**Final answer",
+  "extracted": null,
+  "extract": "no_answer_line",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:242",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "Let's break down the problem.\n\nWe have a Galton-Watson branching process.  \n- \\( Z_0 = 1 \\)  \n- \\( G_n(s) \\) is the probability generating function of \\( Z_n \\).  \n- \\( H_n \\) is the inverse function of \\( G_n \\), viewed on \\([0,1]\\).  \n- Define \\( M_n = \\{H_n(s)\\}^{Z_n} \\).\n\nWe are checking whether \\( M_n \\) is a martingale with respect to the natural filtration of \\( Z_n \\).\n\n---\n\n### Step 1 – Understanding the standard martingale\n\nFor branching processes, it is well known that for a fixed \\( s \\in [0,1) \\):\n\n\\[\nM_n(s) = s^{Z_n} / G_n(s)\n\\]\nis a martingale.\n\nWhy?  \nBecause \\( E[s^{Z_{n+1}} \\mid Z_n] = G_1(s)^{Z_n} \\), and \\( G_{n+1}(s) = G_n(G_1(s)) = G_1(G_n(s)) \\).\n\nSo  \n\\[\nE\\left[ \\frac{s^{Z_{n+1}}}{G_{n+1}(s)} \\mid Z_n \\right]\n= \\frac{G_1(s)^{Z_n}}{G_{n+1}(s)}\n= \\frac{G_1(s)^{Z_n}}{G_n(G_1(s))}\n= \\frac{s^{Z_n}}{G_n(s)}\n\\]\nprovided we pick the right \\( s \\).  \nActually, known result: For any \\( s \\) in \\([0,1]\\), the process  \n\\( M_n(s) = s^{Z_n} / G_n(s) \\) is a martingale. The condition at \\(s=0\\) works via limits.\n\nSo the given expression is different: they use \\( H_n(s) \\) (the inverse of \\( G_n \\)) instead of \\( 1/G_n(s) \\).\n\n---\n\n### Step 2 – Special case \\( H_n(s) \\)\n\nNote \\( H_n(s) \\) satisfies \\( G_n(H_n(s)) = s \\).\n\nThen  \n\\( M_n = H_n(s)^{Z_n} \\).\n\nWe want to see if \\( E[M_{n+1} \\mid Z_0,\\dots,Z_n] = M_n \\).\n\nGiven \\( Z_n \\), \\( Z_{n+1} \\) is sum of \\( Z_n \\) i.i.d. offspring variables with PGF \\( G_1 \\). So  \n\\[\nE\\left[ H_{n+1}(s)^{Z_{n+1}} \\mid Z_n \\right] = \\left( G_1(H_{n+1}(s)) \\right)^{Z_n}.\n\\]\n\n---\n\n### Step 3 – Relationship between \\( H_{n+1} \\) and \\( H_n \\).\n\nWe have \\( G_{n+1} = G_n \\circ G_1 \\).  \nIf \\( y = H_{n+1}(s) \\), then \\( G_n(G_1(y)) = s \\).  \nThat means \\( G_1(y) = H_n(s) \\).\n\nSo \\( G_1(H_{n+1}(s)) = H_n(s) \\).\n\nTherefore:\n\\[\nE\\left[ H_{n+1}(s)^{Z_{n+1}} \\mid Z_n \\right] = \\left( H_n(s) \\right)^{Z_n} = M_n.\n\\]\n\nThat’s exactly the martingale property!\n\n---\n\n### Step 4 – Domain and existence\n\nThey say \\( H_n \\) is inverse on \\([0,1]\\). That requires \\( G_n \\) is strictly increasing (true if variance > 0 and not degenerate, except possibly at 0 or 1). At the endpoints, inverse may be defined by continuity. The formula still works because \\( H_n(1)=1\\) and \\( H_n(0) \\) may be extinction probability. This is fine for martingale definition in extended reals or by continuity.\n\n---\n\n### Step 5 – Conclusion\n\nYes, \\( M_n \\) is indeed a martingale (this is a known fact: \\( H_n(s)^{Z_n} \\) is a martingale for each \\( s \\)).\n\n---\n\n**Final answer:**  \n\\[\n\\boxed{1}\n\\]",
+  "extracted": "1",
+  "extract": "boxed",
+  "wtok": 0.0
+ }
+]

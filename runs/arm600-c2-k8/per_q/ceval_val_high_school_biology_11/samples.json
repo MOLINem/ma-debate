@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:high_school_biology:11",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：A\n细胞核是遗传信息库，是细胞代谢和遗传的控制中心；酶在核糖体合成，核仁与rRNA合成有关，内质网和高尔基体需电子显微镜观察。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 245.0
+ },
+ {
+  "qid": "ceval:val:high_school_biology:11",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：A\n细胞核是遗传信息库，是细胞代谢和遗传的控制中心，A正确；溶酶体中的酶由核糖体合成，B错；核仁与rRNA合成有关，C错；内质网和高尔基体需电子显微镜观察，D错。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 277.0
+ },
+ {
+  "qid": "ceval:val:high_school_biology:11",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：A\n\n理由：细胞核是遗传信息库和代谢控制中心，A正确。溶酶体中的酶由核糖体合成，B错；核仁与rRNA合成有关，C错；内质网和高尔基体需电子显微镜观察，D错。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 273.0
+ },
+ {
+  "qid": "ceval:val:high_school_biology:11",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：A\n细胞核是遗传信息库，是细胞代谢和遗传的控制中心，A正确；溶酶体中的水解酶由核糖体合成，B错误；核仁与rRNA合成有关，C错误；内质网、高尔基体需电子显微镜观察，D错误。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 279.0
+ },
+ {
+  "qid": "ceval:val:high_school_biology:11",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:high_school_biology:11",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:high_school_biology:11",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:high_school_biology:11",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

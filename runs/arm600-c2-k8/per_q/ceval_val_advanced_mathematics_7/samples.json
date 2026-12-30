@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:advanced_mathematics:7",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：B\n\n区域由圆 \\((x-1)^2+y^2=1\\) 上半部与直线 \\(y=2-x\\) 及 \\(x\\) 轴围成。按极坐标（以 \\((1,0)\\) 为心）或分块积分可得 \\(\\iint_D x\\,dx\\,dy=\\frac{\\pi}{2}+\\frac13\\)。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 353.0
+ },
+ {
+  "qid": "ceval:val:advanced_mathematics:7",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：B\n\n曲线 \\(y=\\sqrt{2x-x^2}\\) 即 \\((x-1)^2+y^2=1\\) 上半圆。区域分两部分：半圆部分 \\(x\\in[0,2]\\) 贡献 \\(\\int_0^2 x\\sqrt{2x-x^2}dx=\\frac{\\pi}{2}\\)（令 \\(x=1+\\cos\\theta\\) 可验证）；三角形部分由 \\(y=0\\)、\\(y=-x+2\\) 与半圆交于 \\((1,1)\\)，直线与圆交点 \\((1,1)\\)、\\((2,0)\\)，故为顶点 \\((1,0),(2,0),(1,1)\\) 的三角形，积分 \\(\\int_1^2 x(2-x)dx=\\frac{1}{3}\\)。合计 \\(\\frac{\\pi}{2}+\\frac{1}{3}\\)。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 569.0
+ },
+ {
+  "qid": "ceval:val:advanced_mathematics:7",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：A\n\n理由：曲线 \\(y=\\sqrt{2x-x^2}\\) 即 \\((x-1)^2+y^2=1\\) 上半圆，与 \\(y=-x+2\\)、\\(x\\) 轴围成区域。对 \\(x\\) 积分得 \\(\\int_0^1 x\\sqrt{2x-x^2}dx+\\int_1^2 x(2-x)dx=\\frac{\\pi}{4}+\\frac13\\)。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 393.0
+ },
+ {
+  "qid": "ceval:val:advanced_mathematics:7",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：B  \n曲线 \\(y=\\sqrt{2x-x^2}\\) 即 \\((x-1)^2+y^2=1\\) 上半圆，与 \\(y=-x+2\\) 交于 \\((1,1)\\)、\\((2,0)\\)。区域可看作半圆下方减去直线下方面积，积分 \\(\\iint_D x\\,dA=\\frac{\\pi}{2}+\\frac13\\)。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 373.0
+ },
+ {
+  "qid": "ceval:val:advanced_mathematics:7",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:advanced_mathematics:7",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:advanced_mathematics:7",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:advanced_mathematics:7",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

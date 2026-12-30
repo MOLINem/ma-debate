@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:292",
+ "source": "theoremqa",
+ "answer_type": "numeric",
+ "question": "A door 1.00 m wide, of mass 15 kg, can rotate freely about a vertical axis through its hinges. A bullet with a mass of 10 g and a speed of 400 m/s strikes the center of the door, in a direction perpendicular to the plane of the door, and embeds itself there. Find the door's angular speed. (Unit: rad/s)",
+ "choices": null,
+ "gold": "0.4",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "A door 1.00 m wide, of mass 15 kg, can rotate freely about a vertical axis through its hinges. A bullet with a mass of 10 g and a speed of 400 m/s strikes the center of the door, in a direction perpendicular to the plane of the door, and embeds itself there. Find the door's angular speed. (Unit: rad/s)"
+}

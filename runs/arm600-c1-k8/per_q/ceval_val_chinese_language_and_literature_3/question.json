@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:chinese_language_and_literature:3",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "《史记·高祖本纪》：“今则来，沛公恐不得有此。”句中“则”的用法是____。",
+ "choices": [
+  "表示承接",
+  "表示转折",
+  "表示假设",
+  "表示因果"
+ ],
+ "gold": "C",
+ "surface_domain": "chinese_language_and_literature",
+ "rendered_prompt": "《史记·高祖本纪》：“今则来，沛公恐不得有此。”句中“则”的用法是____。\n\n选项：\nA. 表示承接\nB. 表示转折\nC. 表示假设\nD. 表示因果\n\n只回答选项字母，不要输出选项内容。"
+}

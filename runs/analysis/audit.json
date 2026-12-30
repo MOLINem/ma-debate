@@ -1,0 +1,45 @@
+[
+ {
+  "run": "arm600-c1-k8",
+  "n": 600,
+  "over_budget": 272,
+  "runs_rounds_dist": {
+   "1": 600
+  },
+  "m_distribution": {
+   "8": 600
+  },
+  "first_round_agreement_rate": 0.645,
+  "tie_rate": 0.11166666666666666,
+  "none_rate": 0.16833333333333333,
+  "chains_files": 4800,
+  "calls_n": 4800,
+  "quality": {
+   "out_of_tolerance": 577,
+   "approximate": 14,
+   "exact": 9
+  },
+  "budget_ok": false
+ },
+ {
+  "run": "arm600-c2-k8",
+  "n": 600,
+  "over_budget": 242,
+  "runs_rounds_dist": {
+   "2": 600
+  },
+  "m_distribution": {
+   "4": 1200
+  },
+  "first_round_agreement_rate": 0.685,
+  "tie_rate": 0.10666666666666667,
+  "none_rate": 0.15333333333333332,
+  "chains_files": 4800,
+  "calls_n": 4800,
+  "quality": {
+   "out_of_tolerance": 5,
+   "reference": 595
+  },
+  "budget_ok": false
+ }
+]

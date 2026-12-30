@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:324",
+ "source": "theoremqa",
+ "answer_type": "symbolic",
+ "question": "The function f: U_5 \to U_5 given by f(x) = x^2 is a homomorphism. What is K_f?",
+ "choices": null,
+ "gold": "[4, 1]",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "The function f: U_5 \to U_5 given by f(x) = x^2 is a homomorphism. What is K_f?"
+}

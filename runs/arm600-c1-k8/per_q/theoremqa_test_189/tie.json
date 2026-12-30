@@ -1,0 +1,70 @@
+{
+ "qid": "theoremqa:test:189",
+ "arm": "c1",
+ "k": 8,
+ "tie": true,
+ "tie_type": "T2",
+ "counts": [
+  {
+   "rep": "Valid  b  values: 1,",
+   "n": 1,
+   "idxs": [
+    0
+   ]
+  },
+  {
+   "rep": "-13",
+   "n": 1,
+   "idxs": [
+    1
+   ]
+  },
+  {
+   "rep": null,
+   "n": 1,
+   "idxs": [
+    2
+   ]
+  },
+  {
+   "rep": null,
+   "n": 1,
+   "idxs": [
+    3
+   ]
+  },
+  {
+   "rep": null,
+   "n": 1,
+   "idxs": [
+    4
+   ]
+  },
+  {
+   "rep": null,
+   "n": 1,
+   "idxs": [
+    5
+   ]
+  },
+  {
+   "rep": null,
+   "n": 1,
+   "idxs": [
+    6
+   ]
+  },
+  {
+   "rep": null,
+   "n": 1,
+   "idxs": [
+    7
+   ]
+  }
+ ],
+ "equiv_merges": [],
+ "chosen": "Valid  b  values: 1,",
+ "earliest_idx": 0,
+ "gold": "3",
+ "tie_contains_correct": false
+}

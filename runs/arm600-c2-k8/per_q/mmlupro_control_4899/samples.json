@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:4899",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：A\n\n理由：第一段将屠杀描述为“subject race”杀害“masters”，强调种族、宗教与“servile war”，视之为劣等种族对优越种族的背叛，符合A。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 764.0
+ },
+ {
+  "qid": "mmlupro:control:4899",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：A\n\n第一段将事件描述为“subject race”的“black men”杀害其“masters”及无助妇孺，并称之为“servile war”“war of race”，强调被统治的“劣等”种族对“优等”种族的背叛，故A最贴合。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 716.0
+ },
+ {
+  "qid": "mmlupro:control:4899",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：A\n\n理由：第一段将事件描述为“subject race”的“black men”杀害“their masters”及无辜妇孺，强调种族与主人—从属的等级关系，视之为低等种族对高等种族的背叛与僭越，正合A。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 710.0
+ },
+ {
+  "qid": "mmlupro:control:4899",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：A\n\n理由：第一段强调这是“subject race”杀“masters”、黑人对白人妇孺施暴，是种族与宗教之战，凸显“劣等”种族对“优等”种族的背叛。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 684.0
+ },
+ {
+  "qid": "mmlupro:control:4899",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:4899",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:4899",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:4899",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

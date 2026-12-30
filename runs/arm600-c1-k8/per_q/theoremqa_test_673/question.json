@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:673",
+ "source": "theoremqa",
+ "answer_type": "choice",
+ "question": "A linear learning machine based on the kernel $k(x,x')=f(x)f(x')$ will always find a solution proportional to $f(x)$. True or false?",
+ "choices": null,
+ "gold": "True",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "A linear learning machine based on the kernel $k(x,x')=f(x)f(x')$ will always find a solution proportional to $f(x)$. True or false?"
+}

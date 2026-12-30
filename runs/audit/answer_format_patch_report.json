@@ -3,8 +3,8 @@
  "generated_by": "python exp/eval/rejudge_answer_format_patch.py --check",
  "baseline": "live re-judge with answer_format=None (auto)",
  "provenance": {
-  "source_commit": "b17345e1d94867cd86cd2d1520e2a7534d69337c",
-  "questions_sha256": "0512fd76c464aeb60ae3a1dec6c63fb6b3cdd5cb29f846218417309672855702",
+  "source_commit": "25f2bf5cb8981f21b65bcc1620c84c5464f4d19f",
+  "questions_sha256": "9bf52ca7f5323b9a02e9747fab0a08d0d7ea3ffc572ba18d0d6bf7a71bd8496b",
   "rejudge_230_sha256": "eb3e7d0b6e78592950f2211fe831a554e0c9e0ebbea4d0cebaef6a6619810978",
   "patch_sha256": "1921739cee4e147ca4b88a3521749c50a704207b7ab0602d837d5bdd9d62a4f5"
  },

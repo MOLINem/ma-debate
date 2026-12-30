@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:189",
+ "source": "theoremqa",
+ "answer_type": "numeric",
+ "question": "How many pairs of (a, b) can we substitute for a and b in 30a0b03 so that the resulting integer is divisible by 13?",
+ "choices": null,
+ "gold": "3",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "How many pairs of (a, b) can we substitute for a and b in 30a0b03 so that the resulting integer is divisible by 13?"
+}

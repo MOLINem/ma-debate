@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:1855",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：D\n\n抢劫罪在取得财物时即告完成；被害人因被捆绑后挣扎引发心脏病死亡，非抢劫行为直接造成，不构成谋杀或过失杀人。入室取财因系以抢劫为目的进入并当场实施，不另成立入室盗窃。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 443.0
+ },
+ {
+  "qid": "mmlupro:control:1855",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：D\n\n理由：男子以武力劫取财物构成抢劫；入室系为实施抢劫而进入，不另成立普通 burglary。死亡系抢劫过程中被害人挣扎引发心脏病，男子对死亡无杀人故意或过失，不构成谋杀或非自愿过失杀人。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 443.0
+ },
+ {
+  "qid": "mmlupro:control:1855",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：D\n\n抢劫罪在入室取得财物时已成立；侵入住宅另构成 burglary，但按合并原则通常吸收。死亡系受害人挣扎引发心脏病，非抢劫者暴力直接导致，不构成谋杀或过失杀人。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 427.0
+ },
+ {
+  "qid": "mmlupro:control:1855",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：D\n理由：入室时以暴力胁迫并捆绑，取财构成抢劫（robbery），入户行为被抢劫吸收，不另成立 burglary；死亡系受害人挣扎时心脏病发，非抢劫的当然结果，不构成谋杀或非自愿过失杀人。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 443.0
+ },
+ {
+  "qid": "mmlupro:control:1855",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:1855",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "I",
+  "extracted": "I",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:1855",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:1855",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "theoremqa:test:587",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：0。\n\n理由：这是费马小定理：若 p 为素数，则对任意整数 a，都有 a^p ≡ a (mod p)，因此 (a^p − a) mod p = 0。",
+  "extracted": "0。",
+  "extract": "answer_line",
+  "wtok": 202.0
+ },
+ {
+  "qid": "theoremqa:test:587",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：0\n\n理由：由费马小定理，对任意整数 \\(a\\) 和素数 \\(p\\)，都有 \\(a^p \\equiv a \\pmod p\\)，因此 \\(a^p-a\\) 能被 \\(p\\) 整除，余数为 0。",
+  "extracted": "0",
+  "extract": "answer_line",
+  "wtok": 242.0
+ },
+ {
+  "qid": "theoremqa:test:587",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：0\n\n理由：由费马小定理，对任意整数 \\(a\\) 和素数 \\(p\\)，都有 \\(a^p \\equiv a \\pmod p\\)，因此 \\(a^p-a\\) 能被 \\(p\\) 整除，余数为 0。",
+  "extracted": "0",
+  "extract": "answer_line",
+  "wtok": 242.0
+ },
+ {
+  "qid": "theoremqa:test:587",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：0（即 \\(a^p \\equiv a \\pmod p\\)）。\n\n理由：这是费马小定理；当 \\(p\\mid a\\) 时两边模 \\(p\\) 都为 0，当 \\(p\\nmid a\\) 时 \\(a^{p-1}\\equiv 1\\pmod p\\)，故 \\(a^p-a\\equiv 0\\)。",
+  "extracted": "0（即 \\(a^p \\equiv a \\pmod p\\)）。",
+  "extract": "answer_line",
+  "wtok": 274.0
+ },
+ {
+  "qid": "theoremqa:test:587",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "By Fermat's Little Theorem, if \\(p\\) is prime and \\(a\\) is an integer, then\n\n\\[\na^p \\equiv a \\pmod{p}\n\\]\n\nso\n\n\\[\na^p - a \\equiv 0 \\pmod{p}.\n\\]\n\nTherefore,\n\n\\[\n(a^p - a) \\bmod p = 0.\n\\]\n\nThis holds for all integers \\(a\\), including when \\(p \\mid a\\) (in which case both sides are \\(0 \\bmod p\\)).",
+  "extracted": null,
+  "extract": "no_answer_line",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:587",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "By Fermat’s Little Theorem, if \\(p\\) is prime and \\(a\\) is any integer, then\n\n\\[\na^p \\equiv a \\pmod{p}.\n\\]\n\nTherefore,\n\n\\[\na^p - a \\equiv 0 \\pmod{p}.\n\\]\n\nSo the answer is:\n\n\\[\n\\boxed{0}\n\\]\n\nThis holds for all integers \\(a\\), including when \\(p\\) divides \\(a\\) (then both sides are \\(0 \\bmod p\\)).",
+  "extracted": "0",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:587",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "By Fermat’s little theorem, if \\(p\\) is prime and \\(a\\) is an integer, then\n\n\\[\na^p \\equiv a \\pmod p.\n\\]\n\nSo,\n\n\\[\n(a^p - a) \\equiv 0 \\pmod p.\n\\]\n\nTherefore, the answer is:\n\n\\[\n\\boxed{0}\n\\]\n\nThis holds for every integer \\(a\\), including when \\(p \\mid a\\), in which case both sides are \\(0 \\pmod p\\).",
+  "extracted": "0",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:587",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "If \\(p\\) is prime and \\(a\\) is an integer, then by **Fermat’s Little Theorem**:\n\n\\[\na^p \\equiv a \\pmod{p}\n\\]\n\nSo:\n\n\\[\na^p - a \\equiv 0 \\pmod{p}\n\\]\n\nThus:\n\n\\[\n\\boxed{(a^p - a) \\bmod p = 0}\n\\]\n\nThis holds for every integer \\(a\\), including when \\(p \\mid a\\) (in which case both sides are \\(0 \\bmod p\\)).",
+  "extracted": "(a^p - a) \\bmod p = 0",
+  "extract": "boxed",
+  "wtok": 0.0
+ }
+]

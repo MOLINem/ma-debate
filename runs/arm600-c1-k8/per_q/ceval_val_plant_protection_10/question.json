@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:plant_protection:10",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "植物器官、组织或细胞在形态结构、生化组成以及生理功能上的不对称性是____。",
+ "choices": [
+  "细胞生长",
+  "细胞分化",
+  "极性",
+  "细胞全能性"
+ ],
+ "gold": "C",
+ "surface_domain": "plant_protection",
+ "rendered_prompt": "植物器官、组织或细胞在形态结构、生化组成以及生理功能上的不对称性是____。\n\n选项：\nA. 细胞生长\nB. 细胞分化\nC. 极性\nD. 细胞全能性\n\n只回答选项字母，不要输出选项内容。"
+}

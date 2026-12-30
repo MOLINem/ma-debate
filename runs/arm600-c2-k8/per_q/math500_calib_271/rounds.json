@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "math500:calib:271",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "We want \\(997^{-1} \\pmod{1000}\\).  \n\nFirst, note that \\(997 \\equiv -3 \\pmod{1000}\\).  \nSo we want the inverse of \\(-3\\) modulo \\(1000\\).\n\nThat is, we need \\(x\\) such that:\n\n\\[\n-3x \\equiv 1 \\pmod{1000}.\n\\]\n\nThis is the same as:\n\n\\[\n3x \\equiv -1 \\pmod{1000}.\n\\]\n\nOr equivalently:\n\n\\[\n3x \\equiv 999 \\pmod{1000}.\n\\]\n\nSince \\(\\gcd(3,1000)=1\\), the inverse of 3 mod 1000 exists.\n\nFind \\(3^{-1} \\pmod{1000}\\):  \nWe know \\(3 \\times 667 = 2001 \\equiv 1 \\pmod{1000}\\), so \\(3^{-1} \\equiv 667\\).\n\nThus:\n\n\\[\nx \\equiv 999 \\times 667 \\pmod{1000}.\n\\]\n\nFirst, \\(999 \\equiv -1 \\pmod{1000}\\), so:\n\n\\[\nx \\equiv -667 \\equiv 333 \\pmod{1000}.\n\\]\n\nLet’s check:  \n\\(997 \\times 333 = (1000 - 3) \\times 333 = 333000 - 999 = 332001\\).  \nMod 1000, that's \\(1\\), correct.\n\n\\[\n\\boxed{333}\n\\]",
+    "stance_label": "333"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "Alright, let's go step-by-step.\n\nWe want \\( 997^{-1} \\mod 1000 \\).  \nThat means we want an integer \\( x \\) such that:\n\n\\[\n997x \\equiv 1 \\pmod{1000}.\n\\]\n\n---\n\n### Step 1: Note that 997 is close to 1000\nWe have:\n\n\\[\n997 \\equiv -3 \\pmod{1000}.\n\\]\n\nSo the equation becomes:\n\n\\[\n-3x \\equiv 1 \\pmod{1000}.\n\\]\n\nThis is the same as:\n\n\\[\n3x \\equiv -1 \\pmod{1000}.\n\\]\n\n---\n\n### Step 2: Solve \\( 3x \\equiv -1 \\pmod{1000} \\)\n\nWe want:\n\n\\[\n3x \\equiv 999 \\pmod{1000}\n\\]\nsince \\(-1 \\equiv 999 \\mod 1000\\).\n\n---\n\n### Step 3: Find the inverse of 3 mod 1000\nWe can use the extended Euclidean algorithm:\n\n\\(1000 = 3 \\cdot 333 + 1\\).\n\nThat gives:\n\n\\[\n1 = 1000 - 3 \\cdot 333.\n\\]\n\nSo:\n\n\\[\n1 \\equiv -333 \\cdot 3 \\pmod{1000}.\n\\]\n\nThus:\n\n\\[\n3^{-1} \\equiv -333 \\equiv 667 \\pmod{1000}.\n\\]\n\n---\n\n### Step 4: Multiply both sides by \\(3^{-1}\\)\n\nFrom \\( 3x \\equiv 999 \\):\n\nMultiply by 667:\n\n\\[\nx \\equiv 999 \\cdot 667 \\pmod{1000}.\n\\]\n\n---\n\n### Step 5: Compute \\(999 \\cdot 667 \\mod 1000\\)\n\nNote \\(999 \\equiv -1 \\pmod{1000}\\). So:\n\n\\[\n999 \\cdot 667 \\equiv (-1) \\cdot 667 \\equiv -667 \\equiv 333 \\pmod{1000}.\n\\]\n\n---\n\n### Step 6: Conclusion\n\nSo \\( x = 333 \\).\n\nCheck: \\( 997 \\cdot 333 = (1000 - 3) \\cdot 333 = 333000 - 999 = 332001\\).  \nMod 1000: \\(332001 \\mod 1000 = 1\\). ✔\n\n---\n\n\\[\n\\boxed{333}\n\\]",
+    "stance_label": "333"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "Alright, let's work through the problem of finding \\( 997^{-1} \\pmod{1000} \\).\n\nWe are looking for an integer \\( x \\) such that:\n\n\\[\n997x \\equiv 1 \\pmod{1000}.\n\\]\n\n---\n\n### Step 1: Note that \\( 997 \\equiv -3 \\pmod{1000} \\)\n\nBecause \\( 997 = 1000 - 3 \\), so:\n\n\\[\n997 \\equiv -3 \\pmod{1000}.\n\\]\n\nThen the congruence becomes:\n\n\\[\n-3x \\equiv 1 \\pmod{1000}.\n\\]\n\n---\n\n### Step 2: Solve the simpler congruence\n\nThis means:\n\n\\[\n3x \\equiv -1 \\pmod{1000}.\n\\]\n\nEquivalently:\n\n\\[\n3x \\equiv 999 \\pmod{1000}.\n\\]\n\nSince \\( 999 = -1 \\pmod{1000} \\), that’s the same as above.\n\n---\n\n### Step 3: Find the inverse of 3 modulo 1000\n\nWe need \\( x \\) such that \\( 3x \\equiv 999 \\pmod{1000} \\).\n\nWe can find the inverse of 3 mod 1000 first. Since \\(\\gcd(3,1000)=1\\), it exists.\n\nWe know \\( 3 \\times 667 = 2001 \\equiv 1 \\pmod{1000} \\).\n\nSo \\( 3^{-1} \\equiv 667 \\pmod{1000} \\).\n\n---\n\n### Step 4: Multiply both sides of \\( 3x \\equiv 999 \\) by 667\n\n\\[\nx \\equiv 999 \\times 667 \\pmod{1000}.\n\\]\n\nSince \\( 999 \\equiv -1 \\pmod{1000} \\), this is:\n\n\\[\nx \\equiv -667 \\pmod{1000}.\n\\]\n\nThus:\n\n\\[\nx \\equiv 333 \\pmod{1000}.\n\\]\n\n---\n\n### Step 5: Verify\n\nCheck \\( 997 \\times 333 \\):\n\n\\( 997 \\times 333 = (1000 - 3) \\times 333 = 333000 - 999 = 332001 \\).\n\nNow \\( 332001 \\mod 1000 = 1 \\). Yes, it works.\n\n---\n\n\\[\n\\boxed{333}\n\\]",
+    "stance_label": "333"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "We need the modular inverse of \\( 997 \\) modulo \\( 1000 \\).  \n\nFirst, note that \\( 997 \\equiv -3 \\pmod{1000} \\).  \n\nWe want \\( x \\) such that:\n\n\\[\n997x \\equiv 1 \\pmod{1000}\n\\]\n\nThis is equivalent to:\n\n\\[\n-3x \\equiv 1 \\pmod{1000}\n\\]\n\nThat is:\n\n\\[\n3x \\equiv -1 \\pmod{1000}\n\\]\n\\[\n3x \\equiv 999 \\pmod{1000}\n\\]\n\nSince 3 and 1000 are coprime, we can find the inverse of 3 modulo 1000.\n\nFirst find inverse of 3 mod 1000:  \n\nWe know \\( 3 \\times 667 = 2001 \\equiv 1 \\pmod{1000} \\).  \nSo \\( 3^{-1} \\equiv 667 \\pmod{1000} \\).\n\nMultiply both sides of \\( 3x \\equiv 999 \\) by 667:\n\n\\[\nx \\equiv 999 \\times 667 \\pmod{1000}\n\\]\n\nNow \\( 999 \\equiv -1 \\pmod{1000} \\), so:\n\n\\[\nx \\equiv -667 \\pmod{1000}\n\\]\n\\[\nx \\equiv 333 \\pmod{1000}\n\\]\n\nTherefore, the inverse is \\( \\boxed{333} \\).",
+    "stance_label": "333"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "math500:calib:271",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：333\n\n因为 \\(997\\equiv -3\\pmod{1000}\\)，所以其逆元满足 \\(-3x\\equiv1\\pmod{1000}\\)，即 \\(3x\\equiv999\\pmod{1000}\\)。而 \\(999=3\\cdot333\\)，故 \\(x\\equiv333\\pmod{1000}\\)。验证：\\(997\\cdot333=332001\\equiv1\\pmod{1000}\\)。",
+    "stance_label": "333"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：333\n\n因为 \\(997\\equiv -3\\pmod{1000}\\)，需解 \\((-3)x\\equiv1\\pmod{1000}\\)，即 \\(3x\\equiv999\\pmod{1000}\\)。取 \\(x=333\\)，则 \\(3\\cdot333=999\\equiv-1\\pmod{1000}\\)，故 \\((-3)\\cdot333\\equiv1\\pmod{1000}\\)。",
+    "stance_label": "333"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：333\n\n理由：\\(997\\equiv -3\\pmod{1000}\\)，需解 \\(-3x\\equiv1\\pmod{1000}\\)，即 \\(3x\\equiv999\\pmod{1000}\\)。因 \\(999=3\\cdot333\\)，故 \\(x\\equiv333\\pmod{1000}\\)。验证：\\(997\\cdot333=332001\\equiv1\\pmod{1000}\\)。",
+    "stance_label": "333"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：333\n\n因为 \\(997\\equiv -3\\pmod{1000}\\)，其逆元满足 \\((-3)x\\equiv 1\\pmod{1000}\\)。取 \\(x=333\\)，有 \\(-3\\cdot333=-999\\equiv 1\\pmod{1000}\\)，故逆元为 \\(333\\)。",
+    "stance_label": "333"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

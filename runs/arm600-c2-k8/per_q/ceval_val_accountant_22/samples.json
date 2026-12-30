@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:accountant:22",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：C\n反舞弊机制包括举报热线、舞弊调查与整改跟踪，属于对内部控制运行情况的监督评价，归入监控要素。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 179.0
+ },
+ {
+  "qid": "ceval:val:accountant:22",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：C\n反舞弊机制包括舞弊风险识别、举报与调查、监督整改等，属于对内部控制运行情况的监督评价，归入监控要素。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 185.0
+ },
+ {
+  "qid": "ceval:val:accountant:22",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：D\n反舞弊机制的核心是举报渠道、舞弊信息传递与沟通反馈，属于信息与沟通要素；监控侧重持续监督与独立评估，故不选C。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 195.0
+ },
+ {
+  "qid": "ceval:val:accountant:22",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：D\n反舞弊机制需要建立举报渠道、信息传递与反馈机制，属于信息与沟通要素；COSO框架中反舞弊程序与信息沟通密切相关。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 191.0
+ },
+ {
+  "qid": "ceval:val:accountant:22",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:accountant:22",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:accountant:22",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:accountant:22",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

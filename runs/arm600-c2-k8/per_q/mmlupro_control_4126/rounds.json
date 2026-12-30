@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "mmlupro:control:4126",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "H",
+    "stance_label": "H"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "H",
+    "stance_label": "H"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "H",
+    "stance_label": "H"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "H",
+    "stance_label": "H"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "mmlupro:control:4126",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：H\n\n100 g 水为 5.556 mol。冰升温 -10→0°C：用约 37.78 J/mol·K，约 2100 J；熔化：5.556×6020≈33,444 J；水升温 0→15°C：用约 75.5 J/mol·K，约 6290 J。合计约 41,800 J，对应 H。",
+    "stance_label": "H"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：H\n\n100 g H₂O = 5.55 mol。冰升温：5.55×37.78×10≈2.10 kJ；熔化：5.55×6.02≈33.4 kJ；水升温：5.55×75.86×15≈6.32 kJ；合计≈41.8 kJ。",
+    "stance_label": "H"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：H\n计算：100 g水=5.55 mol。冰升温约用37.78×5.55×10≈2.10 kJ；熔化6.02×5.55≈33.4 kJ；水升温75.23×5.55×15≈6.26 kJ。合计≈41.8 kJ。",
+    "stance_label": "H"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：H\n\n计算：100 g 水为 5.55 mol。冰升温 -10→0°C 用约 37.8 J/mol·K：5.55×37.8×10≈2100 J；熔化：5.55×6.02 kJ≈33,400 J；水升温 0→15°C 用约 75.5 J/mol·K：5.55×75.5×15≈6290 J。合计约 41,800 J，对应 H。",
+    "stance_label": "H"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

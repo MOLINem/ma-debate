@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:professional_tour_guide:4",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：A\n\n泰山有“天下第一山”之称，且为世界自然与文化双重遗产，表述正确。B“五岳独秀”指衡山而非黄山；C华山南峰海拔约2155米；D莲花峰、天都峰属黄山，非衡山主峰。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 301.0
+ },
+ {
+  "qid": "ceval:val:professional_tour_guide:4",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：A\n泰山称“天下第一山”，为世界自然与文化双重遗产，正确；黄山是“五岳归来不看山，黄山归来不看岳”，非“五岳独秀”；华山南峰海拔约2154米；衡山主峰祝融峰约1300米，莲花峰、天都峰属黄山。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 317.0
+ },
+ {
+  "qid": "ceval:val:professional_tour_guide:4",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：A\n泰山确有“天下第一山”之称，且为世界自然与文化双重遗产。B应为黄山“五岳归来不看山”非“五岳独秀”（那是衡山）；C华山南峰海拔约2155米；D莲花峰、天都峰属黄山，非衡山。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 307.0
+ },
+ {
+  "qid": "ceval:val:professional_tour_guide:4",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：A\n泰山被列为世界自然与文化双重遗产，素有“天下第一山”之称。B“五岳独秀”指衡山，黄山是“五岳归来不看山”；C华山南峰海拔约2155米；D衡山主峰祝融峰约1300米，莲花峰、天都峰属黄山。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 321.0
+ },
+ {
+  "qid": "ceval:val:professional_tour_guide:4",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:professional_tour_guide:4",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:professional_tour_guide:4",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:professional_tour_guide:4",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

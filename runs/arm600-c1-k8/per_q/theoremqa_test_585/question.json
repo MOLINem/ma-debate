@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:585",
+ "source": "theoremqa",
+ "answer_type": "numeric",
+ "question": "Does the following series $\\sum_{i=0}^{\\infty} \\frac{n-1}{n^3+1}$ converge?",
+ "choices": null,
+ "gold": "1.0",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "Does the following series $\\sum_{i=0}^{\\infty} \\frac{n-1}{n^3+1}$ converge?"
+}

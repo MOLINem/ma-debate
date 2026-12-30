@@ -1,0 +1,21 @@
+{
+ "qid": "mmlupro:control:5589",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "If no presidential candidate receives a majority of the electoral college vote, then who becomes the president?",
+ "choices": [
+  "The candidate who wins the majority of votes in the state with the most electoral votes",
+  "The candidate with the second highest number of electoral votes",
+  "The candidate who wins the most votes in the electoral college",
+  "The candidate who wins the majority of votes in the House",
+  "Whomever is selected by the United States Congress",
+  "The candidate chosen by a national popular vote after the electoral college deadlock",
+  "The candidate who wins the popular national vote",
+  "The incumbent vice president of the United States",
+  "The candidate who wins the majority of votes in the Senate",
+  "Whomever is selected by the United States Supreme Court"
+ ],
+ "gold": "D",
+ "surface_domain": "other",
+ "rendered_prompt": "If no presidential candidate receives a majority of the electoral college vote, then who becomes the president?\n\n选项：\nA. The candidate who wins the majority of votes in the state with the most electoral votes\nB. The candidate with the second highest number of electoral votes\nC. The candidate who wins the most votes in the electoral college\nD. The candidate who wins the majority of votes in the House\nE. Whomever is selected by the United States Congress\nF. The candidate chosen by a national popular vote after the electoral college deadlock\nG. The candidate who wins the popular national vote\nH. The incumbent vice president of the United States\nI. The candidate who wins the majority of votes in the Senate\nJ. Whomever is selected by the United States Supreme Court\n\n只回答选项字母，不要输出选项内容。"
+}

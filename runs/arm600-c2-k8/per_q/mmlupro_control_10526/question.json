@@ -1,0 +1,21 @@
+{
+ "qid": "mmlupro:control:10526",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "Statement 1| The softmax function is commonly used in mutliclass logistic regression. Statement 2| The temperature of a nonuniform softmax distribution affects its entropy.",
+ "choices": [
+  "False, False",
+  "True, Statement 2 is not related to Statement 1",
+  "False, Both statements are related to each other",
+  "Statement 2 is true, but Statement 1 is irrelevant",
+  "Statement 1 is true, but Statement 2 is irrelevant",
+  "False, True",
+  "True, False",
+  "True, Both statements are unrelated to each other",
+  "False, Statement 1 is not related to Statement 2",
+  "True, True"
+ ],
+ "gold": "J",
+ "surface_domain": "computer science",
+ "rendered_prompt": "Statement 1| The softmax function is commonly used in mutliclass logistic regression. Statement 2| The temperature of a nonuniform softmax distribution affects its entropy.\n\n选项：\nA. False, False\nB. True, Statement 2 is not related to Statement 1\nC. False, Both statements are related to each other\nD. Statement 2 is true, but Statement 1 is irrelevant\nE. Statement 1 is true, but Statement 2 is irrelevant\nF. False, True\nG. True, False\nH. True, Both statements are unrelated to each other\nI. False, Statement 1 is not related to Statement 2\nJ. True, True\n\n只回答选项字母，不要输出选项内容。"
+}

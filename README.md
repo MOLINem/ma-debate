@@ -4,297 +4,128 @@
 [![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![python](https://img.shields.io/badge/python-3.10%2B-blue.svg)](requirements.txt)
 
-五个版本的多智能体推理系统。**结论是否定的**，但我把它测清楚了，还顺手做出了一套审计方法。
+同源、等预算的**多智能体辩论（MAD）**评测套件：600 题配对 + 预注册 TOST 判定 + 门控信号全表 + 4b 错误三分 + 跨厂商链迁移。
 
-> **一句话结论**：当前归档在**非同成本**口径下未显示稳定、显著的多智能体收益；
-> 统一判分后的表观显著增益（+8.72pt）在剔除符号题与抽取截断争议后不再显著
-> （+2.54pt，p=0.2668）。这**不是**「多智能体无效」的证明——230 题的功效不足
-> （等尾双侧 80% 功效需 ≈1182 题），只能判**未检出稳定收益**。
+> **一句话结论**：同源、等预算、一次互看（M=4, R=2）相对 8 次自洽采样，
+> Δ = −0.17pt，95% CI [−2.67, +2.33]，**TOST 判定等效**（δ=3pt）：
+> 辩论改变了 32.5% 的答案，却只改变了 9.5% 的正确性；全量辩论 +76.4% token 换 0 收益。
 
----
+## 结果速查
 
-## 三种结构，三种结果
+**A. 主判定（600 题配对，四源各 150；seed 20261228）**
 
-```mermaid
-flowchart LR
-    subgraph A["多判据 → 分工 + 代码汇总"]
-        A1["主控分解"] --> A2["四门独立判定<br/>每门 3 次自洽"] --> A3["代码求和"] --> A4["S = 3 ✓"]
-    end
-    subgraph B["长算术链 → 规则直编"]
-        B1["LLM 出结构化算式"] --> B2["代码 eval"] --> B3["V = 31 ✓"]
-    end
-    subgraph C["串行派生 → 草稿 + 分域校验"]
-        C1["草稿"] --> C2["各域专家只审自己那段"] --> C3["合并修正"] --> C4["偏差收敛 ✓"]
-    end
-    subgraph D["全员解整题 + 投票"]
-        D1["每人解整题"] --> D2["多数投票"] --> D3["19 ✗ 正确答案 17"]
-    end
-```
-
-## 结论先行
-
-![results overview](docs/figs/results_overview.png)
-
-
-| 结构 | 适用题型 | 实测 |
+| | C1 自洽 8 票 | C2 M=4, R=2 |
 |---|---|---|
-| 分解 → 分域校验 → 合并 | 串行派生链（每步依赖上步） | 抓出遗漏项，偏差显著收敛（原表所引 35.41→5.11 无归档来源，已删） |
-| 分工 + 代码合成 | N 个独立判据，各自比阈值 | 四判据题 **3/3 稳定正确** |
-| 规则直编 + 代码执行 | 一条长算术链 | **3/3** |
-| 全员解整题 + 投票 | —— | **失败**。同一道题输出错误 |
+| acc | .6967 | .6950 |
+| none | 101 | 92 |
+| tie | 11.2% | 10.7% |
+| 平均 wtok/题 | 5035 | 3847 |
 
-**单次调用 vs 多阶段调用**（n = 230 同题配对；两臂**并非**等成本，见下）：
+Δ = −0.17pt，bootstrap 95% CI [−2.67, +2.33]，McNemar p=1 → **等效**（CI 全落 ±3pt 内）。
+等预算判据 `|cost 差| × 7.2 ≤ ¥0.05`：600/600 通过。不一致对 57（29/28）。
 
-```
-n = 230，Δ = +2.6pt
-同邻域层  162 题  0.7407 → 0.7654   12 个不一致对   单侧 p = 0.194（双侧 0.388）
-跨领域层   68 题  0.9412 → 0.9706    2 个不一致对   单侧 p = 0.250（双侧 0.500）
-全样本    230 题  0.8000 → 0.8261   14 个不一致对   单侧 p = 0.0898（双侧 0.1796）
-```
+**B. 边界（值不值得辩）**
 
-p 为右尾精确二项。**都不显著。** 统计功效不够：按实测不一致率 14/230 = 6.1%，等尾双侧 80% 功效需 72 个不一致对 ≈ **1182 题**（右尾单侧 58 个 ≈ 952 题），我跑到了 230 题，花了 ¥21.34。旧文写的「611 题」对应的是 d≈69 / 11.3% 的另一组口径，与本仓库现在的入口算不出来，已弃用（复算：`python exp/eval/check_recall_power.py`）。
+| 量 | 值 |
+|---|---|
+| oracle（C1 错→C2） | +4.67pt（上限） |
+| 打平线 precision | ≥ 31% |
+| 行为门控（21 维，OOF AUC .82） | τ=.4 → **+2.17pt** CI[0.33,4.17] p=.035 |
+| 早停（一致度 .5 停，2.5 票） | acc .7033，省 64.7% token |
+| 条件性 | C1 错 182 题→救回 15.4%；C1 对 418 题→带偏 6.9% |
 
-三处口径必须同时说清（详见 `docs/CHANGELOG.md` C-082）：
+**C. 门控信号（全部 OOF，对 y = C1 错）**
 
-- **不是等成本。** E2 每题只调用 1 次（归档 `n2` 全为 1），v10 每题至少 2 次
-  （`nsteps>=2` 覆盖 230/230，`nsteps>=3` 为 227 题；`nfix>=1` 的只有 13 题，那是自修复次数，不是调用次数），且 v10 归档不含 token/成本字段。
-  所以这张表只能叫「单次调用 vs 多阶段」，不能叫等成本比较。
-- **0.194 属于同邻域层 162 题**，不是全部 230 题。
-- **判定器不统一。** 归档布尔来自各脚本内部不剥 LaTeX 定界符的弱归一化。
-  用统一三值判定器（`core/judge.py`，v3.7.0）重判同一批归档字符串：
-  全样本 **+8.72pt**（双侧 p=0.0005，218 可判 / 29 不一致对），但剔掉符号题与
-  疑似被抽取器截断的题后只剩 **+2.54pt（双侧 p=0.2668，197 可判 / 13 不一致对）**
-  —— 29 个不一致对里有 16 个的 gold 是符号表达式，显著性主要来自这一块，
-  而这一块正是两臂抽取器分歧最大的地方。所以**这点效应和「两臂抽取器不同」
-  还分不开**；全样本那个 p 值不能当结论。
-  复现：`python exp/eval/rejudge_230.py`（产物里记录 `judge_version`，口径改动必升版本号）。
+| 信号 | AUC |
+|---|---|
+| 云 logprob（T=1.0，100 题） | **.828** |
+| C1 采样行为（21 维） | **.82**（7 维 .787） |
+| 语义熵 / maxshare | .703 / .734 |
+| 题面文本 tfidf / charcnn / attn | .618 / .607 / .555 |
+| 4b 三信号 consensus / confnum / reflect | .568 / .607 / .487 |
+| 云 need_debate 二值 | .512 |
 
----
+→ 题面看不出来、模型自报也问不出来；只有**模型自己的采样行为**有信号。
 
-## 为什么值得看
+**D. 新池：4b 在 3,378 题上的准确率与错误成因**
 
-**1. 77 条实验记录，其中 16 条是对先前结论的修正**
+- 新池 5,630（A 3378 / B 1126 / C 1126，10 个公开数据集）；4b 全量 **44.5%**、可判 **48.8%**
+- 错题人工三分（268 题）：**不会 91.4%**｜topk 6.3%｜判分 2.2%
+- 高温 pass@k（T=0.9, k=8，725 道数值错题）：**5.9%**；温度阶梯后**可复现 3.9%、强 1.9%**
+- 给中间值的 step-hint：4.0% vs 对照 4.0%（无差别）
+- kNN 题面距离 AUC .738 / 同源 .752 / Mantel .127（p=.002）；文本聚类退化（sil .029）
 
-`docs/CHANGELOG.md` 里记着每一次发现自己错了。比如 C-043：15 项设计规格逐条核对代码，发现其中 **8 项从未进入执行路径**——包括"辩论轮数恒为 1"，也就是辩论根本没发生过。在修好它之前，所有关于辩论的结论都建立在一个错误前提上。
+**E. 同源盲区与跨厂商**
 
-**2. 一次公平性修正把效应砍掉了 90%**
+- C1 错时 C2 也错 **85%**（154/182）；15 题单模型 5 次复检 **11/15 五次全错**（厂商盲区）
+- 链长曲线（120 题）：120 字 21.7% → 1000 字 59.2% → 4000 字 97.5%；答案可见 100%
+- 同一 1000 字要点换厂商：4b **59.2%** vs 异质云 AI **98.3%**（其 solo 95.0%）
 
-同一批数据，只改评测口径：
-
-| 设定 | 单模型 | 多智能体 | 差距 |
-|---|---|---|---|
-| 单模型限 12 token，两臂抽取规则还不一致 | 0.550 | 0.850 | **30pt** |
-| 统一抽取规则 | 0.650 | 0.850 | 20pt |
-| 给单模型同等推理预算 | 0.750 | 0.850 | 10pt |
-| 正式口径（n=230） | 0.800 | 0.826 | **+2.6pt** |
-
-每修一处不公平，差距掉一半。我把这个写进了 C-072。
-
-**3. 600 条标注**
-
-`data/needed_doors*.jsonl`：每题标了「表面属于哪个学科」和「实际需要哪些学科」。
-标注者是 `deepseek-flash`（thinking 关闭），**不是人工标注**——仓库里没有人工标注记录，
-600 条标签的 labeler 字段全为 `deepseek-flash`。
-`cross=True` 共 188 条，含义是「该题的门类标注跨两个门类」，不是「表面与实际不一致」；
-后者是 `surface_door ∉ needed_doors`，共 75 条。
-
-**4. 一套审计方法，和智能体数量无关**
-
-承重判据只有一条：**去掉它，终值变不变**。配套五类分栏和三类强制校验。`python demo.py` 就是它的 11 条断言自检（9 条不变式），纯离线，秒级。
-
----
-
-## 快速开始
-
-**离线（不需要 API，不需要 GPU）**
-
-```bash
-pip install -r requirements.txt
-python demo.py
-```
-
-预期输出：
-
-```
-  PASS  ① 步骤解析
-  ...
-  结果: 11/11 通过
-```
-
-**重建论文里的全部表格（离线，读仓库内的归档结果）**
-
-```bash
-python exp/repro.py tables
-```
-
-七张表（分层主实验、公平性衰减、消融、级联、SPRT、需求分布、门控）全部由 `runs/` 和 `data/` 里的归档文件重建，**不调用任何模型**。
-
-**在线（四判据题端到端）**
-
-```bash
-export MA_KEY_DEEPSEEK=sk-...     # Windows: set MA_KEY_DEEPSEEK=sk-...
-python exp/repro.py gates4
-```
-
-预期输出：
-
-```
-G1 [传热学]     三次=[True,  True,  True]  -> True
-G2 [分析化学]   三次=[True,  True,  True]  -> True
-G3 [数理统计]   三次=[False, False, False] -> False
-G4 [生物制品稳定性] 三次=[True, True, True] -> True
-S = sum(true) = 3
-```
-
-四个判据里三个成立，t 检验那个不成立。
-
-**这个 demo 只是流水线的判定层。** 它做了两件事：每门 3 次独立采样取多数，算术与汇总交给代码。它**没有**复刻主控分解、学科路由、依赖闭合——那部分在 `exp/eval/v9_conductor.py`，需要额外下载嵌入模型才能跑。
-
-说清楚为什么它稳：**不是模型不出错，是我先要求它分步列出中间量，再让它判**。第一版我把"分步"删了，四门里 G4 直接答 false（T* 实际是 283.28 K ≥ 278.15）。加上分步要求后才对。这条经验来自论文第 6 章。
-
-**下载外部数据**
-
-```bash
-python scripts/download_data.py --list
-python scripts/download_data.py --all          # 或 --only supergpqa bge-small-zh
-```
-
-默认走 hf-mirror。C-Eval 与 MATH-500 需自行获取，本仓库只提交了 600 条标注。
-
----
-
-## 什么时候该用哪种结构
-
-这是整个项目最有用的一张表。
-
-| 题型特征 | 用这个 | 为什么 |
-|---|---|---|
-| N 个独立判据，各自比阈值后汇总 | 分解 + 分工 + 代码合成 | 判据互不依赖，可以并行判定，汇总交给代码 |
-| 一条长算术链 | 规则直编 + 代码执行 | 拆成多门反而增加出错面。实测：分解版得 6，直编得 31 |
-| 串行派生，每步依赖上一步 | 草稿 → 分域校验 → 合并 | 先出连贯草稿，各域专家只审自己那段（原表所引 35.41→5.11 无归档来源，已删） |
-| 全员解整题再投票 | **别用** | 三人会犯同向的错，投票救不回来 |
-
----
-
-## 一个启发式定量判据
-
-覆盖是否值得，取决于三个可测的量：
-
-```
-N_eff(n, φ) = n / (1 + (n-1)φ)          n = 判断条数，φ = 两两错误相关
-
-覆盖有效 ⟺ k/(1+(k-1)φ_cross) > n/(1+(n-1)φ_same)
-```
-
-**这里有两个容易混淆的量，必须分开：**
-
-| 量 | 含义 | 实测值 |
-|---|---|---|
-| k | 覆盖成员数（离散的设计选择） | 3 |
-| n | **单模型在同成本下的等效采样次数**（真实 token 换算） | **11** |
-| B | 成本倍数（加权 token 之比） | 3.8 |
-
-B **不**等于 n。把 B 直接代进 n 的位置会系统性高估覆盖的优势——本仓库 v1.0.1 之前就犯了这个错（n 取 3.8 得优势 1.202×，取实测 11 只剩 1.085×）。修正后：
-
-```
-单模型 = 11/(1+10 ×0.60) = 1.571
-覆盖   = 3 /(1+2  ×0.38) = 1.705      优势 1.085×
-```
-
-临界点 **φ_same = 0.545**。模型自身的错误相关性一旦降到 0.545 以下，覆盖就失效。
-
-> **这个判据是启发式的，不是定理。** 临界值与实测 0.60 只差 **0.055**，而 ICC 的置信区间较宽——一个标准误就能吃掉"覆盖略优"这个结论。所以它只能用来解释**方向**（模型越强，覆盖越不划算），不能用来保证**量级**。
->
-> 预算也救不回来：单模型一侧随采样数单调上升，但上界是 1/φ_same = 1.667，仍低于覆盖的 1.705；极限处比值只有 1.023×，等于打平。
->
-> 复现：`python exp/eval/coverage_theory.py`（脚本里同时打印了"把 B 当 n 会错成什么样"）
-
----
+完整表在 [`runs/analysis/RESULTS_TABLE.md`](runs/analysis/RESULTS_TABLE.md)、[`runs/analysis/SUMMARY.md`](runs/analysis/SUMMARY.md)；
+数据目录索引在 [`runs/README.md`](runs/README.md)。
 
 ## 仓库结构
 
 ```
-core/               18 个模块：路由、池、代价、判定、SPRT、路径解析
-exp/run/            v7 / v8 / v9 / v10 / v9d 五个版本
-exp/eval/           分层实验、门控训练、级联分解
-exp/test/           架构不变式自检
-exp/repro.py        统一复现入口（tables / selftest / gates4）
-data/               600 条 needed_doors 标注
-runs/               真实运行日志 + 归档结果（论文表格的数据源）
-docs/CHANGELOG.md   77 条实验记录（16 条修正先前结论）
-docs/figs/          配图与生成脚本
-tests/              离线测试 75 项
-scripts/            repro.sh / repro.ps1 / download_data.py
-demo.py             离线自检 + 四判据端到端
+core/        判定口径与公共件：judge/verdict/budget/probe/personas/boolean …
+exp/         实验：run/run_arm.py（主实验）、build/（造集/门控）、analyze/（评估）、eval/（重判）
+scripts/     采集与评估脚本：probe4b_*、probe_cloud_*、make_*、screen_*、preflight、analyze_all …
+data/        questions.jsonl（2947 题）、sets/（arm600/rep400/sealed、new_pool_5600）、raw/（需下载）
+runs/        全部运行归档：arm600-c1-k8 / arm600-c2-k8（主实验）、probe4b_*、gate_*、analysis/ …
+docs/        PREREG.md（预注册 §1–§18）、CURRENT_SPEC.md、METRICS.md、CHANGELOG.md（C-130 等）
+tests/       离线测试：run_all_offline.py（90 个 test_*，无需 API/GPU）
 ```
 
----
+## 快速开始
 
-## 方法在别人代码上的验证
+**离线（不需要 API、不需要 GPU）**
 
-我不只在自己做过的题上用了这套审计。用它审了 **ToT 官方实现**的一个配置
-（仓库 `princeton-nlp/tree-of-thought-llm`，提交 `8050e67`；旧名 `tree-of-thoughts` 已 404）：
+```bash
+pip install -r requirements.txt
+python tests/run_all_offline.py      # 90 个离线测试
+python scripts/preflight.py           # CI 预检（BOM/CRLF/悬空路径）
+```
 
-`scripts/text/bfs.sh` 用的是 `--n_select_sample 1`。按 `src/tot/methods/bfs.py::solve()` 的循环，
-每步展开 5 个候选、5 票排序、只留 1 个 —— **层级宽度是 [1, 1, 1]（text 题 steps=2），树从未分叉**。
+**看结果**（不调模型）
 
-这不是 mock 推演：作者归档的 100 条 text 轨迹，每步都是 `(ys, 生成, 保留) = (1, 5, 1)`，无一例外。
-同仓库 `scripts/game24/bfs.sh` 用 `n_select_sample 5`，归档轨迹（例如 `idx=900`）是
-`[(1,12,5), (5,35,5), (5,19,5), (5,14,5)]`，100 条全部保持 5 个前沿节点——那才是真分叉。
+```bash
+python scripts/analyze_all.py         # bootstrap + robustness + 汇总
+python exp/analyze/gate_eval.py       # 门控阈值表（跑过的话产物在 runs/analysis/）
+python exp/analyze/rejudge_newpool.py # 4b 新池结果：text 放宽重判 + 全量/可判 acc
+```
 
-也就是说这个配置下，ToT 是**串行贪心 best-of-5**（每步 5 票评分），与 CoT 的差别在候选数和评分，不在搜索。
+**跑主实验（需要 `MA_KEY_DEEPSEEK`）**
 
-> 一条限制：不能拿该归档日志引用 text 任务的准确率差。ToT 那份日志 100 条记录的 `accs` 全是 `[0]`
-> （零值已确认；源码存在评分解析失败的风险，但归档不含原始评分输出，零值原因无法仅由日志确定），CoT 的 `infos[0]['r']`（每题第一个样本）均值是 6.94（总和 693.6 / 100）。结构结论成立，分数比较不成立。
+```bash
+python exp/run/run_arm.py --arm c1 --set data/sets/arm600.json --k 8
+python exp/run/run_arm.py --arm c2 --set data/sets/arm600.json --m 4 --rounds 2
+```
 
-结构判据可复现：`python exp/eval/audit_tot_sim.py`（**mock 循环复刻，不读取上游日志**）；
-上游 100 条日志的统计（每步 `(1,5,1)`、`accs` 全零、CoT 的 `r=6.94`）用
-`python exp/eval/audit_tot_logs.py --repo-path <clone>` 复算，需先 `git clone` 官方仓库。
+**4b 本地**（Ollama，`qwen3-vl:4b-instruct-q4_K_M`，免费）
 
-> 这是**配置后果**，不是方法错误。`n_select_sample>1` 就分叉了。
-> 完整审计（含两条其他发现与限制说明）见 [docs/AUDIT_external_tot.md](docs/AUDIT_external_tot.md)。
+```bash
+python scripts/probe4b_newpool.py --split a           # 新池 A 的准确率
+python scripts/probe4b_topk_sampling.py               # 高温 pass@k（② 检验）
+python scripts/probe4b_temp_ladder.py                 # 温度阶梯
+python scripts/probe4b_step_hint.py                   # 给中间值（带 --control）
+python exp/analyze/train_type_mlp.py                  # 类型 MLP（17 条 topk → 同类候选）
+```
 
----
+## 口径要点（详见 `docs/PREREG.md`）
+
+- `wtok = in_tokens + 2 × out_tokens`；等预算判据按题配对，`|cost(C1)−cost(C2)| × 7.2 ≤ ¥0.05`
+- **主判定**：δ = 3pt 两侧对称；CI 全在 +δ 上 → C2 胜；全在 −δ 下 → C1 胜；全在 ±δ 内 → **TOST 等效**
+- 不可判（None）按 ITT 记 0；平票按出现顺序归并取最早者
+- 思考条件：`answer_mode` / `max_tokens` / `thinking` 三个旋钮一致才可比（§18）
+- 数据修正 C-130：27 条 theoremqa 布尔题 answer_type 改 text + 布尔归一，离线重判
 
 ## 局限
 
-- **统计功效不足**：等尾双侧 80% 功效需 ≈ 1182 题（单侧 ≈ 952 题），实做 230 题。所有差异都应视为探索性证据。
-- **学科池只有 85 个一级学科**："热力学"这类细粒度学科不在池中，属于目录缺口，扩候选池补不了。
-- **跨源泛化差**：门控从 math500 迁到 ceval，top-3 召回从 0.967 掉到 0.574。
-- **分解依赖单次 LLM 调用**：同一道题两次分解可能不同。我用了冻结机制缓解，但这意味着结论部分依赖于某一次特定分解。
+- 单模型（deepseek-flash）、单语言、单模板、单结构（M=4, R=2），600 题，MDE 3.53 > δ=3
+- 门控 +2.17pt 是 in-sample OOF（无独立复验）；rep400 未跑
+- 异质辩论只有旧框架小样本（E3 n=120、φ 跨厂商 n=23）；等强异质辩论未做
+- 4b 的 ② 只做了数值题（choice 未做 pass@k）；step-hint 的中间值抽取质量参差
 
----
+## 许可 / 引用
 
-## 需要自己下载的数据
-
-以下不进仓库（体积原因）：
-
-| 数据 | 大小 | 来源 |
-|---|---|---|
-| C-Eval | 自行下载 | `ceval` |
-| MATH-500 | 自行下载 | `HuggingFaceH4/MATH-500` |
-| SuperGPQA | 24 MB | `m-a-p/SuperGPQA` |
-| 嵌入模型 BGE-small-zh | ~100 MB | `BAAI/bge-small-zh-v1.5` |
-
----
-
-## 许可
-
-MIT。见 [LICENSE](LICENSE)。
-
-## 引用
-
-```bibtex
-@misc{ma_debate_2025,
-  title  = {Boundary Conditions of Multi-Discipline Coverage in Multi-Agent Reasoning},
-  author = {MOLINem},
-  year   = {2026},
-  note   = {Undergraduate thesis, source code and experiment logs},
-  url    = {https://github.com/MOLINem/ma-debate}
-}
-```
-
-
-
-
-
+MIT（见 `LICENSE`）。引用格式见 `CITATION.cff`。

@@ -287,3 +287,18 @@ cost = (cache_miss_tokens × alpha_miss + cache_hit_tokens × alpha_hit
 - 提示词排布规则（冻结）：**共享前缀在前，个体指令在后**
 - 等成本对照两侧必须同口径，否则 `cost_ratio` 作废
 - `price_status=UNVERIFIED` 期间，成本数字只能用于**同批内相对比较**，不得写绝对金额
+
+---
+
+## 口径 v1.1（2026-12-28，PREREG 落地）—— 等预算与判定
+
+- `wtok = in_tokens + 2 × out_tokens`；`cache_hit` 不减免预算（另记 `cache_hit_rate`）。
+- `w̄` 初值 440（样本外：v3-full-002/003 + v4b-50 的 deepseek-flash 单次均值 ≈438 → 取整到 10）；pilot 后重估。
+- `B_k = k × w̄`，k ∈ {1,4,8}；**主检验只在 k=8**。
+- 匹配分级沿用 `solve_equal_cost_n`：`rel_gap ≤ 0.05 → exact`、`≤ 0.10 → approximate`、否则 `out_of_tolerance`。
+- 硬断言 `Σwtok ≤ B_k`；路由/干扰项/缺口拉入算正常损耗、计入总预算；单列 `route_wtok / distract_wtok / gap_wtok`。
+- 主指标 `Δ = acc(C2) − acc(C1)`（pp，ITT：`None` 记 0）；CI = 按题配对 bootstrap 10 000 次，95%；
+  判定两侧对称（δ=3pt）：CI 全 > +3 → C2 优；全 < −3 → C1 优；全落 (−3,+3) → 等效（TOST）；跨 ±3 → 不可判。
+- 平票：先按 `core/judge.py` 等价类（固定出现顺序、记 `equiv_merges`）归并，仍平取最早出现者；`ties.jsonl` 记全票明细。
+- overflow 用显式标记（`ok=false` 且 error 含 context/400、`quota_truncated`、`suspect_truncation`），不用“窗口 90%”启发式。
+- 实现：`core/budget.py`、`core/aggregate.py`、`core/summary.py`、`core/probe.py`、`core/personas.py`；文档：`docs/PREREG.md`。

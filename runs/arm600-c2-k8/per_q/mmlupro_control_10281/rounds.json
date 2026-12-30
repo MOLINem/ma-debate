@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "mmlupro:control:10281",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "D",
+    "stance_label": "D"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "D",
+    "stance_label": "D"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "D",
+    "stance_label": "D"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "D",
+    "stance_label": "D"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "mmlupro:control:10281",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：D\n理由：太阳常数约 1400 W/m²，动量密度 = 强度/c² ≈ 1400/(3×10⁸)² ≈ 1.56×10⁻¹⁴ kg·m⁻¹·s⁻²，即 kg-m/sec/m³，接近 D。",
+    "stance_label": "D"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：D\n\n太阳光强约1400 W/m²，动量密度=光强/c²≈1400/(9×10^16)≈1.6×10^-14 kg·m/s/m³，与D一致。",
+    "stance_label": "D"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：D\n\n理由：太阳常数约1400 W/m²，动量密度=能流密度/c²≈1400/(9×10¹⁶)≈1.6×10⁻¹⁴ kg·m/s/m³，故选D。",
+    "stance_label": "D"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：D\n\n太阳常数约 1360 W/m²，光动量密度 = 能流密度/c ≈ 1360/(3×10⁸) ≈ 4.5×10⁻⁶ Pa·(s/m)，换算为 kg·m⁻¹·s⁻² 除以 c 得动量密度 ≈ 1.5×10⁻¹⁴ kg·m/s/m³，最接近 D。",
+    "stance_label": "D"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

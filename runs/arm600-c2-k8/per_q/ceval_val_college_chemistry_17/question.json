@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:college_chemistry:17",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "下列物质中不是一元酸的是____",
+ "choices": [
+  "$H_3BO_3$",
+  "$HNO_2$",
+  "$H_3PO_3$",
+  "$H[Ag(CN)_2]$"
+ ],
+ "gold": "C",
+ "surface_domain": "college_chemistry",
+ "rendered_prompt": "下列物质中不是一元酸的是____\n\n选项：\nA. $H_3BO_3$\nB. $HNO_2$\nC. $H_3PO_3$\nD. $H[Ag(CN)_2]$\n\n只回答选项字母，不要输出选项内容。"
+}

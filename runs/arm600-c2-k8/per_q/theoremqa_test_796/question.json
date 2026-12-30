@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:796",
+ "source": "theoremqa",
+ "answer_type": "numeric",
+ "question": "Comet Halley moves in an elongated elliptical orbit around the sun (Fig. 13.20). Its distances from the sun at perihelion and aphelion are $8.75 \\times 10^7 km$ and $5.26 \\times 10^9 km$, respectively. The orbital period is X * 10^9 s. What is X?",
+ "choices": null,
+ "gold": "2.38",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "Comet Halley moves in an elongated elliptical orbit around the sun (Fig. 13.20). Its distances from the sun at perihelion and aphelion are $8.75 \\times 10^7 km$ and $5.26 \\times 10^9 km$, respectively. The orbital period is X * 10^9 s. What is X?"
+}

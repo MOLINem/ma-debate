@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:7171",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：F\n\n寡头市场中厂商行为相互依存，信息不完全，难以具备完全知识；P=MC是完全竞争特征，但题目问“不是寡头特征”，完全知识同样不是。",
+  "extracted": "F",
+  "extract": "answer_line",
+  "wtok": 220.0
+ },
+ {
+  "qid": "mmlupro:control:7171",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：F\n\n寡头垄断中厂商数量少、进入壁垒强、可能存在非价格竞争和产品同质或差异化，价格具有一定影响力；但“完全信息/完全知识”是竞争市场的特征，不是寡头垄断的典型特征。A（P=MC）也非寡头特征，但题中“不属于”最典型的是F。",
+  "extracted": "F",
+  "extract": "answer_line",
+  "wtok": 288.0
+ },
+ {
+  "qid": "mmlupro:control:7171",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：F\n理由：寡头市场中信息不完全，企业决策相互依赖，“完全知识”并非其特征；P=MC是完全竞争的特征，但题目单选通常以完全知识为最不符合寡头特征者。",
+  "extracted": "F",
+  "extract": "answer_line",
+  "wtok": 228.0
+ },
+ {
+  "qid": "mmlupro:control:7171",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：A\n\n理由：寡头市场中企业不是完全竞争下的价格接受者，通常存在定价能力，且价格未必等于边际成本；P=MC 是完全竞争的特征。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 214.0
+ },
+ {
+  "qid": "mmlupro:control:7171",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:7171",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:7171",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:7171",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

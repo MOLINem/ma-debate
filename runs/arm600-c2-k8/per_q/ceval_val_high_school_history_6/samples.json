@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:high_school_history:6",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：C\n理由：序言批评“舍本逐末”，并将商贾之事“阙而不录”，表明作者重农抑商、以农为本，故选C。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 238.0
+ },
+ {
+  "qid": "ceval:val:high_school_history:6",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：C\n理由：序言批评“舍本逐末”，将商贾之事“阙而不录”，表明该书轻视商业、重视农业，体现了以农为本的思想。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 238.0
+ },
+ {
+  "qid": "ceval:val:high_school_history:6",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：C\n理由：序言批评“舍本逐末”，把商贾之事“阙而不录”，表明作者重农抑商、以农为本，故选C。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 238.0
+ },
+ {
+  "qid": "ceval:val:high_school_history:6",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：C\n\n理由：序言批评“舍本逐末”，并以“商贾之事，阙而不录”表明重农抑商、以农为本的编纂立场。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 238.0
+ },
+ {
+  "qid": "ceval:val:high_school_history:6",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:high_school_history:6",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:high_school_history:6",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:high_school_history:6",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

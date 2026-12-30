@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "math500:holdout:330",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：1940\n\n理由：总选法为 \\(\\binom{14}{5}=2002\\)。全来自共和党的选法为 \\(\\binom{8}{5}=56\\)，全来自民主党的选法为 \\(\\binom{6}{5}=6\\)。因此至少各有一人的选法为 \\(2002-56-6=1940\\)。",
+  "extracted": "1940",
+  "extract": "answer_line",
+  "wtok": 261.0
+ },
+ {
+  "qid": "math500:holdout:330",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：1940\n\n理由：总选法 C(14,5)=2002；全为共和党 C(8,5)=56，全为民主党 C(6,5)=6。至少各一党：2002−56−6=1940。",
+  "extracted": "1940",
+  "extract": "answer_line",
+  "wtok": 223.0
+ },
+ {
+  "qid": "math500:holdout:330",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：1940\n\n理由：总选法为 \\(\\binom{14}{5}=2002\\)。全来自共和党为 \\(\\binom{8}{5}=56\\)，全来自民主党为 \\(\\binom{6}{5}=6\\)。因此至少各一党为 \\(2002-56-6=1940\\)。",
+  "extracted": "1940",
+  "extract": "answer_line",
+  "wtok": 247.0
+ },
+ {
+  "qid": "math500:holdout:330",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：1940\n\n理由：总选法 C(14,5)=2002。减去全为共和党的 C(8,5)=56 和全为民主党的 C(6,5)=6，得 2002−56−6=1940。即至少含两党各一人的选法为 1940 种。",
+  "extracted": "1940",
+  "extract": "answer_line",
+  "wtok": 257.0
+ },
+ {
+  "qid": "math500:holdout:330",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "We have a Senate committee with 8 Republicans and 6 Democrats, and we want a subcommittee of 5 members with at least one from each party.\n\n---\n\n**Step 1: Total number of ways to choose 5 members from 14**\n\n\\[\n\\binom{14}{5} = 2002\n\\]\n\n---\n\n**Step 2: Subtract cases where all are from one party**\n\n- All Republicans: choose 5 from 8 Republicans  \n\\[\n\\binom{8}{5} = 56\n\\]\n\n- All Democrats: choose 5 from 6 Democrats  \n\\[\n\\binom{6}{5} = 6\n\\]\n\nTotal \"all one party\" cases: \\(56 + 6 = 62\\)\n\n---\n\n**Step 3: Subtract from total**\n\n\\[\n2002 - 62 = 1940\n\\]\n\n---\n\n**Final answer:**\n\\[\n\\boxed{1940}\n\\]",
+  "extracted": "1940",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:holdout:330",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "We need to form a subcommittee of 5 members from a total of 8 Republicans and 6 Democrats, with at least one member from each party.\n\n---\n\n**Step 1 – Total without restriction**\n\nTotal members: \\( 8 + 6 = 14 \\)\n\nNumber of ways to choose any 5 members:\n\n\\[\n\\binom{14}{5}\n\\]\n\nCalculate:\n\n\\[\n\\binom{14}{5} = \\frac{14 \\cdot 13 \\cdot 12 \\cdot 11 \\cdot 10}{5 \\cdot 4 \\cdot 3 \\cdot 2 \\cdot 1}\n\\]\n\n- Numerator: \\(14 \\cdot 13 = 182\\), \\(182 \\cdot 12 = 2184\\), \\(2184 \\cdot 11 = 24024\\), \\(24024 \\cdot 10 = 240240\\)\n- Denominator: \\(5 \\cdot 4 = 20\\), \\(20 \\cdot 3 = 60\\), \\(60 \\cdot 2 = 120\\), \\(120 \\cdot 1 = 120\\)\n- Division: \\(240240 / 120 = 2002\\)\n\nSo total unrestricted = \\(2002\\).\n\n---\n\n**Step 2 – Subtract cases where all are from one party**\n\nCase 1: All 5 from Republicans (8 available):\n\n\\[\n\\binom{8}{5} = \\binom{8}{3} = 56\n\\]\n\nCase 2: All 5 from Democrats (6 available):\n\n\\[\n\\binom{6}{5} = 6\n\\]\n\n---\n\n**Step 3 – Apply inclusion-exclusion**\n\nThese two cases (all Republicans, all Democrats) are disjoint because a group can’t be all from both parties at once (5 > 0). So we just subtract them:\n\nValid = \\(2002 - (56 + 6) = 2002 - 62 = 1940\\)\n\n---\n\n**Step 4 – Final answer**\n\n\\[\n\\boxed{1940}\n\\]",
+  "extracted": "1940",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:holdout:330",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "We have a committee with 8 Republicans and 6 Democrats, total of 14 members.  \n\nWe want a subcommittee of 5 members with **at least one from each party**.  \nThat means we exclude the cases where all 5 are from the same party.\n\n---\n\n**Step 1 – Total possible subcommittees of 5 from 14 members:**\n\n\\[\n\\binom{14}{5} = 2002\n\\]\n\n---\n\n**Step 2 – Subtract all-Republican subcommittees:**\n\nWe have 8 Republicans, so:\n\n\\[\n\\binom{8}{5} = 56\n\\]\n\n---\n\n**Step 3 – Subtract all-Democrat subcommittees:**\n\nWe have 6 Democrats, so:\n\n\\[\n\\binom{6}{5} = 6\n\\]\n\n---\n\n**Step 4 – Check for overlap:**\n\nAll 5 from both parties at once is impossible, so no overlap.\n\n---\n\n**Step 5 – Subtract:**\n\n\\[\n2002 - 56 - 6 = 1940\n\\]\n\n---\n\n\\[\n\\boxed{1940}\n\\]",
+  "extracted": "1940",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:holdout:330",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "Let's go step-by-step.\n\n---\n\nWe have:\n\n- 8 Republicans  \n- 6 Democrats  \n- Total: 14 members\n\nWe need a subcommittee of **5 members** with **at least one from each party**. That means we **exclude** the cases where all 5 are from the same party.\n\n---\n\n### Step 1 – Total number of 5-member subcommittees\nFrom 14 members:\n\n\\[\n\\binom{14}{5}\n\\]\n\nCompute:\n\n\\[\n\\binom{14}{5} = \\frac{14 \\cdot 13 \\cdot 12 \\cdot 11 \\cdot 10}{5 \\cdot 4 \\cdot 3 \\cdot 2 \\cdot 1}\n\\]\nFirst, top: \\(14 \\cdot 13 = 182\\), \\(182 \\cdot 12 = 2184\\), \\(2184 \\cdot 11 = 24024\\), \\(24024 \\cdot 10 = 240240\\).  \nBottom: \\(5! = 120\\).  \nDivide: \\(240240 / 120 = 2002\\).\n\nSo total = **2002**.\n\n---\n\n### Step 2 – Subcommittees with all Republicans\nFrom 8 Republicans, choose all 5:\n\n\\[\n\\binom{8}{5} = \\binom{8}{3} = 56\n\\]\n\n---\n\n### Step 3 – Subcommittees with all Democrats\nFrom 6 Democrats, choose all 5:\n\n\\[\n\\binom{6}{5} = 6\n\\]\n\n---\n\n### Step 4 – Subtract the invalid cases\nAll same-party cases: \\(56 + 6 = 62\\).\n\nValid subcommittees: \\(2002 - 62 = 1940\\).\n\n---\n\n\\[\n\\boxed{1940}\n\\]",
+  "extracted": "1940",
+  "extract": "boxed",
+  "wtok": 0.0
+ }
+]

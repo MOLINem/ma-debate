@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "math500:holdout:338",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：4343₆\n\n理由：999÷6=166余3，166÷6=27余4，27÷6=4余3，4÷6=0余4。余数逆序为4343，故999₁₀=4343₆。",
+  "extracted": "4343₆",
+  "extract": "answer_line",
+  "wtok": 207.0
+ },
+ {
+  "qid": "math500:holdout:338",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：\\(4343_6\\)\n\n理由：\\(999=4\\cdot216+3\\cdot36+4\\cdot6+3=864+108+24+3\\)，所以六进制为 \\(4343_6\\)。",
+  "extracted": "\\(4343_6\\)",
+  "extract": "answer_line",
+  "wtok": 181.0
+ },
+ {
+  "qid": "math500:holdout:338",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：4343₆\n\n理由：999÷6=166余3，166÷6=27余4，27÷6=4余3，4÷6=0余4；余数倒序得4343，故999₁₀=4343₆。",
+  "extracted": "4343₆",
+  "extract": "answer_line",
+  "wtok": 209.0
+ },
+ {
+  "qid": "math500:holdout:338",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：4343₆\n\n理由：999÷6=166余3，166÷6=27余4，27÷6=4余3，4÷6=0余4；余数倒序得 4343₆。验证：4×216+3×36+4×6+3=999。",
+  "extracted": "4343₆",
+  "extract": "answer_line",
+  "wtok": 229.0
+ },
+ {
+  "qid": "math500:holdout:338",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "Alright, let's go step-by-step.\n\nWe want to convert \\( 999_{10} \\) (decimal) to base 6.\n\n---\n\n**Step 1 – Divide by 6 and keep track of remainders**\n\nWe’ll repeatedly divide by 6 and note down remainders.\n\n1. \\( 999 \\div 6 = 166 \\) remainder \\( 3 \\)  \n   (because \\( 6 \\times 166 = 996\\), and \\(999 - 996 = 3\\))\n\n2. \\( 166 \\div 6 = 27 \\) remainder \\( 4 \\)  \n   (\\(6 \\times 27 = 162\\), remainder \\(4\\))\n\n3. \\( 27 \\div 6 = 4 \\) remainder \\( 3 \\)  \n   (\\(6 \\times 4 = 24\\), remainder \\(3\\))\n\n4. \\( 4 \\div 6 = 0 \\) remainder \\( 4 \\)  \n   (since 4 is less than 6, quotient is 0, remainder 4)\n\n---\n\n**Step 2 – Read remainders backwards**\n\nRemainders from last to first: \\(4, 3, 4, 3\\).\n\nSo the base 6 representation is \\(4343_6\\).\n\n---\n\n**Step 3 – Check**\n\nLet’s verify:\n\n\\[\n4 \\times 6^3 + 3 \\times 6^2 + 4 \\times 6^1 + 3 \\times 6^0\n\\]\n\\[\n= 4 \\times 216 + 3 \\times 36 + 4 \\times 6 + 3\n\\]\n\\[\n= 864 + 108 + 24 + 3 = 999\n\\]\n\nCorrect.\n\n---\n\n\\[\n\\boxed{4343_6}\n\\]",
+  "extracted": "4343_6",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:holdout:338",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "Alright, let's go step-by-step.\n\nWe want to convert \\( 999_{10} \\) into base 6.\n\n---\n\n**Step 1 – Divide by 6 and keep track of remainders.**\n\nWe repeatedly divide by 6:\n\n1. \\( 999 \\div 6 = 166 \\) remainder \\( 3 \\)  \n   (because \\( 6 \\times 166 = 996 \\), and \\( 999 - 996 = 3 \\))\n\n2. \\( 166 \\div 6 = 27 \\) remainder \\( 4 \\)  \n   (because \\( 6 \\times 27 = 162 \\), and \\( 166 - 162 = 4 \\))\n\n3. \\( 27 \\div 6 = 4 \\) remainder \\( 3 \\)  \n   (because \\( 6 \\times 4 = 24 \\), and \\( 27 - 24 = 3 \\))\n\n4. \\( 4 \\div 6 = 0 \\) remainder \\( 4 \\)  \n   (since 4 is less than 6, quotient is 0, remainder is 4)\n\n---\n\n**Step 2 – Read the remainders in reverse order.**\n\nRemainders from last to first: \\( 4, 3, 4, 3 \\).\n\nSo the base 6 representation is:\n\n\\[\n4343_6\n\\]\n\n---\n\n**Step 3 – Check the result.**\n\nLet’s verify:\n\n\\[\n4 \\times 6^3 + 3 \\times 6^2 + 4 \\times 6 + 3\n\\]\n\\[\n= 4 \\times 216 + 3 \\times 36 + 4 \\times 6 + 3\n\\]\n\\[\n= 864 + 108 + 24 + 3\n\\]\n\\[\n= 999\n\\]\n\nCorrect.\n\n---\n\n\\[\n\\boxed{4343_6}\n\\]",
+  "extracted": "4343_6",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:holdout:338",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "Alright, let's go step-by-step.\n\nWe want to convert \\( 999_{10} \\) to base 6.\n\n---\n\n**Step 1: Divide by 6 and keep track of remainders.**\n\nWe'll do repeated division by 6.\n\n1. \\( 999 \\div 6 = 166 \\) remainder \\( 3 \\)  \n   (since \\( 6 \\times 166 = 996\\), remainder \\(3\\))\n\n2. \\( 166 \\div 6 = 27 \\) remainder \\( 4 \\)  \n   (since \\( 6 \\times 27 = 162\\), remainder \\(4\\))\n\n3. \\( 27 \\div 6 = 4 \\) remainder \\( 3 \\)  \n   (since \\( 6 \\times 4 = 24\\), remainder \\(3\\))\n\n4. \\( 4 \\div 6 = 0 \\) remainder \\( 4 \\)  \n   (since 4 is less than 6, quotient is 0, remainder 4)\n\n---\n\n**Step 2: Read remainders backward.**\n\nRemainders from last to first: \\(4, 3, 4, 3\\).\n\nSo the base 6 representation is \\( 4343_6 \\).\n\n---\n\n**Step 3: Check the result.**\n\nConvert \\(4343_6\\) to decimal:\n\n\\[\n4 \\times 6^3 = 4 \\times 216 = 864\n\\]\n\\[\n3 \\times 6^2 = 3 \\times 36 = 108\n\\]\n\\[\n4 \\times 6^1 = 4 \\times 6 = 24\n\\]\n\\[\n3 \\times 6^0 = 3 \\times 1 = 3\n\\]\n\nSum: \\(864 + 108 = 972\\), plus \\(24\\) = \\(996\\), plus \\(3\\) = \\(999\\).\n\nMatches.\n\n---\n\n\\[\n\\boxed{4343}\n\\]",
+  "extracted": "4343",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:holdout:338",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "Alright, let's go step-by-step.\n\nWe want to convert \\( 999_{10} \\) to base 6.\n\n---\n\n**Step 1: Find the largest power of 6 less than or equal to 999.**\n\nPowers of 6:\n- \\( 6^0 = 1 \\)\n- \\( 6^1 = 6 \\)\n- \\( 6^2 = 36 \\)\n- \\( 6^3 = 216 \\)\n- \\( 6^4 = 1296 \\) (too big)\n\nSo the largest power less than 999 is \\( 6^3 = 216 \\).\n\n---\n\n**Step 2: Divide 999 by 216.**\n\n\\( 216 \\times 4 = 864 \\), which is less than 999.  \n\\( 216 \\times 5 = 1080 \\), too big.\n\nSo the coefficient for \\( 6^3 \\) is \\( 4 \\).\n\nRemainder: \\( 999 - 864 = 135 \\).\n\n---\n\n**Step 3: Move to \\( 6^2 = 36 \\).**\n\nHow many 36s in 135?  \n\\( 36 \\times 3 = 108 \\).  \n\\( 36 \\times 4 = 144 \\), too big.\n\nCoefficient for \\( 6^2 \\) is \\( 3 \\).\n\nRemainder: \\( 135 - 108 = 27 \\).\n\n---\n\n**Step 4: Move to \\( 6^1 = 6 \\).**\n\nHow many 6s in 27?  \n\\( 6 \\times 4 = 24 \\).  \n\\( 6 \\times 5 = 30 \\), too big.\n\nCoefficient for \\( 6^1 \\) is \\( 4 \\).\n\nRemainder: \\( 27 - 24 = 3 \\).\n\n---\n\n**Step 5: Move to \\( 6^0 = 1 \\).**\n\nWe have remainder 3, so coefficient for \\( 6^0 \\) is \\( 3 \\).\n\n---\n\n**Step 6: Write the digits.**\n\nFrom highest power to lowest: \\( 4, 3, 4, 3 \\).\n\nSo in base 6: \\( 4343_6 \\).\n\n---\n\n\\[\n\\boxed{4343}\n\\]",
+  "extracted": "4343",
+  "extract": "boxed",
+  "wtok": 0.0
+ }
+]

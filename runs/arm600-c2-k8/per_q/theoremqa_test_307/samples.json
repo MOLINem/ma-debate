@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "theoremqa:test:307",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：\\(c_0=0\\)\n\n理由：\\(c_0=\\frac1T\\int_{-T/2}^{T/2}x(t)\\,dt\\)，即一个周期内的平均值。该周期内 \\(x(t)\\) 在长度 5 上取 2、在长度 5 上取 -2，积分为 \\(2\\cdot5+(-2)\\cdot5=0\\)，故 \\(c_0=0/10=0\\)。",
+  "extracted": "\\(c_0=0\\)",
+  "extract": "answer_line",
+  "wtok": 463.0
+ },
+ {
+  "qid": "theoremqa:test:307",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：0\n\n理由：\\(c_0=\\frac{1}{T}\\int_{-T/2}^{T/2}x(t)\\,dt\\)。该信号在 \\(-5\\le t<0\\) 为 \\(2\\)，在 \\(0\\le t<5\\) 为 \\(-2\\)，两段面积分别为 \\(10\\) 和 \\(-10\\)，总和为 \\(0\\)，故 \\(c_0=0\\)。",
+  "extracted": "0",
+  "extract": "answer_line",
+  "wtok": 448.0
+ },
+ {
+  "qid": "theoremqa:test:307",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：\\(c_0=0\\)\n\n理由：\\(k=0\\) 时 \\(c_0=\\frac{1}{T}\\int_{-T/2}^{T/2}x(t)\\,dt\\)，即一个周期的平均值。该信号在 \\([-5,0)\\) 上为 \\(2\\)、在 \\([0,5)\\) 上为 \\(-2\\)，两段面积分别为 \\(10\\) 和 \\(-10\\)，总和为 \\(0\\)，故 \\(c_0=0\\)。",
+  "extracted": "\\(c_0=0\\)",
+  "extract": "answer_line",
+  "wtok": 481.0
+ },
+ {
+  "qid": "theoremqa:test:307",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：\\(c_0=0\\)。\n\n理由：\\(c_0=\\frac1T\\int_{-T/2}^{T/2}x(t)\\,dt\\)，即一个周期内的平均值。该信号在 \\(-5\\le t<0\\) 为 \\(2\\)、在 \\(0\\le t<5\\) 为 \\(-2\\)，两段等长且值相反，积分互相抵消，故 \\(c_0=0\\)。",
+  "extracted": "\\(c_0=0\\)。",
+  "extract": "answer_line",
+  "wtok": 457.0
+ },
+ {
+  "qid": "theoremqa:test:307",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "Alright, let's go step-by-step.\n\nWe have:\n\n- Period \\( T = 10 \\)\n- Signal over one period \\( -5 \\le t < 5 \\):\n\n\\[\nx(t) =\n\\begin{cases}\n2, & -5 \\le t < 0 \\\\\n-2, & 0 \\le t < 5\n\\end{cases}\n\\]\n\nThe Fourier coefficient formula is:\n\n\\[\nc_k = \\frac{1}{T} \\int_{-T/2}^{T/2} x(t) e^{-j \\frac{2\\pi k}{T} t} \\, dt\n\\]\n\nFor \\( k = 0 \\):\n\n\\[\nc_0 = \\frac{1}{T} \\int_{-T/2}^{T/2} x(t) \\, dt\n\\]\n\nThat is just the average value over one period.\n\n---\n\n**Step 1: Set up the integral**\n\nHere \\( T = 10 \\), so \\( T/2 = 5 \\).\n\n\\[\nc_0 = \\frac{1}{10} \\left[ \\int_{-5}^0 2 \\, dt + \\int_{0}^5 (-2) \\, dt \\right]\n\\]\n\n---\n\n**Step 2: Compute each part**\n\nFirst part:\n\n\\[\n\\int_{-5}^0 2 \\, dt = 2 \\cdot (0 - (-5)) = 2 \\cdot 5 = 10\n\\]\n\nSecond part:\n\n\\[\n\\int_{0}^5 (-2) \\, dt = (-2) \\cdot (5 - 0) = -10\n\\]\n\n---\n\n**Step 3: Add them**\n\n\\[\n10 + (-10) = 0\n\\]\n\n---\n\n**Step 4: Divide by period**\n\n\\[\nc_0 = \\frac{0}{10} = 0\n\\]\n\n---\n\n\\[\n\\boxed{0}\n\\]",
+  "extracted": "0",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:307",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "The Fourier series coefficient \\( c_0 \\) is the average value of the signal over one period. For \\( k = 0 \\):\n\n\\[\nc_0 = \\frac{1}{T} \\int_{-T/2}^{T/2} x(t) \\, dt\n\\]\n\nGiven \\( T = 10 \\), and the signal is:\n\n\\[\nx(t) = \n\\begin{cases} \n2 & -5 \\leq t < 0 \\\\\n-2 & 0 \\leq t < 5\n\\end{cases}\n\\]\n\nSo,\n\n\\[\nc_0 = \\frac{1}{10} \\left[ \\int_{-5}^{0} 2 \\, dt + \\int_{0}^{5} (-2) \\, dt \\right]\n\\]\n\nCompute each integral:\n\n\\[\n\\int_{-5}^{0} 2 \\, dt = 2 \\cdot (0 - (-5)) = 2 \\cdot 5 = 10\n\\]\n\n\\[\n\\int_{0}^{5} (-2) \\, dt = (-2) \\cdot (5 - 0) = -10\n\\]\n\nSum them:\n\n\\[\n10 + (-10) = 0\n\\]\n\nThus,\n\n\\[\nc_0 = \\frac{1}{10} \\cdot 0 = 0\n\\]\n\n\\[\n\\boxed{c_0 = 0}\n\\]",
+  "extracted": "c_0 = 0",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:307",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "We are given:\n\n- Period \\( T = 10 \\)\n- Signal over one period:  \n\\[\nx(t) =\n\\begin{cases} \n2, & -5 \\le t < 0 \\\\ \n-2, & 0 \\le t < 5 \n\\end{cases}\n\\]\n- Fourier series coefficient formula:\n\\[\nc_k = \\frac{1}{T} \\int_{-T/2}^{T/2} x(t) e^{-j \\frac{2\\pi k t}{T}} dt\n\\]\n\nWe are asked for \\( c_0 \\), which is just the average value of \\( x(t) \\) over one period (DC component).\n\n---\n\n### Step 1: Write the \\( c_0 \\) formula\n\nFor \\( k = 0 \\):\n\\[\nc_0 = \\frac{1}{10} \\int_{-5}^{5} x(t) \\, dt\n\\]\n\n---\n\n### Step 2: Break integral into two parts\n\nFrom \\( -5 \\) to \\( 0 \\), \\( x(t) = 2 \\):\n\n\\[\n\\int_{-5}^{0} 2 \\, dt = 2 \\times (0 - (-5)) = 2 \\times 5 = 10\n\\]\n\nFrom \\( 0 \\) to \\( 5 \\), \\( x(t) = -2 \\):\n\n\\[\n\\int_{0}^{5} (-2) \\, dt = -2 \\times (5 - 0) = -10\n\\]\n\n---\n\n### Step 3: Sum them\n\n\\[\n\\int_{-5}^{5} x(t) \\, dt = 10 + (-10) = 0\n\\]\n\n---\n\n### Step 4: Divide by period \\( T = 10 \\)\n\n\\[\nc_0 = \\frac{0}{10} = 0\n\\]\n\n---\n\n\\[\n\\boxed{0}\n\\]",
+  "extracted": "0",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:307",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "Alright — let’s go step-by-step.\n\nWe’re given:\n\n- Period \\( T = 10 \\)\n- Signal over one period:  \n  \\[\n  x(t) = \n  \\begin{cases} \n  2, & -5 \\le t < 0 \\\\\n  -2, & 0 \\le t < 5\n  \\end{cases}\n  \\]\n\nWe want the Fourier coefficient \\( c_0 \\), i.e., the DC component.  \n\nFormula:  \n\\[\nc_k = \\frac{1}{T} \\int_{-T/2}^{T/2} x(t) e^{-j 2\\pi k t / T} \\, dt\n\\]  \n\nFor \\( k = 0 \\):  \n\\[\nc_0 = \\frac{1}{T} \\int_{-5}^{5} x(t) \\, dt\n\\]  \n\n### Step 1 — Compute the integral  \nThe interval splits at \\( t = 0 \\):\n\nFirst half (\\(-5\\) to \\(0\\)): \\( x(t) = 2 \\)  \nIntegral:  \n\\[\n\\int_{-5}^{0} 2 \\, dt = 2 \\times (0 - (-5)) = 2 \\times 5 = 10\n\\]  \n\nSecond half (\\(0\\) to \\(5\\)): \\( x(t) = -2 \\)  \nIntegral:  \n\\[\n\\int_{0}^{5} -2 \\, dt = -2 \\times (5 - 0) = -10\n\\]  \n\nTotal integral:  \n\\[\n10 + (-10) = 0\n\\]  \n\n### Step 2 — Compute \\( c_0 \\)  \n\\[\nc_0 = \\frac{1}{10} \\times 0 = 0\n\\]  \n\n### Step 3 — Interpretation  \nThe DC value is the average of the signal over one period, which here is zero because the positive and negative halves cancel exactly.\n\nFinal answer:\n\n\\[\n\\boxed{0}\n\\]",
+  "extracted": "0",
+  "extract": "boxed",
+  "wtok": 0.0
+ }
+]

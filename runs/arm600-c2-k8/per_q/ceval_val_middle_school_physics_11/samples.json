@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:middle_school_physics:11",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：C\n理由：宿迁六月平均气温约25 °C，非10 °C；书包重300 N约合30 kg，过重不现实；课桌高约75 cm符合实际；50 m短跑4 s远超世界纪录，不现实。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 270.0
+ },
+ {
+  "qid": "ceval:val:middle_school_physics:11",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：C\n\n理由：宿迁六月均温约25 °C，非10 °C；书包300 N约30 kg，过重；课桌高约75 cm符合实际；50 m跑4 s远超世界纪录，约7 s较合理。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 266.0
+ },
+ {
+  "qid": "ceval:val:middle_school_physics:11",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：C\n\n理由：课桌高度约75 cm符合实际。A项宿迁六月均温远高于10 °C；B项书包重300 N约30 kg，过重；D项50 m跑4 s远超世界纪录，不合理。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 264.0
+ },
+ {
+  "qid": "ceval:val:middle_school_physics:11",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：C  \n理由：初中生课桌高度约75 cm符合实际；宿迁六月均温远高于10 ℃，书包重300 N约30 kg过重，50 m跑4 s远超世界纪录。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 248.0
+ },
+ {
+  "qid": "ceval:val:middle_school_physics:11",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:middle_school_physics:11",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:middle_school_physics:11",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:middle_school_physics:11",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

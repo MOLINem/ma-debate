@@ -1,0 +1,39 @@
+{
+ "qid": "ceval:val:advanced_mathematics:13",
+ "arm": "c2",
+ "k": 2,
+ "tie": true,
+ "tie_type": "T3",
+ "counts": [
+  {
+   "rep": "B",
+   "n": 2,
+   "idxs": [
+    0,
+    2
+   ]
+  },
+  {
+   "rep": "C",
+   "n": 2,
+   "idxs": [
+    1,
+    3
+   ]
+  }
+ ],
+ "equiv_merges": [
+  [
+   "B",
+   "B"
+  ],
+  [
+   "C",
+   "C"
+  ]
+ ],
+ "chosen": "B",
+ "earliest_idx": 0,
+ "gold": "C",
+ "tie_contains_correct": true
+}

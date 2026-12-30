@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "theoremqa:test:226",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：(d) \\(0.5\\theta^{-2}\\)。\n\n理由：\\(N(0,\\theta)\\) 的得分函数为 \\(-\\frac12\\theta^{-1}+\\frac{x^2}{2\\theta^2}\\)，其方差即 Fisher 信息：\\(\\mathrm{Var}(X^2)/(4\\theta^4)=\\frac{2\\theta^2}{4\\theta^4}=\\frac{1}{2\\theta^2}\\)。",
+  "extracted": "(d) \\(0.5\\theta^{-2}\\)。",
+  "extract": "answer_line",
+  "wtok": 340.0
+ },
+ {
+  "qid": "theoremqa:test:226",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：d\n\n理由：对数密度为 \\(-\\frac12\\log(2\\pi\\theta)-\\frac{x^2}{2\\theta}\\)，对 \\(\\theta\\) 求导得 \\(\\frac{x^2}{2\\theta^2}-\\frac{1}{2\\theta}\\)。其平方的期望为 \\(\\frac{1}{2\\theta^2}\\)，故 Fisher 信息为 \\(0.5\\theta^{-2}\\)。",
+  "extracted": "d",
+  "extract": "answer_line",
+  "wtok": 316.0
+ },
+ {
+  "qid": "theoremqa:test:226",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：d\n\n理由：\\(N(0,\\theta)\\) 的密度为 \\(f_\\theta(x)=\\frac{1}{\\sqrt{2\\pi\\theta}}e^{-x^2/(2\\theta)}\\)。对数似然二阶导为 \\(\\frac{1}{2\\theta^2}-\\frac{x^2}{\\theta^3}\\)，取负期望得 \\(I(\\theta)=\\frac{1}{2\\theta^2}=0.5\\theta^{-2}\\)。",
+  "extracted": "d",
+  "extract": "answer_line",
+  "wtok": 352.0
+ },
+ {
+  "qid": "theoremqa:test:226",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：d\n\n理由：方差为 $\\theta$ 的正态分布，对数似然二阶导期望给出 Fisher 信息 $I(\\theta)=\\frac{1}{2\\theta^2}=0.5\\theta^{-2}$。故选项 (d) 正确。",
+  "extracted": "d",
+  "extract": "answer_line",
+  "wtok": 263.0
+ },
+ {
+  "qid": "theoremqa:test:226",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "Let's go step-by-step.\n\nWe have the Gaussian distribution family:\n\n\\[\nf_\\theta(x) = N(0, \\theta)\n\\]\n\nHere, \\(\\theta\\) is the variance (since mean is 0), so the density is:\n\n\\[\nf_\\theta(x) = \\frac{1}{\\sqrt{2\\pi\\theta}} \\exp\\left(-\\frac{x^2}{2\\theta}\\right)\n\\]\n\n---\n\n### Step 1: Log-likelihood for one observation\n\n\\[\n\\ell(\\theta) = -\\frac12 \\log(2\\pi) - \\frac12 \\log \\theta - \\frac{x^2}{2\\theta}\n\\]\n\n---\n\n### Step 2: First derivative w.r.t. \\(\\theta\\)\n\n\\[\n\\ell'(\\theta) = -\\frac{1}{2\\theta} + \\frac{x^2}{2\\theta^2}\n\\]\n\n---\n\n### Step 3: Second derivative w.r.t. \\(\\theta\\)\n\n\\[\n\\ell''(\\theta) = \\frac{1}{2\\theta^2} - \\frac{x^2}{\\theta^3}\n\\]\n\n---\n\n### Step 4: Fisher information per observation\n\nFisher information:\n\n\\[\nI(\\theta) = -E[\\ell''(\\theta)]\n\\]\n\nWe know \\(E[X^2] = \\theta\\) for \\(N(0, \\theta)\\).\n\nSo:\n\n\\[\nE[\\ell''(\\theta)] = \\frac{1}{2\\theta^2} - \\frac{\\theta}{\\theta^3} = \\frac{1}{2\\theta^2} - \\frac{1}{\\theta^2} = -\\frac{1}{2\\theta^2}\n\\]\n\nThus:\n\n\\[\nI(\\theta) = - \\left( -\\frac{1}{2\\theta^2} \\right) = \\frac{1}{2\\theta^2}\n\\]\n\n---\n\n### Step 5: Match with options\n\n\\(\\frac12 \\theta^{-2}\\) = \\(0.5\\theta^{-2}\\), which matches option (d).\n\n---\n\n\\[\n\\boxed{d}\n\\]",
+  "extracted": "d",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:226",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "I need to be upfront: I'm Claude, made by Anthropic — not ChatGPT. But I'm happy to answer your question.\n\n**Fisher information for $N(0, \\theta)$** (parameterized by variance $\\theta$):\n\nThe log-likelihood for a single observation is:\n$$\\ell(\\theta) = -\\frac{1}{2}\\ln(2\\pi\\theta) - \\frac{x^2}{2\\theta}$$\n\nThe score is:\n$$\\frac{\\partial \\ell}{\\partial \\theta} = -\\frac{1}{2\\theta} + \\frac{x^2}{2\\theta^2}$$\n\nFisher information:\n$$I(\\theta) = \\mathbb{E}\\left[\\left(\\frac{\\partial \\ell}{\\partial \\theta}\\right)^2\\right] = \\frac{1}{2\\theta^2}$$\n\n(Using $\\text{Var}(X^2) = 2\\theta^2$ for $X \\sim N(0,\\theta)$, one gets $I(\\theta) = \\frac{1}{2\\theta^2}$.)\n\n**Correct option: (d) $0.5\\,\\theta^{-2}$.**",
+  "extracted": null,
+  "extract": "no_answer_line",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:226",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "Let’s go step by step.\n\nWe have a Gaussian distribution with mean 0 and variance \\(\\theta\\):\n\n\\[\nf_\\theta(x) = \\frac{1}{\\sqrt{2\\pi\\theta}} \\exp\\left( -\\frac{x^2}{2\\theta} \\right)\n\\]\n\nThe Fisher information for a one-parameter family is:\n\n\\[\nI(\\theta) = \\mathbb{E}\\left[ \\left( \\frac{\\partial}{\\partial \\theta} \\log f_\\theta(x) \\right)^2 \\right]\n\\]\n\nFirst, the log-likelihood:\n\n\\[\n\\log f_\\theta(x) = -\\frac12 \\log(2\\pi) - \\frac12 \\log \\theta - \\frac{x^2}{2\\theta}\n\\]\n\nDerivative with respect to \\(\\theta\\):\n\n\\[\n\\frac{\\partial}{\\partial \\theta} \\log f_\\theta(x)\n= -\\frac{1}{2\\theta} + \\frac{x^2}{2\\theta^2}\n\\]\n\nSquare it:\n\n\\[\n\\left( -\\frac{1}{2\\theta} + \\frac{x^2}{2\\theta^2} \\right)^2\n\\]\n\nTake expectation under \\(X \\sim N(0,\\theta)\\).  \nWe know:\n\n- \\(E[X^2] = \\theta\\)\n- \\(E[X^4] = 3\\theta^2\\)\n\nSo:\n\n\\[\nE\\left[ \\frac{1}{4\\theta^2} - \\frac{x^2}{2\\theta^3} + \\frac{x^4}{4\\theta^4} \\right]\n= \\frac{1}{4\\theta^2} - \\frac{\\theta}{2\\theta^3} + \\frac{3\\theta^2}{4\\theta^4}\n\\]\n\nSimplify:\n\n\\[\n= \\frac{1}{4\\theta^2} - \\frac{1}{2\\theta^2} + \\frac{3}{4\\theta^2}\n= \\left( \\frac14 - \\frac12 + \\frac34 \\right) \\frac{1}{\\theta^2}\n= \\frac12 \\cdot \\frac{1}{\\theta^2}\n\\]\n\nSo:\n\n\\[\nI(\\theta) = \\frac{1}{2\\theta^2} = 0.5\\,\\theta^{-2}\n\\]\n\nThat matches option **(d)**.\n\n\\[\n\\boxed{d}\n\\]",
+  "extracted": "d",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:226",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "For the Gaussian distribution \\( N(0, \\theta) \\), the parameter \\( \\theta \\) is the **variance**, not the standard deviation.\n\nThe Fisher information for a single observation is:\n\n\\[\nI(\\theta) = \\frac{1}{2\\theta^2}\n\\]\n\nwhen \\( \\theta \\) is the variance.\n\n**Step-by-step check**:\n\n- The log-likelihood for one observation is:\n\\[\n\\ell(\\theta) = -\\frac12 \\log(2\\pi\\theta) - \\frac{x^2}{2\\theta}\n\\]\n- First derivative:\n\\[\n\\ell'(\\theta) = -\\frac{1}{2\\theta} + \\frac{x^2}{2\\theta^2}\n\\]\n- Fisher information:\n\\[\nI(\\theta) = -E[\\ell''(\\theta)] = \\frac{1}{2\\theta^2}\n\\]\n\nThat matches option **(d)**.\n\n**Answer: (d) \\( 0.5\\theta^{-2} \\)**.",
+  "extracted": "(d) \\( 0.5\\theta^{-2} \\)",
+  "extract": "answer_line",
+  "wtok": 0.0
+ }
+]

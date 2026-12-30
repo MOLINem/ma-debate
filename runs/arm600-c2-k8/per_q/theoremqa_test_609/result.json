@@ -1,0 +1,23 @@
+{
+ "qid": "theoremqa:test:609",
+ "arm": "c2",
+ "answer_type": "choice",
+ "final_answer": "无法判断。题目未给出具体图与链路代价，因此不能确定 B 是否向 C 通告无穷大。",
+ "correct": null,
+ "reason": "choice|gold_parse_fail",
+ "tie": true,
+ "tie_type": "T4",
+ "calls_n": 8,
+ "wtok": 4465.0,
+ "budget_k": 8,
+ "B": 3520.0,
+ "rel_gap": 0.2684659090909091,
+ "equal_cost_quality": "reference",
+ "first_round_agreement": false,
+ "rounds_n": 2,
+ "over_budget": true,
+ "ref_wtok": 3520.0,
+ "n_samples": 8,
+ "cost_usd_total": 0.0006251000000000001,
+ "ts": "2026-12-28T14:14:48Z"
+}

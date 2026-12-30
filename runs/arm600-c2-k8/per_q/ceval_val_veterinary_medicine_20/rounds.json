@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "ceval:val:veterinary_medicine:20",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "A",
+    "stance_label": "A"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "A",
+    "stance_label": "A"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "A",
+    "stance_label": "A"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "A",
+    "stance_label": "A"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "ceval:val:veterinary_medicine:20",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：A\n理由：题干强调“一条多肽链内部”“局部原子形成有规律构象”“一般成球状并执行一定功能”，符合结构域的定义；二级结构是局部主链构象，三级结构指整条链的总体空间构象。",
+    "stance_label": "A"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：A\n\n理由：题干强调“一条多肽链内部、局部原子形成有规律构象、一般成球状并执行一定功能”，符合结构域的定义；二级结构是局部主链构象，三级结构指整条肽链的全局折叠。",
+    "stance_label": "A"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：A\n结构域是多肽链内局部原子及原子团形成的有规律构象，常呈球状并执行特定功能，符合题意；二级结构指局部主链构象（如α螺旋、β折叠），三级结构指整条多肽链的全体构象。",
+    "stance_label": "A"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：A\n\n结构域是多肽链内部由局部原子形成的、具有特定构象和独立功能的球状区域，符合题干描述。",
+    "stance_label": "A"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

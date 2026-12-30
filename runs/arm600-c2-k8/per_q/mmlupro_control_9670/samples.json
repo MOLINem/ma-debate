@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:9670",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：E\n理由：球内水使镜面成像经球面折射，等效物距按水折射率折算；镜像再经球面折射到观察者眼中，综合球径与眼距得自眼约21英寸，故选E。",
+  "extracted": "E",
+  "extract": "answer_line",
+  "wtok": 357.0
+ },
+ {
+  "qid": "mmlupro:control:9670",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：E\n\n水球半径5英寸，观察者距镜35英寸。经平面镜反射后再经水球折射成像，物距与像距满足球面折射关系，计算得像距约21英寸，即选项E。",
+  "extracted": "E",
+  "extract": "answer_line",
+  "wtok": 351.0
+ },
+ {
+  "qid": "mmlupro:control:9670",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：E\n\n球面折射使物距按 n≈1.33 缩放：镜中像距镜约 35/1.33≈26.3 英寸，经水—空气球面再成像，综合往返等效像距约 21 英寸，故选 E。",
+  "extracted": "E",
+  "extract": "answer_line",
+  "wtok": 371.0
+ },
+ {
+  "qid": "mmlupro:control:9670",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：E\n\n水球相当于一个厚透镜，直径10英寸、折射率1.33，焦距约 \\(f \\approx \\frac{nR}{2(n-1)}\\approx 20\\) 英寸量级；物（眼睛）距镜35英寸，经水球折射、镜面反射再折射成像，像距物体约21英寸，符合选项E。",
+  "extracted": "E",
+  "extract": "answer_line",
+  "wtok": 405.0
+ },
+ {
+  "qid": "mmlupro:control:9670",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "E",
+  "extracted": "E",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:9670",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "E",
+  "extracted": "E",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:9670",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:9670",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "G",
+  "extracted": "G",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

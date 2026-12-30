@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:probability_and_statistics:10",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：C\n理由：联合密度在单位圆内为常数，边缘密度均为 $f_X(x)=f_Y(x)=\\frac{2}{\\pi}\\sqrt{1-x^2}$，故同分布；但联合密度不等于边缘密度乘积，故不独立。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 278.0
+ },
+ {
+  "qid": "ceval:val:probability_and_statistics:10",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：C\n\n理由：区域为单位圆盘，关于坐标轴及直线 $y=x$ 对称，故 $X,Y$ 边缘分布相同（同分布）。但联合密度在圆内为常数，而边缘密度乘积在圆外非零，故不独立。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 282.0
+ },
+ {
+  "qid": "ceval:val:probability_and_statistics:10",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：C\n\n单位圆内均匀分布时，$X,Y$的联合密度为常数，边缘密度均为$f(x)=\\frac{2}{\\pi}\\sqrt{1-x^2}$，故同分布；但联合密度不等于边缘密度乘积，故不独立。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 280.0
+ },
+ {
+  "qid": "ceval:val:probability_and_statistics:10",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：C\n联合密度在单位圆上均匀，边缘密度均为 \\(f(x)=\\frac{2}{\\pi}\\sqrt{1-x^2}\\)，故同分布；但联合密度不等于边缘乘积，故不独立。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 260.0
+ },
+ {
+  "qid": "ceval:val:probability_and_statistics:10",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:probability_and_statistics:10",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:probability_and_statistics:10",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:probability_and_statistics:10",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

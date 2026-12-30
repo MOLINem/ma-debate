@@ -1,0 +1,21 @@
+{
+ "qid": "mmlupro:control:6565",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "In which one of the following circumstances will the prevalence of a disease in the population increase, all else being constant?\n",
+ "choices": [
+  "If recovery of the disease is faster.",
+  "If the incidence rate of the disease falls.",
+  "If the population in which the disease is measured increases.",
+  "If survival time with the disease increases.",
+  "If the disease becomes less contagious.",
+  "If the disease's incubation period decreases.",
+  "If effective treatment for the disease becomes widely available.",
+  "If vaccination against the disease becomes more common.",
+  "If the disease mutates to a less harmful form.",
+  "If the population's overall health improves."
+ ],
+ "gold": "D",
+ "surface_domain": "health",
+ "rendered_prompt": "In which one of the following circumstances will the prevalence of a disease in the population increase, all else being constant?\n\n选项：\nA. If recovery of the disease is faster.\nB. If the incidence rate of the disease falls.\nC. If the population in which the disease is measured increases.\nD. If survival time with the disease increases.\nE. If the disease becomes less contagious.\nF. If the disease's incubation period decreases.\nG. If effective treatment for the disease becomes widely available.\nH. If vaccination against the disease becomes more common.\nI. If the disease mutates to a less harmful form.\nJ. If the population's overall health improves.\n\n只回答选项字母，不要输出选项内容。"
+}

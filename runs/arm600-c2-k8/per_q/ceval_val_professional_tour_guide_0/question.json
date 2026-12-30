@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:professional_tour_guide:0",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "《临川先生文集》中的“王临川”用的是____称谓。",
+ "choices": [
+  "别号",
+  "官爵",
+  "地望",
+  "排行"
+ ],
+ "gold": "C",
+ "surface_domain": "professional_tour_guide",
+ "rendered_prompt": "《临川先生文集》中的“王临川”用的是____称谓。\n\n选项：\nA. 别号\nB. 官爵\nC. 地望\nD. 排行\n\n只回答选项字母，不要输出选项内容。"
+}

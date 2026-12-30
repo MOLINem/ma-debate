@@ -1,0 +1,10 @@
+{
+ "qid": "math500:calib:229",
+ "source": "math500",
+ "answer_type": "numeric",
+ "question": "Yann and Camille go to a restaurant.  If there are 10 items on the menu, and each orders one dish, how many different combinations of meals can Yann and Camille order if they refuse to order the same dish? (It does matter who orders what---Yann ordering chicken and Camille ordering fish is different from Yann ordering fish and Camille ordering chicken.)",
+ "choices": null,
+ "gold": "90",
+ "surface_domain": "prealgebra",
+ "rendered_prompt": "Yann and Camille go to a restaurant.  If there are 10 items on the menu, and each orders one dish, how many different combinations of meals can Yann and Camille order if they refuse to order the same dish? (It does matter who orders what---Yann ordering chicken and Camille ordering fish is different from Yann ordering fish and Camille ordering chicken.)"
+}

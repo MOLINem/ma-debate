@@ -1,0 +1,42 @@
+{
+ "qid": "theoremqa:test:83",
+ "arm": "c2",
+ "k": 4,
+ "tie": true,
+ "tie_type": "T4",
+ "counts": [
+  {
+   "rep": "Yes（是实数）。",
+   "n": 1,
+   "idxs": [
+    0
+   ]
+  },
+  {
+   "rep": "，傅里叶变换为实数（且为偶函数）。因为 x(t) 是实偶函数：|t| 与 u(t+1)−u(t−1) 均为偶函数，乘积仍为偶函数；实偶信号的傅里叶变换是实偶函数。",
+   "n": 1,
+   "idxs": [
+    1
+   ]
+  },
+  {
+   "rep": "，傅里叶变换为实数（且为偶函数）。",
+   "n": 1,
+   "idxs": [
+    2
+   ]
+  },
+  {
+   "rep": "，实且偶。",
+   "n": 1,
+   "idxs": [
+    3
+   ]
+  }
+ ],
+ "equiv_merges": [],
+ "chosen": "Yes（是实数）。",
+ "earliest_idx": 0,
+ "gold": "True",
+ "tie_contains_correct": false
+}

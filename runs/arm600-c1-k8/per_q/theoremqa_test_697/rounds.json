@@ -1,0 +1,75 @@
+[
+ {
+  "qid": "theoremqa:test:697",
+  "round": 1,
+  "arm": "c1",
+  "positions": [
+   {
+    "agent_id": "s0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "# Testing Coin Fairness\n\nWe have:\n- $n = 100$ tosses, $X = 60$ heads\n- $H_0: \\theta = 1/2$ vs $H_1: \\theta > 1/2$ (one-sided)\n- $\\alpha = 0.05$\n\n## Approach: Normal Approximation to Binomial\n\nUnder $H_0$, $X \\sim \\text{Binomial}(100, 1/2)$, so:\n$$\\mu = n\\theta_0 = 50, \\quad \\sigma = \\sqrt{n\\theta_0(1-\\theta_0)} = \\sqrt{25} = 5$$\n\nThe test statistic:\n$$Z = \\frac{X - n\\theta_0}{\\sqrt{n\\theta_0(1-\\theta_0)}} = \\frac{60 - 50}{5} = 2.0$$\n\n## Critical Value\n\nFor a one-sided test at $\\alpha = 0.05$:\n$$z_{0.95} = 1.645$$\n\n## Decision\n\nSince $Z = 2.0 > 1.645$, we **reject $H_0$** at the 5% significance level.\n\nThe p-value is $P(Z \\ge 2.0) \\approx 0.0228 < 0.05$, confirming rejection.\n\n## Continuity Correction (more precise)\n\nUsing the continuity correction:\n$$Z = \\frac{59.5 - 50}{5} = 1.9$$\n\nStill $1.9 > 1.645$, so we still reject $H_0$.\n\n## Exact Binomial Check\n\nThe exact p-value is:\n$$P(X \\ge 60) = \\sum_{k=60}^{100} \\binom{100}{k} (1/2)^{100} \\approx 0.0284$$\n\nSince $0.0284 < 0.05$, we reject $H_0$.\n\n## Conclusion\n\n**Yes, we can reject $H_0$ at $\\alpha = 0.05$.** There is statistically significant evidence that the coin is biased toward heads ($\\theta > 1/2$).\n\n**Caveat:** Statistical significance ≠ practical significance. Observing 60/100 heads is suggestive but not overwhelming evidence — a fair coin would produce 60+ heads about 2.8% of the time. If the coin's fairness matters a lot, you'd want more tosses to be confident.",
+    "stance_label": null
+   },
+   {
+    "agent_id": "s1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "# Hypothesis Test for Coin Fairness\n\n## Setting Up the Problem\n\nWe have:\n- $H_0: \\theta = 1/2$ (fair coin)\n- $H_1: \\theta > 1/2$ (biased toward heads)\n- $n = 100$ tosses, $X = 60$ heads observed\n- Significance level $\\alpha = 0.05$\n\nThis is a **one-sided (right-tailed) test**.\n\n## Choosing the Test Statistic\n\nUnder $H_0$, the number of heads $X \\sim \\text{Binomial}(100, 1/2)$. We can use the normal approximation (valid since $n\\theta_0 = 50 \\geq 10$ and $n(1-\\theta_0) = 50 \\geq 10$):\n\n$$Z = \\frac{X - n\\theta_0}{\\sqrt{n\\theta_0(1-\\theta_0)}} = \\frac{X - 50}{\\sqrt{100 \\cdot \\frac{1}{2} \\cdot \\frac{1}{2}}} = \\frac{X - 50}{5}$$\n\nUnder $H_0$, $Z \\approx N(0,1)$.\n\n## Computing the Test Statistic\n\n$$Z = \\frac{60 - 50}{5} = \\frac{10}{5} = 2.0$$\n\n## Critical Value and Decision\n\nFor a one-sided test at $\\alpha = 0.05$:\n$$z_{0.05} = 1.645$$\n\nSince $Z = 2.0 > 1.645$, we **reject $H_0$**.\n\nThe p-value is:\n$$p = P(Z \\geq 2.0) \\approx 0.0228 < 0.05$$\n\n## Conclusion\n\n**Yes, we can reject $H_0$ at significance level $\\alpha = 0.05$.** There is sufficient statistical evidence to conclude that the coin is biased toward heads ($\\theta > 1/2$).\n\n---\n\n**Note on exact calculation:** Using the exact binomial distribution, $P(X \\geq 60) = \\sum_{k=60}^{100} \\binom{100}{k}(1/2)^{100} \\approx 0.0284$, which is still less than 0.05, confirming the same conclusion. (The normal approximation with continuity correction gives $Z = (59.5-50)/5 = 1.9$, p-value $\\approx 0.0287$, also significant.)",
+    "stance_label": null
+   },
+   {
+    "agent_id": "s2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "Alright, let's work through this step-by-step.  \n\nWe have:\n\n- Null hypothesis \\(H_0: \\theta = 0.5\\) (fair coin)  \n- Alternative hypothesis \\(H_1: \\theta > 0.5\\) (biased toward heads)  \n- Sample size \\(n = 100\\)  \n- Observed heads \\(X = 60\\)  \n- Significance level \\(\\alpha = 0.05\\)  \n\n---\n\n### Step 1 – Check the type of test\nThis is a **one-tailed test** because \\(H_1\\) is \\(\\theta > 0.5\\).\n\n---\n\n### Step 2 – Test statistic\nFor a binomial test with large \\(n\\), we can use the normal approximation:\n\nUnder \\(H_0\\),  \n\\[\n\\mu = n\\theta_0 = 100 \\times 0.5 = 50\n\\]\n\\[\n\\sigma = \\sqrt{n\\theta_0(1-\\theta_0)} = \\sqrt{100 \\times 0.25} = \\sqrt{25} = 5\n\\]\n\nThe test statistic (z-score) is:\n\n\\[\nz = \\frac{X - \\mu}{\\sigma} = \\frac{60 - 50}{5} = \\frac{10}{5} = 2.0\n\\]\n\n---\n\n### Step 3 – Critical value\nFor a one-tailed test at \\(\\alpha = 0.05\\), the critical z-value is:\n\n\\[\nz_{0.05} \\approx 1.645\n\\]\n\n---\n\n### Step 4 – Decision rule\nIf \\(z > 1.645\\), reject \\(H_0\\).\n\nHere, \\(z = 2.0 > 1.645\\), so we reject \\(H_0\\).\n\n---\n\n### Step 5 – Conclusion\nAt the 5% significance level, the observed data (60 heads in 100 tosses) provides sufficient evidence to reject the null hypothesis that the coin is fair, in favor of the alternative that the coin is biased toward heads.\n\n\\[\n\\boxed{\\text{Reject } H_0}\n\\]",
+    "stance_label": "\\text{Reject } H_0"
+   },
+   {
+    "agent_id": "s3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "Let's work through this step by step.\n\n**Step 1: Define the problem**\n- We have $n = 100$ tosses, observed $X = 60$ heads.\n- $H_0: \\theta = 0.5$ vs $H_1: \\theta > 0.5$ (one-sided test).\n- Significance level $\\alpha = 0.05$.\n\n**Step 2: Choose the test statistic**\nUnder $H_0$, $X \\sim \\text{Binomial}(100, 0.5)$. We can use the normal approximation since $n$ is large:\n$$Z = \\frac{X - n\\theta_0}{\\sqrt{n\\theta_0(1-\\theta_0)}} = \\frac{60 - 50}{\\sqrt{100 \\cdot 0.5 \\cdot 0.5}} = \\frac{10}{5} = 2.0$$\n\n**Step 3: Find the critical value**\nFor a one-sided test at $\\alpha = 0.05$, the critical value is $z_{0.95} \\approx 1.645$.\n\n**Step 4: Compare**\nSince $Z = 2.0 > 1.645$, we reject $H_0$.\n\n**Step 5: Compute the p-value**\n$$p\\text{-value} = P(Z \\geq 2.0) \\approx 0.0228 < 0.05$$\n\n**Step 6: Conclusion**\nYes, we can reject $H_0$ at the 5% significance level. The data provide sufficient evidence that the coin is biased toward heads ($\\theta > 1/2$).\n\n**Note on exact test:** Using the exact binomial test, $P(X \\geq 60 \\mid \\theta = 0.5) \\approx 0.0284$, which is also less than 0.05, confirming the same conclusion.",
+    "stance_label": null
+   },
+   {
+    "agent_id": "s4",
+    "slot": 4,
+    "persona": "llama",
+    "answer": "Alright, let's go step-by-step.\n\n---\n\n**Step 1: State the hypotheses**\n\nWe have:\n\n- \\( H_0: \\theta = 0.5 \\) (fair coin)\n- \\( H_1: \\theta > 0.5 \\) (biased toward heads)\n\nThis is a **one-tailed test** (right-tailed) because the alternative is \"greater than.\"\n\n---\n\n**Step 2: Choose the test statistic**\n\nWe have \\( n = 100 \\) tosses, \\( X = 60 \\) heads.\n\nUnder \\( H_0 \\), \\( X \\sim \\text{Binomial}(n=100, p=0.5) \\).\n\nFor large \\( n \\), we can use the normal approximation:\n\n\\[\nZ = \\frac{\\hat{\\theta} - \\theta_0}{\\sqrt{\\frac{\\theta_0(1-\\theta_0)}{n}}}\n\\]\nwhere \\( \\hat{\\theta} = 60/100 = 0.6 \\), \\( \\theta_0 = 0.5 \\), \\( n=100 \\).\n\n---\n\n**Step 3: Compute the Z-value**\n\nStandard error under \\( H_0 \\):\n\n\\[\nSE = \\sqrt{\\frac{0.5 \\cdot 0.5}{100}} = \\sqrt{\\frac{0.25}{100}} = \\sqrt{0.0025} = 0.05\n\\]\n\n\\[\nZ = \\frac{0.6 - 0.5}{0.05} = \\frac{0.1}{0.05} = 2.0\n\\]\n\n---\n\n**Step 4: Critical value and p-value**\n\nFor \\( \\alpha = 0.05 \\) in a one-tailed test, the critical Z-value is:\n\n\\[\nz_{0.95} \\approx 1.645\n\\]\n\nOur computed \\( Z = 2.0 \\) is greater than \\( 1.645 \\), so it falls in the rejection region.\n\nThe p-value is \\( P(Z > 2.0) \\approx 0.0228 \\), which is less than \\( 0.05 \\).\n\n---\n\n**Step 5: Conclusion**\n\nSince \\( Z = 2.0 > 1.645 \\) (or p-value < 0.05), we **reject \\( H_0 \\)** at the 5% significance level. The data provide significant evidence that the coin is biased toward heads.\n\n---\n\n\\[\n\\boxed{\\text{Reject } H_0}\n\\]",
+    "stance_label": "\\text{Reject } H_0"
+   },
+   {
+    "agent_id": "s5",
+    "slot": 5,
+    "persona": "mistral",
+    "answer": "# Testing Coin Fairness\n\nWe want to test:\n\n- $H_0: \\theta = 1/2$\n- $H_1: \\theta > 1/2$\n\nwith $n = 100$ tosses, $X = 60$ heads, and $\\alpha = 0.05$.\n\n## Step 1: Choose the test statistic\n\nUnder $H_0$, $X \\sim \\text{Binomial}(100, 1/2)$. The standardized statistic is\n\n$$\nZ = \\frac{X - n\\theta_0}{\\sqrt{n\\theta_0(1-\\theta_0)}} = \\frac{60 - 50}{\\sqrt{100 \\cdot \\tfrac{1}{4}}} = \\frac{10}{5} = 2.\n$$\n\n## Step 2: Critical value and p-value\n\nThis is a **one-sided** test (we only reject for large $\\theta$), so we compare $Z$ to $z_{0.95} = 1.645$.\n\n$$\nZ = 2 > 1.645 \\quad \\Rightarrow \\quad \\text{reject } H_0.\n$$\n\nEquivalently, the p-value is\n$$\np = P(Z \\ge 2) \\approx 0.0228 < 0.05.\n$$\n\n## Conclusion\n\n**Yes, we reject $H_0$ at significance level $\\alpha = 0.05$.** There is statistically significant evidence that the coin is biased toward heads.\n\n## A note of caution\n\nThe normal approximation is reasonable here ($n\\theta_0 = 50$, well above 10), but the result is borderline — $p \\approx 0.023$ is not far below $0.05$. An exact binomial computation gives $P(X \\ge 60) \\approx 0.0284$, which is still $< 0.05$, so the conclusion holds either way. Still, with only 100 tosses, a single experiment like this is weak evidence; you'd want more data (or a confidence interval) before declaring the coin truly biased in practice.",
+    "stance_label": null
+   },
+   {
+    "agent_id": "s6",
+    "slot": 6,
+    "persona": "deepseek",
+    "answer": "Alright — let's go step by step.\n\n---\n\nWe have:\n\n- Null hypothesis \\(H_0: \\theta = 0.5\\) (fair coin).\n- Alternative hypothesis \\(H_1: \\theta > 0.5\\) (biased towards heads).\n- Sample: \\(n = 100\\), observed heads \\(X = 60\\).\n- Significance level \\(\\alpha = 0.05\\).\n\nThis is a **one-tailed test** (greater than).\n\n---\n\n### Step 1 – Choose the test statistic\n\nUnder \\(H_0\\), \\(X \\sim \\text{Binomial}(n=100, p=0.5)\\).\n\nFor large \\(n\\), we can use the normal approximation:\n\n\\[\nZ = \\frac{\\hat{\\theta} - \\theta_0}{\\sqrt{\\frac{\\theta_0(1-\\theta_0)}{n}}}\n\\]\nwhere \\(\\hat{\\theta} = 60/100 = 0.6\\).\n\n---\n\n### Step 2 – Compute the Z-value\n\nMean under \\(H_0\\): \\(\\mu = n\\theta_0 = 50\\).  \nStandard deviation: \\(\\sigma = \\sqrt{n\\theta_0(1-\\theta_0)} = \\sqrt{100 \\cdot 0.25} = 5\\).\n\nUsing the count directly:\n\n\\[\nZ = \\frac{60 - 50}{5} = \\frac{10}{5} = 2.0\n\\]\n\nOr using proportion:\n\n\\[\nZ = \\frac{0.6 - 0.5}{\\sqrt{0.25/100}} = \\frac{0.1}{0.05} = 2.0\n\\]\n\n---\n\n### Step 3 – Critical value for one-tailed test at \\(\\alpha = 0.05\\)\n\nFor a one-sided test with \\(\\alpha = 0.05\\), the critical Z-value is approximately:\n\n\\[\nz_{0.95} \\approx 1.645\n\\]\n\n---\n\n### Step 4 – Compare\n\nOur observed \\(Z = 2.0 > 1.645\\).  \n\nSo we are in the rejection region.\n\n---\n\n### Step 5 – Conclusion\n\nAt the 5% significance level, we **reject \\(H_0\\)** in favor of \\(H_1\\).  \nThe data provide sufficient evidence that the coin is biased towards heads (\\(\\theta > 0.5\\)).\n\n---\n\nIf you want, I can also show the exact binomial test p-value to confirm.\n\n\\[\n\\text{p-value} = P(X \\geq 60 \\mid \\theta = 0.5) \\approx 0.0284\n\\]\nwhich is less than 0.05, confirming rejection. \n\n**Final answer:** Yes, we can reject \\(H_0\\) at \\(\\alpha = 0.05\\).",
+    "stance_label": "** Yes, we can reject \\(H_0\\) at \\(\\alpha = 0.05\\)."
+   },
+   {
+    "agent_id": "s7",
+    "slot": 7,
+    "persona": "grok",
+    "answer": "# Testing Whether the Coin is Fair\n\nWe have $n = 100$ tosses, $k = 60$ heads, and $\\theta_0 = 1/2$.\n\n**Hypotheses:**\n- $H_0: \\theta = 1/2$\n- $H_1: \\theta > 1/2$ (one-sided test)\n\n**Significance level:** $\\alpha = 0.05$\n\n## Step 1: Choose the test statistic\n\nUnder $H_0$, the number of heads $X \\sim \\text{Binomial}(100, 1/2)$.\n\nWe reject $H_0$ for large values of $X$ (since the alternative is $\\theta > 1/2$).\n\n## Step 2: Normal approximation\n\nUnder $H_0$:\n$$\\mu = n\\theta_0 = 50, \\qquad \\sigma = \\sqrt{n\\theta_0(1-\\theta_0)} = \\sqrt{25} = 5$$\n\nThe standardized statistic:\n$$Z = \\frac{X - 50}{5} = \\frac{60 - 50}{5} = 2.0$$\n\n## Step 3: Compute the p-value (with continuity correction)\n\nExact p-value:\n$$P(X \\ge 60) = \\sum_{k=60}^{100} \\binom{100}{k}(1/2)^{100}$$\n\nWith continuity correction ($X \\ge 60 \\Rightarrow Z \\ge 59.5$):\n$$Z = \\frac{59.5 - 50}{5} = 1.9$$\n\n$$p \\approx P(Z \\ge 1.9) \\approx 0.0287$$\n\nWithout continuity correction:\n$$p \\approx P(Z \\ge 2.0) \\approx 0.0228$$\n\nExact binomial computation gives:\n$$P(X \\ge 60) \\approx 0.0284$$\n\n## Step 4: Decision\n\nSince $p \\approx 0.028 < \\alpha = 0.05$, we **reject $H_0$**.\n\n## Conclusion\n\n**Yes, we can reject $H_0$ at the 5% significance level.** The observed 60 heads in 100 tosses provides statistically significant evidence (one-sided) that the coin is biased toward heads ($\\theta > 1/2$).\n\n**Important caveat:** This does *not* prove the coin is biased — it merely indicates that, if the coin were fair, we'd see a result this extreme (or more extreme) only about 2.8% of the time. With $\\alpha = 0.05$, we accept a 5% chance of a Type I error (falsely rejecting a fair coin). Also note that the result is borderline: at $\\alpha = 0.01$ we would *not* reject $H_0$.",
+    "stance_label": null
+   }
+  ],
+  "voting_ids": [
+   "s0",
+   "s1",
+   "s2",
+   "s3",
+   "s4",
+   "s5",
+   "s6",
+   "s7"
+  ]
+ }
+]

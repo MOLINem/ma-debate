@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:617",
+ "source": "theoremqa",
+ "answer_type": "symbolic",
+ "question": "Solve the following linear programming problems: maximize 3x + y subject to (1) -x + y <= 1, (2) 2x + y <= 4, (3) x>= 0 and y >= 0. What's [x, y] for the optimal solution?",
+ "choices": null,
+ "gold": "[2, 0]",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "Solve the following linear programming problems: maximize 3x + y subject to (1) -x + y <= 1, (2) 2x + y <= 4, (3) x>= 0 and y >= 0. What's [x, y] for the optimal solution?"
+}

@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:fire_engineer:28",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：B\n樟脑、松香属乙类可燃固体，植物食用油和泡沫塑料属丙类，储存间按火灾危险性较大的物品确定，故为乙类。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 209.0
+ },
+ {
+  "qid": "ceval:val:fire_engineer:28",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：B\n樟脑、松香属乙类易燃固体，植物食用油为丙类，泡沫塑料为丙类；同一储存间按火灾危险性较大的物品确定，故为乙类。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 217.0
+ },
+ {
+  "qid": "ceval:val:fire_engineer:28",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：B\n樟脑、松香属乙类，植物食用油、泡沫塑料属丙类；储存间按其中火灾危险性最大的物品确定，故为乙类。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 207.0
+ },
+ {
+  "qid": "ceval:val:fire_engineer:28",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：B\n樟脑、松香属乙类易燃固体；植物食用油和泡沫塑料属丙类。同一储存间有多种物品时，火灾危险性按其中火灾危险性最大的物品确定，故为乙类。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 225.0
+ },
+ {
+  "qid": "ceval:val:fire_engineer:28",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:fire_engineer:28",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:fire_engineer:28",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:fire_engineer:28",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

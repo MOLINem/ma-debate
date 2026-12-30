@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "math500:calib:53",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "We are asked for \\(\\arcsin(-1/2)\\) in radians.\n\nThe arcsine function has range \\([-\\pi/2, \\pi/2]\\).  \nWe know that \\(\\sin(-\\pi/6) = -1/2\\), and \\(-\\pi/6\\) is within the range of arcsin.\n\nThus:\n\n\\[\n\\arcsin\\left(-\\frac12\\right) = -\\frac{\\pi}{6}\n\\]\n\n\\[\n\\boxed{-\\frac{\\pi}{6}}\n\\]",
+    "stance_label": "-\\frac{\\pi}{6}"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "We are asked for \\(\\arcsin\\left(-\\frac12\\right)\\).  \n\nThe arcsine function has range \\([-\\frac{\\pi}{2}, \\frac{\\pi}{2}]\\).  \n\nWe know that  \n\\[\n\\sin\\left(-\\frac{\\pi}{6}\\right) = -\\frac12.\n\\]  \nSince \\(-\\frac{\\pi}{6}\\) is within the range of arcsine, the answer is:  \n\\[\n\\boxed{-\\frac{\\pi}{6}}\n\\]",
+    "stance_label": "-\\frac{\\pi}{6}"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "We are tasked with computing:\n\n\\[\n\\arcsin\\left(-\\frac12\\right)\n\\]\n\n---\n\n### Step 1: Recall the definition and range of arcsin\nThe function \\(\\arcsin(x)\\) returns an angle \\(\\theta\\) in the range:\n\n\\[\n-\\frac{\\pi}{2} \\le \\theta \\le \\frac{\\pi}{2}\n\\]\nsuch that \\(\\sin(\\theta) = x\\).\n\n---\n\n### Step 2: Use the odd property of arcsin\nThe arcsine function is odd:\n\\[\n\\arcsin(-x) = -\\arcsin(x)\n\\]\nSo:\n\\[\n\\arcsin\\left(-\\frac12\\right) = -\\arcsin\\left(\\frac12\\right)\n\\]\n\n---\n\n### Step 3: Find \\(\\arcsin\\left(\\frac12\\right)\\)\nWe know \\(\\sin(\\frac{\\pi}{6}) = \\frac12\\). Since \\(\\frac{\\pi}{6}\\) is within the principal range, we have:\n\\[\n\\arcsin\\left(\\frac12\\right) = \\frac{\\pi}{6}\n\\]\n\n---\n\n### Step 4: Apply the negative sign\n\\[\n\\arcsin\\left(-\\frac12\\right) = -\\frac{\\pi}{6}\n\\]\n\n---\n\n\\[\n\\boxed{-\\frac{\\pi}{6}}\n\\]",
+    "stance_label": "-\\frac{\\pi}{6}"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "We want \\(\\arcsin\\left(-\\frac12\\right)\\).  \n\nThe arcsine function has range \\([-\\frac{\\pi}{2}, \\frac{\\pi}{2}]\\).  \n\nWe know that:  \n\\[\n\\sin\\left(-\\frac{\\pi}{6}\\right) = -\\frac12\n\\]  \nand \\(-\\frac{\\pi}{6}\\) is within the range of arcsin.\n\nTherefore:\n\\[\n\\arcsin\\left(-\\frac12\\right) = -\\frac{\\pi}{6}\n\\]\n\n\\[\n\\boxed{-\\frac{\\pi}{6}}\n\\]",
+    "stance_label": "-\\frac{\\pi}{6}"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "math500:calib:53",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：\\(-\\frac{\\pi}{6}\\)\n\n理由：反正弦函数的值域为 \\([-\\frac{\\pi}{2},\\frac{\\pi}{2}]\\)，且 \\(\\sin(-\\frac{\\pi}{6})=-\\frac{1}{2}\\)，故 \\(\\arcsin(-\\frac{1}{2})=-\\frac{\\pi}{6}\\)。",
+    "stance_label": "\\(-\\frac{\\pi}{6}\\)"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：\\(-\\frac{\\pi}{6}\\)\n\n理由：\\(\\arcsin\\) 的值域为 \\([-\\frac{\\pi}{2},\\frac{\\pi}{2}]\\)，且 \\(\\sin(-\\frac{\\pi}{6})=-\\frac{1}{2}\\)，故 \\(\\arcsin(-\\frac{1}{2})=-\\frac{\\pi}{6}\\)。",
+    "stance_label": "\\(-\\frac{\\pi}{6}\\)"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：\\(-\\frac{\\pi}{6}\\)\n\n理由：\\(\\arcsin\\) 的值域为 \\([-\\frac{\\pi}{2},\\frac{\\pi}{2}]\\)，且 \\(\\sin(-\\frac{\\pi}{6})=-\\frac{1}{2}\\)，故结果为 \\(-\\frac{\\pi}{6}\\) 弧度。",
+    "stance_label": "\\(-\\frac{\\pi}{6}\\)"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：\\(-\\frac{\\pi}{6}\\)\n\n理由：\\(\\arcsin\\) 的值域为 \\([-\\frac{\\pi}{2},\\frac{\\pi}{2}]\\)，且 \\(\\sin(-\\frac{\\pi}{6})=-\\frac{1}{2}\\)，故 \\(\\arcsin(-\\frac{1}{2})=-\\frac{\\pi}{6}\\)。",
+    "stance_label": "\\(-\\frac{\\pi}{6}\\)"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

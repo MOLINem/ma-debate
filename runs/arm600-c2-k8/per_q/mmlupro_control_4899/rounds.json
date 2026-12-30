@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "mmlupro:control:4899",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "A",
+    "stance_label": "A"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "A",
+    "stance_label": "A"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "A",
+    "stance_label": "A"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "A",
+    "stance_label": "A"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "mmlupro:control:4899",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：A\n\n理由：第一段将屠杀描述为“subject race”杀害“masters”，强调种族、宗教与“servile war”，视之为劣等种族对优越种族的背叛，符合A。",
+    "stance_label": "A"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：A\n\n第一段将事件描述为“subject race”的“black men”杀害其“masters”及无助妇孺，并称之为“servile war”“war of race”，强调被统治的“劣等”种族对“优等”种族的背叛，故A最贴合。",
+    "stance_label": "A"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：A\n\n理由：第一段将事件描述为“subject race”的“black men”杀害“their masters”及无辜妇孺，强调种族与主人—从属的等级关系，视之为低等种族对高等种族的背叛与僭越，正合A。",
+    "stance_label": "A"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：A\n\n理由：第一段强调这是“subject race”杀“masters”、黑人对白人妇孺施暴，是种族与宗教之战，凸显“劣等”种族对“优等”种族的背叛。",
+    "stance_label": "A"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

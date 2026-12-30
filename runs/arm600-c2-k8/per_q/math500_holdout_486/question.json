@@ -1,0 +1,10 @@
+{
+ "qid": "math500:holdout:486",
+ "source": "math500",
+ "answer_type": "numeric",
+ "question": "A steel sphere with a 3-inch radius is made by removing metal from the corners of a cube that has the shortest possible side lengths. How many cubic inches are in the volume of the cube?",
+ "choices": null,
+ "gold": "216",
+ "surface_domain": "geometry",
+ "rendered_prompt": "A steel sphere with a 3-inch radius is made by removing metal from the corners of a cube that has the shortest possible side lengths. How many cubic inches are in the volume of the cube?"
+}

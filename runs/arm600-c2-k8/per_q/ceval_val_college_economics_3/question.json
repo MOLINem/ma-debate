@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:college_economics:3",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "若供给曲线上每一点的点弹性都等于1，则供给曲线只能是一条____",
+ "choices": [
+  "过原点的45线",
+  "过原点的直线",
+  "平行于横轴的直线",
+  "垂直于横轴的直线"
+ ],
+ "gold": "B",
+ "surface_domain": "college_economics",
+ "rendered_prompt": "若供给曲线上每一点的点弹性都等于1，则供给曲线只能是一条____\n\n选项：\nA. 过原点的45线\nB. 过原点的直线\nC. 平行于横轴的直线\nD. 垂直于横轴的直线\n\n只回答选项字母，不要输出选项内容。"
+}

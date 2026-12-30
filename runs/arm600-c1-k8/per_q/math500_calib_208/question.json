@@ -1,0 +1,10 @@
+{
+ "qid": "math500:calib:208",
+ "source": "math500",
+ "answer_type": "numeric",
+ "question": "How many of the first one hundred positive integers are divisible by $3, 4,$ and $5?$",
+ "choices": null,
+ "gold": "1",
+ "surface_domain": "number_theory",
+ "rendered_prompt": "How many of the first one hundred positive integers are divisible by $3, 4,$ and $5?$"
+}

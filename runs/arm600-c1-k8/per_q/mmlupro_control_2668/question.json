@@ -1,0 +1,21 @@
+{
+ "qid": "mmlupro:control:2668",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "Differentiate between descriptive statistics and inferential statistics.",
+ "choices": [
+  "Descriptive statistics are for drawing conclusions, while inferential statistics are for describing data",
+  "Descriptive statistics use probability theory, while inferential statistics do not",
+  "Descriptive statistics test hypotheses, while inferential statistics describe situations",
+  "Descriptive statistics summarize data from a sample, while inferential statistics summarize data from the entire population",
+  "Descriptive statistics are used to describe situations, data such as measures of central tendency and measures of dispersion. Inferential statistics are used to draw conclusions from the data, to make 'inferences,' to test hypotheses.",
+  "Descriptive statistics are based on qualitative data, while inferential statistics are based on quantitative data",
+  "Descriptive statistics allow predictions about future events, while inferential statistics only describe past events",
+  "Descriptive statistics use measures of sampling error, while inferential statistics use measures of central tendency",
+  "Descriptive statistics are used to determine the cause of a trend, while inferential statistics are used to report the existence of a trend",
+  "Descriptive statistics apply to a population, while inferential statistics apply to a sample"
+ ],
+ "gold": "E",
+ "surface_domain": "psychology",
+ "rendered_prompt": "Differentiate between descriptive statistics and inferential statistics.\n\n选项：\nA. Descriptive statistics are for drawing conclusions, while inferential statistics are for describing data\nB. Descriptive statistics use probability theory, while inferential statistics do not\nC. Descriptive statistics test hypotheses, while inferential statistics describe situations\nD. Descriptive statistics summarize data from a sample, while inferential statistics summarize data from the entire population\nE. Descriptive statistics are used to describe situations, data such as measures of central tendency and measures of dispersion. Inferential statistics are used to draw conclusions from the data, to make 'inferences,' to test hypotheses.\nF. Descriptive statistics are based on qualitative data, while inferential statistics are based on quantitative data\nG. Descriptive statistics allow predictions about future events, while inferential statistics only describe past events\nH. Descriptive statistics use measures of sampling error, while inferential statistics use measures of central tendency\nI. Descriptive statistics are used to determine the cause of a trend, while inferential statistics are used to report the existence of a trend\nJ. Descriptive statistics apply to a population, while inferential statistics apply to a sample\n\n只回答选项字母，不要输出选项内容。"
+}

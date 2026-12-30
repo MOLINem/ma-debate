@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:education_science:27",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "依据赫尔巴特的教学阶段论，当学生的兴趣处于“期待”时，教学阶段是____",
+ "choices": [
+  "明了",
+  "联想",
+  "系统",
+  "方法"
+ ],
+ "gold": "B",
+ "surface_domain": "education_science",
+ "rendered_prompt": "依据赫尔巴特的教学阶段论，当学生的兴趣处于“期待”时，教学阶段是____\n\n选项：\nA. 明了\nB. 联想\nC. 系统\nD. 方法\n\n只回答选项字母，不要输出选项内容。"
+}

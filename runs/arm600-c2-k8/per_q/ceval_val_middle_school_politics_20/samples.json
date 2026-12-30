@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:middle_school_politics:20",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：C\n社会保障网直接关系民生福祉，织就世界最大社保网旨在保障和改善民生、增进人民福祉，对应“人民幸福”。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 193.0
+ },
+ {
+  "qid": "ceval:val:middle_school_politics:20",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：C\n理由：织就世界最大社会保障网，直接改善民生、增进人民福祉，指向人民幸福；A、B是更宏观目标，D错误。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 201.0
+ },
+ {
+  "qid": "ceval:val:middle_school_politics:20",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：C\n\n社会保障网覆盖5亿人，直接关系民众的基本生活保障与福祉，属于民生建设范畴，旨在实现人民幸福。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 189.0
+ },
+ {
+  "qid": "ceval:val:middle_school_politics:20",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：C\n社会保障网直接关系民生福祉，织就世界最大社保网旨在保障和改善民生、增进人民幸福，属于“人民幸福”的范畴。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 199.0
+ },
+ {
+  "qid": "ceval:val:middle_school_politics:20",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:middle_school_politics:20",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:middle_school_politics:20",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:middle_school_politics:20",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "math500:holdout:348",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：4495  \n理由：\\(\\binom{31}{28}=\\binom{31}{3}=\\frac{31\\cdot30\\cdot29}{3\\cdot2\\cdot1}=31\\cdot5\\cdot29=4495\\)。",
+  "extracted": "4495",
+  "extract": "answer_line",
+  "wtok": 170.0
+ },
+ {
+  "qid": "math500:holdout:348",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：4495\n\n理由：$\\binom{31}{28}=\\binom{31}{3}=\\frac{31\\cdot30\\cdot29}{3\\cdot2\\cdot1}=31\\cdot5\\cdot29=4495$。",
+  "extracted": "4495",
+  "extract": "answer_line",
+  "wtok": 170.0
+ },
+ {
+  "qid": "math500:holdout:348",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：4495\n\n理由：\\(\\binom{31}{28}=\\binom{31}{3}=\\frac{31\\cdot30\\cdot29}{3\\cdot2\\cdot1}=31\\cdot5\\cdot29=4495\\)。",
+  "extracted": "4495",
+  "extract": "answer_line",
+  "wtok": 170.0
+ },
+ {
+  "qid": "math500:holdout:348",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：4495  \n理由：\\(\\binom{31}{28}=\\binom{31}{3}=\\frac{31\\cdot30\\cdot29}{3\\cdot2\\cdot1}=31\\cdot5\\cdot29=4495\\)。",
+  "extracted": "4495",
+  "extract": "answer_line",
+  "wtok": 170.0
+ },
+ {
+  "qid": "math500:holdout:348",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "We are asked to compute \\(\\binom{31}{28}\\).\n\n---\n\n**Step 1: Use symmetry of binomial coefficients**\n\nWe know:\n\\[\n\\binom{n}{k} = \\binom{n}{n-k}\n\\]\nSo:\n\\[\n\\binom{31}{28} = \\binom{31}{31-28} = \\binom{31}{3}\n\\]\n\n---\n\n**Step 2: Write out the formula for \\(\\binom{31}{3}\\)**\n\n\\[\n\\binom{31}{3} = \\frac{31 \\times 30 \\times 29}{3 \\times 2 \\times 1}\n\\]\n\n---\n\n**Step 3: Simplify the denominator**\n\nDenominator: \\(3 \\times 2 \\times 1 = 6\\).\n\n---\n\n**Step 4: Compute step-by-step**\n\nFirst, multiply numerator:\n\\[\n31 \\times 30 = 930\n\\]\n\\[\n930 \\times 29 = 930 \\times (30 - 1) = 27900 - 930 = 26970\n\\]\n\nSo numerator = \\(26970\\).\n\nNow divide by 6:\n\\[\n26970 \\div 6 = 4495\n\\]\nCheck: \\(6 \\times 4495 = 26970\\), correct.\n\n---\n\n**Step 5: Conclusion**\n\n\\[\n\\binom{31}{28} = 4495\n\\]\n\n\\[\n\\boxed{4495}\n\\]",
+  "extracted": "4495",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:holdout:348",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "We need to compute \\(\\binom{31}{28}\\).\n\nWe know:\n\n\\[\n\\binom{31}{28} = \\binom{31}{31-28} = \\binom{31}{3}\n\\]\n\nNow compute:\n\n\\[\n\\binom{31}{3} = \\frac{31 \\times 30 \\times 29}{3 \\times 2 \\times 1}\n\\]\n\nStep-by-step:\n\n- First, \\(31 \\times 30 = 930\\)\n- Then \\(930 \\times 29 = 26970\\)\n- Divide by \\(6\\): \\(26970 / 6 = 4495\\)\n\nThus:\n\n\\[\n\\boxed{4495}\n\\]",
+  "extracted": "4495",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:holdout:348",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "We need to compute \\(\\binom{31}{28}\\).\n\nI know that:\n\n\\[\n\\binom{n}{k} = \\binom{n}{n-k}\n\\]\n\nSo:\n\n\\[\n\\binom{31}{28} = \\binom{31}{3}\n\\]\n\nNow compute \\(\\binom{31}{3}\\):\n\n\\[\n\\binom{31}{3} = \\frac{31 \\times 30 \\times 29}{3 \\times 2 \\times 1}\n\\]\n\nFirst, compute the numerator:\n\n- \\(31 \\times 30 = 930\\)\n- \\(930 \\times 29 = 930 \\times (30 - 1) = 27900 - 930 = 26970\\)\n\nDenominator: \\(3 \\times 2 \\times 1 = 6\\)\n\nNow divide:\n\n\\(26970 \\div 6 = 4495\\).\n\nLet’s check: \\(6 \\times 4495 = 26970\\). Correct.\n\nThus:\n\n\\[\n\\binom{31}{28} = 4495\n\\]\n\n\\[\n\\boxed{4495}\n\\]",
+  "extracted": "4495",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:holdout:348",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "We can use the property \\(\\binom{n}{k} = \\binom{n}{n-k}\\) to simplify:\n\n\\[\n\\binom{31}{28} = \\binom{31}{3}\n\\]\n\nNow compute:\n\n\\[\n\\binom{31}{3} = \\frac{31 \\times 30 \\times 29}{3 \\times 2 \\times 1}\n\\]\n\nFirst, the numerator:\n\n\\[\n31 \\times 30 = 930\n\\]\n\\[\n930 \\times 29 = 26970\n\\]\n\nDenominator: \\(3 \\times 2 \\times 1 = 6\\).\n\nSo:\n\n\\[\n\\frac{26970}{6} = 4495\n\\]\n\nTherefore:\n\n\\[\n\\boxed{4495}\n\\]",
+  "extracted": "4495",
+  "extract": "boxed",
+  "wtok": 0.0
+ }
+]

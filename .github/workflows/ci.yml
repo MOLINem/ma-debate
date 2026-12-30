@@ -45,7 +45,7 @@ jobs:
           pip install -r requirements-offline.txt
 
       - name: Import smoke (依赖是否真的齐)
-        run: python -c "import core.judge, core.power, core.tiebreak, core.stop, core.schema, core.verdict, core.extract"
+        run: python -c "import core.judge, core.power, core.tiebreak, core.stop, core.schema, core.verdict, core.extract, core.budget, core.personas, core.aggregate, core.summary, core.probe, core.ledger, core.cost"
 
       - name: Preflight (what would break on a Linux runner)
         run: python scripts/preflight.py

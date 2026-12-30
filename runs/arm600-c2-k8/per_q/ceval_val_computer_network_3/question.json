@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:computer_network:3",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "对于传输层来说错误的是____",
+ "choices": [
+  "TCP是全双工协议",
+  "TCP是字节流协议",
+  "TCP和UDP协议不能使用同一个端口",
+  "TSAD是IP和端口的组合"
+ ],
+ "gold": "C",
+ "surface_domain": "computer_network",
+ "rendered_prompt": "对于传输层来说错误的是____\n\n选项：\nA. TCP是全双工协议\nB. TCP是字节流协议\nC. TCP和UDP协议不能使用同一个端口\nD. TSAD是IP和端口的组合\n\n只回答选项字母，不要输出选项内容。"
+}

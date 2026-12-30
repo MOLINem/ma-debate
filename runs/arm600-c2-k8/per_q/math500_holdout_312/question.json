@@ -1,0 +1,10 @@
+{
+ "qid": "math500:holdout:312",
+ "source": "math500",
+ "answer_type": "symbolic",
+ "question": "Solve\n\\[\\frac{1}{x - 5} > 0.\\]Enter your answer using interval notation.",
+ "choices": null,
+ "gold": "(5,\\infty)",
+ "surface_domain": "intermediate_algebra",
+ "rendered_prompt": "Solve\n\\[\\frac{1}{x - 5} > 0.\\]Enter your answer using interval notation."
+}

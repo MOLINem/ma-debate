@@ -1,0 +1,21 @@
+{
+ "qid": "mmlupro:control:7743",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "At Academic Academy, to pass an algebra test you must score at least $80\\%$. If there are 35 problems on the test, what is the greatest number you can miss and still pass?",
+ "choices": [
+  "15",
+  "7",
+  "35",
+  "25",
+  "10",
+  "5",
+  "30",
+  "28",
+  "9",
+  "8"
+ ],
+ "gold": "B",
+ "surface_domain": "math",
+ "rendered_prompt": "At Academic Academy, to pass an algebra test you must score at least $80\\%$. If there are 35 problems on the test, what is the greatest number you can miss and still pass?\n\n选项：\nA. 15\nB. 7\nC. 35\nD. 25\nE. 10\nF. 5\nG. 30\nH. 28\nI. 9\nJ. 8\n\n只回答选项字母，不要输出选项内容。"
+}

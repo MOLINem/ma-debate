@@ -1,0 +1,88 @@
+{
+ "model": "charcnn",
+ "cv": 5,
+ "epochs": 12,
+ "acc": 0.505,
+ "macro_f1": 0.3163,
+ "confusion": [
+  [
+   8,
+   0,
+   92,
+   28
+  ],
+  [
+   2,
+   0,
+   17,
+   7
+  ],
+  [
+   16,
+   0,
+   174,
+   46
+  ],
+  [
+   5,
+   0,
+   84,
+   121
+  ]
+ ],
+ "classes": [
+  "难",
+  "异常",
+  "中间",
+  "简单"
+ ],
+ "trivial_baseline_acc": 0.3933,
+ "binary_cloud_both_wrong": {
+  "base_rate": 0.257,
+  "auc": 0.6069,
+  "thresholds": [
+   {
+    "tau": 0.05,
+    "trigger_rate": 1.0,
+    "prec_wrong": 0.303,
+    "hybrid_acc": 0.695,
+    "delta_pt": -0.17
+   },
+   {
+    "tau": 0.1,
+    "trigger_rate": 0.968,
+    "prec_wrong": 0.312,
+    "hybrid_acc": 0.6967,
+    "delta_pt": 0.0
+   },
+   {
+    "tau": 0.2,
+    "trigger_rate": 0.728,
+    "prec_wrong": 0.357,
+    "hybrid_acc": 0.6983,
+    "delta_pt": 0.17
+   },
+   {
+    "tau": 0.3,
+    "trigger_rate": 0.38,
+    "prec_wrong": 0.417,
+    "hybrid_acc": 0.7067,
+    "delta_pt": 1.0
+   },
+   {
+    "tau": 0.4,
+    "trigger_rate": 0.08,
+    "prec_wrong": 0.458,
+    "hybrid_acc": 0.695,
+    "delta_pt": -0.17
+   },
+   {
+    "tau": 0.5,
+    "trigger_rate": 0.01,
+    "prec_wrong": 0.5,
+    "hybrid_acc": 0.695,
+    "delta_pt": -0.17
+   }
+  ]
+ }
+}

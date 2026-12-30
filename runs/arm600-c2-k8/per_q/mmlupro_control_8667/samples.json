@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:8667",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：C\n选择显著性水平α，就是将犯第一类错误的概率设定为α（在零假设成立时）。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 335.0
+ },
+ {
+  "qid": "mmlupro:control:8667",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：C\n\n理由：显著性水平α正是预先设定的第一类错误概率上限，在连续检验中通常恰为α；其余选项均有误，如第二类错误概率取决于效应量与样本量，并非固定或总小于第一类错误。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 389.0
+ },
+ {
+  "qid": "mmlupro:control:8667",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：C\n理由：显著性水平α正是预先设定的第一类错误概率上限（在连续分布下等于α）；A、G错在两类错误概率会随样本量与效应量等相互关联；D错在一次检验只能犯其中一种；E增大样本量主要降低第二类错误。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 409.0
+ },
+ {
+  "qid": "mmlupro:control:8667",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：C\n显著性水平α正是预先设定的Type I错误概率上限（通常取等号）；Type II错误概率受效应量、样本量等影响，与α并非固定相等或无关。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 369.0
+ },
+ {
+  "qid": "mmlupro:control:8667",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:8667",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:8667",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:8667",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

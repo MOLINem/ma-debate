@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "ceval:val:physician:9",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "C",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "C",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "C",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "C",
+    "stance_label": "C"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "ceval:val:physician:9",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：C\n前置胎盘附着于子宫下段，该处肌层薄、组织脆弱且收缩力差，血窦不易闭合；同时下段血运丰富，剥离面广，故两者均与产后出血有关。",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：C\n前置胎盘附着于子宫下段，该处肌层薄、组织脆弱且收缩力差，血窦不易闭合；同时下段血运丰富，胎盘剥离后出血多且难止，故两者均有关。",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：C\n前置胎盘附着于子宫下段，该处肌层薄、组织脆弱且收缩力差，血窦不易关闭；同时下段血运丰富，剥离后出血多且难以自行止血，两者共同导致产后出血。",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：C\n前置胎盘附着于子宫下段，该处肌层薄、收缩力差，剥离后血窦不易闭合；且子宫下段血运丰富，故产后出血与两者均有关。",
+    "stance_label": "C"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

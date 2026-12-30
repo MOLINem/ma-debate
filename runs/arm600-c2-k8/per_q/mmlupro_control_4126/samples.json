@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:4126",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：H\n\n100 g 水为 5.556 mol。冰升温 -10→0°C：用约 37.78 J/mol·K，约 2100 J；熔化：5.556×6020≈33,444 J；水升温 0→15°C：用约 75.5 J/mol·K，约 6290 J。合计约 41,800 J，对应 H。",
+  "extracted": "H",
+  "extract": "answer_line",
+  "wtok": 493.0
+ },
+ {
+  "qid": "mmlupro:control:4126",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：H\n\n100 g H₂O = 5.55 mol。冰升温：5.55×37.78×10≈2.10 kJ；熔化：5.55×6.02≈33.4 kJ；水升温：5.55×75.86×15≈6.32 kJ；合计≈41.8 kJ。",
+  "extracted": "H",
+  "extract": "answer_line",
+  "wtok": 457.0
+ },
+ {
+  "qid": "mmlupro:control:4126",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：H\n计算：100 g水=5.55 mol。冰升温约用37.78×5.55×10≈2.10 kJ；熔化6.02×5.55≈33.4 kJ；水升温75.23×5.55×15≈6.26 kJ。合计≈41.8 kJ。",
+  "extracted": "H",
+  "extract": "answer_line",
+  "wtok": 453.0
+ },
+ {
+  "qid": "mmlupro:control:4126",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：H\n\n计算：100 g 水为 5.55 mol。冰升温 -10→0°C 用约 37.8 J/mol·K：5.55×37.8×10≈2100 J；熔化：5.55×6.02 kJ≈33,400 J；水升温 0→15°C 用约 75.5 J/mol·K：5.55×75.5×15≈6290 J。合计约 41,800 J，对应 H。",
+  "extracted": "H",
+  "extract": "answer_line",
+  "wtok": 533.0
+ },
+ {
+  "qid": "mmlupro:control:4126",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "H",
+  "extracted": "H",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:4126",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "H",
+  "extracted": "H",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:4126",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "H",
+  "extracted": "H",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:4126",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "H",
+  "extracted": "H",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

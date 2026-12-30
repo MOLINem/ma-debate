@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:college_programming:36",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "若一个线性表中最常用的操作是取第1个元素和我第1个元素的前趋元素，则采用____存储方式最节省时间。",
+ "choices": [
+  "顺序表",
+  "单链表",
+  "双链表",
+  "单循环链表"
+ ],
+ "gold": "A",
+ "surface_domain": "college_programming",
+ "rendered_prompt": "若一个线性表中最常用的操作是取第1个元素和我第1个元素的前趋元素，则采用____存储方式最节省时间。\n\n选项：\nA. 顺序表\nB. 单链表\nC. 双链表\nD. 单循环链表\n\n只回答选项字母，不要输出选项内容。"
+}

@@ -1,0 +1,193 @@
+{
+ "n_wrong": 1874,
+ "k": 12,
+ "silhouette": 0.034,
+ "clusters": [
+  {
+   "cluster": 0,
+   "n": 2,
+   "sources": {
+    "cmmlu": 1,
+    "bbh": 1
+   },
+   "top_words": [
+    "默认",
+    "收藏",
+    "打印",
+    "搜索",
+    "保存",
+    "InternetExplorer",
+    "按钮",
+    "工具栏"
+   ],
+   "sampled": [
+    "new:cmmlu:test:elementary_information_and_technology:9",
+    "new:bbh:multistep_arithmetic_two:7"
+   ]
+  },
+  {
+   "cluster": 1,
+   "n": 1862,
+   "sources": {
+    "mmlupro": 506,
+    "cmmlu": 236,
+    "math": 392,
+    "olympiadbench": 275,
+    "bbh": 107,
+    "agieval": 121,
+    "gpqa": 131,
+    "gsm8k": 46,
+    "logiqa-en": 17,
+    "logiqa-zh": 16,
+    "aime": 15
+   },
+   "top_words": [
+    "the",
+    "of",
+    "a",
+    "and",
+    "is",
+    "in",
+    "to",
+    "A",
+    "that",
+    "The",
+    "are",
+    "for"
+   ],
+   "sampled": [
+    "new:mmlupro:test:979",
+    "new:bbh:tracking_shuffled_objects_three_objects:171",
+    "new:cmmlu:test:journalism:40",
+    "new:mmlupro:test:11817",
+    "new:math:test/algebra/2499.json",
+    "new:cmmlu:test:world_religions:82",
+    "new:olympiadbench:4448",
+    "new:cmmlu:test:elementary_commonsense:23",
+    "new:mmlupro:test:8570",
+    "new:math:test/precalculus/850.json",
+    "new:agieval:gaokao-mathcloze:27",
+    "new:mmlupro:test:8101",
+    "new:mmlupro:test:403",
+    "new:math:test/counting_and_probability/260.json",
+    "new:olympiadbench:1364",
+    "new:math:test/intermediate_algebra/682.json",
+    "new:mmlupro:test:1150",
+    "new:logiqa-zh:40",
+    "new:bbh:object_counting:146",
+    "new:mmlupro:test:10956"
+   ]
+  },
+  {
+   "cluster": 2,
+   "n": 1,
+   "sources": {
+    "bbh": 1
+   },
+   "top_words": [],
+   "sampled": [
+    "new:bbh:multistep_arithmetic_two:225"
+   ]
+  },
+  {
+   "cluster": 3,
+   "n": 1,
+   "sources": {
+    "bbh": 1
+   },
+   "top_words": [],
+   "sampled": [
+    "new:bbh:multistep_arithmetic_two:59"
+   ]
+  },
+  {
+   "cluster": 4,
+   "n": 1,
+   "sources": {
+    "bbh": 1
+   },
+   "top_words": [],
+   "sampled": [
+    "new:bbh:multistep_arithmetic_two:221"
+   ]
+  },
+  {
+   "cluster": 5,
+   "n": 1,
+   "sources": {
+    "bbh": 1
+   },
+   "top_words": [],
+   "sampled": [
+    "new:bbh:multistep_arithmetic_two:28"
+   ]
+  },
+  {
+   "cluster": 6,
+   "n": 1,
+   "sources": {
+    "bbh": 1
+   },
+   "top_words": [],
+   "sampled": [
+    "new:bbh:multistep_arithmetic_two:228"
+   ]
+  },
+  {
+   "cluster": 7,
+   "n": 1,
+   "sources": {
+    "bbh": 1
+   },
+   "top_words": [],
+   "sampled": [
+    "new:bbh:multistep_arithmetic_two:133"
+   ]
+  },
+  {
+   "cluster": 8,
+   "n": 1,
+   "sources": {
+    "bbh": 1
+   },
+   "top_words": [],
+   "sampled": [
+    "new:bbh:multistep_arithmetic_two:66"
+   ]
+  },
+  {
+   "cluster": 9,
+   "n": 1,
+   "sources": {
+    "bbh": 1
+   },
+   "top_words": [],
+   "sampled": [
+    "new:bbh:multistep_arithmetic_two:45"
+   ]
+  },
+  {
+   "cluster": 10,
+   "n": 1,
+   "sources": {
+    "bbh": 1
+   },
+   "top_words": [],
+   "sampled": [
+    "new:bbh:multistep_arithmetic_two:137"
+   ]
+  },
+  {
+   "cluster": 11,
+   "n": 1,
+   "sources": {
+    "bbh": 1
+   },
+   "top_words": [],
+   "sampled": [
+    "new:bbh:multistep_arithmetic_two:40"
+   ]
+  }
+ ],
+ "n_review_rows": 32
+}

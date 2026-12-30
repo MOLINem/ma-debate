@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:college_chemistry:17",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：D  \n理由：一元酸指每个分子最多电离出一个H⁺。H₃BO₃为一元弱酸（结合OH⁻），HNO₂为一元酸，H₃PO₃为一元酸（仅一个羟基H可电离）；H[Ag(CN)₂]为配位酸，其酸性来自配离子，不属于简单一元酸分类。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 294.0
+ },
+ {
+  "qid": "ceval:val:college_chemistry:17",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：A  \n理由：$H_3BO_3$ 在水溶液中结合一个 $OH^-$ 生成 $[B(OH)_4]^-$，只表现一元酸；$HNO_2$、$H_3PO_3$、$H[Ag(CN)_2]$ 均为一元酸。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 272.0
+ },
+ {
+  "qid": "ceval:val:college_chemistry:17",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：A\n\n理由：$H_3BO_3$ 在水中结合 $OH^-$ 生成 $[B(OH)_4]^-$，只给出一个 $H^+$，是一元酸；$HNO_2$ 一元酸，$H_3PO_3$ 为二元酸（两个羟基氢），$H[Ag(CN)_2]$ 中只有一个可电离氢，为一元酸。故不是一元酸的是 A。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 330.0
+ },
+ {
+  "qid": "ceval:val:college_chemistry:17",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：C\n\n理由：$H_3PO_3$（亚磷酸）是二元酸，其分子中只有两个羟基氢可电离；$H_3BO_3$ 为一元酸（结合 $OH^-$），$HNO_2$ 为一元酸，$H[Ag(CN)_2]$ 也为一元酸。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 284.0
+ },
+ {
+  "qid": "ceval:val:college_chemistry:17",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:college_chemistry:17",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:college_chemistry:17",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:college_chemistry:17",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

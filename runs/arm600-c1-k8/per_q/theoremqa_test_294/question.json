@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:294",
+ "source": "theoremqa",
+ "answer_type": "choice",
+ "question": "The difference equation of a causal system is $y[n]+0.5 y[n-1]=x[n]-x[n-2]$, where $y[n]$ is its output and $x[n]$ is its input. Is the system a FIR filter?",
+ "choices": null,
+ "gold": "False",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "The difference equation of a causal system is $y[n]+0.5 y[n-1]=x[n]-x[n-2]$, where $y[n]$ is its output and $x[n]$ is its input. Is the system a FIR filter?"
+}

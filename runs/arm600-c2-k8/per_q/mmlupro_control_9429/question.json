@@ -1,0 +1,21 @@
+{
+ "qid": "mmlupro:control:9429",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "When water changes to steam, energy is",
+ "choices": [
+  "converted into matter",
+  "changed to a different form",
+  "transferred to the surrounding environment",
+  "created within the water",
+  "both absorbed and released simultaneously",
+  "conserved as the phase change occurs",
+  "not involved in the process",
+  "absorbed by the water",
+  "released by the water",
+  "destroyed as the phase change occurs"
+ ],
+ "gold": "H",
+ "surface_domain": "physics",
+ "rendered_prompt": "When water changes to steam, energy is\n\n选项：\nA. converted into matter\nB. changed to a different form\nC. transferred to the surrounding environment\nD. created within the water\nE. both absorbed and released simultaneously\nF. conserved as the phase change occurs\nG. not involved in the process\nH. absorbed by the water\nI. released by the water\nJ. destroyed as the phase change occurs\n\n只回答选项字母，不要输出选项内容。"
+}

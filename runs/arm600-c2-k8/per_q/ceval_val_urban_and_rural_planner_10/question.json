@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:urban_and_rural_planner:10",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "世界上现存最高的木塔是中国____",
+ "choices": [
+  "河南登封嵩岳寺塔",
+  "山西应县佛宫寺释迦塔",
+  "山东济南神通寺四门塔",
+  "陕西扶风法门寺塔"
+ ],
+ "gold": "B",
+ "surface_domain": "urban_and_rural_planner",
+ "rendered_prompt": "世界上现存最高的木塔是中国____\n\n选项：\nA. 河南登封嵩岳寺塔\nB. 山西应县佛宫寺释迦塔\nC. 山东济南神通寺四门塔\nD. 陕西扶风法门寺塔\n\n只回答选项字母，不要输出选项内容。"
+}

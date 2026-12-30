@@ -3297,3 +3297,158 @@ key_of(lit)         -> "n:I<int>" | "n:Q<num>/<den>"
 - 未重跑任何模型；`runs/stratum/*` 未动。
 - 未调参救早停（见 C-089 §3.1）。
 - 私人草稿未入库，也未删除。
+## C-125 — 预注册口径 v1.1：等预算配对（PREREG 落地，未跑任何模型）
+
+- 新增 `docs/PREREG.md`（口径 v1.1）：C1 等预算 self-consistency（N=8，slot0..7）vs
+  C2 精简版多智能体（M=4，slot0..3，R=2 一次互看，同源 deepseek-flash、身份标签+温度槽位）；
+  预算 `wtok = in + 2*out`，`B_k = k*440`，主检验 k=8；δ=3pt 两侧对称判定（bootstrap 10k + McNemar + TOST）。
+- 明确不做：C3（自一致性触发，待参考数据）、C5（弱→强，用户已实测：难题上强模型大概率被弱模型带偏）、
+  异质成员臂、整链输入 4b（改 300 字摘要）、窗口 90% 启发式。
+- SPRT 只记录不判定（C-089 的 round-1 不可达 + R=2 下无早停）；平票 = 先按 judge 等价类按出现顺序归并、
+  仍平取最早出现者，落 `ties.jsonl` 全票明细（T1–T4）。
+- 旁路：4b 全量（solo / after），4b 错且未纠正 → 35b（同摘要）；异质云AI只记录不上表（另见 .gitignore）。
+- 新增 `core/personas.py` 槽位表、`core/budget.py` 预算口径、`core/aggregate.py` 投票/平票、
+  `core/summary.py` 300 字摘要、`core/probe.py` 强制 JSON 解析、`core/ledger.py` 花费硬闸。
+- 影响：这是 230 题那套「非同成本」表的一处**口径修补**；不改变旧归档与旧表，只约束新 run。
+
+## C-126 — 数据重划：600 主 / 400 复现 / 965 封存（未用池 1965）
+
+- 「用过」= 出现在 `runs/**/*.jsonl` 任一记录的 qid → 未用池 **1965**（ceval 848 / theoremqa 639 /
+  mmlupro 257 / math500 221；symbolic 193）。旧 `eval/calib/control/holdout` 语义作废
+  （holdout 已被旧 run 用掉 105/200）。
+- `exp/build/make_arm_set.py`：每源 150（source×answer_type 自然比例），余下 400 复现 + 965 封存；
+  seed 20261228；`data/sets/{arm600,rep400,sealed}.json` 带 `qids_sha256`。
+- symbolic 不保底（接受的长尾偏差），约 90 题进主样本（69+21），只作副栏。
+
+## C-127 — 新增执行与分析脚本（离线可跑，不调用模型）
+
+- `exp/run/run_arm.py`：C1/C2 运行器（`--struct light|full`，full 未实现仅留开关）；写
+  `chains/<qid>/<call_id>.json`（思维链落盘契约）、`rounds/samples/ties/questions.jsonl`、`meta.json`；
+  断言 Σwtok ≤ B_k、轮数 == R、M 非退化；`--dry-run` 走 `core.llm` 占位符。
+- `scripts/make_probe_queue.py`（队列 + 300 字摘要 + summary_sha）、`scripts/probe4b.py`
+  （JSON 强制 + 1 次重试 + resume + offset/limit；4b/35b/异质云AI共用；只写自己的结果）。
+- `exp/analyze/bootstrap_ci.py`（Δ + bootstrap CI + McNemar + TOST）、`exp/analyze/probe_report.py`
+  （table.csv 剔除 tianxi；adopt / err→corr / corr→err）、`exp/analyze/sensitivity.py`、
+  `exp/eval/audit_new_runs.py`。
+- `tests/test_prereg_offline.py`（9 项离线断言）。
+
+## C-128 — 稳健性闸门 + 边界条件先声明（2026-12-28）
+
+- 新增 `exp/analyze/robustness.py`（R0 配对完整性 / R1 留一源 / R2 平票记 0 / R3 available-case /
+  R4 exact-only / R5 bootstrap 种子稳定性 / R6 置换检验 / R7 MDE 与 δ=3pt 对照）。
+- `docs/PREREG.md` 新增 §14 边界条件（B1–B10）：同源、单语言单模板单温度槽、M=4/R=2 无路由、
+  k=8 主检验、四源 600 题、符号题长尾、ITT/None=0、旁路不入判定、版本漂移。
+- 预注册闸门：R1 方向稳定、R5 五 seed CI 判定一致、R6 与 McNemar 同向、R7 MDE ≤ δ；
+  任何一条不过 → 结论降级为探索性/只报区间。
+- 新增 `tests/test_robustness_offline.py`（4 项离线断言）。
+
+## C-129 — 异质模型接口（B1 预留）+ R7 从硬闸降为自动扩样触发线（2026-12-28）
+
+- `core/personas.model_map/model_of` + `run_arm.py --models --ollama-endpoint`：8 槽位可逐槽指定模型，
+  `ollama:<name>` 走本地 /api/chat；meta 记 `models_by_slot` / `heterogeneous`。当前仍全槽位 deepseek-flash（B1 冻结）。
+- R7（MDE ≤ δ）改为非硬闸：`robustness.gate(r, tost_pass)` —— 硬闸只剩 R1/R5/R6；
+  R7 不过且 TOST 不可判 → 自动扩样（复现集 ≤200 题）；永不调 δ。
+- 新增 R5_verdict_consistent / R6_mcnemar_p / R6_consistent 三个字段；测试加 gate 断言。
+
+## C-130 — 数据修正：27 条 theoremqa 的 answer_type（choice 无 choices）→ text，离线重判（2026-12-28）
+
+- 现象：`data/questions.jsonl` 里 27 条 theoremqa 布尔题（gold=True/False、choices 为空）被标成 `answer_type=choice`
+  → judge 报 `choice|gold_parse_fail` → 记 None（C1 112 个 None 里的 27 个、4b 90 里的 27、异质云AI 70 里的 27）。
+- 修正：`answer_type → text`；新增 `core/boolean.py`（yes/true/对/是/正确 → True；no/false/错/否/不对 → False），
+  `exp/run/run_arm.py` 同步加归一（choice 无 choices→text；布尔 gold 先归一）；`exp/eval/rejudge_answer_type.py` 离线重判并回写。
+- 重判（同 27 条，无模型调用）：C1 0→11、C2 0→2（现存 9 条）、4b 0→18、异质云AI 0→26（异质云AI 26/27 本来就会）。
+- 整档：C1 .678→.697（none 112→101）；4b .363→.393（90→72）；异质云AI .777→.820（70→44）；C2（510 题）当前 .749。
+- 产物：`runs/analysis/answer_type_fix.json`（逐条 before/after）。
+
+## C-131 — 新池扩容：10 源入库、4b 错误三分（不会/topk/判分）、高温 pass@k（2026-12-30）
+
+### 1. 新池入库 `data/new_pool.jsonl`
+
+- 来源 10 个公开数据集：mmlupro 11,943｜cmmlu 11,874｜bbh 6,507｜agieval 4,346 choice + 2,033 choice_multi + 116 text｜math 5,000（3,196 numeric + 1,804 symbolic）｜olympiadbench 2,672｜logiqa-en/zh 651+651｜gsm8k 1,319｜gpqa 448｜aime 30
+- 原始 49,569 条 → 按 `norm(question)+norm(sorted(choices))` 去重 **47,590**
+- `scripts/ingest_new_pool.py`：10 个解析器统一成 `qid/source/question/choices/gold/answer_type/meta`；
+  gold 抽取：math `\boxed{}`、gsm8k `####`、olympiadbench `final_answer`、aime `gold_answer`；
+  gpqa 4 选项按题干 sha 轮换并回填正确字母（442 校验 0 错）
+- 已知坑：`str.splitlines()` 会把题干里的 U+2028/U+2029 切断 → 一律 `split("\n")`
+
+### 2. 抽样 `data/sets/new_pool_5600.jsonl`（`scripts/make_new_pool_sets.py`）
+
+- 排除 choice_multi（judge 不支持多选）2,033 条；与旧池题干去重 1,402 条（math 5000 撞 math500）；可用 44,155
+- 按 source 配额抽 **5,630**：mmlupro 1500 / cmmlu 1500 / math 800 / olympiadbench 500 / bbh 400 / agieval 400 / gpqa 300 / gsm8k 100 / logiqa 50+50 / aime 30
+- 三份：**A 3,378 / B 1,126 / C 1,126**（60/20/20，种子 20261231）；按类型 choice 3,684 / numeric 780 / symbolic 650 / text 516
+- **choice 选项按 qid 哈希确定性打乱并重算 gold 字母**（除 gpqa 外原题 label 位置偏）
+
+### 3. 4b 在 A 份的准确率（`runs/probe4b_newpool/`，`scripts/probe4b_newpool.py`）
+
+- 3381 行 → 去重 3 条 → 3378 题；撞 512 cap 的自动 3× 重试（retry 132）
+- 原始：全量 **41.8%**（1412/3381）；None 577（bbh text 88%、agieval text 83% 全是 `norm_exact` 判 None）
+- `exp/analyze/rejudge_newpool.py`：text 放宽归一（小写/去标点/`(A)`→A/yes-true 归一）→
+  **全量 44.5%（1504/3378）、可判 48.8%（1504/3079）**
+- 可判分类型：choice 57.4%｜text 42.1%｜numeric 22.5%｜symbolic 22.5%
+  按源：cmmlu 74.3｜logiqa 54.1/51.7｜agieval 52.0｜bbh 50.8｜mmlupro 43.1｜gpqa 30.5｜gsm8k 28.6｜math 27.8｜olympiadbench 13.0｜aime 0
+- 剩余 None 299（symbolic 192 / numeric 61 / choice 46）；parse_fail 102（math 36、mmlupro 30、gsm8k 16）
+
+### 4. 错题“成簇”检验（`exp/analyze/newpool_jieba_distance_error.py`）
+
+- jieba + TF-IDF + 余弦 → 层次聚类 **退化**：silhouette .029，一个 1862 的大簇 + 碎点（旧池同结论）
+- kNN 错率 AUC .709/.730/.735/**.738**（k=5/10/20/40）；同 source 内 **.752**；**Mantel r=.127（p=.002）**
+- decidable only .679–.715（同源 .722）；choice only .661–.694（同源 .696）
+- 比旧池 600（.68–.72 / .726 / .107）略强，仍是弥散型
+
+### 5. 人工三分（268 题，`newpool_wrong_group_review.csv`）
+
+按 source×answer_type 每组抽 20（`exp/analyze/newpool_wrong_group_sample.py`），判据=看过程不看最终答案：
+- **不会 245（91.4%）**｜**topk 17（6.3%）**｜**判分 6（2.2%）**（答案语义=gold、text 精确比对判错）
+- topk 集中：agieval choice 7、mmlupro choice 3、math numeric 2、olympiad numeric 2；gsm8k/gpqa/logiqa 全 0
+- 判分例：`$6\sqrt{3}$` vs `6√3`、`\frac12` vs `0.5`、`\pi` vs `π`、`1,000,000` vs `1000000`
+
+### 6. 近失自动筛（`scripts/screen_topk_candidates.py` → `runs/analysis/topk_candidates.csv`）
+
+- 4 flag：num_in_options 213｜num_equals_gold 222｜says_other_choice 19｜says_option_missing 50
+- score≥1 **448/1874（24%）**、score≥2 42、score≥3 14
+- 对 17 条人工 topk：**召回 13/17 = 76%**，precision@flag **.029**（高召回低精度，只能当候选池）
+
+### 7. 类型 MLP（`exp/analyze/train_type_mlp.py`）
+
+- 全库 5630、14 类（source|answer_type），char 1-3 gram TF-IDF → SVD128 → MLP(128,64)：**acc .818 / macro-F1 .689**
+- 17 条 topk 当输入（隐层余弦、同预测类）→ 301 候选（A 份 176）：4b acc **.341**（< A 全体 .445）→ 更难；
+  近失 flag 率 .153（< .239）→ 并不是“更 topk 型”
+- 废案：`train_topk_mlp.py`（拿 17 个当标签训）已删，被本脚本取代
+
+### 8. 提示干预（有泄漏，仅记录；`scripts/probe4b_topk_hint.py`）
+
+- 把 4b 自己算出的数当提示（“算出 2，在选项 B 里”）：score≥2 的 41 题 correct_after **18 = 43.9%**
+- 拆开：**提示指向 gold 的 18 条救回 16（89%）**；指向非 gold 的 21 条救回 **0**
+- 判定：这是“告诉它选哪个选项”的泄漏，**不能当 ② 的证据**
+
+### 9. ② 的高温 pass@k（`scripts/probe4b_topk_sampling.py`，T=0.9，k=8）
+
+- 对象：A 份答错的 numeric/symbolic 728 题（math/olympiad/gsm8k/aime）
+- **any_correct 43/725 = 5.9%**；n_correct：0→682、1→22、2→12、3→5、4→3、5→1（21/43 ≥2）
+- 分源：math numeric 10.0%｜gsm8k 13.0%｜aime 6.7%｜math symbolic 4.7%｜olympiadbench 2.9%
+- 与人工 6.3% 一致 → 两条独立路径同量级
+- 坑：raw 截断在 emoji 中间会产生孤立 surrogate（`\udb44`）→ 写盘前 `clean_obj` 递归清洗
+
+### 10. 温度阶梯（`scripts/probe4b_temp_ladder.py`；43 题 × T 0.3/0.6/0.9 各 k=8）
+
+- 模式：三档全中 14｜仅 .9 中 9｜.6+.9 中 2｜.3+.9 中 1｜仅 .3 中 2｜三档全灭 **15**
+- 可复现 28/43（65%）；强（三档全中）14/43（33%）→ 换算 725 题：**上界 5.9%、可复现 3.9%、强 1.9%**
+- 结论：**② 存在但很稀**
+
+### 11. 给中间值 step-hint 与对照（`scripts/probe4b_step_hint.py`）
+
+- 从「不会」且有参考解的 86 题抽 50：给参考解中间值 → **2/50 = 4.0%**
+- 对照（给错值 gold×2+7）→ **2/50 = 4.0%**：无差别 → **给一个中间值救不回 4b**
+- 备注：自动抽的“中间值”质量参差（有的≈答案、有的噪声）→ 该实验只能说明“给一个中间值没用”
+
+### 12. 文档与收尾
+
+- `runs/analysis/SUMMARY.md` 增 §11（上列 1–11）；`runs/analysis/RESULTS_TABLE.md` 增 §G
+- `docs/thesis/v3/thesis_v3_draft.md` 增 §5.8（新池扩展）并嵌入 3 张图；
+  `docs/thesis/v3/make_figures.py` → `figures/fig1_gate_auc.png`、`fig2_chain_length.png`、`fig3_temp_ladder.png`；
+  `md2docx.py` 加图片支持（`![alt](path)`）
+- 对外文档 `异质云AI` → `异质云AI`（SUMMARY 8 / RESULTS_TABLE 4 / runs/README 2 / draft 全部）
+- `README.md` 重写为当前 600 题主线（结论速查 A–E + 结构 + 快速开始 + 口径 + 局限）
+- `.gitignore` 加 `MEMORY.md`、`data/new_pool.jsonl`（30MB，可由 data/raw 重建）
+- 预检修复 6 个悬空路径（两个抽样脚本的 `--out` 默认值、`probe4b_newpool` 的 f-string 路径、
+  `train_gate_pilot` 默认改到归档路径、删 `train_topk_mlp.py`）→ **preflight 通过；离线测试 90/90**

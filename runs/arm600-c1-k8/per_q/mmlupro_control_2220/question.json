@@ -1,0 +1,21 @@
+{
+ "qid": "mmlupro:control:2220",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "One cause of the deinstitutionalization of many psychiatric patients in the mid-1900s was",
+ "choices": [
+  "a decrease in the number of psychiatric hospitals.",
+  "an increase in the number of psychiatric patients.",
+  "an increase in the number of trained mental health professionals.",
+  "the development of new psychotherapy techniques.",
+  "a decrease in government funding.",
+  "a decrease in the stigma of mental illness.",
+  "the creation of new medications.",
+  "an increase in government funding.",
+  "an improvement in psychotherapy.",
+  "the movement for the rights of the mentally ill."
+ ],
+ "gold": "G",
+ "surface_domain": "psychology",
+ "rendered_prompt": "One cause of the deinstitutionalization of many psychiatric patients in the mid-1900s was\n\n选项：\nA. a decrease in the number of psychiatric hospitals.\nB. an increase in the number of psychiatric patients.\nC. an increase in the number of trained mental health professionals.\nD. the development of new psychotherapy techniques.\nE. a decrease in government funding.\nF. a decrease in the stigma of mental illness.\nG. the creation of new medications.\nH. an increase in government funding.\nI. an improvement in psychotherapy.\nJ. the movement for the rights of the mentally ill.\n\n只回答选项字母，不要输出选项内容。"
+}

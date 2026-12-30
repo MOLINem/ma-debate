@@ -1,0 +1,23 @@
+{
+ "qid": "theoremqa:test:571",
+ "arm": "c2",
+ "answer_type": "numeric",
+ "final_answer": "\\(y(t)=\\dfrac{t^3}{2}\\cos(2t)+\\dfrac{t^4}{4}+t^2+\\dfrac{\\pi^4}{4}\\)，故 \\(y(\\pi/2)=\\dfrac{\\pi^4}{4}+\\dfrac{\\pi^2}{4}\\)（约 26.82）。",
+ "correct": null,
+ "reason": "numeric|pred_symbolic_symbolic_parse_fail",
+ "tie": true,
+ "tie_type": "T4",
+ "calls_n": 8,
+ "wtok": 10640.0,
+ "budget_k": 8,
+ "B": 3520.0,
+ "rel_gap": 2.022727272727273,
+ "equal_cost_quality": "reference",
+ "first_round_agreement": false,
+ "rounds_n": 2,
+ "over_budget": true,
+ "ref_wtok": 3520.0,
+ "n_samples": 8,
+ "cost_usd_total": 0.0014896,
+ "ts": "2026-12-28T14:11:56Z"
+}

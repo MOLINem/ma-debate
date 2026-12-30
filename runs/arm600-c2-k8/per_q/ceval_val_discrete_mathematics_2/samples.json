@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:discrete_mathematics:2",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：D\n\nD 正确：关系在并集上的限制等于各限制的并。A、B 一般不成立（涉及像集与交并差时需满足单射等条件），C 的逆推也不成立。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 299.0
+ },
+ {
+  "qid": "ceval:val:discrete_mathematics:2",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：D\n理由：关系像集对并集分配：\\(R[B\\cup C]=R[B]\\cup R[C]\\)，受限关系也满足并集分解；其余选项对交、差一般不成立，C 的反向也不一定成立。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 307.0
+ },
+ {
+  "qid": "ceval:val:discrete_mathematics:2",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：D\n\n理由：关系限制在集合上对并集满足分配律，$R\\uparrow(B\\cup C)=R\\uparrow B\\cup R\\uparrow C$恒成立。A、B对交集与差集一般不成立（需额外条件），C的反向蕴含不成立（$R[A]$可能包含来自A外元素的关系像）。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 357.0
+ },
+ {
+  "qid": "ceval:val:discrete_mathematics:2",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：D\n\n逐项：A、B 对像集一般不成立（交/差不等于像的交/差）；C 反向不成立，且需B⊆A时像才含于像；D 关系受限到并集等于分别受限的并，恒成立。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 321.0
+ },
+ {
+  "qid": "ceval:val:discrete_mathematics:2",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:discrete_mathematics:2",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:discrete_mathematics:2",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:discrete_mathematics:2",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

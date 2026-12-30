@@ -1,0 +1,21 @@
+{
+ "qid": "mmlupro:control:10158",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "In a spring-block oscillator, the maximum speed of the block is",
+ "choices": [
+  "proportional to the square of amplitude",
+  "not related to the amplitude",
+  "proportional to amplitude",
+  "inversely proportional to amplitude",
+  "proportional to the cube root of amplitude",
+  "inversely proportional to the square of amplitude",
+  "proportional to the square root of amplitude",
+  "proportional to the cube of amplitude",
+  "inversely proportional to the cube of amplitude",
+  "inversely proportional to the square root of amplitude"
+ ],
+ "gold": "C",
+ "surface_domain": "physics",
+ "rendered_prompt": "In a spring-block oscillator, the maximum speed of the block is\n\n选项：\nA. proportional to the square of amplitude\nB. not related to the amplitude\nC. proportional to amplitude\nD. inversely proportional to amplitude\nE. proportional to the cube root of amplitude\nF. inversely proportional to the square of amplitude\nG. proportional to the square root of amplitude\nH. proportional to the cube of amplitude\nI. inversely proportional to the cube of amplitude\nJ. inversely proportional to the square root of amplitude\n\n只回答选项字母，不要输出选项内容。"
+}

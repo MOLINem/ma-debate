@@ -1,0 +1,10 @@
+{
+ "qid": "math500:holdout:413",
+ "source": "math500",
+ "answer_type": "symbolic",
+ "question": "Simplify $\\frac{(10r^3)(4r^6)}{8r^4}$.",
+ "choices": null,
+ "gold": "5r^5",
+ "surface_domain": "algebra",
+ "rendered_prompt": "Simplify $\\frac{(10r^3)(4r^6)}{8r^4}$."
+}

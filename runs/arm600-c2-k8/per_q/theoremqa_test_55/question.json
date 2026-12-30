@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:55",
+ "source": "theoremqa",
+ "answer_type": "choice",
+ "question": "The dependence between adjacent n-blocks of a stationary process grows linearly with n. True or False?",
+ "choices": null,
+ "gold": "False",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "The dependence between adjacent n-blocks of a stationary process grows linearly with n. True or False?"
+}

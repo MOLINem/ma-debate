@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "mmlupro:control:1080",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "B",
+    "stance_label": "B"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "B",
+    "stance_label": "B"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "B",
+    "stance_label": "B"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "B",
+    "stance_label": "B"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "mmlupro:control:1080",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：B\n\n理由：该俱乐部明示“仅限会员”，行人既非会员也未获许可，擅自进入即属非法侵入者（trespasser）；其“急需如厕”的动机不构成进入的同意或特权。",
+    "stance_label": "B"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：B\n\n理由：俱乐部明确标示“仅限会员入内”，该行人明知自己非会员仍进入，属于未经许可进入他人场所，构成非法侵入者（trespasser），而非受邀者或被许可人。",
+    "stance_label": "B"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：B\n\n理由：该俱乐部明示“仅限会员入内”，行人非会员却擅自进入并使用洗手间，既无邀请也无许可，属于非法侵入者（trespasser）。",
+    "stance_label": "B"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：B\n\n理由：该俱乐部明确标示“仅限会员入内”，行人明知自己非会员仍进入，未获任何明示或默示许可，属于非法侵入者（trespasser）。",
+    "stance_label": "B"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

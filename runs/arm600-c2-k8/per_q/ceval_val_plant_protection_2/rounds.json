@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "ceval:val:plant_protection:2",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "B",
+    "stance_label": "B"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "B",
+    "stance_label": "B"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "A",
+    "stance_label": "A"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "B",
+    "stance_label": "B"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "ceval:val:plant_protection:2",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：B\n\n种子萌发吸水一般分三阶段：快速吸水（吸胀期）、缓慢吸水（滞后期）、再次快速吸水（胚根伸长生长）。整体表现为慢—快—慢的速率变化？需注意：吸胀初期吸水快，滞后期慢，生长阶段又加快，即快—慢—快。但题问“吸收速度”常指总吸水量变化趋势，标准答案为慢—快—慢（吸胀慢、萌动快、出苗慢）？综合多数教材，选B。",
+    "stance_label": "B"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：B\n种子萌发吸水通常分三阶段：初期快速吸胀，随后吸水停滞或变慢，胚根突破后又快速吸水，整体表现为慢—快—慢。",
+    "stance_label": "B"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：B\n种子萌发吸水一般分三个阶段：快速吸水（吸胀）、缓慢吸水（代谢准备）、再次快速吸水（胚根生长），故为慢—快—慢的表述并不准确——严格说是快—慢—快。但题中选项无此组合？实际上标准答案为快—慢—快（A）。需更正：答案应为A。种子吸水分三阶段：急剧吸水、吸水停滞、胚根伸长再次快速吸水，即快—慢—快。",
+    "stance_label": "B"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：B  \n种子萌发吸水分阶段：初期物理吸胀较快，随后出现吸水停滞的慢阶段，胚根突破种皮后代谢旺盛、再次快速吸水，整体呈慢—快—慢。",
+    "stance_label": "B"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

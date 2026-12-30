@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "theoremqa:test:206",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：是的，这是变量变换下密度最大位置不协变的现象。因为 \\(p_y(y)=p_x(g(y))|g'(y)|\\)，额外乘上雅可比因子 \\(|g'(y)|\\)，所以使 \\(p_y\\) 最大的 \\(y\\) 一般不等于使 \\(p_x\\) 最大的 \\(x\\) 的原像 \\(g^{-1}(\\hat x)\\)，即 \\(\\hat x\\neq g(\\hat y)\\)。\n\n理由：最大密度位置依赖坐标度量；非线性变换引入雅可比，改变峰值位置，故不满足简单函数关系。",
+  "extracted": "的，这是变量变换下密度最大位置不协变的现象。因为 \\(p_y(y)=p_x(g(y))|g'(y)|\\)，额外乘上雅可比因子 \\(|g'(y)|\\)，所以使 \\(p_y\\) 最大的 \\(y\\) 一般不等于使 \\(p_x\\) 最大的 \\(x\\) 的原像 \\(g^{-1}(\\hat x)\\)，即 \\(\\hat x\\neq g(\\hat y)\\)。",
+  "extract": "answer_line",
+  "wtok": 429.0
+ },
+ {
+  "qid": "theoremqa:test:206",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：是的，这正是变量变换下密度最大值不具不变性的经典现象：$p_y(y)=p_x(g(y))|g'(y)|$，额外因子 $|g'(y)|$ 会使众数位置偏移，故一般 $\\hat{x}\\neq g(\\hat{y})$。\n\n理由：密度变换需乘雅可比因子，非线性 $g$ 使其随 $y$ 变化，最大值位置随之改变；只有 $g$ 为线性（仿射）变换时二者才满足该关系。",
+  "extracted": "的，这正是变量变换下密度最大值不具不变性的经典现象：$p_y(y)=p_x(g(y))|g'(y)|$，额外因子 $|g'(y)|$ 会使众数位置偏移，故一般 $\\hat{x}\\neq g(\\hat{y})$。",
+  "extract": "answer_line",
+  "wtok": 408.0
+ },
+ {
+  "qid": "theoremqa:test:206",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：Yes, this is correct. Under a nonlinear change of variable, the density transforms as $p_y(y)=p_x(g(y))|g'(y)|$, and the Jacobian factor $|g'(y)|$ shifts the mode, so $\\hat{x}=g(\\hat{y})$ generally fails.\n\n理由：变量的非线性变换会引入雅可比因子，改变密度形状，因此众数不随函数关系简单映射。",
+  "extracted": "Yes, this is correct. Under a nonlinear change of variable, the density transforms as $p_y(y)=p_x(g(y))|g'(y)|$, and the Jacobian factor $|g'(y)|$ shifts the mode, so $\\hat{x}=g(\\hat{y})$ generally fails.",
+  "extract": "answer_line",
+  "wtok": 367.0
+ },
+ {
+  "qid": "theoremqa:test:206",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：确实如此。密度变换需乘雅可比因子：\\(p_y(y)=p_x(g(y))|g'(y)|\\)。极大值条件含 \\(|g'(y)|\\) 的导数项，故 \\(\\hat y\\) 一般不等于 \\(g^{-1}(\\hat x)\\)，除非 \\(g\\) 线性（或雅可比在极值处导数为零等特殊情形）。\n\n理由：变量变换改变密度形状，最大值位置不随函数简单映射，只有线性变换保持这一关系。",
+  "extracted": "确实如此。密度变换需乘雅可比因子：\\(p_y(y)=p_x(g(y))|g'(y)|\\)。极大值条件含 \\(|g'(y)|\\) 的导数项，故 \\(\\hat y\\) 一般不等于 \\(g^{-1}(\\hat x)\\)，除非 \\(g\\) 线性（或雅可比在极值处导数为零等特殊情形）。",
+  "extract": "answer_line",
+  "wtok": 400.0
+ },
+ {
+  "qid": "theoremqa:test:206",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "You're right — this is a classic point about how probability densities transform under nonlinear changes of variable, and it's worth spelling out precisely.\n\n## The setup\n\nLet $x = g(y)$ with $g$ monotone (say, increasing) and differentiable. The density in $y$ is\n\n$$p_y(y) = p_x(g(y))\\,|g'(y)|.$$\n\n## Why the modes don't map simply\n\nThe mode $\\hat{x}$ of $p_x$ satisfies $p_x'(\\hat{x}) = 0$. The mode $\\hat{y}$ of $p_y$ satisfies\n\n$$\\frac{d}{dy}\\Big[p_x(g(y))\\,g'(y)\\Big] = p_x'(g(y))\\,g'(y)^2 + p_x(g(y))\\,g''(y) = 0.$$\n\nAt $y = g^{-1}(\\hat{x})$ the first term vanishes (since $p_x'(\\hat{x}) = 0$), but the second term is $p_x(\\hat{x})\\,g''(g^{-1}(\\hat{x}))$, which is generally **nonzero** whenever $g$ is nonlinear ($g'' \\neq 0$). So $g^{-1}(\\hat{x})$ is not a stationary point of $p_y$, and hence\n\n$$\\hat{y} \\neq g^{-1}(\\hat{x}) \\quad \\text{in general.}$$\n\nThe Jacobian factor $|g'(y)|$ shifts the mode: it \"pushes\" mass toward regions where $g$ stretches space.\n\n## A concrete example\n\nTake $p_x(x) = \\mathcal{N}(x; \\mu, \\sigma^2)$ and $x = e^{y}$ (so $g(y) = e^y$, $g'(y) = e^y$). Then\n\n$$p_y(y) = \\frac{1}{\\sqrt{2\\pi}\\sigma}\\exp\\!\\left(-\\frac{(e^y-\\mu)^2}{2\\sigma^2}\\right) e^y.$$\n\n- The mode in $x$ is $\\hat{x} = \\mu$.\n- Setting $\\frac{d}{dy}\\log p_y = 0$ gives $e^y - \\mu = \\sigma^2 e^{-y}\\cdot e^{y}\\cdot\\frac{1}{1}$... more carefully: $\\frac{d}{dy}\\log p_y = -\\frac{(e^y-\\mu)e^y}{\\sigma^2} + 1 = 0$, i.e. $e^y(e^y - \\mu) = \\sigma^2$.\n\nSo $\\hat{y}$ solves $x^2 - \\mu x - \\sigma^2 = 0$ with $x = e^{\\hat{y}}$, giving $e^{\\hat{y}} = \\frac{\\mu + \\sqrt{\\mu^2 + 4\\sigma^2}}{2} \\neq \\mu$ whenever $\\sigma > 0$. The mode in $y$ is shifted *above* $\\log \\mu$.\n\n## The key takeaway\n\nModes are **not invariant** under nonlinear reparametrization — only the *probability content of sets* is. This is exactly why, in machine learning, one must be careful when comparing \"the most probable value\" of a latent variable under different parametrizations (e.g., $\\sigma$ vs. $\\log\\sigma$, or a vector vs. its polar coordinates): the argmax depends on the coordinate system, whereas the density's *value* at a point does not transform as a scalar. If you want a coordinate-invariant notion of \"typical value,\" you need something like a **MAP estimate with the Jacobian included**, or a decision-theoretic estimator (posterior mean/median under a specified loss), not a naive argmax of the transformed density.",
+  "extracted": null,
+  "extract": "no_answer_line",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:206",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "You're absolutely right — and this is a classic, important point in probability and statistics. Let me expand on it.\n\n## The setup\n\nSuppose $x = g(y)$ is a smooth, monotone (say, increasing) transformation with inverse $y = h(x)$. The density of $y$ is obtained via the change-of-variables formula:\n\n$$\np_y(y) = p_x(g(y)) \\, |g'(y)|.\n$$\n\n## Why maxima don't transform simply\n\nTo find the mode $\\hat{y}$ of $p_y$, we maximize\n\n$$\np_y(y) = p_x(g(y)) \\, g'(y)\n$$\n\n(for $g$ increasing). Setting the derivative to zero:\n\n$$\n\\frac{d}{dy}\\Big[p_x(g(y))\\, g'(y)\\Big] = p_x'(g(y))\\,[g'(y)]^2 + p_x(g(y))\\, g''(y) = 0.\n$$\n\nAt the mode $\\hat{x}$ of $p_x$, we have $p_x'(\\hat{x}) = 0$. So if we plug in $y = h(\\hat{x})$ (i.e., $g(y) = \\hat{x}$), the first term vanishes but the second term is\n\n$$\np_x(\\hat{x})\\, g''(h(\\hat{x})),\n$$\n\nwhich is **not zero in general** unless $g$ is affine ($g'' = 0$).\n\n## The intuition\n\nThe Jacobian factor $|g'(y)|$ reweights the density. Even if $p_x$ peaks at $\\hat{x}$, the product $p_x(g(y))\\,g'(y)$ can peak elsewhere because $g'$ varies with $y$. The mode is **not invariant** under nonlinear reparameterization — unlike, say, quantiles or the support of the distribution.\n\n## A concrete example\n\nLet $x \\sim \\mathcal{N}(0,1)$ so $\\hat{x} = 0$, and take $x = g(y) = e^y$ (so $y = \\ln x$, $x > 0$). Then\n\n$$\np_y(y) = \\frac{1}{\\sqrt{2\\pi}} e^{-e^{2y}/2} \\cdot e^{y}.\n$$\n\nMaximizing: $\\frac{d}{dy}\\big[y - e^{2y}/2\\big] = 1 - e^{2y} = 0 \\Rightarrow y = 0$, giving $x = e^0 = 1 \\neq 0 = \\hat{x}$. So indeed $\\hat{x} \\neq g(\\hat{y})$.\n\n## The takeaway\n\n- **Modes are not equivariant** under nonlinear transformations (they depend on the parameterization).\n- In contrast, **quantiles** (including the median) *are* equivariant: $Q_y(p) = h(Q_x(p))$.\n- The **maximum of a density** is a parameterization-dependent notion; the \"peak\" of a density is not a coordinate-free property of the distribution. This is one reason the mode is often considered a less \"natural\" summary than the median or mean (the mean is equivariant under *affine* maps only, but at least it's well-defined without a density).\n\nSo your statement is correct: in general, $\\hat{x} \\neq g(\\hat{y})$ for nonlinear $g$. The relation holds only when $g$ is affine (so that $g'' = 0$ and the Jacobian is constant).",
+  "extracted": null,
+  "extract": "no_answer_line",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:206",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "You're absolutely right — this is a classic and important point about how probability densities transform under nonlinear change of variables. Let me lay out why.\n\n## The setup\n\nSuppose $x = g(y)$ is a smooth, monotone (say, increasing) transformation, and $p_x(x)$ is the density of $X$. The density of $Y$ is given by the change-of-variables formula:\n\n$$\np_y(y) = p_x(g(y)) \\, \\left| g'(y) \\right|.\n$$\n\n## Why the modes don't map simply\n\nThe mode $\\hat{x}$ of $p_x$ satisfies $p_x'(\\hat{x}) = 0$. The mode $\\hat{y}$ of $p_y$ satisfies\n\n$$\n\\frac{d}{dy}\\Big[ p_x(g(y))\\,|g'(y)| \\Big]_{y=\\hat{y}} = 0,\n$$\n\nwhich expands (for $g' > 0$) to\n\n$$\np_x'(g(\\hat{y}))\\, g'(\\hat{y}) + p_x(g(\\hat{y}))\\, g''(\\hat{y}) = 0.\n$$\n\nAt $y = g^{-1}(\\hat{x})$ we have $p_x'(g(y)) = p_x'(\\hat{x}) = 0$, but the **second term** $p_x(\\hat{x})\\, g''(g^{-1}(\\hat{x}))$ is generally nonzero whenever $g$ is nonlinear ($g'' \\neq 0$). So the derivative of $p_y$ does **not** vanish at $g^{-1}(\\hat{x})$, meaning\n\n$$\n\\hat{y} \\neq g^{-1}(\\hat{x}) \\quad \\text{in general.}\n$$\n\nThe extra factor $|g'(y)|$ — the Jacobian — shifts the mode, because it weights different regions of $y$ differently. Only when $g$ is **affine** ($g'' = 0$, constant Jacobian) does the mode transform as $\\hat{x} = g(\\hat{y})$.\n\n## Intuition\n\nThe mode is **not** invariant under reparameterization, unlike, say, probabilities of events or expectations (which transform covariantly). The density itself is a derivative, and derivatives pick up Jacobian factors under nonlinear maps. So \"the most probable value\" is a coordinate-dependent notion.\n\n## A quick example\n\nLet $X \\sim \\mathcal{N}(0,1)$ so $\\hat{x} = 0$, and take $x = g(y) = y^2$ (restricting to $y>0$ for monotonicity on the branch, or consider $y = \\sqrt{x}$). Then\n\n$$\np_y(y) = p_x(y^2)\\cdot 2y = \\sqrt{\\tfrac{2}{\\pi}}\\, y\\, e^{-y^4/2}, \\quad y > 0.\n$$\n\nMaximizing: $\\frac{d}{dy}\\ln p_y = \\frac{1}{y} - 2y^3 = 0 \\Rightarrow y^4 = \\tfrac12 \\Rightarrow \\hat{y} = 2^{-1/4} \\approx 0.841$. But $g^{-1}(\\hat{x}) = g^{-1}(0) = 0$. Clearly $\\hat{y} \\neq g^{-1}(\\hat{x})$.\n\n## Takeaway\n\nThis is one reason to be cautious with \"MAP estimates\" under reparameterization: the MAP estimate of a parameter is **not** invariant to nonlinear reparameterization, whereas the posterior mean or median transforms consistently (mean is equivariant under affine maps; median under monotone maps). It's a well-known subtlety in Bayesian inference and in variational methods where one optimizes over a transformed latent variable.",
+  "extracted": null,
+  "extract": "no_answer_line",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:206",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "You're absolutely right — and this is a classic and important point in probability and statistics. Let me lay out why.\n\n## The core issue: densities don't transform like functions\n\nWhen we change variables $x = g(y)$, the density transforms as\n\n$$\np_y(y) = p_x(g(y)) \\, \\left| g'(y) \\right|.\n$$\n\nThe Jacobian factor $\\left|g'(y)\\right|$ is what breaks the naive correspondence between modes.\n\n## Why the modes don't map\n\nThe mode $\\hat{x}$ of $p_x$ satisfies $p_x'(\\hat{x}) = 0$. The mode $\\hat{y}$ of $p_y$ satisfies\n\n$$\n\\frac{d}{dy}\\Big[ p_x(g(y))\\,|g'(y)| \\Big] = 0,\n$$\n\ni.e.\n\n$$\np_x'(g(y))\\, g'(y)\\, |g'(y)| + p_x(g(y))\\, \\frac{d}{dy}|g'(y)| = 0.\n$$\n\nAt $y = g^{-1}(\\hat{x})$ we have $p_x'(g(y)) = 0$, but the *second* term $p_x(g(y))\\,\\frac{d}{dy}|g'(y)|$ is generally nonzero. So $\\hat{y} \\neq g^{-1}(\\hat{x})$ in general.\n\nIn words: the Jacobian factor tilts the density, shifting the peak. A nonlinear $g$ makes $\\left|g'\\right|$ vary with $y$, so the maximum of the product is not at the maximum of $p_x$.\n\n## A concrete example\n\nTake $p_x(x) = \\mathcal{N}(x; 0, 1)$ and $g(y) = e^{y}$ (so $x = e^y$, $y = \\ln x$). Then\n\n$$\np_y(y) = \\frac{1}{\\sqrt{2\\pi}} e^{-e^{2y}/2}\\, e^{y}.\n$$\n\n- Mode of $p_x$: $\\hat{x} = 0$.\n- Mode of $p_y$: set $\\frac{d}{dy}\\left[-\\tfrac12 e^{2y} + y\\right] = -e^{2y} + 1 = 0 \\Rightarrow \\hat{y} = 0$, giving $g(\\hat{y}) = 1 \\neq \\hat{x} = 0$.\n\nIndeed $g(\\hat{y}) = 1$ while $\\hat{x} = 0$ — they disagree.\n\n## The invariant quantity: the mode in the *probability mass* sense\n\nIf instead of \"mode of the density\" we use a coordinate-free notion — e.g., the point $\\hat{x}$ such that a small interval $[\\hat{x}, \\hat{x}+\\delta]$ has maximal probability — then under a smooth monotone $g$ the interval maps to $[g^{-1}(\\hat{x}), g^{-1}(\\hat{x}+\\delta)]$ and the maximizer *does* transform as $\\hat{y} = g^{-1}(\\hat{x})$. So the discrepancy is specifically a pathology of *density modes*, not of \"most probable region\" notions.\n\n## Takeaway\n\n- Density maxima are **not** invariant under nonlinear reparameterization because the Jacobian $|g'|$ enters.\n- Only quantities defined via probability *mass* (integrals), or via the density in a fixed reference measure, transform cleanly.\n- This is exactly why, e.g., MAP estimation is not reparameterization-invariant, whereas MLE of a well-defined likelihood (as a function on the parameter space with a fixed dominating measure) behaves differently — and why one must be careful about which measure the \"density\" is with respect to.\n\nSo your statement is correct: in general $\\hat{x} \\neq g(\\hat{y})$ for nonlinear $g$.",
+  "extracted": null,
+  "extract": "no_answer_line",
+  "wtok": 0.0
+ }
+]

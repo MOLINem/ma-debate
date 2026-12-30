@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "theoremqa:test:199",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "Let's go step-by-step.\n\n---\n\n**Step 1: Understand the physical situation**\n\nA neutron at rest decays into a proton and an electron.  \nInitially, total momentum = 0.  \nAfter decay, the proton and electron must move in opposite directions with equal magnitude of momentum to conserve momentum.\n\nEnergy released (total kinetic energy) comes from the mass difference:\n\n\\[\nE_{\\text{total}} = K_p + K_e\n\\]\n\n---\n\n**Step 2: Momentum conservation**\n\nLet the electron momentum be \\( p_e \\) and proton momentum be \\( p_p \\).  \nSince the neutron is initially at rest:\n\n\\[\np_e = p_p = p\n\\]\n\n---\n\n**Step 3: Kinetic energy in terms of momentum**\n\nFor a particle of mass \\( m \\):\n\n\\[\nK = \\frac{p^2}{2m}\n\\]\n\nSo:\n\n\\[\nK_e = \\frac{p^2}{2 m_e}\n\\]\n\\[\nK_p = \\frac{p^2}{2 m_p}\n\\]\n\n---\n\n**Step 4: Ratio of kinetic energies**\n\nGiven \\( m_p = 1836 \\, m_e \\):\n\n\\[\n\\frac{K_p}{K_e} = \\frac{m_e}{m_p} = \\frac{1}{1836}\n\\]\n\nThis means the proton gets much less kinetic energy.\n\n---\n\n**Step 5: Fraction of total energy in proton**\n\nLet \\( K_e = 1836 K_p \\).  \nTotal energy:\n\n\\[\nE_{\\text{total}} = K_p + K_e = K_p + 1836 K_p = 1837 K_p\n\\]\n\nFraction for proton:\n\n\\[\n\\frac{K_p}{E_{\\text{total}}} = \\frac{1}{1837}\n\\]\n\n---\n\n**Step 6: Final answer**\n\n\\[\n\\boxed{\\frac{1}{1837}}\n\\]",
+    "stance_label": "\\frac{1}{1837}"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "Alright — let's go through it step-by-step.\n\n---\n\nWe have:\n\n- A neutron at rest decays into a proton and an electron.\n- The neutron is initially at rest ⇒ total initial momentum = 0.\n- The proton and electron move off in opposite directions to conserve momentum.\n- Mass of proton \\( m_p = 1836 \\, m_e \\).\n- We want the **fraction of total released energy** that goes into the **proton’s kinetic energy**.\n\n---\n\n### Step 1 – Momentum conservation\nLet the electron’s momentum be \\( p_e \\) and the proton’s momentum be \\( p_p \\).  \nSince total momentum is zero:\n\n\\[\np_p = p_e \\quad (\\text{magnitudes})\n\\]\n\nLet’s call this common magnitude \\( p \\).\n\n---\n\n### Step 2 – Kinetic energy in terms of momentum\nFor a particle of mass \\( m \\) and momentum \\( p \\):\n\n\\[\nK = \\frac{p^2}{2m}\n\\]\n\nSo:\n\n\\[\nK_e = \\frac{p^2}{2 m_e}\n\\]\n\\[\nK_p = \\frac{p^2}{2 m_p}\n\\]\n\nSince \\( m_p = 1836 m_e \\):\n\n\\[\nK_p = \\frac{p^2}{2 (1836 m_e)} = \\frac{1}{1836} \\cdot \\frac{p^2}{2 m_e}\n\\]\nThus:\n\\[\nK_p = \\frac{K_e}{1836}\n\\]\n\n---\n\n### Step 3 – Total kinetic energy\nTotal energy released \\( E_{\\text{total}} \\) appears as kinetic energy of both particles:\n\n\\[\nE_{\\text{total}} = K_e + K_p\n\\]\n\\[\nE_{\\text{total}} = K_e + \\frac{K_e}{1836} = K_e \\left(1 + \\frac{1}{1836}\\right)\n\\]\n\\[\nE_{\\text{total}} = K_e \\cdot \\frac{1837}{1836}\n\\]\n\n---\n\n### Step 4 – Fraction for proton\nWe want \\( \\frac{K_p}{E_{\\text{total}}} \\):\n\n\\[\n\\frac{K_p}{E_{\\text{total}}} = \\frac{K_e / 1836}{K_e \\cdot (1837/1836)} = \\frac{1}{1837}\n\\]\n\n---\n\n### Step 5 – Final answer\nThe fraction of total energy that goes into the proton’s kinetic energy is:\n\n\\[\n\\boxed{\\frac{1}{1837}}\n\\]",
+    "stance_label": "\\frac{1}{1837}"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "# Neutron Decay: Energy Partition Between Proton and Electron\n\n## Setting Up the Problem\n\nIn the neutron's rest frame, the neutron is at rest, so by conservation of momentum, the proton and electron must move off in opposite directions with equal magnitudes of momentum:\n\n$$p_p = p_e = p$$\n\n## Kinetic Energy in Terms of Momentum\n\nFor a non-relativistic particle, kinetic energy is:\n\n$$K = \\frac{p^2}{2m}$$\n\nSince both particles share the same momentum magnitude $p$, the ratio of their kinetic energies is:\n\n$$\\frac{K_p}{K_e} = \\frac{p^2/(2m_p)}{p^2/(2m_e)} = \\frac{m_e}{m_p}$$\n\nGiven $m_p = 1836\\, m_e$:\n\n$$\\frac{K_p}{K_e} = \\frac{1}{1836}$$\n\n## Finding the Fraction\n\nThe total kinetic energy is $K_{\\text{total}} = K_p + K_e$. We want:\n\n$$f = \\frac{K_p}{K_p + K_e}$$\n\nFrom the ratio, $K_e = 1836\\, K_p$, so:\n\n$$f = \\frac{K_p}{K_p + 1836\\,K_p} = \\frac{1}{1837}$$\n\n## Answer\n\n$$\\boxed{\\frac{1}{1837} \\approx 0.000544}$$\n\nOnly about **0.054%** of the energy released goes into the proton's kinetic energy. The overwhelming share goes to the much lighter electron, which is why in neutron beta decay the electron typically carries away most of the available energy.",
+    "stance_label": "\\frac{1}{1837} \\approx 0.000544"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "Alright, let’s go through this step-by-step.  \n\nWe know:\n\n- A neutron at rest decays into a proton, an electron, and (in reality) an antineutrino — but since the problem only mentions a proton and an electron, let's assume that’s all that’s considered here for momentum and energy.  \n- Initial momentum = 0, because the neutron is at rest.\n- The proton and electron must have equal and opposite momenta to conserve momentum.\n- The proton’s mass is \\( m_p = 1836 \\, m_e \\).\n\n---\n\n### Step 1 – Momentum conservation\nLet the electron’s momentum be \\( p \\) and the proton’s momentum be \\( -p \\) (opposite directions).\n\nThe kinetic energy for each particle (using the non-relativistic formula \\( K = \\frac{p^2}{2m} \\) for simplicity, though for the electron it might need relativity — but the problem seems to expect classical reasoning unless stated otherwise):\n\n\\[\nK_e = \\frac{p^2}{2 m_e}\n\\]\n\\[\nK_p = \\frac{p^2}{2 m_p}\n\\]\n\nSince \\( m_p = 1836 \\, m_e \\), we have:\n\n\\[\nK_p = \\frac{p^2}{2 (1836 \\, m_e)} = \\frac{K_e}{1836}\n\\]\n\n---\n\n### Step 2 – Total kinetic energy\nThe total energy released \\( E_{\\text{total}} \\) is:\n\n\\[\nE_{\\text{total}} = K_e + K_p\n\\]\nSubstitute \\( K_p = K_e / 1836 \\):\n\n\\[\nE_{\\text{total}} = K_e + \\frac{K_e}{1836} = K_e\\left(1 + \\frac{1}{1836}\\right)\n\\]\n\\[\nE_{\\text{total}} = K_e \\cdot \\frac{1837}{1836}\n\\]\n\n---\n\n### Step 3 – Fraction going to proton\nThe fraction for the proton is:\n\n\\[\nf_p = \\frac{K_p}{E_{\\text{total}}} = \\frac{K_e / 1836}{K_e \\cdot (1837/1836)}\n\\]\nCancel \\(K_e\\) and the 1836:\n\n\\[\nf_p = \\frac{1}{1837}\n\\]\n\nSo the proton gets only \\( \\frac{1}{1837} \\) of the total energy.\n\n---\n\n\\[\n\\boxed{\\frac{1}{1837}}\n\\]",
+    "stance_label": "\\frac{1}{1837}"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "theoremqa:test:199",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：\\(\\frac{1}{1837}\\)\n\n理由：衰变中动量守恒，质子和电子动量大小相等。动能 \\(K=p^2/(2m)\\)，故 \\(K_p/K_e=m_e/m_p=1/1836\\)。总动能中质子占 \\(1/(1+1836)=1/1837\\)。",
+    "stance_label": "\\(\\frac{1}{1837}\\)"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：\\(\\displaystyle \\frac{1}{1837}\\)\n\n理由：衰变中动量守恒，质子与电子动量大小相等、方向相反。动能 \\(K=p^2/(2m)\\)，故 \\(K_p/K_e=m_e/m_p=1/1836\\)。总动能按质量反比分配，质子占 \\(1/(1+1836)=1/1837\\)。",
+    "stance_label": "\\(\\displaystyle \\frac{1}{1837}\\)"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：\\(\\frac{1}{1837}\\)\n\n理由：衰变中动量守恒，质子与电子动量大小相等，故动能与质量成反比：\\(K_p/K_e=m_e/m_p=1/1836\\)。总能量为二者之和，质子所占比例为 \\(1/(1+1836)=1/1837\\)。",
+    "stance_label": "\\(\\frac{1}{1837}\\)"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：\\(\\displaystyle \\frac{1}{1837}\\)\n\n理由：动量守恒要求质子与电子动量大小相等，故动能 \\(K=p^2/(2m)\\) 与质量成反比。电子动能占 \\(1836/1837\\)，质子动能占 \\(1/1837\\)。",
+    "stance_label": "\\(\\displaystyle \\frac{1}{1837}\\)"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

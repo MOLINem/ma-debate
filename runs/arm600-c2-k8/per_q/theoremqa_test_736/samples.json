@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "theoremqa:test:736",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：9\n\n由三点列方程：a+b+c=-1，a+2b+4c=3，a+3b+9c=13。相减得 b+3c=4，b+5c=10，故 c=3，b=-5，a=1。所以 f(t)=1-5t+3t²，f(-1)=1+5+3=9。",
+  "extracted": "9",
+  "extract": "answer_line",
+  "wtok": 294.0
+ },
+ {
+  "qid": "theoremqa:test:736",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：9  \n理由：设 \\(f(t)=a+bt+ct^2\\)。由三点得  \n\\(a+b+c=-1,\\ a+2b+4c=3,\\ a+3b+9c=13\\)。  \n相减得 \\(b+3c=4,\\ b+5c=10\\)，故 \\(c=3,\\ b=-5,\\ a=1\\)。  \n所以 \\(f(-1)=1+5+3=9\\)。",
+  "extracted": "9",
+  "extract": "answer_line",
+  "wtok": 320.0
+ },
+ {
+  "qid": "theoremqa:test:736",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：9\n\n由三点得：a+b+c=-1，a+2b+4c=3，a+3b+9c=13。解得 a=-5，b=6，c=-2，所以 f(t)=-5+6t-2t²，f(-1)=-5-6-2=-13？重算：c=2，b=0，a=-3，f(-1)=-3+0-2=-5？再核：t=1: -3+2=-1✓；t=2: -3+8=5✗。正确解：c=2，b=0不成立。联立：二式减一式 b+3c=4；三式减二式 b+5c=10，得 2c=6，c=3，b=-5，a=1。f(-1)=1+5+3=9。",
+  "extracted": "9",
+  "extract": "answer_line",
+  "wtok": 508.0
+ },
+ {
+  "qid": "theoremqa:test:736",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：9\n\n理由：由三点列方程：a+b+c=-1，a+2b+4c=3，a+3b+9c=13。相减得 b+3c=4，b+5c=10，故 c=3，b=-5，a=1。所以 f(-1)=a-b+c=1+5+3=9。",
+  "extracted": "9",
+  "extract": "answer_line",
+  "wtok": 282.0
+ },
+ {
+  "qid": "theoremqa:test:736",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "Let's go step-by-step.\n\nWe are told the polynomial is:\n\n\\[\nf(t) = a + bt + ct^2\n\\]\n\nIt passes through the points:  \n(1, -1), (2, 3), (3, 13).\n\n---\n\n### Step 1 – Set up equations\n\nFor \\( t = 1 \\):\n\n\\[\na + b(1) + c(1)^2 = -1\n\\]\n\\[\na + b + c = -1 \\quad (1)\n\\]\n\nFor \\( t = 2 \\):\n\n\\[\na + 2b + 4c = 3 \\quad (2)\n\\]\n\nFor \\( t = 3 \\):\n\n\\[\na + 3b + 9c = 13 \\quad (3)\n\\]\n\n---\n\n### Step 2 – Solve the system\n\nSubtract (1) from (2):\n\n\\[\n(a + 2b + 4c) - (a + b + c) = 3 - (-1)\n\\]\n\\[\nb + 3c = 4 \\quad (4)\n\\]\n\nSubtract (2) from (3):\n\n\\[\n(a + 3b + 9c) - (a + 2b + 4c) = 13 - 3\n\\]\n\\[\nb + 5c = 10 \\quad (5)\n\\]\n\n---\n\n### Step 3 – Solve for \\( b \\) and \\( c \\)\n\nFrom (4) and (5):\n\nSubtract (4) from (5):\n\n\\[\n(b + 5c) - (b + 3c) = 10 - 4\n\\]\n\\[\n2c = 6\n\\]\n\\[\nc = 3\n\\]\n\nFrom (4):\n\n\\[\nb + 3(3) = 4\n\\]\n\\[\nb + 9 = 4\n\\]\n\\[\nb = -5\n\\]\n\n---\n\n### Step 4 – Find \\( a \\)\n\nFrom (1):\n\n\\[\na + (-5) + 3 = -1\n\\]\n\\[\na - 2 = -1\n\\]\n\\[\na = 1\n\\]\n\nSo:\n\n\\[\nf(t) = 1 - 5t + 3t^2\n\\]\n\n---\n\n### Step 5 – Find \\( f(-1) \\)\n\n\\[\nf(-1) = 1 - 5(-1) + 3(-1)^2\n\\]\n\\[\n= 1 + 5 + 3\n\\]\n\\[\n= 9\n\\]\n\n---\n\n\\[\n\\boxed{9}\n\\]",
+  "extracted": "9",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:736",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "Alright, let's go step-by-step.\n\nWe have a quadratic polynomial:\n\n\\[\nf(t) = a + b t + c t^2\n\\]\n\nIt passes through the points:\n\n- \\((1, -1)\\)\n- \\((2, 3)\\)\n- \\((3, 13)\\)\n\n---\n\n**Step 1: Set up equations.**\n\nFor \\(t = 1\\):\n\\[\na + b(1) + c(1)^2 = -1\n\\]\n\\[\na + b + c = -1 \\quad (1)\n\\]\n\nFor \\(t = 2\\):\n\\[\na + 2b + 4c = 3 \\quad (2)\n\\]\n\nFor \\(t = 3\\):\n\\[\na + 3b + 9c = 13 \\quad (3)\n\\]\n\n---\n\n**Step 2: Eliminate \\(a\\).**\n\nSubtract (1) from (2):\n\\[\n(a + 2b + 4c) - (a + b + c) = 3 - (-1)\n\\]\n\\[\nb + 3c = 4 \\quad (4)\n\\]\n\nSubtract (2) from (3):\n\\[\n(a + 3b + 9c) - (a + 2b + 4c) = 13 - 3\n\\]\n\\[\nb + 5c = 10 \\quad (5)\n\\]\n\n---\n\n**Step 3: Solve for \\(b\\) and \\(c\\).**\n\nSubtract (4) from (5):\n\\[\n(b + 5c) - (b + 3c) = 10 - 4\n\\]\n\\[\n2c = 6\n\\]\n\\[\nc = 3\n\\]\n\nFrom (4):\n\\[\nb + 3(3) = 4\n\\]\n\\[\nb + 9 = 4\n\\]\n\\[\nb = -5\n\\]\n\n---\n\n**Step 4: Solve for \\(a\\).**\n\nFrom (1):\n\\[\na + (-5) + 3 = -1\n\\]\n\\[\na - 2 = -1\n\\]\n\\[\na = 1\n\\]\n\nSo the polynomial is:\n\\[\nf(t) = 1 - 5t + 3t^2\n\\]\n\n---\n\n**Step 5: Find \\(f(-1)\\).**\n\n\\[\nf(-1) = 1 - 5(-1) + 3(-1)^2\n\\]\n\\[\n= 1 + 5 + 3\n\\]\n\\[\n= 9\n\\]\n\n---\n\n\\[\n\\boxed{9}\n\\]",
+  "extracted": "9",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:736",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "Let's go step-by-step.\n\nWe know the polynomial is  \n\\[\nf(t) = a + bt + ct^2\n\\]\n\nWe have three points:\n\n1. \\((1, -1)\\) means:  \n\\[\na + b(1) + c(1)^2 = a + b + c = -1\n\\]\nThis is equation (1).\n\n2. \\((2, 3)\\) means:  \n\\[\na + 2b + 4c = 3\n\\]\nThis is equation (2).\n\n3. \\((3, 13)\\) means:  \n\\[\na + 3b + 9c = 13\n\\]\nThis is equation (3).\n\n---\n\n### Step 1: Subtract equations to eliminate \\(a\\).\n\nFrom (2) minus (1):  \n\\[\n(a + 2b + 4c) - (a + b + c) = 3 - (-1)\n\\]\n\\[\nb + 3c = 4 \\quad \\text{(4)}\n\\]\n\nFrom (3) minus (2):  \n\\[\n(a + 3b + 9c) - (a + 2b + 4c) = 13 - 3\n\\]\n\\[\nb + 5c = 10 \\quad \\text{(5)}\n\\]\n\n---\n\n### Step 2: Solve for \\(b\\) and \\(c\\).\n\nSubtract (4) from (5):\n\\[\n(b+5c) - (b+3c) = 10 - 4\n\\]\n\\[\n2c = 6\n\\]\n\\[\nc = 3\n\\]\n\nFrom (4): \\(b + 3(3) = 4 \\implies b + 9 = 4 \\implies b = -5\\).\n\n---\n\n### Step 3: Solve for \\(a\\).\n\nFrom (1): \\(a + b + c = -1\\)  \n\\(a - 5 + 3 = -1\\)  \n\\(a - 2 = -1\\)  \n\\(a = 1\\)\n\nSo the polynomial is:\n\\[\nf(t) = 1 - 5t + 3t^2\n\\]\n\n---\n\n### Step 4: Find \\(f(-1)\\).\n\n\\[\nf(-1) = 1 - 5(-1) + 3(1) = 1 + 5 + 3 = 9\n\\]\n\n---\n\n\\[\n\\boxed{9}\n\\]",
+  "extracted": "9",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:736",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "Let's go step-by-step.  \n\nWe are given that the polynomial is:\n\n\\[\nf(t) = a + bt + ct^2\n\\]\n\nAnd it passes through the three points:\n\n- \\( (1, -1) \\)\n- \\( (2, 3) \\)\n- \\( (3, 13) \\)\n\nSo:\n\n1. For \\(t=1\\),  \n\\[\na + b + c = -1\n\\]\n\n2. For \\(t=2\\),  \n\\[\na + 2b + 4c = 3\n\\]\n\n3. For \\(t=3\\),  \n\\[\na + 3b + 9c = 13\n\\]\n\nWe can solve this system.\n\n**Step 1: Subtract equation 1 from equation 2:**\n\\[\n(a + 2b + 4c) - (a + b + c) = 3 - (-1)\n\\]\n\\[\nb + 3c = 4 \\quad (4)\n\\]\n\n**Step 2: Subtract equation 2 from equation 3:**\n\\[\n(a + 3b + 9c) - (a + 2b + 4c) = 13 - 3\n\\]\n\\[\nb + 5c = 10 \\quad (5)\n\\]\n\n**Step 3: Subtract (4) from (5):**\n\\[\n(b+5c) - (b+3c) = 10 - 4\n\\]\n\\[\n2c = 6 \\implies c = 3\n\\]\n\n**Step 4: From (4):**\n\\[\nb + 3(3) = 4 \\implies b + 9 = 4 \\implies b = -5\n\\]\n\n**Step 5: From equation 1:**\n\\[\na + (-5) + 3 = -1\n\\]\n\\[\na - 2 = -1 \\implies a = 1\n\\]\n\nSo:\n\\[\nf(t) = 1 - 5t + 3t^2\n\\]\n\nWe want \\( f(-1) \\):\n\n\\[\nf(-1) = 1 - 5(-1) + 3(1)\n\\]\n\\[\n= 1 + 5 + 3 = 9\n\\]\n\n\\[\n\\boxed{9}\n\\]",
+  "extracted": "9",
+  "extract": "boxed",
+  "wtok": 0.0
+ }
+]

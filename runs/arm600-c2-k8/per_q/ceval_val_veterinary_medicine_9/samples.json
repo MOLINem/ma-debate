@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:veterinary_medicine:9",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：D\n\n非竞争性抑制剂与酶活性中心以外的位点结合，不影响酶与底物的亲和力，故 \\(K_m\\) 不变；但使有效酶量减少，最大反应速度 \\(ν_{max}\\) 降低。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 258.0
+ },
+ {
+  "qid": "ceval:val:veterinary_medicine:9",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：D\n\n非竞争性抑制剂与酶活性中心以外的位点结合，不影响底物与酶的结合，故 $K_m$ 不变；但会降低有效酶量，使最大反应速度 $ν_{max}$ 减小。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 258.0
+ },
+ {
+  "qid": "ceval:val:veterinary_medicine:9",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：D  \n理由：非竞争性抑制剂与酶活性中心外的位点结合，不改变酶对底物的亲和力，故 Km 不变；但有效酶量减少，最大反应速度 νmax 降低。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 250.0
+ },
+ {
+  "qid": "ceval:val:veterinary_medicine:9",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：D\n非竞争性抑制剂与酶活性中心以外的位点结合，不影响酶与底物的亲和力，故Km不变；但形成的酶-底物-抑制剂复合物无催化活性，使有效酶量减少，故νmax减小。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 264.0
+ },
+ {
+  "qid": "ceval:val:veterinary_medicine:9",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:veterinary_medicine:9",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:veterinary_medicine:9",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:veterinary_medicine:9",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

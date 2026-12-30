@@ -1,0 +1,10 @@
+{
+ "qid": "math500:holdout:365",
+ "source": "math500",
+ "answer_type": "numeric",
+ "question": "If $a$ and $b$ are positive integers such that $\\gcd(a,b)=210$, $\\mathop{\\text{lcm}}[a,b]=210^3$, and $a<b$, how many possible values are there for $a$?",
+ "choices": null,
+ "gold": "8",
+ "surface_domain": "number_theory",
+ "rendered_prompt": "If $a$ and $b$ are positive integers such that $\\gcd(a,b)=210$, $\\mathop{\\text{lcm}}[a,b]=210^3$, and $a<b$, how many possible values are there for $a$?"
+}

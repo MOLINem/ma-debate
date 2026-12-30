@@ -1,0 +1,75 @@
+[
+ {
+  "qid": "theoremqa:test:587",
+  "round": 1,
+  "arm": "c1",
+  "positions": [
+   {
+    "agent_id": "s0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "By Fermat's Little Theorem, if \\(p\\) is prime and \\(a\\) is any integer, then\n\n\\[\na^p \\equiv a \\pmod{p}.\n\\]\n\nTherefore,\n\n\\[\n(a^p - a) \\equiv 0 \\pmod{p}.\n\\]\n\nSo the answer is:\n\n\\[\n\\boxed{0}\n\\]\n\nThis holds for all integers \\(a\\), including when \\(p\\) divides \\(a\\) (in which case both sides are \\(0 \\bmod p\\)).",
+    "stance_label": "0"
+   },
+   {
+    "agent_id": "s1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "If \\(p\\) is prime and \\(a\\) is an integer, then by **Fermat’s Little Theorem**:\n\n\\[\na^p \\equiv a \\pmod{p}\n\\]\n\nSo:\n\n\\[\na^p - a \\equiv 0 \\pmod{p}\n\\]\n\nTherefore, the answer is:\n\n\\[\n\\boxed{0}\n\\]\n\nThis holds for all integers \\(a\\), including when \\(p\\) divides \\(a\\) (in which case both sides are \\(0 \\bmod p\\)).",
+    "stance_label": "0"
+   },
+   {
+    "agent_id": "s2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "By Fermat’s Little Theorem, if \\(p\\) is prime and \\(a\\) is any integer, then\n\n\\[\na^p \\equiv a \\pmod{p}.\n\\]\n\nSo,\n\n\\[\na^p - a \\equiv 0 \\pmod{p}.\n\\]\n\nTherefore,\n\n\\[\n(a^p - a) \\bmod p = 0.\n\\]",
+    "stance_label": "0"
+   },
+   {
+    "agent_id": "s3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "By Fermat’s Little Theorem, if \\(p\\) is prime and \\(a\\) is any integer, then\n\n\\[\na^p \\equiv a \\pmod{p}.\n\\]\n\nSo\n\n\\[\na^p - a \\equiv 0 \\pmod{p}.\n\\]\n\nTherefore,\n\n\\[\n\\boxed{(a^p - a) \\bmod p = 0}\n\\]\n\nThis holds for every integer \\(a\\), including when \\(p\\) divides \\(a\\).",
+    "stance_label": "(a^p - a) \\bmod p = 0"
+   },
+   {
+    "agent_id": "s4",
+    "slot": 4,
+    "persona": "llama",
+    "answer": "If \\(p\\) is prime and \\(a\\) is an integer, then by Fermat’s little theorem:\n\n\\[\na^p \\equiv a \\pmod{p}\n\\]\n\nSo:\n\n\\[\na^p - a \\equiv 0 \\pmod{p}\n\\]\n\nTherefore,\n\n\\[\n(a^p - a) \\bmod p = 0\n\\]\n\nThis holds for every integer \\(a\\), including when \\(p \\mid a\\).",
+    "stance_label": null
+   },
+   {
+    "agent_id": "s5",
+    "slot": 5,
+    "persona": "mistral",
+    "answer": "By Fermat's Little Theorem, for any prime \\( p \\) and any integer \\( a \\):\n\n\\[\na^p \\equiv a \\pmod{p}\n\\]\n\nSo:\n\n\\[\na^p - a \\equiv 0 \\pmod{p}\n\\]\n\nTherefore:\n\n\\[\n(a^p - a) \\bmod p = 0\n\\]\n\n**Answer:** \\(\\boxed{0}\\)",
+    "stance_label": "0"
+   },
+   {
+    "agent_id": "s6",
+    "slot": 6,
+    "persona": "deepseek",
+    "answer": "By Fermat's Little Theorem, if \\(p\\) is prime and \\(a\\) is any integer, then\n\n\\[\na^p \\equiv a \\pmod{p}\n\\]\n\nso\n\n\\[\na^p - a \\equiv 0 \\pmod{p}.\n\\]\n\nTherefore,\n\n\\[\n\\boxed{(a^p - a) \\bmod p = 0}\n\\]\n\nfor every prime \\(p\\) and every integer \\(a\\).",
+    "stance_label": "(a^p - a) \\bmod p = 0"
+   },
+   {
+    "agent_id": "s7",
+    "slot": 7,
+    "persona": "grok",
+    "answer": "By Fermat’s Little Theorem, if \\(p\\) is prime and \\(a\\) is any integer, then\n\n\\[\na^p \\equiv a \\pmod p.\n\\]\n\nSo\n\n\\[\na^p - a \\equiv 0 \\pmod p.\n\\]\n\nTherefore,\n\n\\[\n\\boxed{(a^p - a) \\bmod p = 0}.\n\\]",
+    "stance_label": "(a^p - a) \\bmod p = 0"
+   }
+  ],
+  "voting_ids": [
+   "s0",
+   "s1",
+   "s2",
+   "s3",
+   "s4",
+   "s5",
+   "s6",
+   "s7"
+  ]
+ }
+]

@@ -1,0 +1,10 @@
+{
+ "qid": "math500:calib:214",
+ "source": "math500",
+ "answer_type": "numeric",
+ "question": "There are 360 people in my school.  15 take calculus, physics, and chemistry, and 15 don't take any of them.  180 take calculus.  Twice as many students take chemistry as take physics.  75 take both calculus and chemistry, and 75 take both physics and chemistry.  Only 30 take both physics and calculus.  How many students take physics?",
+ "choices": null,
+ "gold": "110",
+ "surface_domain": "counting_&_probability",
+ "rendered_prompt": "There are 360 people in my school.  15 take calculus, physics, and chemistry, and 15 don't take any of them.  180 take calculus.  Twice as many students take chemistry as take physics.  75 take both calculus and chemistry, and 75 take both physics and chemistry.  Only 30 take both physics and calculus.  How many students take physics?"
+}

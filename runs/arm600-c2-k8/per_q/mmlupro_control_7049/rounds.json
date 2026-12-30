@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "mmlupro:control:7049",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "E",
+    "stance_label": "E"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "E",
+    "stance_label": "E"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "E",
+    "stance_label": "E"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "E",
+    "stance_label": "E"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "mmlupro:control:7049",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：E\n\n理由：图巴价格上涨会提高生产图巴的边际收益产品，从而增加对图巴工人的需求，推高其工资。A降低材料成本、B/D增加劳动力供给、C减少需求，均不会提高工资。",
+    "stance_label": "E"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：E\n理由：图巴价格上涨会提高生产图巴的边际收益，从而增加对图巴工人的需求，推高其工资；A、B、D会增加供给或降低成本，C会减少需求。",
+    "stance_label": "E"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：E\n理由：图巴价格上升提高生产图巴的边际收益，从而增加对图巴制作工人的需求，推高其工资。A降低材料成本主要影响供给；B、D增加工人供给会压低工资；C征税抑制生产。",
+    "stance_label": "E"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：E\n\n理由：图巴（大号）价格上涨会提高对图巴制造工人的需求，从而推高其工资。其他选项要么降低成本、增加劳动力供给，要么减少需求，均不会提高工资。",
+    "stance_label": "E"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

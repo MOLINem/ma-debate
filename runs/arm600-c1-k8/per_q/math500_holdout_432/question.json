@@ -1,0 +1,10 @@
+{
+ "qid": "math500:holdout:432",
+ "source": "math500",
+ "answer_type": "numeric",
+ "question": "If\n\\[f(n + 1) = (-1)^{n + 1} n - 2f(n)\\]for $n \\ge 1,$ and $f(1) = f(1986),$ compute\n\\[f(1) + f(2) + f(3) + \\dots + f(1985).\\]",
+ "choices": null,
+ "gold": "331",
+ "surface_domain": "intermediate_algebra",
+ "rendered_prompt": "If\n\\[f(n + 1) = (-1)^{n + 1} n - 2f(n)\\]for $n \\ge 1,$ and $f(1) = f(1986),$ compute\n\\[f(1) + f(2) + f(3) + \\dots + f(1985).\\]"
+}

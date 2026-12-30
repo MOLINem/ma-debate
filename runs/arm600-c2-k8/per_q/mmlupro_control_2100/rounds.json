@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "mmlupro:control:2100",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "E",
+    "stance_label": "E"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "E",
+    "stance_label": "E"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "E",
+    "stance_label": "E"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "E",
+    "stance_label": "E"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "mmlupro:control:2100",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：E\n理由：系统脱敏包括建构恐惧等级、放松训练、在放松状态下逐级想象或接触恐惧对象；让来访者表达对每个恐惧意象的感受不属于其标准步骤。",
+    "stance_label": "E"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：E\n\n系统脱敏法核心是放松训练、构建恐惧等级、逐级想象或实际暴露并保持放松。E“让来访者表达对每个恐惧意象的感受”属于情绪宣泄/倾诉，并非系统脱敏的标准步骤。",
+    "stance_label": "E"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：E\n\n系统脱敏法包括建立恐惧等级、放松训练（含催眠/引导想象）、在放松状态下逐级想象或实际接触恐惧对象。要求来访者“表达对每个恐惧意象的感受”并非系统脱敏的标准步骤，属于情绪宣泄/表达性技术。",
+    "stance_label": "E"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：E\n\n系统脱敏的核心是建构恐惧层级、放松训练（含催眠诱导放松）、在放松状态下逐级想象或实际暴露恐惧对象；而“让来访者表达对每个恐惧意象的感受”不属于系统脱敏步骤，故为除外项。",
+    "stance_label": "E"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:1324",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：B\n\n理由：被告交付 oregano 骗取 200 美元，构成虚假陈述型诈骗（false pretenses）。因标的物并非毒品，属事实不能，不构成贩卖毒品未遂；要约出售本身也不是 solicitation（教唆犯罪）。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 390.0
+ },
+ {
+  "qid": "mmlupro:control:1324",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：B\n\n理由：被告将 oregano 冒充大麻出售，取得 $200，构成虚假陈述骗取财物（false pretenses）；因实际无毒品，不构成贩卖毒品未遂或教唆；普通法下虚假陈述罪吸收盗窃类罪名，故仅 B。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 400.0
+ },
+ {
+  "qid": "mmlupro:control:1324",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：B\n\n理由：被告明知是牛至仍收钱交付，构成欺诈型取得财物（false pretenses）；因标的物并非毒品，不成立贩卖毒品未遂；要约出售本身不构成教唆/招揽罪。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 384.0
+ },
+ {
+  "qid": "mmlupro:control:1324",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：B\n\n理由：被告明知是牛至却谎称大麻收取200美元，构成虚假陈述型欺诈（false pretenses）；因无真实毒品且无销售毒品故意，不构成贩卖毒品未遂，也无教唆。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 384.0
+ },
+ {
+  "qid": "mmlupro:control:1324",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:1324",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:1324",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:1324",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

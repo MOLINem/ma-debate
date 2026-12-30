@@ -1,0 +1,70 @@
+{
+ "qid": "theoremqa:test:436",
+ "arm": "c1",
+ "k": 8,
+ "tie": true,
+ "tie_type": "T2",
+ "counts": [
+  {
+   "rep": "t\\,v' = \\frac{v - 3}{1 - v}",
+   "n": 1,
+   "idxs": [
+    0
+   ]
+  },
+  {
+   "rep": "\\text{Yes, it is an Euler homogeneous equation.}",
+   "n": 1,
+   "idxs": [
+    1
+   ]
+  },
+  {
+   "rep": "Yes.",
+   "n": 1,
+   "idxs": [
+    2
+   ]
+  },
+  {
+   "rep": null,
+   "n": 1,
+   "idxs": [
+    3
+   ]
+  },
+  {
+   "rep": null,
+   "n": 1,
+   "idxs": [
+    4
+   ]
+  },
+  {
+   "rep": null,
+   "n": 1,
+   "idxs": [
+    5
+   ]
+  },
+  {
+   "rep": null,
+   "n": 1,
+   "idxs": [
+    6
+   ]
+  },
+  {
+   "rep": null,
+   "n": 1,
+   "idxs": [
+    7
+   ]
+  }
+ ],
+ "equiv_merges": [],
+ "chosen": "t\\,v' = \\frac{v - 3}{1 - v}",
+ "earliest_idx": 0,
+ "gold": "True",
+ "tie_contains_correct": false
+}

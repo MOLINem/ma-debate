@@ -1,0 +1,10 @@
+{
+ "qid": "math500:calib:78",
+ "source": "math500",
+ "answer_type": "symbolic",
+ "question": "Let $f(x) = x^3 + 3x^2 + 1.$  There exist real numbers $a \\neq 0$ and $b,$ such that\n\\[f(x) - f(a) = (x - a)^2 (x - b).\\]Enter the ordered pair $(a,b).$",
+ "choices": null,
+ "gold": "(-2,1)",
+ "surface_domain": "intermediate_algebra",
+ "rendered_prompt": "Let $f(x) = x^3 + 3x^2 + 1.$  There exist real numbers $a \\neq 0$ and $b,$ such that\n\\[f(x) - f(a) = (x - a)^2 (x - b).\\]Enter the ordered pair $(a,b).$"
+}

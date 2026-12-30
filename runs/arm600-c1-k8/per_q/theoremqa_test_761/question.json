@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:761",
+ "source": "theoremqa",
+ "answer_type": "numeric",
+ "question": "What's the maximum number of edges in a simple planar graph with 30 vertices?",
+ "choices": null,
+ "gold": "84",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "What's the maximum number of edges in a simple planar graph with 30 vertices?"
+}

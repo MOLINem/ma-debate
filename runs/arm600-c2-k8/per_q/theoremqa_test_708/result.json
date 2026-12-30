@@ -1,0 +1,23 @@
+{
+ "qid": "theoremqa:test:708",
+ "arm": "c2",
+ "answer_type": "numeric",
+ "final_answer": "约 1.5546 bits。",
+ "correct": false,
+ "reason": "numeric|tol_mismatch",
+ "tie": true,
+ "tie_type": "T4",
+ "calls_n": 8,
+ "wtok": 10201.0,
+ "budget_k": 8,
+ "B": 3520.0,
+ "rel_gap": 1.8980113636363636,
+ "equal_cost_quality": "reference",
+ "first_round_agreement": false,
+ "rounds_n": 2,
+ "over_budget": true,
+ "ref_wtok": 3520.0,
+ "n_samples": 8,
+ "cost_usd_total": 0.00142814,
+ "ts": "2026-12-28T14:18:07Z"
+}

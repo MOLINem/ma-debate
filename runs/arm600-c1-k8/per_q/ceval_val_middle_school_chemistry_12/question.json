@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:middle_school_chemistry:12",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "某同学用pH计测得生活中一些物质的pH值如下、其中酸性最强的是____",
+ "choices": [
+  "肥皂水pH：10.2",
+  "料酒pH：6.5",
+  "西瓜汁pH：5.8",
+  "苹果汁pH：2.4"
+ ],
+ "gold": "D",
+ "surface_domain": "middle_school_chemistry",
+ "rendered_prompt": "某同学用pH计测得生活中一些物质的pH值如下、其中酸性最强的是____\n\n选项：\nA. 肥皂水pH：10.2\nB. 料酒pH：6.5\nC. 西瓜汁pH：5.8\nD. 苹果汁pH：2.4\n\n只回答选项字母，不要输出选项内容。"
+}

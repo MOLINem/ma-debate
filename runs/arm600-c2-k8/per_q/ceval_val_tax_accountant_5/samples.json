@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:tax_accountant:5",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：D\n理由：合作建房建成后转让，属于土地增值税征税范围；出租、评估增值、代建房均不征。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 184.0
+ },
+ {
+  "qid": "ceval:val:tax_accountant:5",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：D\n理由：土地增值税针对转让国有土地使用权、地上建筑物及其附着物并取得增值收入的行为。出租、评估增值、代建房均未发生权属转让，不征税；合作建房建成后转让属于征税范围。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 226.0
+ },
+ {
+  "qid": "ceval:val:tax_accountant:5",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：D\n理由：土地增值税针对房地产转让所取得的增值额征税。出租、评估增值、代建房均未发生房地产权属转让；合作建房建成后转让，属于转让房地产，应征税。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 216.0
+ },
+ {
+  "qid": "ceval:val:tax_accountant:5",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：D\n\n房地产出租、评估增值、代建房行为均不属土地增值税征税范围；合作建房后建成转让的，属于征税范围。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 190.0
+ },
+ {
+  "qid": "ceval:val:tax_accountant:5",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:tax_accountant:5",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:tax_accountant:5",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:tax_accountant:5",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

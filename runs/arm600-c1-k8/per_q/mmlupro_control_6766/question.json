@@ -1,0 +1,15 @@
+{
+ "qid": "mmlupro:control:6766",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "Which of the following is not a function of vitamin A\n",
+ "choices": [
+  "Synthesis of the blood clotting proteins",
+  "Prevention of bone loss",
+  "Regulation of gene expression and cell differentiation",
+  "Boosting immune system function"
+ ],
+ "gold": "A",
+ "surface_domain": "health",
+ "rendered_prompt": "Which of the following is not a function of vitamin A\n\n选项：\nA. Synthesis of the blood clotting proteins\nB. Prevention of bone loss\nC. Regulation of gene expression and cell differentiation\nD. Boosting immune system function\n\n只回答选项字母，不要输出选项内容。"
+}

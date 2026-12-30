@@ -1,0 +1,21 @@
+{
+ "qid": "mmlupro:control:5878",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "You are a homosexual male: Last night, you were tempted by lusty, swarthy Jacques (the king of fraternity row) to join him at the local dairy bar for a tall cool glass of milk. You also briefly considered studying for this test, but Jacques won out. In Freudian terms, which of the following was dominant?",
+ "choices": [
+  "the unconscious mind",
+  "the id",
+  "the conscious mind",
+  "the defense mechanism",
+  "the superego",
+  "the Oedipus complex",
+  "the libido",
+  "the ego",
+  "the Electra complex",
+  "the preconscious mind"
+ ],
+ "gold": "B",
+ "surface_domain": "other",
+ "rendered_prompt": "You are a homosexual male: Last night, you were tempted by lusty, swarthy Jacques (the king of fraternity row) to join him at the local dairy bar for a tall cool glass of milk. You also briefly considered studying for this test, but Jacques won out. In Freudian terms, which of the following was dominant?\n\n选项：\nA. the unconscious mind\nB. the id\nC. the conscious mind\nD. the defense mechanism\nE. the superego\nF. the Oedipus complex\nG. the libido\nH. the ego\nI. the Electra complex\nJ. the preconscious mind\n\n只回答选项字母，不要输出选项内容。"
+}

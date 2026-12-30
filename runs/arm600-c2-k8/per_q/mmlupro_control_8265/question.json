@@ -1,0 +1,21 @@
+{
+ "qid": "mmlupro:control:8265",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "Compute 52 + 6 * 2.",
+ "choices": [
+  "72",
+  "124",
+  "66",
+  "62",
+  "118",
+  "60",
+  "116",
+  "70",
+  "76",
+  "64"
+ ],
+ "gold": "J",
+ "surface_domain": "math",
+ "rendered_prompt": "Compute 52 + 6 * 2.\n\n选项：\nA. 72\nB. 124\nC. 66\nD. 62\nE. 118\nF. 60\nG. 116\nH. 70\nI. 76\nJ. 64\n\n只回答选项字母，不要输出选项内容。"
+}

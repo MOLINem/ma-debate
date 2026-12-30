@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:business_administration:2",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：D\n成熟期市场需求稳定、竞争激烈，大企业宜通过差异化战略建立品牌与产品特色，避免单纯价格战，巩固市场份额。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 191.0
+ },
+ {
+  "qid": "ceval:val:business_administration:2",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：D\n\n成熟期市场需求趋于饱和、竞争激烈，企业宜通过差异化战略建立品牌与客户忠诚、避免价格战，故大企业多选差异化。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 197.0
+ },
+ {
+  "qid": "ceval:val:business_administration:2",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：D\n成熟期市场需求稳定、竞争激烈，大企业宜通过差异化战略建立品牌与产品特色，避免单纯价格战；集中化适合资源有限者，稳定型偏保守。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 209.0
+ },
+ {
+  "qid": "ceval:val:business_administration:2",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：D\n成熟期市场需求趋于饱和、竞争激烈，大企业宜通过差异化战略建立品牌与产品特色，避免单纯价格战，巩固市场份额。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 193.0
+ },
+ {
+  "qid": "ceval:val:business_administration:2",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:business_administration:2",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:business_administration:2",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:business_administration:2",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

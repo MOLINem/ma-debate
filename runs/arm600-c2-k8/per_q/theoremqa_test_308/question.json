@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:308",
+ "source": "theoremqa",
+ "answer_type": "numeric",
+ "question": "Does the following series $\\sum_{i=0}^{\\infty} \\frac{n^2 ln(n)}{n!}$ converge?",
+ "choices": null,
+ "gold": "1.0",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "Does the following series $\\sum_{i=0}^{\\infty} \\frac{n^2 ln(n)}{n!}$ converge?"
+}

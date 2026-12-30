@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:708",
+ "source": "theoremqa",
+ "answer_type": "numeric",
+ "question": "A bird is lost in a 3 by 3 by 3 cubical maze. The bird flies from room to room going to adjoining rooms with equal probability through each of the walls. To be specific, the corner rooms have 3 exits. What is the entropy rate of this random walk? Use base 2 logarithm and return the entropy rate in bits.",
+ "choices": null,
+ "gold": "2.03",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "A bird is lost in a 3 by 3 by 3 cubical maze. The bird flies from room to room going to adjoining rooms with equal probability through each of the walls. To be specific, the corner rooms have 3 exits. What is the entropy rate of this random walk? Use base 2 logarithm and return the entropy rate in bits."
+}

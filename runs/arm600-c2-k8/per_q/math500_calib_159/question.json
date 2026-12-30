@@ -1,0 +1,10 @@
+{
+ "qid": "math500:calib:159",
+ "source": "math500",
+ "answer_type": "numeric",
+ "question": "The quadratic $x^2+(2.6)x+3.6$ can be written in the form $(x+b)^2+c$, where $b$ and $c$ are constants. What is $b+c$ (as a decimal)?",
+ "choices": null,
+ "gold": "3.21",
+ "surface_domain": "algebra",
+ "rendered_prompt": "The quadratic $x^2+(2.6)x+3.6$ can be written in the form $(x+b)^2+c$, where $b$ and $c$ are constants. What is $b+c$ (as a decimal)?"
+}

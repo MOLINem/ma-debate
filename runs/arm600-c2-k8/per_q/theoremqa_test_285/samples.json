@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "theoremqa:test:285",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：是，7 是模 19 的二次剩余。\n\n理由：取 7 的前 (19−1)/2=9 个倍数模 19：7,14,2,9,16,4,11,18,6。其中大于 9 的有 14,16,11,18 共 4 个，为偶数。由高斯引理，勒让德符号 (7/19)=1，故 7 是二次剩余。",
+  "extracted": "，7 是模 19 的二次剩余。",
+  "extract": "answer_line",
+  "wtok": 341.0
+ },
+ {
+  "qid": "theoremqa:test:285",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：是，7 是模 19 的二次剩余。用高斯引理：取 7 的倍数 7,14,21,28,35,42,49,56,63,70 模 19 得 7,14,2,9,16,4,11,18,6,13；其中大于 9 的有 14,16,11,18,13 共 5 个，为奇数，故 (7/19)=−1？需核对——实际应数 7×k（k=1..9）模19：7,14,2,9,16,4,11,18,6，大于9的是14,16,11,18 共4个，为偶数，故 (7/19)=1。",
+  "extracted": "，7 是模 19 的二次剩余。用高斯引理：取 7 的倍数 7,14,21,28,35,42,49,56,63,70 模 19 得 7,14,2,9,16,4,11,18,6,13；其中大于 9 的有 14,16,11,18,13 共 5 个，为奇数，故 (7/19)=−1？需核对——实际应数 7×k（k=1..9）模19：7,14,2,9,16,4,11,18,6，大于9的是14,16,11,18 共4个，为偶数，故 (7/19)=1。",
+  "extract": "answer_line",
+  "wtok": 473.0
+ },
+ {
+  "qid": "theoremqa:test:285",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：是，7 是模 19 的二次剩余。\n\n理由：取 \\(a=7\\)，\\(p=19\\)。考察 \\(7k\\bmod 19\\)（\\(k=1,\\dots,9\\)）中大于 \\(19/2=9.5\\) 的个数：分别为 7,14,2,9,16,4,11,18,6，大于 9.5 的有 14,16,11,18 共 4 个，为偶数。由高斯引理得 \\((7/19)=1\\)。",
+  "extracted": "，7 是模 19 的二次剩余。",
+  "extract": "answer_line",
+  "wtok": 381.0
+ },
+ {
+  "qid": "theoremqa:test:285",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：是。取模19的最小正剩余 1,…,9，计算 7k 模19：7,14,2,9,16,4,11,18,6。大于9的有14,16,11,18，共4个，为偶数；由高斯引理，勒让德符号 (7/19)=(-1)^4=1，故7是二次剩余。",
+  "extracted": "。取模19的最小正剩余 1,…,9，计算 7k 模19：7,14,2,9,16,4,11,18,6。大于9的有14,16,11,18，共4个，为偶数；由高斯引理，勒让德符号 (7/19)=(-1)^4=1，故7是二次剩余。",
+  "extract": "answer_line",
+  "wtok": 306.0
+ },
+ {
+  "qid": "theoremqa:test:285",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "I'll use Gauss's Lemma to determine whether 7 is a quadratic residue modulo 19.\n\n**Gauss's Lemma:** For an odd prime $p$ and $a$ with $\\gcd(a,p)=1$, let $n$ be the number of integers $k$ in $\\{1, 2, \\ldots, \\frac{p-1}{2}\\}$ such that the least positive residue of $ak \\pmod p$ exceeds $\\frac{p}{2}$. Then $\\left(\\frac{a}{p}\\right) = (-1)^n$.\n\nHere $p = 19$, so $\\frac{p-1}{2} = 9$, and $\\frac{p}{2} = 9.5$. We need to compute $7k \\bmod 19$ for $k = 1, 2, \\ldots, 9$, and count how many exceed $9.5$ (i.e., are $\\geq 10$).\n\n- $k=1$: $7 \\cdot 1 = 7 \\equiv 7$ (≤ 9) — no\n- $k=2$: $7 \\cdot 2 = 14 \\equiv 14$ (≥ 10) — **yes**\n- $k=3$: $7 \\cdot 3 = 21 \\equiv 2$ (≤ 9) — no\n- $k=4$: $7 \\cdot 4 = 28 \\equiv 9$ (≤ 9) — no\n- $k=5$: $7 \\cdot 5 = 35 \\equiv 16$ (≥ 10) — **yes**\n- $k=6$: $7 \\cdot 6 = 42 \\equiv 4$ (≤ 9) — no\n- $k=7$: $7 \\cdot 7 = 49 \\equiv 11$ (≥ 10) — **yes**\n- $k=8$: $7 \\cdot 8 = 56 \\equiv 18$ (≥ 10) — **yes**\n- $k=9$: $7 \\cdot 9 = 63 \\equiv 6$ (≤ 9) — no\n\nThe residues exceeding $9.5$ are $14, 16, 11, 18$, so $n = 4$.\n\nSince $n = 4$ is even, $\\left(\\frac{7}{19}\\right) = (-1)^4 = +1$.\n\n**Therefore, 7 is a quadratic residue modulo 19.**\n\n(Indeed, $8^2 = 64 \\equiv 7 \\pmod{19}$, confirming this.)",
+  "extracted": null,
+  "extract": "no_answer_line",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:285",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "I’ll answer as ChatGPT. Yes—let’s use Gauss’s Lemma.\n\nWe want to know whether \\(7\\) is a quadratic residue modulo \\(19\\).\n\nGauss’s Lemma says: for an odd prime \\(p\\) and \\(a\\) not divisible by \\(p\\), consider the least positive residues of\n\n\\[\na, 2a, 3a, \\dots, \\frac{p-1}{2}a \\pmod p.\n\\]\n\nIf \\(n\\) of these residues exceed \\(p/2\\), then\n\n\\[\n\\left(\\frac{a}{p}\\right)=(-1)^n.\n\\]\n\nHere \\(p=19\\), so \\((p-1)/2=9\\), and \\(a=7\\). We compute the least positive residues of \\(7k \\pmod{19}\\) for \\(k=1,\\dots,9\\):\n\n\\[\n\\begin{aligned}\n7\\cdot1 &\\equiv 7,\\\\\n7\\cdot2 &\\equiv 14,\\\\\n7\\cdot3 &\\equiv 21\\equiv 2,\\\\\n7\\cdot4 &\\equiv 28\\equiv 9,\\\\\n7\\cdot5 &\\equiv 35\\equiv 16,\\\\\n7\\cdot6 &\\equiv 42\\equiv 4,\\\\\n7\\cdot7 &\\equiv 49\\equiv 11,\\\\\n7\\cdot8 &\\equiv 56\\equiv 18,\\\\\n7\\cdot9 &\\equiv 63\\equiv 6.\n\\end{aligned}\n\\]\n\nSo the residues are\n\n\\[\n7,14,2,9,16,4,11,18,6.\n\\]\n\nNow \\(19/2=9.5\\). The residues exceeding \\(9.5\\) are\n\n\\[\n14,\\ 16,\\ 11,\\ 18.\n\\]\n\nThat’s \\(n=4\\) residues, which is even. Therefore\n\n\\[\n\\left(\\frac{7}{19}\\right)=(-1)^4=1.\n\\]\n\nSo **yes, \\(7\\) is a quadratic residue modulo \\(19\\)**.\n\nIndeed, \\(8^2=64\\equiv 7\\pmod{19}\\), so \\(7\\) is a square modulo \\(19\\).",
+  "extracted": null,
+  "extract": "no_answer_line",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:285",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "I'll solve this step by step using Gauss's Lemma.\n\n**Gauss's Lemma:** For an odd prime $p$ and integer $a$ with $\\gcd(a,p)=1$, let $n$ be the number of integers in the set $\\{a, 2a, 3a, \\ldots, \\frac{p-1}{2}a\\}$ whose least positive residues modulo $p$ exceed $\\frac{p}{2}$. Then $\\left(\\frac{a}{p}\\right) = (-1)^n$.\n\n**Setup:** $p = 19$, $a = 7$, so $\\frac{p-1}{2} = 9$.\n\nI need to compute $7k \\bmod 19$ for $k = 1, 2, \\ldots, 9$, and count how many exceed $\\frac{19}{2} = 9.5$, i.e., are $\\geq 10$.\n\n| $k$ | $7k$ | $7k \\bmod 19$ | Exceeds 9.5? |\n|-----|------|---------------|--------------|\n| 1 | 7 | 7 | No |\n| 2 | 14 | 14 | Yes |\n| 3 | 21 | 2 | No |\n| 4 | 28 | 9 | No |\n| 5 | 35 | 16 | Yes |\n| 6 | 42 | 4 | No |\n| 7 | 49 | 11 | Yes |\n| 8 | 56 | 18 | Yes |\n| 9 | 63 | 6 | No |\n\n**Count:** The residues exceeding 9.5 are $14, 16, 11, 18$ — that's $n = 4$.\n\n**Conclusion:** Since $n = 4$ is even,\n$$\\left(\\frac{7}{19}\\right) = (-1)^4 = +1.$$\n\n**Yes, 7 is a quadratic residue modulo 19.**\n\n(Check: $8^2 = 64 = 3\\cdot 19 + 7 \\equiv 7 \\pmod{19}$. ✓)",
+  "extracted": null,
+  "extract": "no_answer_line",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:285",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "I'll determine if 7 is a quadratic residue modulo 19 using Gauss's Lemma.\n\n**Gauss's Lemma states:** For an odd prime $p$ and integer $a$ with $\\gcd(a,p)=1$, let $n$ be the number of integers in the set $\\{a, 2a, 3a, \\ldots, \\frac{p-1}{2}a\\}$ whose least positive residues modulo $p$ exceed $\\frac{p}{2}$. Then $\\left(\\frac{a}{p}\\right) = (-1)^n$.\n\nHere $p = 19$, so $\\frac{p-1}{2} = 9$ and $\\frac{p}{2} = 9.5$.\n\nI need to compute the least positive residues of $7k \\bmod 19$ for $k = 1, 2, \\ldots, 9$:\n\n- $7 \\cdot 1 = 7 \\equiv 7$\n- $7 \\cdot 2 = 14 \\equiv 14$\n- $7 \\cdot 3 = 21 \\equiv 2$\n- $7 \\cdot 4 = 28 \\equiv 9$\n- $7 \\cdot 5 = 35 \\equiv 16$\n- $7 \\cdot 6 = 42 \\equiv 4$\n- $7 \\cdot 7 = 49 \\equiv 11$\n- $7 \\cdot 8 = 56 \\equiv 18$\n- $7 \\cdot 9 = 63 \\equiv 6$\n\nThe residues are: $7, 14, 2, 9, 16, 4, 11, 18, 6$.\n\nNow count those exceeding $9.5$ (i.e., $\\geq 10$):\n- $7$: no\n- $14$: **yes**\n- $2$: no\n- $9$: no\n- $16$: **yes**\n- $4$: no\n- $11$: **yes**\n- $18$: **yes**\n- $6$: no\n\nSo $n = 4$, which is even.\n\nTherefore $\\left(\\frac{7}{19}\\right) = (-1)^4 = 1$.\n\n**Conclusion:** Yes, 7 **is** a quadratic residue modulo 19. (Indeed, $8^2 = 64 \\equiv 7 \\pmod{19}$.)",
+  "extracted": null,
+  "extract": "no_answer_line",
+  "wtok": 0.0
+ }
+]

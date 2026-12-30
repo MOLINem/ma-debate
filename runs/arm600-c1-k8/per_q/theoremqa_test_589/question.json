@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:589",
+ "source": "theoremqa",
+ "answer_type": "numeric",
+ "question": "Point charges q1=50μC and  q2=−25μC are placed 1.0 m apart. What is the force on a third charge q3=20μC placed midway between q1 and q2?",
+ "choices": null,
+ "gold": "53.94",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "Point charges q1=50μC and  q2=−25μC are placed 1.0 m apart. What is the force on a third charge q3=20μC placed midway between q1 and q2?"
+}

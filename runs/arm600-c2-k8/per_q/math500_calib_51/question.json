@@ -1,0 +1,10 @@
+{
+ "qid": "math500:calib:51",
+ "source": "math500",
+ "answer_type": "symbolic",
+ "question": "Find the quotient when $x^6 - 3$ is divided by $x + 1.$",
+ "choices": null,
+ "gold": "x^5 - x^4 + x^3 - x^2 + x - 1",
+ "surface_domain": "intermediate_algebra",
+ "rendered_prompt": "Find the quotient when $x^6 - 3$ is divided by $x + 1.$"
+}

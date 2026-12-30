@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "math500:holdout:411",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "We have:\n\n- 6 witches\n- 10 sorcerers\n\nEach witch shakes hands with each sorcerer.  \nNo witch shakes hands with another witch.  \nNo sorcerer shakes hands with another sorcerer.\n\nThat means the only handshakes are between witches and sorcerers.\n\nThe number of such pairs is:\n\n\\[\n6 \\times 10 = 60\n\\]\n\nSo, the total number of handshakes is:\n\n\\[\n\\boxed{60}\n\\]",
+    "stance_label": "60"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "We have:\n\n- 6 witches  \n- 10 sorcerers  \n\nThe witches shake hands with each sorcerer, but not with each other.  \nThe sorcerers don't shake hands with each other.\n\nSo each handshake is between one witch and one sorcerer.\n\nNumber of witch–sorcerer pairs:\n\n\\[\n6 \\times 10 = 60\n\\]\n\nEach of these pairs results in exactly one handshake.  \nTherefore, the total number of handshakes is:\n\n\\[\n\\boxed{60}\n\\]",
+    "stance_label": "60"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "Let’s break this down.\n\nWe have:\n\n- **6 witches**\n- **10 sorcerers**\n- Witches shake hands **only with sorcerers** (each witch shakes hands with all sorcerers).\n- Witches do **not** shake hands with other witches.\n- Sorcerers do **not** shake hands with other sorcerers.\n\nSo each handshake involves **one witch and one sorcerer**.\n\nThe total number of handshakes = number of witch–sorcerer pairs =  \n\\( 6 \\times 10 = 60 \\).\n\n\\[\n\\boxed{60}\n\\]",
+    "stance_label": "60"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "Let’s go step-by-step.\n\n- We have **6 witches**.\n- We have **10 sorcerers**.\n- Witches shake hands only with sorcerers, not with other witches.\n- Sorcerers shake hands only with witches, not with other sorcerers.\n\nSo each handshake is between **one witch** and **one sorcerer**.\n\nThe number of possible witch–sorcerer pairs is:\n\n\\[\n6 \\times 10 = 60\n\\]\n\nEach such pair shakes hands exactly once, so **60 handshakes** took place.\n\n\\[\n\\boxed{60}\n\\]",
+    "stance_label": "60"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "math500:holdout:411",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：60\n\n理由：每位女巫与10位术士各握手一次，共6×10=60次；女巫之间不握，术士之间也不握，所以没有其他握手。",
+    "stance_label": "60"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：60\n\n理由：6 位女巫各与 10 位男巫握手一次，共 6×10＝60 次；女巫之间、男巫之间均不握手，所以总数为 60。",
+    "stance_label": "60"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：60\n\n每位女巫与10位术士各握手一次，6位女巫共握手 6×10=60 次；女巫之间、术士之间均不握手。",
+    "stance_label": "60"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：60\n\n每名女巫与每名术士各握手一次，共 \\(6 \\times 10 = 60\\) 次；女巫之间、术士之间均不握手，故总数为 60。",
+    "stance_label": "60"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

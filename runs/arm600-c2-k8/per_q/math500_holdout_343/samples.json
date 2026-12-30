@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "math500:holdout:343",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：58500\n\n理由：2个不同字母的排列数为 26×25=650；2个不同数字的排列数为 10×9=90。总数为 650×90=58500。",
+  "extracted": "58500",
+  "extract": "answer_line",
+  "wtok": 197.0
+ },
+ {
+  "qid": "math500:holdout:343",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：58500  \n理由：前两位字母不同：26×25；后两位数字不同：10×9。总数=26×25×10×9=58500。",
+  "extracted": "58500",
+  "extract": "answer_line",
+  "wtok": 183.0
+ },
+ {
+  "qid": "math500:holdout:343",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：58500\n\n理由：前两位字母不同：26×25=650；后两位数字不同：10×9=90。总数=650×90=58500。",
+  "extracted": "58500",
+  "extract": "answer_line",
+  "wtok": 183.0
+ },
+ {
+  "qid": "math500:holdout:343",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：58500\n\n理由：前两位选不同字母，有 \\(26\\times25=650\\) 种；后两位选不同数字，有 \\(10\\times9=90\\) 种。总数 \\(650\\times90=58500\\)。",
+  "extracted": "58500",
+  "extract": "answer_line",
+  "wtok": 209.0
+ },
+ {
+  "qid": "math500:holdout:343",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "Alright, let's go step-by-step.\n\n---\n\n**Step 1: Understand the format**\n\nThe license plate has:\n\n- 2 different letters (A–Z)\n- followed by 2 different one-digit numbers (0–9)\n\n\"Different\" means no repetition within the letters, and no repetition within the digits.\n\n---\n\n**Step 2: Count possibilities for the letters**\n\nWe have 26 possible letters.\n\n- First letter: 26 choices\n- Second letter: must be different → 25 choices\n\nTotal letter combinations:\n\n\\[\n26 \\times 25 = 650\n\\]\n\n---\n\n**Step 3: Count possibilities for the digits**\n\nWe have 10 possible digits (0–9).\n\n- First digit: 10 choices\n- Second digit: must be different → 9 choices\n\nTotal digit combinations:\n\n\\[\n10 \\times 9 = 90\n\\]\n\n---\n\n**Step 4: Combine them**\n\nThe letters and digits are independent, so we multiply:\n\n\\[\n650 \\times 90 = 58,500\n\\]\n\n---\n\n**Step 5: Final answer**\n\n\\[\n\\boxed{58500}\n\\]",
+  "extracted": "58500",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:holdout:343",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "Let's go step-by-step.\n\nWe have a license plate format:\n\n**2 different letters** (A–Z) followed by **2 different one-digit numbers** (0–9).\n\n---\n\n### Step 1: Choose the letters\n- First letter: 26 choices (A–Z)\n- Second letter: must be different → 25 choices\n\nNumber of ways to choose and arrange the 2 letters:  \n\\( 26 \\times 25 = 650 \\)\n\n---\n\n### Step 2: Choose the numbers\n- First digit: 10 choices (0–9)\n- Second digit: must be different → 9 choices\n\nNumber of ways to choose and arrange the 2 digits:  \n\\( 10 \\times 9 = 90 \\)\n\n---\n\n### Step 3: Combine\nSince letters and numbers are independent:\n\n\\( 650 \\times 90 = 58,500 \\)\n\n---\n\n\\[\n\\boxed{58500}\n\\]",
+  "extracted": "58500",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:holdout:343",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "Let's break down the problem step-by-step.\n\n**Step 1: Choose the two different letters**\n\n- There are 26 letters in the alphabet.\n- The first letter can be any of 26.\n- The second letter must be different from the first: 25 choices.\n- Number of ways: \\( 26 \\times 25 = 650 \\).\n\n**Step 2: Choose the two different digits**\n\n- Digits are 0 through 9: 10 possible digits.\n- The first digit: 10 choices.\n- The second digit must be different: 9 choices.\n- Number of ways: \\( 10 \\times 9 = 90 \\).\n\n**Step 3: Combine letters and digits**\n\nSince these choices are independent:\n\n\\[\n650 \\times 90 = 58{,}500\n\\]\n\n**Final answer:**\n\\[\n\\boxed{58500}\n\\]",
+  "extracted": "58500",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:holdout:343",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "Alright, let’s carefully break this down.\n\nWe’re told:\n\n- Every license plate has **2 different letters** from A–Z.\n- Followed by **2 different digits** from 0–9.\n- Letters must be different from each other, digits must be different from each other.\n- Letters and digits are in fixed positions: Letter, Letter, Digit, Digit.\n\n---\n\n### Step 1: Choosing the letters\n\nFirst letter: 26 choices (A–Z).  \nSecond letter: must be different, so 25 choices left.\n\nNumber of ways for letters:\n\n\\[\n26 \\times 25 = 650\n\\]\n\n---\n\n### Step 2: Choosing the digits\n\nFirst digit: 10 choices (0–9).  \nSecond digit: must be different, so 9 choices left.\n\nNumber of ways for digits:\n\n\\[\n10 \\times 9 = 90\n\\]\n\n---\n\n### Step 3: Combine\n\nSince the letters and digits are chosen independently:\n\n\\[\n650 \\times 90 = 58{,}500\n\\]\n\n---\n\n\\[\n\\boxed{58500}\n\\]",
+  "extracted": "58500",
+  "extract": "boxed",
+  "wtok": 0.0
+ }
+]

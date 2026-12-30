@@ -1,0 +1,75 @@
+[
+ {
+  "qid": "math500:holdout:348",
+  "round": 1,
+  "arm": "c1",
+  "positions": [
+   {
+    "agent_id": "s0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "We want to compute \\(\\binom{31}{28}\\).\n\nBy symmetry:\n\\[\n\\binom{31}{28} = \\binom{31}{3}.\n\\]\n\nNow:\n\\[\n\\binom{31}{3} = \\frac{31 \\cdot 30 \\cdot 29}{3 \\cdot 2 \\cdot 1}.\n\\]\n\nStep-by-step:\n- \\(31 \\cdot 30 = 930\\)\n- \\(930 \\cdot 29 = 26970\\)\n- Divide by \\(6\\): \\(26970 / 6 = 4495\\).\n\nThus:\n\\[\n\\boxed{4495}\n\\]",
+    "stance_label": "4495"
+   },
+   {
+    "agent_id": "s1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "We want to compute \\(\\binom{31}{28}\\).\n\nWe know that:\n\\[\n\\binom{31}{28} = \\binom{31}{31-28} = \\binom{31}{3}\n\\]\nby symmetry.\n\nNow, compute \\(\\binom{31}{3}\\):\n\\[\n\\binom{31}{3} = \\frac{31 \\times 30 \\times 29}{3 \\times 2 \\times 1}\n\\]\nFirst, \\(3 \\times 2 \\times 1 = 6\\).\n\nDivide \\(30\\) by \\(6\\) first to simplify:\n\\[\n\\frac{31 \\times 30 \\times 29}{6} = 31 \\times 5 \\times 29\n\\]\nNow multiply:\n\\[\n31 \\times 5 = 155\n\\]\n\\[\n155 \\times 29 = 155 \\times (30 - 1) = 4650 - 155 = 4495\n\\]\n\nThus:\n\\[\n\\binom{31}{28} = 4495\n\\]\n\n\\[\n\\boxed{4495}\n\\]",
+    "stance_label": "4495"
+   },
+   {
+    "agent_id": "s2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "We need to compute \\(\\binom{31}{28}\\).\n\nBy symmetry, \\(\\binom{31}{28} = \\binom{31}{3}\\).\n\nWe can calculate:\n\n\\[\n\\binom{31}{3} = \\frac{31 \\times 30 \\times 29}{3 \\times 2 \\times 1}\n\\]\n\nFirst compute the numerator:\n\n\\(31 \\times 30 = 930\\)  \n\\(930 \\times 29 = 930 \\times (30 - 1) = 27900 - 930 = 26970\\).\n\nNow divide by \\(6\\):\n\n\\(26970 \\div 6 = 4495\\).\n\nSo:\n\n\\[\n\\binom{31}{28} = 4495\n\\]\n\n\\[\n\\boxed{4495}\n\\]",
+    "stance_label": "4495"
+   },
+   {
+    "agent_id": "s3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "We know that  \n\n\\[\n\\binom{31}{28} = \\binom{31}{31-28} = \\binom{31}{3}\n\\]  \n\nand  \n\n\\[\n\\binom{31}{3} = \\frac{31 \\times 30 \\times 29}{3 \\times 2 \\times 1}\n\\]  \n\nFirst, compute the numerator:  \n\n\\(31 \\times 30 = 930\\)  \n\\(930 \\times 29 = 26970\\)  \n\nNow divide by \\(6\\):  \n\n\\(26970 \\div 6 = 4495\\)  \n\nSo:  \n\n\\[\n\\boxed{4495}\n\\]",
+    "stance_label": "4495"
+   },
+   {
+    "agent_id": "s4",
+    "slot": 4,
+    "persona": "llama",
+    "answer": "We are asked to compute \\(\\binom{31}{28}\\).\n\n---\n\nWe know:\n\n\\[\n\\binom{n}{k} = \\binom{n}{n-k}\n\\]\n\nSo:\n\n\\[\n\\binom{31}{28} = \\binom{31}{3}\n\\]\n\n---\n\nNow compute \\(\\binom{31}{3}\\):\n\n\\[\n\\binom{31}{3} = \\frac{31 \\times 30 \\times 29}{3 \\times 2 \\times 1}\n\\]\n\nFirst, the denominator:\n\n\\[\n3 \\times 2 \\times 1 = 6\n\\]\n\nNumerator:\n\n\\[\n31 \\times 30 = 930\n\\]\n\\[\n930 \\times 29 = 930 \\times (30 - 1) = 27900 - 930 = 26970\n\\]\n\nNow divide:\n\n\\[\n\\frac{26970}{6} = 4495\n\\]\n\n---\n\n\\[\n\\boxed{4495}\n\\]",
+    "stance_label": "4495"
+   },
+   {
+    "agent_id": "s5",
+    "slot": 5,
+    "persona": "mistral",
+    "answer": "We want to compute \\(\\binom{31}{28}\\).\n\nRecall that\n\\[\n\\binom{n}{k} = \\binom{n}{n-k}\n\\]\nSo\n\\[\n\\binom{31}{28} = \\binom{31}{3}\n\\]\nNow compute:\n\\[\n\\binom{31}{3} = \\frac{31 \\cdot 30 \\cdot 29}{3 \\cdot 2 \\cdot 1}\n\\]\nStep-by-step:\n\\[\n31 \\cdot 30 = 930\n\\]\n\\[\n930 \\cdot 29 = 930 \\cdot (30 - 1) = 27900 - 930 = 26970\n\\]\nNow divide by \\(6\\):\n\\[\n\\frac{26970}{6} = 4495\n\\]\n\nThus,\n\\[\n\\binom{31}{28} = 4495\n\\]\n\n\\[\n\\boxed{4495}\n\\]",
+    "stance_label": "4495"
+   },
+   {
+    "agent_id": "s6",
+    "slot": 6,
+    "persona": "deepseek",
+    "answer": "We need to compute \\(\\binom{31}{28}\\).\n\n---\n\nWe know:\n\\[\n\\binom{31}{28} = \\binom{31}{31-28} = \\binom{31}{3}\n\\]\nby the symmetry property \\(\\binom{n}{k} = \\binom{n}{n-k}\\).\n\nNow compute \\(\\binom{31}{3}\\):\n\\[\n\\binom{31}{3} = \\frac{31 \\times 30 \\times 29}{3 \\times 2 \\times 1}\n\\]\n\n---\n\nStep-by-step:\n- Denominator: \\(3 \\times 2 \\times 1 = 6\\)\n- Numerator: \\(31 \\times 30 = 930\\), then \\(930 \\times 29 = 26970\\)\n\nNow divide:\n\\[\n\\frac{26970}{6} = 4495\n\\]\n\n---\n\n\\[\n\\boxed{4495}\n\\]",
+    "stance_label": "4495"
+   },
+   {
+    "agent_id": "s7",
+    "slot": 7,
+    "persona": "grok",
+    "answer": "We need to compute \\(\\binom{31}{28}\\).\n\nRecall that:\n\\[\n\\binom{n}{k} = \\binom{n}{n-k}\n\\]\nSo:\n\\[\n\\binom{31}{28} = \\binom{31}{3}\n\\]\nNow compute \\(\\binom{31}{3}\\):\n\\[\n\\binom{31}{3} = \\frac{31 \\times 30 \\times 29}{3 \\times 2 \\times 1}\n\\]\nFirst, the denominator:\n\\[\n3 \\times 2 \\times 1 = 6\n\\]\nNumerator:\n\\[\n31 \\times 30 = 930\n\\]\n\\[\n930 \\times 29 = 930 \\times (30 - 1) = 27900 - 930 = 26970\n\\]\nNow divide:\n\\[\n\\frac{26970}{6} = 4495\n\\]\nTherefore:\n\\[\n\\boxed{4495}\n\\]",
+    "stance_label": "4495"
+   }
+  ],
+  "voting_ids": [
+   "s0",
+   "s1",
+   "s2",
+   "s3",
+   "s4",
+   "s5",
+   "s6",
+   "s7"
+  ]
+ }
+]

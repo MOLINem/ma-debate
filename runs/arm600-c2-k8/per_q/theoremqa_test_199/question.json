@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:199",
+ "source": "theoremqa",
+ "answer_type": "numeric",
+ "question": "A neutron at rest decays (breaks up) to a proton and an electron. Energy is released in the decay and appears as kinetic energy of the proton and electron. The mass of a proton is 1836 times the mass of an electron. What fraction of the total energy released goes into the kinetic energy of the proton?",
+ "choices": null,
+ "gold": "0.000544",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "A neutron at rest decays (breaks up) to a proton and an electron. Energy is released in the decay and appears as kinetic energy of the proton and electron. The mass of a proton is 1836 times the mass of an electron. What fraction of the total energy released goes into the kinetic energy of the proton?"
+}

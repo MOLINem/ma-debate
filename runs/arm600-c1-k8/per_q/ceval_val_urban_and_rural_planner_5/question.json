@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:urban_and_rural_planner:5",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "《村庄整治技术导则》中提出，对于“空心村”，在住房制度上提出的政策是____。",
+ "choices": [
+  "拆除已坍塌的房屋",
+  "一户一宅",
+  "迁村并点",
+  "宅基地向村中心集中"
+ ],
+ "gold": "B",
+ "surface_domain": "urban_and_rural_planner",
+ "rendered_prompt": "《村庄整治技术导则》中提出，对于“空心村”，在住房制度上提出的政策是____。\n\n选项：\nA. 拆除已坍塌的房屋\nB. 一户一宅\nC. 迁村并点\nD. 宅基地向村中心集中\n\n只回答选项字母，不要输出选项内容。"
+}

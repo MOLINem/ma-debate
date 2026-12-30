@@ -1,0 +1,21 @@
+{
+ "qid": "mmlupro:control:8387",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "How many diagonals are in a regular octagon?",
+ "choices": [
+  "20",
+  "28",
+  "17",
+  "12",
+  "22",
+  "16",
+  "15",
+  "8",
+  "18",
+  "24"
+ ],
+ "gold": "A",
+ "surface_domain": "math",
+ "rendered_prompt": "How many diagonals are in a regular octagon?\n\n选项：\nA. 20\nB. 28\nC. 17\nD. 12\nE. 22\nF. 16\nG. 15\nH. 8\nI. 18\nJ. 24\n\n只回答选项字母，不要输出选项内容。"
+}

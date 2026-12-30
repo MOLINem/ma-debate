@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:advanced_mathematics:13",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：B\n\n理由：补直线段 $BA$ 成闭曲线，用格林公式得面积项与对数项；圆弧贡献扣除直线段积分后为 $3\\ln(81/2)-102$。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 343.0
+ },
+ {
+  "qid": "ceval:val:advanced_mathematics:13",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：C\n\n理由：补直线段 \\(BA\\) 构成闭曲线，用格林公式得面积项贡献 \\(102\\)；线段积分给出 \\(3\\ln(81/2)\\)，故总值为 \\(102+3\\ln(81/2)\\)。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 361.0
+ },
+ {
+  "qid": "ceval:val:advanced_mathematics:13",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：B\n\n理由：补直线段 $BA$ 成闭路，用格林公式得闭路积分 $-2\\times$ 弓形面积 $=-102$（顺时针取负）。直线段上 $y=x-2$，$x:4\\to1$，算出线积分 $3\\ln(81/2)$。故弧积分 $=3\\ln(81/2)-102$。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 425.0
+ },
+ {
+  "qid": "ceval:val:advanced_mathematics:13",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：C  \n补直线段BA成闭路，用格林公式。被积函数偏导差为 \\(10x-3/(1+y)+2\\)，积分得 \\(108+3\\ln(81/2)\\)，再扣直线段BA的积分6，得C。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 371.0
+ },
+ {
+  "qid": "ceval:val:advanced_mathematics:13",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:advanced_mathematics:13",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:advanced_mathematics:13",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:advanced_mathematics:13",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "theoremqa:test:473",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：3.6925\n\n理由：ΔS=1.50。一阶项 Δ·ΔS=-0.28×1.50=-0.42；二阶项 ½Γ(ΔS)²=0.5×0.10×2.25=0.1125。新价格≈4.00-0.42+0.1125=3.6925。",
+  "extracted": "3.6925",
+  "extract": "answer_line",
+  "wtok": 331.0
+ },
+ {
+  "qid": "theoremqa:test:473",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：3.6925\n\n理由：ΔS=1.50。Delta-gamma近似：ΔP≈Δ·ΔS+½Γ(ΔS)²=-0.28×1.50+0.5×0.10×1.50²=-0.42+0.1125=-0.3075。新价格≈4.00-0.3075=3.6925。",
+  "extracted": "3.6925",
+  "extract": "answer_line",
+  "wtok": 340.0
+ },
+ {
+  "qid": "theoremqa:test:473",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：3.6925\n\n理由：ΔP≈Δ·ΔS+½Γ·(ΔS)²。ΔS=31.50−30=1.50，故ΔP≈(−0.28)(1.50)+½(0.10)(1.50)²=−0.42+0.1125=−0.3075。新价≈4.00−0.3075=3.6925。",
+  "extracted": "3.6925",
+  "extract": "answer_line",
+  "wtok": 351.0
+ },
+ {
+  "qid": "theoremqa:test:473",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：3.6925\n\n理由：ΔS=1.50。Delta-gamma近似：ΔP≈Δ·ΔS+½Γ·(ΔS)²=(-0.28)(1.50)+½(0.10)(1.50)²=-0.42+0.1125=-0.3075。故新价≈4.00-0.3075=3.6925。",
+  "extracted": "3.6925",
+  "extract": "answer_line",
+  "wtok": 344.0
+ },
+ {
+  "qid": "theoremqa:test:473",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "Alright, let's go step-by-step.\n\n---\n\nWe are given:\n\n- \\( S_0 = 30 \\) (initial stock price)\n- Put price \\( P_0 = 4.00 \\)\n- \\( \\Delta = -0.28 \\) (for the put)\n- \\( \\Gamma = 0.10 \\)\n- New stock price \\( S_1 = 31.50 \\)\n\nChange in stock price:\n\n\\[\n\\Delta S = S_1 - S_0 = 31.50 - 30 = 1.50\n\\]\n\n---\n\n**Delta-gamma approximation** for the change in option price:\n\n\\[\n\\Delta P \\approx \\Delta \\cdot \\Delta S + \\frac{1}{2} \\Gamma (\\Delta S)^2\n\\]\n\n---\n\n**Plug in values:**\n\nFirst term (delta effect):\n\n\\[\n\\Delta \\cdot \\Delta S = (-0.28)(1.50) = -0.42\n\\]\n\nSecond term (gamma effect):\n\n\\[\n\\frac{1}{2} \\Gamma (\\Delta S)^2 = \\frac12 (0.10)(1.50^2) = 0.05 \\times 2.25 = 0.1125\n\\]\n\n---\n\n**Total change in option price:**\n\n\\[\n\\Delta P \\approx -0.42 + 0.1125 = -0.3075\n\\]\n\n---\n\n**New option price:**\n\n\\[\nP_1 \\approx P_0 + \\Delta P = 4.00 - 0.3075 = 3.6925\n\\]\n\n---\n\n\\[\n\\boxed{3.6925}\n\\]",
+  "extracted": "3.6925",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:473",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "Alright, let's go through this step-by-step.\n\nWe’re told:\n\n- Black-Scholes framework  \n- Stock price \\( S = 30 \\)  \n- Put price \\( P = 4.00 \\)  \n- Delta of the put \\( \\Delta = -0.28 \\)  \n- Gamma \\( \\Gamma = 0.10 \\)  \n- New stock price \\( S' = 31.50 \\) → change \\( \\Delta S = 1.50 \\)  \n\n---\n\n### Step 1 – Delta-gamma approximation formula\nFor a change in stock price, the delta-gamma approximation for option price change is:\n\n\\[\n\\Delta P \\approx \\Delta \\cdot \\Delta S + \\frac{1}{2} \\Gamma \\cdot (\\Delta S)^2\n\\]\n\nHere \\(\\Delta\\) means the option’s delta (given as -0.28), not to be confused with the change symbol.\n\n---\n\n### Step 2 – Compute the change in put price\n- First term:  \n\\[\n\\Delta \\cdot \\Delta S = (-0.28)(1.50) = -0.42\n\\]\n\n- Second term:  \n\\[\n\\frac12 \\Gamma (\\Delta S)^2 = 0.5 \\cdot 0.10 \\cdot (1.50)^2\n\\]\n\\[\n= 0.05 \\cdot 2.25 = 0.1125\n\\]\n\n---\n\n### Step 3 – Add them together\n\\[\n\\Delta P \\approx -0.42 + 0.1125 = -0.3075\n\\]\n\n---\n\n### Step 4 – New option price\n\\[\nP' \\approx P + \\Delta P = 4.00 - 0.3075 = 3.6925\n\\]\n\n---\n\n\\[\n\\boxed{3.69}\n\\]  \n\nThat’s the approximate price using delta-gamma.",
+  "extracted": "3.69",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:473",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "Alright, let's go through it step by step.\n\nWe are told:  \n- Current stock price \\( S_0 = 30 \\)  \n- Put option price \\( P_0 = 4.00 \\)  \n- Delta \\(\\Delta = -0.28\\)  \n- Gamma \\(\\Gamma = 0.10\\)  \n- New stock price \\( S_1 = 31.50 \\)  \n- Change in stock price:  \n\\[\n\\Delta S = 31.50 - 30 = 1.50\n\\]\n\n---\n\n### Step 1 – Delta-Gamma approximation formula\nThe delta-gamma approximation for change in option price is:\n\n\\[\n\\Delta P \\approx \\Delta \\cdot \\Delta S + \\frac12 \\Gamma (\\Delta S)^2\n\\]\n\nHere \\(\\Delta\\) is the option’s delta, \\(\\Gamma\\) is the option’s gamma.\n\n---\n\n### Step 2 – Plug in numbers\nFirst term:  \n\\[\n\\Delta \\cdot \\Delta S = (-0.28)(1.50) = -0.42\n\\]  \n\nSecond term:  \n\\[\n\\frac12 \\Gamma (\\Delta S)^2 = \\frac12 (0.10)(1.50^2)  \n= 0.05 \\times 2.25 = 0.1125\n\\]\n\n---\n\n### Step 3 – Total approximate change\n\\[\n\\Delta P \\approx -0.42 + 0.1125 = -0.3075\n\\]\n\n---\n\n### Step 4 – New option price\n\\[\nP_1 \\approx P_0 + \\Delta P = 4.00 - 0.3075 = 3.6925\n\\]\n\n---\n\n\\[\n\\boxed{3.6925}\n\\]",
+  "extracted": "3.6925",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:473",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "Alright, let's go through this step-by-step.\n\n---\n\nWe are given:\n\n- Current stock price: \\( S = 30 \\)\n- Put option price: \\( P = 4.00 \\)\n- Delta: \\( \\Delta = -0.28 \\) (for the put)\n- Gamma: \\( \\Gamma = 0.10 \\)\n- New stock price: \\( S' = 31.50 \\)\n\nWe are asked to use the **delta-gamma approximation** to estimate the new option price.\n\n---\n\n### Step 1: Understand the delta-gamma approximation formula\nThe delta-gamma approximation for a change in option price \\( \\Delta P \\) for a change in stock price \\( \\Delta S \\) is:\n\n\\[\n\\Delta P \\approx \\Delta \\cdot \\Delta S + \\frac{1}{2} \\Gamma \\cdot (\\Delta S)^2\n\\]\n\nHere, \\( \\Delta \\) and \\( \\Gamma \\) are the option's delta and gamma at the original stock price.\n\n---\n\n### Step 2: Find \\( \\Delta S \\)\n\\[\n\\Delta S = 31.50 - 30 = 1.50\n\\]\n\n---\n\n### Step 3: Apply the approximation\nFirst term (delta effect):\n\n\\[\n\\Delta \\cdot \\Delta S = (-0.28) \\times 1.50 = -0.42\n\\]\n\nSecond term (gamma effect):\n\n\\[\n\\frac12 \\Gamma (\\Delta S)^2 = 0.5 \\times 0.10 \\times (1.50)^2\n\\]\n\\[\n= 0.05 \\times 2.25 = 0.1125\n\\]\n\n---\n\n### Step 4: Sum the effects\n\\[\n\\Delta P \\approx -0.42 + 0.1125 = -0.3075\n\\]\n\n---\n\n### Step 5: New option price\n\\[\nP' \\approx P + \\Delta P = 4.00 - 0.3075 = 3.6925\n\\]\n\nRounded to two decimals (standard for prices): \\( 3.69 \\)\n\n---\n\n\\[\n\\boxed{3.69}\n\\]",
+  "extracted": "3.69",
+  "extract": "boxed",
+  "wtok": 0.0
+ }
+]

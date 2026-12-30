@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "math500:calib:191",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：0\n\n将 \\(a=4\\) 代入 \\(3x+2y=12\\)，得 \\(3\\cdot4+2b=12\\)，即 \\(12+2b=12\\)，所以 \\(2b=0\\)，\\(b=0\\)。",
+  "extracted": "0",
+  "extract": "answer_line",
+  "wtok": 226.0
+ },
+ {
+  "qid": "math500:calib:191",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：0\n\n理由：将 \\(a=4\\) 代入 \\(3x+2y=12\\)，得 \\(3(4)+2b=12\\)，即 \\(12+2b=12\\)，所以 \\(2b=0\\)，\\(b=0\\)。",
+  "extracted": "0",
+  "extract": "answer_line",
+  "wtok": 230.0
+ },
+ {
+  "qid": "math500:calib:191",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：0  \n理由：将 \\(a=4\\) 代入 \\(3x+2y=12\\)，得 \\(3(4)+2b=12\\)，即 \\(12+2b=12\\)，所以 \\(2b=0\\)，\\(b=0\\)。",
+  "extracted": "0",
+  "extract": "answer_line",
+  "wtok": 230.0
+ },
+ {
+  "qid": "math500:calib:191",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：0  \n理由：将 \\(a=4\\) 代入直线方程 \\(3x+2y=12\\)，得 \\(3\\times4+2b=12\\)，即 \\(12+2b=12\\)，所以 \\(2b=0\\)，解得 \\(b=0\\)。",
+  "extracted": "0",
+  "extract": "answer_line",
+  "wtok": 236.0
+ },
+ {
+  "qid": "math500:calib:191",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "We are told the point \\((a, b)\\) lies on the line:\n\n\\[\n3x + 2y = 12\n\\]\n\nSubstitute \\(a = 4\\) for \\(x\\):\n\n\\[\n3(4) + 2b = 12\n\\]\n\n\\[\n12 + 2b = 12\n\\]\n\n\\[\n2b = 0\n\\]\n\n\\[\nb = 0\n\\]\n\nSo the value of \\(b\\) is:\n\n\\[\n\\boxed{0}\n\\]",
+  "extracted": "0",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:calib:191",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "We are given the equation:  \n\n\\[\n3x + 2y = 12\n\\]  \n\nThe point \\((a, b)\\) is on this line, and we are told \\(a = 4\\).  \nSo we substitute \\(x = 4\\) into the equation:\n\n\\[\n3(4) + 2b = 12\n\\]  \n\n\\[\n12 + 2b = 12\n\\]  \n\n\\[\n2b = 0\n\\]  \n\n\\[\nb = 0\n\\]  \n\nTherefore, the value of \\(b\\) is:\n\n\\[\n\\boxed{0}\n\\]",
+  "extracted": "0",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:calib:191",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "Let's go step-by-step.\n\nWe are given the line:\n\n\\[\n3x + 2y = 12\n\\]\n\nThe point \\((a, b)\\) lies on this line, so:\n\n\\[\n3a + 2b = 12\n\\]\n\nWe are told when \\(a = 4\\), we need \\(b\\).\n\nSubstitute \\(a = 4\\):\n\n\\[\n3(4) + 2b = 12\n\\]\n\\[\n12 + 2b = 12\n\\]\n\\[\n2b = 0\n\\]\n\\[\nb = 0\n\\]\n\nTherefore, the value of \\(b\\) is:\n\n\\[\n\\boxed{0}\n\\]",
+  "extracted": "0",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:calib:191",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "Let's go step-by-step.\n\nWe are told the point \\((a, b)\\) lies on the line:\n\n\\[\n3x + 2y = 12\n\\]\n\nWe are also told \\(a = 4\\), which means \\(x = 4\\) for that point.\n\n---\n\n**Step 1:** Substitute \\(x = 4\\) into the equation:\n\n\\[\n3(4) + 2y = 12\n\\]\n\n---\n\n**Step 2:** Simplify:\n\n\\[\n12 + 2y = 12\n\\]\n\n---\n\n**Step 3:** Subtract 12 from both sides:\n\n\\[\n2y = 0\n\\]\n\n---\n\n**Step 4:** Solve for \\(y\\):\n\n\\[\ny = 0\n\\]\n\nSince \\(b\\) is the \\(y\\)-coordinate, we have \\(b = 0\\).\n\n---\n\n\\[\n\\boxed{0}\n\\]",
+  "extracted": "0",
+  "extract": "boxed",
+  "wtok": 0.0
+ }
+]

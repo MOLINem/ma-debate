@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:college_economics:26",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "新凯恩斯主义者认为，劳动供过于求时，____。",
+ "choices": [
+  "会产生非自愿性失业",
+  "工资会跌落",
+  "一方面会产生非自愿性失业，一方面工资会跌落",
+  "工资并不会跌落，非自愿性失业也不会产生"
+ ],
+ "gold": "A",
+ "surface_domain": "college_economics",
+ "rendered_prompt": "新凯恩斯主义者认为，劳动供过于求时，____。\n\n选项：\nA. 会产生非自愿性失业\nB. 工资会跌落\nC. 一方面会产生非自愿性失业，一方面工资会跌落\nD. 工资并不会跌落，非自愿性失业也不会产生\n\n只回答选项字母，不要输出选项内容。"
+}

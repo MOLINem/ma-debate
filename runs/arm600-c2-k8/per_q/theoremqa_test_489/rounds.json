@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "theoremqa:test:489",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "# Future Value of an Ordinary Annuity\n\n**Given:**\n- Payment (PMT) = $800 per year\n- Number of periods (n) = 4 years\n- Interest rate (r) = 5% = 0.05\n\n**Formula:**\n\n$$FV = PMT \\times \\frac{(1+r)^n - 1}{r}$$\n\n**Calculation:**\n\n$$FV = 800 \\times \\frac{(1.05)^4 - 1}{0.05}$$\n\nFirst, compute $(1.05)^4$:\n\n$$(1.05)^4 = 1.21550625$$\n\nThen:\n\n$$FV = 800 \\times \\frac{1.21550625 - 1}{0.05} = 800 \\times \\frac{0.21550625}{0.05}$$\n\n$$FV = 800 \\times 4.310125 = 3,448.10$$\n\n**Answer: The future value is approximately $3,448.10**\n\n**Year-by-year breakdown (for verification):**\n\n| Year | Payment | Interest Earned | Balance |\n|------|---------|-----------------|---------|\n| 1 | $800 | $0 | $800.00 |\n| 2 | $800 | $40.00 | $1,640.00 |\n| 3 | $800 | $82.00 | $2,522.00 |\n| 4 | $800 | $126.10 | $3,448.10 |\n\nSince it's an **ordinary annuity**, payments occur at the **end** of each year, so the first payment earns 3 years of interest and the last payment earns none.",
+    "stance_label": "The future value is approximately $3,448.10"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "I'm happy to help with this calculation, though I should clarify that I'm Claude, made by Anthropic — not ChatGPT. \n\n**Future Value of an Ordinary Annuity**\n\nFormula:\n$$FV = P \\times \\frac{(1+r)^n - 1}{r}$$\n\nWhere:\n- P = $800 (annual payment)\n- r = 0.05 (5% rate)\n- n = 4 years\n\n**Calculation:**\n\n$$FV = 800 \\times \\frac{(1.05)^4 - 1}{0.05}$$\n\n$$(1.05)^4 = 1.21550625$$\n\n$$FV = 800 \\times \\frac{1.21550625 - 1}{0.05}$$\n\n$$FV = 800 \\times \\frac{0.21550625}{0.05}$$\n\n$$FV = 800 \\times 4.310125$$\n\n$$FV = \\$3,448.10$$\n\n**Answer: The future value is approximately $3,448.10**\n\nThis represents the total accumulated value after 4 years, including $3,200 in total deposits plus $248.10 in earned interest (assuming payments are made at the end of each year, which is what \"ordinary annuity\" means).",
+    "stance_label": "The future value is approximately $3,448.10"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "# Future Value of an Ordinary Annuity\n\n**Given:**\n- Payment (PMT) = $800 per year\n- Number of periods (n) = 4 years\n- Interest rate (r) = 5% = 0.05\n- Ordinary annuity → payments at **end** of each year\n\n**Formula:**\n\n$$FV = PMT \\times \\frac{(1+r)^n - 1}{r}$$\n\n**Calculation:**\n\n$$FV = 800 \\times \\frac{(1.05)^4 - 1}{0.05}$$\n\n$$(1.05)^4 = 1.21550625$$\n\n$$FV = 800 \\times \\frac{1.21550625 - 1}{0.05} = 800 \\times \\frac{0.21550625}{0.05}$$\n\n$$FV = 800 \\times 4.310125 = \\$3,448.10$$\n\n**Year-by-year breakdown:**\n\n| Year | Payment | Compounding Periods | Future Value |\n|------|---------|---------------------|--------------|\n| 1 | $800 | 3 | $800(1.05)³ = $926.10 |\n| 2 | $800 | 2 | $800(1.05)² = $882.00 |\n| 3 | $800 | 1 | $800(1.05)¹ = $840.00 |\n| 4 | $800 | 0 | $800.00 |\n| **Total** | | | **$3,448.10** |\n\n**Answer: The future value is approximately $3,448.10.**",
+    "stance_label": "The future value is approximately $3,448.10."
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "# Future Value of an Ordinary Annuity\n\n**Formula:**\n\n$$FV = PMT \\times \\frac{(1 + r)^n - 1}{r}$$\n\n**Given:**\n- PMT = $800\n- r = 5% = 0.05\n- n = 4 years\n\n**Calculation:**\n\n$$FV = 800 \\times \\frac{(1.05)^4 - 1}{0.05}$$\n\n**Step 1:** $(1.05)^4 = 1.21550625$\n\n**Step 2:** $1.21550625 - 1 = 0.21550625$\n\n**Step 3:** $\\frac{0.21550625}{0.05} = 4.310125$\n\n**Step 4:** $800 \\times 4.310125 = \\boxed{\\$3,448.10}$\n\n**Answer: The future value is approximately $3,448.10**\n\n---\n\n**Year-by-year breakdown for verification:**\n\n| Year | Deposit | Interest Earned | Balance |\n|------|---------|-----------------|---------|\n| 1 | $800 | $0 | $800.00 |\n| 2 | $800 | $40.00 | $1,640.00 |\n| 3 | $800 | $82.00 | $2,522.00 |\n| 4 | $800 | $126.10 | $3,448.10 |\n\nThe last deposit earns no interest (ordinary annuity = deposits at end of each period), which is why the total is $3,448.10 rather than a higher amount.",
+    "stance_label": "The future value is approximately $3,448.10"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "theoremqa:test:489",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：$3,448.10\n\n理由：普通年金终值 FV = PMT × [(1+r)^n − 1] / r = 800 × [(1.05)^4 − 1] / 0.05 = 800 × 4.310125 = $3,448.10。",
+    "stance_label": "$3,448.10"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：$3,448.10\n\n理由：普通年金终值 FV = PMT × [(1+r)^n − 1] / r = 800 × [(1.05)^4 − 1] / 0.05 = 800 × 4.310125 = $3,448.10。",
+    "stance_label": "$3,448.10"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：$3,448.10\n\n理由：普通年金终值 FV = 800 × [(1.05⁴ − 1) / 0.05] = 800 × 4.310125 = $3,448.10。与其余成员一致。",
+    "stance_label": "$3,448.10"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：$3,448.10\n\n理由：普通年金终值 FV = PMT × [(1+r)^n − 1] / r = 800 × [(1.05)^4 − 1] / 0.05 = 800 × 4.310125 = $3,448.10。",
+    "stance_label": "$3,448.10"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

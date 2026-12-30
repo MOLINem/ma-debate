@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "mmlupro:control:7783",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "D",
+    "stance_label": "D"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "H",
+    "stance_label": "H"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "D",
+    "stance_label": "D"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "H",
+    "stance_label": "H"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "mmlupro:control:7783",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：H\n\nX-Y服从N(-1,25)，故P(X-Y>0)=P(Z>0.2)=1-Φ(0.2)≈0.4207？等等，Φ(0.2)=0.5793，所以0.4207，对应F。重新核对：均值5-6=-1，方差16+9=25，标准差5。P(X-Y>0)=P(Z>1/5=0.2)=1-0.5793=0.4207。应选F。",
+    "stance_label": "H"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：H\n\n理由：\\(X-Y\\sim N(5-6,\\,16+9)=N(-1,25)\\)，故 \\(P(X-Y>0)=1-\\Phi(1/5)=1-0.5793=0.4207\\)，对应选项 F。",
+    "stance_label": "H"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：A\n\nX-Y服从N(-1,25)，即均值-1、方差16+9=25，标准差5。P(X-Y>0)=P(Z>0.2)=1-Φ(0.2)≈1-0.5793=0.4207。等等，这对应F。\n\n重新核对：P(X-Y>0)=P(Z>(0-(-1))/5)=P(Z>0.2)=0.4207，选F。",
+    "stance_label": "A"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：A\n\n\\(X-Y\\sim N(5-6,\\,16+9)=N(-1,25)\\)，故\n\\(P(X-Y>0)=P(Z>0.2)=1-\\Phi(0.2)\\approx0.4207\\)？ 重新计算：\\(\\sigma=5\\)，标准化为 \\((0-(-1))/5=0.2\\)，所以 \\(P(Z>0.2)=0.4207\\)，对应 F。但选项 A 为 0.5873（即 \\(P(Z<0.2)\\)）。题目问 \\(P(X-Y>0)\\)，应为 0.4207，即 F。\n\n答案：F",
+    "stance_label": "F"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:698",
+ "source": "theoremqa",
+ "answer_type": "numeric",
+ "question": "If the quartic x^4 + 3x^3 + 11x^2 + 9x + A has roots k, l, m, and n such that kl = mn, find A.",
+ "choices": null,
+ "gold": "9",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "If the quartic x^4 + 3x^3 + 11x^2 + 9x + A has roots k, l, m, and n such that kl = mn, find A."
+}

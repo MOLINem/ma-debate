@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:3641",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：C\n\n扩散时间尺度约为 \\(t\\approx x^2/(2D)\\)，取 \\(x=1.0\\,\\mu m=10^{-6}m\\)，\\(D=1.0\\times10^{-11}m^2/s\\)，得 \\(t\\approx 5.0\\times10^{-2}s\\)，最接近 \\(5.5\\times10^{-2}s\\)。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 491.0
+ },
+ {
+  "qid": "mmlupro:control:3641",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：C\n\n理由：扩散特征时间 \\(t\\approx x^2/(2D)\\)，取 \\(x=1.0\\,\\mu m=10^{-6}m\\)、\\(D=1.0\\times10^{-11}m^2/s\\)，得 \\(t\\approx 10^{-12}/(2\\times10^{-11})=5.0\\times10^{-2}s\\)，最接近 \\(5.5\\times10^{-2}s\\)。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 515.0
+ },
+ {
+  "qid": "mmlupro:control:3641",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：C\n\n理由：一维扩散均方位移 \\(x^2=2Dt\\)，取 \\(x=1.0\\,\\mu m=10^{-6}m\\)，得 \\(t=x^2/(2D)=10^{-12}/(2\\times10^{-11})=0.05\\,s\\)，约 \\(5.5\\times10^{-2}s\\)。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 483.0
+ },
+ {
+  "qid": "mmlupro:control:3641",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：D\n理由：三维扩散均方位移满足 ⟨r²⟩=6Dt，取 r=1.0 μm，得 t=r²/(6D)=10⁻¹²/(6×10⁻¹¹)≈1.7×10⁻² s，故选 D。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 449.0
+ },
+ {
+  "qid": "mmlupro:control:3641",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:3641",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:3641",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:3641",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

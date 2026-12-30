@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:346",
+ "source": "theoremqa",
+ "answer_type": "numeric",
+ "question": "The Relativistic Heavy Ion Collider (RHIC) at the Brookhaven National Laboratory collides gold ions onto other gold ions head on. The energy of the gold ions is 100 GeV per nucleon. What is the speed of the gold ions as a fraction of the speed of light?",
+ "choices": null,
+ "gold": "0.99996",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "The Relativistic Heavy Ion Collider (RHIC) at the Brookhaven National Laboratory collides gold ions onto other gold ions head on. The energy of the gold ions is 100 GeV per nucleon. What is the speed of the gold ions as a fraction of the speed of light?"
+}

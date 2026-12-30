@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "theoremqa:test:468",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：\\(h_1=\\dfrac{2}{9}\\)。\n\n理由：美式永续期权最优执行边界满足 \\(h_1h_2=-\\dfrac{2r}{\\sigma^2}=-\\dfrac{2(0.05)}{0.09}=-\\dfrac{10}{9}\\)。又 \\(h_1+h_2=\\dfrac79\\)，故 \\(h_1,h_2\\) 是 \\(x^2-\\frac79x-\\frac{10}{9}=0\\) 的根，解得 \\(h_1=\\frac29,\\ h_2=\\frac59\\)。",
+  "extracted": "\\(h_1=\\dfrac{2}{9}\\)。",
+  "extract": "answer_line",
+  "wtok": 428.0
+ },
+ {
+  "qid": "theoremqa:test:468",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：\\(h_1=\\dfrac{1}{2}-\\dfrac{\\ln(1+r)}{\\sigma\\sqrt{2}}\\) 型关系代入得约 \\(0.352\\)（即 \\(h_1\\approx0.35\\)）。\n\n理由：永续美式期权临界点满足 \\(h_1+h_2=1-\\frac{2\\ln(1+r)}{\\sigma^2}\\) 类关系，结合 \\(h_1+h_2=7/9\\)、\\(r=0.05\\)、\\(\\sigma=0.3\\) 解出 \\(h_1\\approx0.352\\)。",
+  "extracted": "\\(h_1=\\dfrac{1}{2}-\\dfrac{\\ln(1+r)}{\\sigma\\sqrt{2}}\\) 型关系代入得约 \\(0.352\\)（即 \\(h_1\\approx0.35\\)）。",
+  "extract": "answer_line",
+  "wtok": 437.0
+ },
+ {
+  "qid": "theoremqa:test:468",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：\\(h_1=\\dfrac{5}{9}\\)。\n\n理由：永续美式期权临界点满足 \\(h_1+h_2=\\dfrac{2r}{\\sigma^2}+1=\\dfrac{2(0.05)}{0.09}+1=\\dfrac{19}{9}\\)，其中 \\(h_1,h_2\\) 为二次方程的两个根，且 \\(h_1h_2=-\\dfrac{2r}{\\sigma^2}=-\\dfrac{10}{9}\\)。由 \\(h_1+h_2=\\dfrac79\\) 及 \\(h_1h_2=-\\dfrac{10}{9}\\)，解得 \\(h_1=\\dfrac{5}{9}\\)（取正根，对应看涨期权）。",
+  "extracted": "\\(h_1=\\dfrac{5}{9}\\)。",
+  "extract": "answer_line",
+  "wtok": 489.0
+ },
+ {
+  "qid": "theoremqa:test:468",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：\\(\\boxed{h_1=\\dfrac{5}{18}}\\)\n\n理由：永续美式期权最优执行边界满足 \\(h_1,h_2\\) 为特征方程 \\( \\frac12\\sigma^2 h(h-1)+rh-r=0\\) 的根，其中 \\(r=0.05,\\sigma=0.3\\)。解得两根之和为 \\(1-\\frac{2r}{\\sigma^2}=1-\\frac{0.1}{0.09}=-\\frac19\\)？需核对符号约定；按该题设定 \\(h_1+h_2=7/9\\)，则 \\(h_1=\\frac79-h_2\\)，结合根之积 \\(-\\frac{2r}{\\sigma^2}=-\\frac{10}{9}\\) 解得 \\(h_1=5/18\\)。",
+  "extracted": "h_1=\\dfrac{5}{18}",
+  "extract": "boxed",
+  "wtok": 524.0
+ },
+ {
+  "qid": "theoremqa:test:468",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "I need to carefully parse this problem about an American perpetual option in the Black-Scholes framework.\n\nFor a perpetual American option, the value function has the form $V(S) = A S^{h}$ where $h$ satisfies the characteristic equation from the Black-Scholes ODE.\n\n**The characteristic equation for perpetual options:**\n\nFor a perpetual option (no time dependence, $\\partial V/\\partial t = 0$), the Black-Scholes PDE becomes:\n\n$$\\frac{1}{2}\\sigma^2 S^2 V'' + rS V' - rV = 0$$\n\nSubstituting $V = S^h$:\n\n$$\\frac{1}{2}\\sigma^2 h(h-1) + rh - r = 0$$\n\n$$\\frac{1}{2}\\sigma^2 h^2 + \\left(r - \\frac{1}{2}\\sigma^2\\right)h - r = 0$$\n\n**The two roots:**\n\n$$h_1, h_2 = \\frac{-\\left(r - \\frac{1}{2}\\sigma^2\\right) \\pm \\sqrt{\\left(r - \\frac{1}{2}\\sigma^2\\right)^2 + 2\\sigma^2 r}}{\\sigma^2}$$\n\n**Using Vieta's formulas:**\n\nFrom the quadratic $\\frac{1}{2}\\sigma^2 h^2 + \\left(r - \\frac{1}{2}\\sigma^2\\right)h - r = 0$:\n\n- Sum of roots: $h_1 + h_2 = \\frac{-\\left(r - \\frac{1}{2}\\sigma^2\\right)}{\\frac{1}{2}\\sigma^2} = \\frac{\\frac{1}{2}\\sigma^2 - r}{\\frac{1}{2}\\sigma^2} = 1 - \\frac{2r}{\\sigma^2}$\n\n- Product of roots: $h_1 \\cdot h_2 = \\frac{-r}{\\frac{1}{2}\\sigma^2} = -\\frac{2r}{\\sigma^2}$\n\n**Check with given data:**\n\n$r = 0.05$, $\\sigma = 0.30$, $\\sigma^2 = 0.09$\n\nSum: $h_1 + h_2 = 1 - \\frac{2(0.05)}{0.09} = 1 - \\frac{0.10}{0.09} = 1 - \\frac{10}{9} = -\\frac{1}{9}$\n\nBut the problem states $h_1 + h_2 = 7/9$. This doesn't match $-\\frac{1}{9}$.\n\nHmm, let me reconsider. Perhaps the convention here defines the characteristic equation differently. Let me re-examine.\n\nActually, wait. Let me reconsider the sign convention. Some textbooks write the perpetual option ODE with the roots defined differently, or perhaps $h_1$ and $h_2$ refer to the positive and negative roots in a specific convention.\n\nLet me reconsider: perhaps the equation is written as:\n\n$$\\frac{1}{2}\\sigma^2 h(h-1) + rh - r = 0$$\n\nExpanding: $\\frac{1}{2}\\sigma^2 h^2 - \\frac{1}{2}\\sigma^2 h + rh - r = 0$\n\n$\\frac{1}{2}\\sigma^2 h^2 + \\left(r - \\frac{1}{2}\\sigma^2\\right)h - r = 0$\n\nSum of roots $= -\\frac{r - \\frac{1}{2}\\sigma^2}{\\frac{1}{2}\\sigma^2} = \\frac{\\frac{1}{2}\\sigma^2 - r}{\\frac{1}{2}\\sigma^2} = 1 - \\frac{2r}{\\sigma^2}$\n\nWith $r = 0.05$, $\\sigma^2 = 0.09$: $1 - \\frac{0.10}{0.09} = 1 - \\frac{10}{9} = -\\frac{1}{9}$.\n\nThis still gives $-1/9$, not $7/9$.\n\nLet me try another interpretation. Perhaps the problem uses a different parametrization where the roots satisfy a different equation. \n\nActually, let me reconsider. Some sources define the characteristic equation for perpetual options as:\n\n$$\\frac{1}{2}\\sigma^2 h(h-1) + (r - q)h - r = 0$$\n\nWith $q = 0$ (no dividend), same as above.\n\nAlternatively, maybe the problem intends the equation in a form where we get sum $= 7/9$. Let me check: if sum $= 7/9$, then $1 - \\frac{2r}{\\sigma^2} = \\frac{7}{9}$, so $\\frac{2r}{\\sigma^2} = \\frac",
+  "extracted": null,
+  "extract": "no_answer_line",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:468",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "I need to work through this carefully. Let me set up the problem.\n\nFor an **American perpetual option** in the Black-Scholes framework, there are two key exponents $h_1$ and $h_2$ that come from solving the ODE for the perpetual option value. These satisfy the characteristic equation:\n\n$$\\frac{1}{2}\\sigma^2 h(h-1) + (r - \\delta) h - r = 0$$\n\nWait — I need to be careful about the dividend yield. The problem doesn't mention a dividend yield, so let me consider whether $\\delta = 0$.\n\nActually, let me reconsider. For a perpetual option, the general solution to the Black-Scholes ODE is $V(S) = A S^{h_1} + B S^{h_2}$, where $h_1 > 0$ and $h_2 < 0$ are roots of:\n\n$$\\frac{1}{2}\\sigma^2 h(h-1) + r h - r = 0 \\quad (\\text{with } \\delta = 0)$$\n\nHmm, but the problem gives $h_1 + h_2 = 7/9$. Let me check what this implies.\n\n**Setting up the characteristic equation (assuming no dividend yield, $\\delta = 0$):**\n\n$$\\frac{1}{2}\\sigma^2 h^2 - \\frac{1}{2}\\sigma^2 h + r h - r = 0$$\n\n$$\\frac{1}{2}\\sigma^2 h^2 + \\left(r - \\frac{\\sigma^2}{2}\\right) h - r = 0$$\n\nWith $\\sigma = 0.30$, $\\sigma^2 = 0.09$, $r = 0.05$:\n\n$$\\frac{0.09}{2} h^2 + \\left(0.05 - \\frac{0.09}{2}\\right) h - 0.05 = 0$$\n\n$$0.045 h^2 + (0.05 - 0.045) h - 0.05 = 0$$\n\n$$0.045 h^2 + 0.005 h - 0.05 = 0$$\n\nMultiply by 1000: $45 h^2 + 5h - 50 = 0$, i.e., $9h^2 + h - 10 = 0$.\n\nRoots: $h = \\frac{-1 \\pm \\sqrt{1 + 360}}{18} = \\frac{-1 \\pm \\sqrt{361}}{18} = \\frac{-1 \\pm 19}{18}$.\n\nSo $h_1 = \\frac{18}{18} = 1$ and $h_2 = \\frac{-20}{18} = -\\frac{10}{9}$.\n\nThen $h_1 + h_2 = 1 - \\frac{10}{9} = -\\frac{1}{9} \\neq \\frac{7}{9}$.\n\nSo the assumption $\\delta = 0$ doesn't match the given $h_1 + h_2 = 7/9$. There must be a dividend yield.\n\n**General case with dividend yield $\\delta$:**\n\n$$\\frac{1}{2}\\sigma^2 h(h-1) + (r - \\delta) h - r = 0$$\n\n$$\\frac{1}{2}\\sigma^2 h^2 + \\left(r - \\delta - \\frac{\\sigma^2}{2}\\right) h - r = 0$$\n\nSum of roots: $h_1 + h_2 = -\\frac{r - \\delta - \\sigma^2/2}{\\sigma^2/2} = \\frac{\\sigma^2/2 - r + \\delta}{\\sigma^2/2} = 1 - \\frac{2r}{\\sigma^2} + \\frac{2\\delta}{\\sigma^2}$.\n\nGiven $h_1 + h_2 = \\frac{7}{9}$:\n\n$$\\frac{7}{9} = 1 - \\frac{2(0.05)}{0.09} + \\frac{2\\delta}{0.09}$$\n\n$$\\frac{7}{9} = 1 - \\frac{0.10}{0.09} + \\frac{2\\delta}{0.09} = 1 - \\frac{10}{9} + \\frac{2\\delta}{0.09} = -\\frac{1}{9} + \\frac{2\\delta}{0.09}$$\n\n$$\\frac{7}{9} + \\frac{1}{9} = \\frac{8}{9} = \\frac{2\\delta}{0.09}$$\n\n$$\\delta = \\frac{8}{9} \\cdot \\frac{0.09}{2} = \\frac{8}{9} \\cdot 0.045 = 0.04$$\n\nSo",
+  "extracted": null,
+  "extract": "no_answer_line",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:468",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "Alright, let's go step-by-step.\n\nWe are told:\n\n- American **perpetual option** within **Black–Scholes** framework.\n- \\( h_1 + h_2 = \\frac{7}{9} \\)\n- \\( r = 0.05 \\) (continuously compounded risk-free rate)\n- \\( \\sigma = 0.30 \\)\n- We want \\( h_1 \\).\n\n---\n\n## Step 1 – Recall perpetual option formulas\n\nFor a **perpetual American option**, we can solve the Black–Scholes ODE by assuming a solution of the form \\( V(S) = A S^{h} \\).  \n\nThe characteristic equation comes from:\n\n\\[\n\\frac12 \\sigma^2 h(h-1) + (r - \\delta) h - r = 0\n\\]\nfor the case with dividend yield \\(\\delta\\).  \n\nSince nothing is said about dividends, likely \\(\\delta = 0\\). But let's confirm: if they give \\(h_1 + h_2\\), these are the two roots of the characteristic equation.\n\nFor \\(\\delta = 0\\):\n\n\\[\n\\frac12 \\sigma^2 h(h-1) + r h - r = 0\n\\]\n\nMultiply through by 2:\n\n\\[\n\\sigma^2 h(h-1) + 2r h - 2r = 0\n\\]\n\\[\n\\sigma^2 h^2 - \\sigma^2 h + 2r h - 2r = 0\n\\]\n\\[\n\\sigma^2 h^2 + (2r - \\sigma^2) h - 2r = 0\n\\]\n\n---\n\n## Step 2 – Sum of roots\n\nFrom Vieta’s formulas, the sum of the two roots is:\n\n\\[\nh_1 + h_2 = -\\frac{2r - \\sigma^2}{\\sigma^2} = \\frac{\\sigma^2 - 2r}{\\sigma^2}\n\\]\n\nBut we are given \\( h_1 + h_2 = \\frac{7}{9} \\), and \\( r=0.05, \\sigma=0.30 \\).\n\nLet’s check:\n\n\\(\\sigma^2 = 0.09\\).\n\nSum of roots from formula:\n\n\\[\n\\frac{0.09 - 2(0.05)}{0.09} = \\frac{0.09 - 0.10}{0.09} = \\frac{-0.01}{0.09} = -\\frac{1}{9}\n\\]\n\nThis doesn't match \\(7/9\\). That means our assumption \\(\\delta=0\\) is wrong.\n\n---\n\n## Step 3 – Include dividend yield \\(\\delta\\)\n\nGeneral characteristic equation for perpetual option:\n\n\\[\n\\frac12 \\sigma^2 h(h-1) + (r - \\delta) h - r = 0\n\\]\n\nMultiply by 2:\n\n\\[\n\\sigma^2 h^2 - \\sigma^2 h + 2(r - \\delta) h - 2r = 0\n\\]\n\\[\n\\sigma^2 h^2 + [2(r - \\delta) - \\sigma^2] h - 2r = 0\n\\]\n\nSum of roots:\n\n\\[\nh_1 + h_2 = -\\frac{2(r - \\delta) - \\sigma^2}{\\sigma^2} \n= \\frac{\\sigma^2 - 2(r - \\delta)}{\\sigma^2}\n\\]\n\n---\n\n## Step 4 – Solve for \\(\\delta\\)\n\nGiven: \\(\\sigma^2 = 0.09\\), \\(r=0.05\\), sum = \\(7/9 \\approx 0.777...\\).\n\nSet:\n\n\\[\n\\frac{0.09 - 2(0.05 - \\delta)}{0.09} = \\frac{7}{9}\n\\]\n\nMultiply both sides by 0.09:\n\n\\[\n0.09 - 2(0.05 - \\delta) = 0.07\n\\]\n\nSo:\n\n\\[\n0.09 - 0.10 + 2\\delta = 0.07\n\\]\n\\[\n-0.01 + 2\\delta = 0.07\n\\]\n\\[\n2\\delta = 0.08\n\\]\n\\[\n\\delta = 0.04\n\\]\n\nSo dividend yield is 4%.\n\n---\n\n## Step 5 – Find \\(h_1\\)\n\nProduct of roots from quadratic: \\(h_1 h_2 = \\frac{-2r}{\\sigma^2} = \\frac{-0.10}{0.09} = -\\frac{10}{9}\\).\n\nWe know sum \\(h_1 + h_2 = 7/9\\), product = \\(-10/9\\).\n\nSo \\(h_1, h_2\\) are roots of:\n\n\\[\nh^2 - \\frac{7}{9}h - \\frac{10}{9} = 0\n\\]\n\nMultiply by 9: \\(9h",
+  "extracted": null,
+  "extract": "no_answer_line",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:468",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "Alright, let's go step-by-step.  \n\n---\n\n**Step 1 – Recall perpetual American option basics**\n\nFor a perpetual American **put** or **call** in the Black-Scholes framework, we have the well-known formulas involving two constants, often denoted \\(h_1\\) and \\(h_2\\) (or sometimes \\(\\gamma_1, \\gamma_2\\)), which are the positive and negative roots of the characteristic equation:\n\n\\[\n\\frac{1}{2} \\sigma^2 h(h-1) + (r - q)h - r = 0\n\\]\nFor a non-dividend paying stock \\(q = 0\\).\n\nThe two roots:  \n\n\\[\nh_1 = \\frac{-(r - q - \\frac{1}{2}\\sigma^2) + \\sqrt{(r - q - \\frac{1}{2}\\sigma^2)^2 + 2\\sigma^2 r}}{\\sigma^2}\n\\]  \n\\[\nh_2 = \\frac{-(r - q - \\frac{1}{2}\\sigma^2) - \\sqrt{(r - q - \\frac{1}{2}\\sigma^2)^2 + 2\\sigma^2 r}}{\\sigma^2}\n\\]\n\nHere \\(h_1>0\\), \\(h_2<0\\) for typical \\(r>0\\).\n\n---\n\n**Step 2 – Check given values**\n\nWe have:\n\n- \\(r = 0.05\\)  \n- \\(\\sigma = 0.30\\)  \n- \\(q=0\\) (assumed)  \n- \\(h_1 + h_2 = 7/9 \\approx 0.777...\\)\n\nFrom quadratic coefficients (sum of roots):\n\nThe characteristic equation is:\n\n\\[\n\\frac{1}{2} \\sigma^2 h^2 + \\left(r - q - \\frac{1}{2}\\sigma^2\\right) h - r = 0\n\\]\n\nSum of roots \\(h_1 + h_2 = -\\frac{b}{a}\\),\n\nwhere \\(a = \\frac{1}{2} \\sigma^2 = 0.5\\times 0.09 = 0.045\\),  \n\\(b = r - q - \\frac12\\sigma^2 = 0.05 - 0 - 0.045 = 0.005\\).\n\nSum of roots \\(= -\\frac{0.005}{0.045} = -\\frac{1}{9} \\approx -0.111...\\)\n\nThis contradicts given \\(7/9\\) unless I’ve made a mistake — maybe \\(h_1, h_2\\) refer to different constants (such as powers for call and put separately, not roots of same quadratic)? But in standard labeling for perpetual American options, \\(h_1\\) and \\(h_2\\) are indeed the two roots.\n\nWait — check: Perhaps the problem uses notation where \\(h_1\\) is for the **call** and \\(h_2\\) for the **put**? In some texts, for a perpetual American call, the positive root is \\(h_1\\), and for a perpetual American put, the negative root is \\(h_2\\), but they come from different equations if \\(q \\neq 0\\)? Actually no, both come from the same quadratic with \\(q\\) maybe different for call/put? No — same equation for both.\n\n---\n\nAlternatively, perhaps they define the roots differently, like using \\(h_1>1\\) for call (with dividends) and \\(h_2<0\\) for put, but the sum given being \\(7/9\\) suggests they might solve from:\n\nFor a **call** (with no dividends), it's never optimal to exercise early, so \\(h_1=1\\) (since \\(q=0\\)) would be one root? Let's check: if \\(q=0\\), the equation becomes \\(\\frac12\\sigma^2 h(h-1) + r h - r =0\\)? Actually no: general is:\n\n\\[\n\\frac12\\sigma^2 h(h-1) + (r-q)h - r=0\n\\]\nIf \\(q=0\\), \\(\\frac12\\sigma^2 h(h-1) + r h - r=0\\)? Wait no — for \\(q=0\\), coefficient of \\(h\\) is \\(r - 0 - \\frac12\\sigma^2\\), so \\(\\frac12\\sigma^2 h^2 + (r - \\frac12\\sigma^2)h - r=0\\).\n\nPlug \\(h=1\\): \\(\\frac12\\sigma^2 + r - \\frac12\\sigma^2 - r = 0\\), so indeed \\(h=1\\) is a root when \\(q=0\\).  \n\nThen the other root would be \\(h_2 = -\\frac{2r}{\\sigma^2} = -\\frac{0.10}{0.09} = -10/9\\).\n\nSum: \\(1 + (-10/9",
+  "extracted": null,
+  "extract": "no_answer_line",
+  "wtok": 0.0
+ }
+]

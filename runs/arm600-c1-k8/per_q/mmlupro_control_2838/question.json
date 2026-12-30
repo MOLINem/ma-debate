@@ -1,0 +1,21 @@
+{
+ "qid": "mmlupro:control:2838",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "A cross between two yellow-haired mice results in an F_1 ratio of: 2 yellow: 1nonyellow: 1 yellow (dies). Diagram a cross to explainthese results. P_1: yellow × yellow Y^ly^L Y^ly^L G_1: (1/2)Y^l, (1/2)y^L (1/2)Y^l, (1/2)y^L F_1: (1/4)Y^lY^l (1/2)Y^ly^L (1/4)y^Ly^L dies yellow nonyellow",
+ "choices": [
+  "The surviving yellow mice can be represented genotypically Y^ly^L and the nonyellow mice can be represented as y^Ly^L.",
+  "The surviving yellow mice can be represented genotypically Y^lY^l and the nonyellow mice can be represented as y^Ly^L.",
+  "The surviving yellow mice can be represented genotypically Y^LY^L and the nonyellow mice can be represented as Y^lY^l.",
+  "The surviving yellow mice can be represented genotypically y^Ly^L and the nonyellow mice can be represented as Y^Ly^L.",
+  "The surviving yellow mice can be represented genotypically Y^Ly^L and the nonyellow mice can be represented as Y^ly^L.",
+  "The surviving yellow mice can be represented genotypically y^Ly^L and the nonyellow mice can be represented as Y^lY^l.",
+  "The surviving yellow mice can be represented genotypically y^Ly^L and the nonyellow mice can be represented as Y^ly^L.",
+  "The surviving yellow mice can be represented genotypically Y^lY^l and the nonyellow mice can be represented as Y^Ly^L.",
+  "The surviving yellow mice can be represented genotypically y^ly^l and the nonyellow mice can be represented as Y^lY^l.",
+  "The surviving yellow mice can be represented genotypically Y^ly^L and the nonyellow mice can be represented as Y^Ly^L."
+ ],
+ "gold": "A",
+ "surface_domain": "biology",
+ "rendered_prompt": "A cross between two yellow-haired mice results in an F_1 ratio of: 2 yellow: 1nonyellow: 1 yellow (dies). Diagram a cross to explainthese results. P_1: yellow × yellow Y^ly^L Y^ly^L G_1: (1/2)Y^l, (1/2)y^L (1/2)Y^l, (1/2)y^L F_1: (1/4)Y^lY^l (1/2)Y^ly^L (1/4)y^Ly^L dies yellow nonyellow\n\n选项：\nA. The surviving yellow mice can be represented genotypically Y^ly^L and the nonyellow mice can be represented as y^Ly^L.\nB. The surviving yellow mice can be represented genotypically Y^lY^l and the nonyellow mice can be represented as y^Ly^L.\nC. The surviving yellow mice can be represented genotypically Y^LY^L and the nonyellow mice can be represented as Y^lY^l.\nD. The surviving yellow mice can be represented genotypically y^Ly^L and the nonyellow mice can be represented as Y^Ly^L.\nE. The surviving yellow mice can be represented genotypically Y^Ly^L and the nonyellow mice can be represented as Y^ly^L.\nF. The surviving yellow mice can be represented genotypically y^Ly^L and the nonyellow mice can be represented as Y^lY^l.\nG. The surviving yellow mice can be represented genotypically y^Ly^L and the nonyellow mice can be represented as Y^ly^L.\nH. The surviving yellow mice can be represented genotypically Y^lY^l and the nonyellow mice can be represented as Y^Ly^L.\nI. The surviving yellow mice can be represented genotypically y^ly^l and the nonyellow mice can be represented as Y^lY^l.\nJ. The surviving yellow mice can be represented genotypically Y^ly^L and the nonyellow mice can be represented as Y^Ly^L.\n\n只回答选项字母，不要输出选项内容。"
+}

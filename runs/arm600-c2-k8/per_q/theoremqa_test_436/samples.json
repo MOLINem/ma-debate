@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "theoremqa:test:436",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：是。将方程改写为 \\(y'=\\frac{2y-3t-y^2/t}{t-y}\\)，分子分母同除以 \\(t\\)，右端只含 \\(y/t\\)，故为齐次（Euler homogeneous）方程。",
+  "extracted": "。将方程改写为 \\(y'=\\frac{2y-3t-y^2/t}{t-y}\\)，分子分母同除以 \\(t\\)，右端只含 \\(y/t\\)，故为齐次（Euler homogeneous）方程。",
+  "extract": "answer_line",
+  "wtok": 289.0
+ },
+ {
+  "qid": "theoremqa:test:436",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：No. 它不是欧拉齐次方程。欧拉齐次方程要求可写成 \\(y'=F(y/t)\\)，但原式解出 \\(y'=\\frac{2y-3t-y^2/t}{t-y}\\)，分子分母并非 \\(t,y\\) 的同次齐次函数（含 \\(y^2/t\\) 项），故不满足该形式。",
+  "extracted": "No. 它不是欧拉齐次方程。欧拉齐次方程要求可写成 \\(y'=F(y/t)\\)，但原式解出 \\(y'=\\frac{2y-3t-y^2/t}{t-y}\\)，分子分母并非 \\(t,y\\) 的同次齐次函数（含 \\(y^2/t\\) 项），故不满足该形式。",
+  "extract": "answer_line",
+  "wtok": 343.0
+ },
+ {
+  "qid": "theoremqa:test:436",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：不是。Euler 齐次方程要求可写成 \\(y'=F(y/t)\\)，即 \\(t\\) 与 \\(y\\) 同次齐次。该方程中 \\(3t\\) 与 \\(y^2/t\\) 次数不一致，无法化为 \\(F(y/t)\\) 形式，故非 Euler 齐次方程。",
+  "extracted": "不是。Euler 齐次方程要求可写成 \\(y'=F(y/t)\\)，即 \\(t\\) 与 \\(y\\) 同次齐次。该方程中 \\(3t\\) 与 \\(y^2/t\\) 次数不一致，无法化为 \\(F(y/t)\\) 形式，故非 Euler 齐次方程。",
+  "extract": "answer_line",
+  "wtok": 319.0
+ },
+ {
+  "qid": "theoremqa:test:436",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：不是。该方程含 \\(y^2/t\\) 项，且 \\(-2y+3t\\) 的系数不随 \\(t\\) 按幂次齐次缩放，不满足 Euler 齐次方程要求的标准形式 \\(t^2y''+\\cdots\\) 或一阶齐次缩放性质 \\(y(t)\\mapsto\\lambda y(t)\\) 下整体不变。",
+  "extracted": "不是。该方程含 \\(y^2/t\\) 项，且 \\(-2y+3t\\) 的系数不随 \\(t\\) 按幂次齐次缩放，不满足 Euler 齐次方程要求的标准形式 \\(t^2y''+\\cdots\\) 或一阶齐次缩放性质 \\(y(t)\\mapsto\\lambda y(t)\\) 下整体不变。",
+  "extract": "answer_line",
+  "wtok": 304.0
+ },
+ {
+  "qid": "theoremqa:test:436",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "No — at least not in the usual sense of \"Euler homogeneous.\"\n\nA first-order ODE is Euler homogeneous if it can be written as\n\n\\[\ny' = F\\!\\left(\\frac{y}{t}\\right),\n\\]\n\ni.e., the right-hand side depends only on the ratio \\(y/t\\) (equivalently, \\(M\\,dt + N\\,dy = 0\\) with \\(M,N\\) homogeneous of the same degree).\n\nRewrite your equation:\n\n\\[\n(t-y)y' = 2y - 3t - \\frac{y^2}{t}\n\\]\n\n\\[\ny' = \\frac{2y - 3t - y^2/t}{t-y}.\n\\]\n\nDivide numerator and denominator by \\(t\\):\n\n\\[\ny' = \\frac{2(y/t) - 3 - (y/t)^2}{1 - (y/t)}.\n\\]\n\nThe right-hand side depends only on \\(y/t\\). So **yes**, it *is* Euler homogeneous (degree 0), and the standard substitution \\(v = y/t\\), \\(y = vt\\), \\(y' = v + t v'\\) will reduce it to a separable equation.\n\nQuick check of the substitution:\n\n\\[\nv + t v' = \\frac{2v - 3 - v^2}{1 - v}\n\\]\n\n\\[\nt v' = \\frac{2v - 3 - v^2 - v(1-v)}{1-v} = \\frac{2v - 3 - v^2 - v + v^2}{1-v} = \\frac{v - 3}{1 - v}.\n\\]\n\nSo\n\n\\[\n\\frac{1-v}{v-3}\\,dv = \\frac{dt}{t},\n\\]\n\nwhich is separable — confirming the equation is Euler homogeneous.\n\nSo: **Yes, it is Euler homogeneous** (the right-hand side is a function of \\(y/t\\) alone).",
+  "extracted": null,
+  "extract": "no_answer_line",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:436",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "No — it is **not** an Euler homogeneous equation.\n\nAn **Euler homogeneous** (Cauchy–Euler) equation is linear and has the form\n\n\\[\na_n t^n y^{(n)} + a_{n-1}t^{n-1}y^{(n-1)}+\\cdots+a_1 t\\,y' + a_0 y = f(t),\n\\]\n\nwith constant coefficients \\(a_k\\). Key features:\n\n- It is **linear** in \\(y\\) and its derivatives.\n- Each derivative term is multiplied by the matching power of \\(t\\).\n\nYour equation is\n\n\\[\n(t-y)y' - 2y + 3t + \\frac{y^2}{t}=0.\n\\]\n\nIt fails on several counts:\n\n1. **Nonlinear term \\((t-y)y'\\)**: the product \\(y\\,y'\\) makes it nonlinear.\n2. **Nonlinear term \\(y^2/t\\)**: quadratic in \\(y\\).\n3. **Not of Cauchy–Euler form**: the coefficients are not constants times powers of \\(t\\) matching the derivative order.\n\nSo it is **neither linear nor Euler homogeneous**.\n\nIf you meant \"homogeneous\" in the sense of **degree-zero homogeneity** (i.e., invariant under \\(t \\to \\lambda t,\\ y \\to \\lambda y\\)), check: substituting \\(t \\to \\lambda t\\), \\(y \\to \\lambda y\\), \\(y' \\to y'\\) (since \\(dy/d(\\lambda t)\\cdot \\lambda = y'\\)):\n\n- \\((t-y)y' \\to \\lambda (t-y)y'\\) — degree 1\n- \\(-2y \\to -2\\lambda y\\) — degree 1\n- \\(3t \\to 3\\lambda t\\) — degree 1\n- \\(y^2/t \\to \\lambda^2 y^2/(\\lambda t) = \\lambda\\, y^2/t\\) — degree 1\n\nEvery term scales by \\(\\lambda\\), so the equation **is homogeneous of degree 1** in that scaling sense, but that is **not** what \"Euler homogeneous equation\" means. Under the standard definition, the answer is **no**.",
+  "extracted": null,
+  "extract": "no_answer_line",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:436",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "No.\n\nAn **Euler homogeneous** (Cauchy–Euler) ODE has the form\n\n\\[\nt^n y^{(n)} + a_{n-1} t^{n-1} y^{(n-1)} + \\cdots + a_0 y = 0,\n\\]\n\ni.e. each term scales uniformly under \\(t \\mapsto \\lambda t\\). Equivalently, it is invariant under the scaling \\(t \\to \\lambda t\\), \\(y \\to y\\) (or more generally \\(y \\to \\lambda^m y\\) for a homogeneous equation).\n\nYour equation\n\n\\[\n(t-y)y' - 2y + 3t + \\frac{y^2}{t} = 0\n\\]\n\nis **not** of that form. Check the scaling \\(t \\to \\lambda t,\\ y \\to \\lambda y\\) (which would be the natural homogeneity for a first-order equation):\n\n- \\((t-y)y' \\to \\lambda(t-y)\\cdot y'\\) (since \\(y'\\) is scale-invariant) — scales like \\(\\lambda^1\\)\n- \\(-2y \\to -2\\lambda y\\) — scales like \\(\\lambda^1\\)\n- \\(3t \\to 3\\lambda t\\) — scales like \\(\\lambda^1\\)\n- \\(y^2/t \\to \\lambda^2 y^2/(\\lambda t) = \\lambda\\, y^2/t\\) — scales like \\(\\lambda^1\\)\n\nSo under \\(t \\to \\lambda t,\\ y \\to \\lambda y\\) every term scales by \\(\\lambda\\). That means the equation **is** homogeneous of degree 1 in the sense of *scale-invariant* first-order ODEs (i.e., it can be written as \\(y' = F(y/t)\\)).\n\nLet's verify: divide by \\(t\\):\n\n\\[\n\\left(1 - \\frac{y}{t}\\right) y' - 2\\frac{y}{t} + 3 + \\left(\\frac{y}{t}\\right)^2 = 0.\n\\]\n\nIndeed, with \\(v = y/t\\), this becomes\n\n\\[\n(1-v)y' = 2v - 3 - v^2,\n\\]\n\nwhich depends only on \\(v = y/t\\). So the equation **is homogeneous in the sense of first-order homogeneous ODEs** (substitution \\(y = vt\\) works).\n\n**Summary:**\n- It is **not** an Euler–Cauchy (Cauchy–Euler) linear equation.\n- It **is** a homogeneous first-order ODE (in the \\(y = vt\\) sense), because it can be written as \\(y' = F(y/t)\\).\n\nSo the answer depends on terminology: **not Euler homogeneous**, but **yes, homogeneous (scale-invariant) first-order**.",
+  "extracted": null,
+  "extract": "no_answer_line",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:436",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "To determine if the given differential equation is an Euler homogeneous equation, let's analyze it.\n\nThe equation is:\n\\[\n(t-y)y' - 2y + 3t + \\frac{y^2}{t} = 0\n\\]\n\nFirst, let's rearrange it into standard form:\n\\[\n(t-y)y' = 2y - 3t - \\frac{y^2}{t}\n\\]\n\\[\ny' = \\frac{2y - 3t - \\frac{y^2}{t}}{t-y}\n\\]\n\nNow, let's check if this is **homogeneous** in the sense of Euler homogeneous equations. A first-order ODE is homogeneous (in the Euler sense) if it can be written as:\n\\[\ny' = F\\left(\\frac{y}{t}\\right)\n\\]\n\nLet's test this by substituting \\(y = vt\\) (or equivalently, checking if the right-hand side depends only on \\(y/t\\)):\n\nThe right-hand side is:\n\\[\n\\frac{2y - 3t - \\frac{y^2}{t}}{t-y}\n\\]\n\nDivide numerator and denominator by \\(t\\):\n\\[\n= \\frac{2\\frac{y}{t} - 3 - \\left(\\frac{y}{t}\\right)^2}{1 - \\frac{y}{t}}\n\\]\n\nLet \\(v = \\frac{y}{t}\\). Then:\n\\[\ny' = \\frac{2v - 3 - v^2}{1 - v}\n\\]\n\nThis depends only on \\(v = y/t\\). Therefore, the equation **is** Euler homogeneous.\n\n**Answer:** Yes, \\((t-y)y' - 2y + 3t + \\frac{y^2}{t} = 0\\) is an Euler homogeneous equation because it can be written in the form \\(y' = F(y/t)\\).",
+  "extracted": "** Yes, \\((t-y)y' - 2y + 3t + \\frac{y^2}{t} = 0\\) is an Euler homogeneous equation because it can be written in the form \\(y' = F(y/t)\\).",
+  "extract": "answer_line",
+  "wtok": 0.0
+ }
+]

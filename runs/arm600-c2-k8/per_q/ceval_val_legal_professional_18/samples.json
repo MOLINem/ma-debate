@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:legal_professional:18",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：C\n该解释将刑法第158、159条的适用范围限定为依法实行注册资本实缴登记制的公司，属于对法条作限制解释；其由全国人大常委会作出，属立法解释，效力等同于法律，非学理解释。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 278.0
+ },
+ {
+  "qid": "ceval:val:legal_professional:18",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：C\n该解释将刑法第158、159条的适用范围限定为“依法实行注册资本实缴登记制的公司”，属于对法条适用范围作缩小限定的限制解释；全国人大常委会的立法解释效力等同于法律，并非学理解释。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 278.0
+ },
+ {
+  "qid": "ceval:val:legal_professional:18",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：C\n该解释将刑法第158、159条的适用范围限定为实行注册资本实缴登记制的公司，属于对法条适用范围作限制解释；全国人大常委会的立法解释与刑法具有同等效力，故A、B、D均错。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 280.0
+ },
+ {
+  "qid": "ceval:val:legal_professional:18",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：C\n\n该解释将刑法第158、159条的适用范围限定于实行注册资本实缴登记制的公司，属对条文适用范围作限制性解释；其由全国人大常委会作出，属立法解释，效力与法律同等，非学理解释。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 280.0
+ },
+ {
+  "qid": "ceval:val:legal_professional:18",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:legal_professional:18",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:legal_professional:18",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:legal_professional:18",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

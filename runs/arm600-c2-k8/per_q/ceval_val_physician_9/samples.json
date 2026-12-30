@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:physician:9",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：C\n前置胎盘附着于子宫下段，该处肌层薄、组织脆弱且收缩力差，血窦不易闭合；同时下段血运丰富，剥离面广，故两者均与产后出血有关。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 224.0
+ },
+ {
+  "qid": "ceval:val:physician:9",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：C\n前置胎盘附着于子宫下段，该处肌层薄、组织脆弱且收缩力差，血窦不易闭合；同时下段血运丰富，胎盘剥离后出血多且难止，故两者均有关。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 228.0
+ },
+ {
+  "qid": "ceval:val:physician:9",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：C\n前置胎盘附着于子宫下段，该处肌层薄、组织脆弱且收缩力差，血窦不易关闭；同时下段血运丰富，剥离后出血多且难以自行止血，两者共同导致产后出血。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 230.0
+ },
+ {
+  "qid": "ceval:val:physician:9",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：C\n前置胎盘附着于子宫下段，该处肌层薄、收缩力差，剥离后血窦不易闭合；且子宫下段血运丰富，故产后出血与两者均有关。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 216.0
+ },
+ {
+  "qid": "ceval:val:physician:9",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:physician:9",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:physician:9",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:physician:9",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

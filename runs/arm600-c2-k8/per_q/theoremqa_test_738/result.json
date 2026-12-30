@@ -1,0 +1,23 @@
+{
+ "qid": "theoremqa:test:738",
+ "arm": "c2",
+ "answer_type": "numeric",
+ "final_answer": "\\(\\displaystyle H'(1)=\\frac1e-\\frac{\\sqrt{\\pi}}{2}\\operatorname{erf}(1)\\)。",
+ "correct": null,
+ "reason": "numeric|pred_symbolic_symbolic_parse_fail",
+ "tie": false,
+ "tie_type": null,
+ "calls_n": 8,
+ "wtok": 7996.0,
+ "budget_k": 8,
+ "B": 3520.0,
+ "rel_gap": 1.271590909090909,
+ "equal_cost_quality": "reference",
+ "first_round_agreement": false,
+ "rounds_n": 2,
+ "over_budget": true,
+ "ref_wtok": 3520.0,
+ "n_samples": 8,
+ "cost_usd_total": 0.0011194400000000002,
+ "ts": "2026-12-28T14:18:48Z"
+}

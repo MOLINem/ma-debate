@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:649",
+ "source": "theoremqa",
+ "answer_type": "numeric",
+ "question": "An ordinary deck of cards containing 26 red cards and 26 black cards is shuffled and dealt out one card at a time without replacement. Let $X_i$ be the color of the $i$th card. Compute $H(X_1,X_2,\\ldots,X_{52})$ in bits.",
+ "choices": null,
+ "gold": "48.8",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "An ordinary deck of cards containing 26 red cards and 26 black cards is shuffled and dealt out one card at a time without replacement. Let $X_i$ be the color of the $i$th card. Compute $H(X_1,X_2,\\ldots,X_{52})$ in bits."
+}

@@ -1,0 +1,52 @@
+{
+ "n_paired": 600,
+ "R0_duplicates_c1": 0,
+ "R0_duplicates_c2": 0,
+ "delta_all_pt": -0.16666666666666669,
+ "R1_loo": {
+  "ceval": -0.4444444444444444,
+  "math500": -1.1111111111111112,
+  "mmlupro": -1.5555555555555556,
+  "theoremqa": 2.4444444444444446
+ },
+ "R1_range": [
+  -1.5555555555555556,
+  2.4444444444444446
+ ],
+ "R1_sign_stable": false,
+ "R2_tie_as_zero_delta_pt": -0.16666666666666669,
+ "R2_tie_rate": 0.15833333333333333,
+ "R3_available_n": 475,
+ "R3_available_delta_pt": 0.0,
+ "R4_exact_n": 600,
+ "R4_exact_delta_pt": -0.16666666666666669,
+ "R5_ci_lo_range": [
+  -2.666666666666667,
+  -2.5
+ ],
+ "R5_ci_hi_range": [
+  2.166666666666667,
+  2.3333333333333335
+ ],
+ "R5_ci_contain_zero_all": true,
+ "R6_perm_p": 1.0,
+ "R6_perm_n": 2000,
+ "R6_obs_abs_delta_pt": 0.16666666666666669,
+ "R7_discordance": 0.095,
+ "R7_mde_pt": 3.525250758842467,
+ "R7_delta_margin_pt": 3.0,
+ "R7_mde_le_margin": false,
+ "R5_verdict_consistent": true,
+ "R6_mcnemar_p": 1.0,
+ "R6_consistent": true,
+ "gate": {
+  "level": "exploratory_only",
+  "reasons": [
+   "R1_sign_unstable"
+  ],
+  "r7_fail": true,
+  "auto_extend_from_rep": false,
+  "extend_cap": 0,
+  "note": "never adjust delta; extend sampling only when R7 fails and TOST is undecidable"
+ }
+}

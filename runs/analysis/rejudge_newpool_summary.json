@@ -1,0 +1,118 @@
+{
+ "in": "runs/probe4b_newpool/results_a.jsonl",
+ "rows_raw": 3381,
+ "rows_unique": 3378,
+ "dup_removed": 3,
+ "text_changed": 277,
+ "full": {
+  "ok": 1504,
+  "n": 3378,
+  "acc_pct": 44.5
+ },
+ "decidable": {
+  "ok": 1504,
+  "n": 3079,
+  "acc_pct": 48.8
+ },
+ "by_type_full": {
+  "choice": [
+   1232,
+   2194,
+   56.2
+  ],
+  "numeric": [
+   92,
+   470,
+   19.6
+  ],
+  "symbolic": [
+   46,
+   396,
+   11.6
+  ],
+  "text": [
+   134,
+   318,
+   42.1
+  ]
+ },
+ "by_type_decidable": {
+  "choice": [
+   1232,
+   2148,
+   57.4
+  ],
+  "numeric": [
+   92,
+   409,
+   22.5
+  ],
+  "symbolic": [
+   46,
+   204,
+   22.5
+  ],
+  "text": [
+   134,
+   318,
+   42.1
+  ]
+ },
+ "by_source_decidable": {
+  "agieval": [
+   128,
+   246,
+   52.0
+  ],
+  "aime": [
+   0,
+   15,
+   0.0
+  ],
+  "bbh": [
+   122,
+   240,
+   50.8
+  ],
+  "cmmlu": [
+   665,
+   895,
+   74.3
+  ],
+  "gpqa": [
+   57,
+   187,
+   30.5
+  ],
+  "gsm8k": [
+   12,
+   42,
+   28.6
+  ],
+  "logiqa-en": [
+   20,
+   37,
+   54.1
+  ],
+  "logiqa-zh": [
+   15,
+   29,
+   51.7
+  ],
+  "math": [
+   101,
+   363,
+   27.8
+  ],
+  "mmlupro": [
+   359,
+   832,
+   43.1
+  ],
+  "olympiadbench": [
+   25,
+   193,
+   13.0
+  ]
+ }
+}

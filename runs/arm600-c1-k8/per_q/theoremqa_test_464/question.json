@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:464",
+ "source": "theoremqa",
+ "answer_type": "symbolic",
+ "question": "V is a vector space over the real field R. It is known that the vector group u_1, u_2, u_3 in V are linearly independent. Finding the rank of vector group ${u_1-\\lambda u_2, u_2-\\lambda u_3, u_3-\\lambda u_1}$ for $\\lambda=\\sqrt{5}$ and $\\lambda=1$ separately. Return the answer as a list.",
+ "choices": null,
+ "gold": "[3, 2]",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "V is a vector space over the real field R. It is known that the vector group u_1, u_2, u_3 in V are linearly independent. Finding the rank of vector group ${u_1-\\lambda u_2, u_2-\\lambda u_3, u_3-\\lambda u_1}$ for $\\lambda=\\sqrt{5}$ and $\\lambda=1$ separately. Return the answer as a list."
+}

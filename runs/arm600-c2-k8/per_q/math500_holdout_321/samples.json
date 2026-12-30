@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "math500:holdout:321",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：10\n\n理由：速度 = 1 千米 / 2.5 小时 = 1000 米 / 9000 秒 = 1/9 米/秒。90 秒内行进距离 = 90 × 1/9 = 10 米。",
+  "extracted": "10",
+  "extract": "answer_line",
+  "wtok": 243.0
+ },
+ {
+  "qid": "math500:holdout:321",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：10  \n理由：速度＝1000米÷(2.5×3600秒)＝1/9米/秒；90秒走90×(1/9)＝10米，所以走廊长10米。",
+  "extracted": "10",
+  "extract": "answer_line",
+  "wtok": 213.0
+ },
+ {
+  "qid": "math500:holdout:321",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：10\n\n速度：1 千米/2.5 小时 = 1000 米/9000 秒 = 1/9 米/秒。90 秒行程为 90×(1/9)=10 米。",
+  "extracted": "10",
+  "extract": "answer_line",
+  "wtok": 225.0
+ },
+ {
+  "qid": "math500:holdout:321",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：10\n\n理由：速度＝1000米÷(2.5×3600秒)＝1/9米/秒；90秒行驶90÷9＝10米。所以走廊长10米。",
+  "extracted": "10",
+  "extract": "answer_line",
+  "wtok": 209.0
+ },
+ {
+  "qid": "math500:holdout:321",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "Let's go step-by-step.\n\n---\n\n**Step 1: Find the robot's speed in km/h.**\n\nThe robot travels 1 kilometer in 2.5 hours.\n\n\\[\n\\text{Speed} = \\frac{1 \\text{ km}}{2.5 \\text{ h}} = 0.4 \\text{ km/h}\n\\]\n\n---\n\n**Step 2: Convert speed to meters per second.**\n\n1 km = 1000 meters  \n1 hour = 3600 seconds\n\n\\[\n0.4 \\text{ km/h} = 0.4 \\times \\frac{1000 \\text{ m}}{3600 \\text{ s}}\n\\]\n\n\\[\n= \\frac{400}{3600} \\text{ m/s} = \\frac{1}{9} \\text{ m/s}\n\\]\n\nSo the speed is \\( \\frac{1}{9} \\) m/s.\n\n---\n\n**Step 3: Find the hallway length.**\n\nTime to travel hallway = 90 seconds.\n\n\\[\n\\text{Distance} = \\text{Speed} \\times \\text{Time} = \\frac{1}{9} \\times 90 = 10 \\text{ meters}\n\\]\n\n---\n\n\\[\n\\boxed{10}\n\\]",
+  "extracted": "10",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:holdout:321",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "Let’s go through it step by step.\n\n**Step 1: Find the robot’s speed in km/h.**  \nIt travels 1 km in 2.5 hours.  \nSpeed = \\( \\frac{1 \\text{ km}}{2.5 \\text{ h}} = 0.4 \\text{ km/h} \\).\n\n**Step 2: Convert speed to meters per second.**  \n0.4 km/h = \\( 0.4 \\times 1000 = 400 \\) m/h.  \nThere are 3600 seconds in an hour, so:  \n\\( 400 \\div 3600 \\approx 0.1111... \\) m/s.  \nOr as a fraction: \\( \\frac{400}{3600} = \\frac{1}{9} \\) m/s.\n\n**Step 3: Distance in 90 seconds.**  \nDistance = speed × time = \\( \\frac{1}{9} \\times 90 = 10 \\) meters.\n\n\\[\n\\boxed{10}\n\\]",
+  "extracted": "10",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:holdout:321",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "Let's go through it step-by-step.\n\n---\n\n**Step 1: Find the robot’s speed in km/h.**  \n\nThe robot travels 1 km in 2.5 hours.\n\nSpeed = \\( \\frac{1 \\text{ km}}{2.5 \\text{ h}} = 0.4 \\text{ km/h} \\).\n\n---\n\n**Step 2: Convert speed to meters per second.**  \n\n0.4 km/h = \\( 0.4 \\times 1000 \\) m/h = 400 m/h.\n\nTo convert m/h to m/s: divide by 3600.\n\n\\( \\frac{400}{3600} = \\frac{1}{9} \\) m/s ≈ 0.111... m/s.\n\n---\n\n**Step 3: Distance traveled in 90 seconds.**\n\nDistance = speed × time = \\( \\frac{1}{9} \\times 90 = 10 \\) meters.\n\n---\n\n\\[\n\\boxed{10}\n\\]",
+  "extracted": "10",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:holdout:321",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "Let's go step-by-step.\n\n---\n\n**Step 1: Find the speed in km/h.**\n\nThe robot travels \\(1\\) km in \\(2.5\\) hours.\n\nSpeed =  \n\\[\n\\frac{1 \\text{ km}}{2.5 \\text{ hours}} = 0.4 \\text{ km/h}\n\\]\n\n---\n\n**Step 2: Convert speed to m/s.**\n\n\\(0.4 \\text{ km/h} = 0.4 \\times \\frac{1000 \\text{ m}}{3600 \\text{ s}}\\)\n\nThat is  \n\\[\n0.4 \\times \\frac{1000}{3600} \n= 0.4 \\times \\frac{5}{18} \n= \\frac{2}{18} \n= \\frac{1}{9} \\text{ m/s}\n\\]\n\nSo the speed is \\( \\frac{1}{9} \\) m/s.\n\n---\n\n**Step 3: Find the hallway length.**\n\nTime = \\(90\\) seconds.\n\nLength = speed × time =  \n\\[\n\\frac{1}{9} \\times 90 = 10 \\text{ meters}\n\\]\n\n---\n\n\\[\n\\boxed{10}\n\\]",
+  "extracted": "10",
+  "extract": "boxed",
+  "wtok": 0.0
+ }
+]

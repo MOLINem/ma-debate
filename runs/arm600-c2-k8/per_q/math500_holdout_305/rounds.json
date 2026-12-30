@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "math500:holdout:305",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "Alright, let's go step-by-step.\n\nWe are given:\n\n\\[\n\\frac{\\sqrt{2x}}{\\sqrt{3x - 1}} = \\frac{3}{2}\n\\]\n\n---\n\n**Step 1: Square both sides**\n\nSquaring eliminates the square roots:\n\n\\[\n\\frac{2x}{3x - 1} = \\frac{9}{4}\n\\]\n\n---\n\n**Step 2: Cross-multiply**\n\n\\[\n4(2x) = 9(3x - 1)\n\\]\n\\[\n8x = 27x - 9\n\\]\n\n---\n\n**Step 3: Solve for \\( x \\)**\n\nBring \\( 27x \\) to the left:\n\n\\[\n8x - 27x = -9\n\\]\n\\[\n-19x = -9\n\\]\n\\[\nx = \\frac{9}{19}\n\\]\n\n---\n\n**Step 4: Check domain restrictions**\n\nWe need \\( 2x \\ge 0 \\) and \\( 3x - 1 > 0 \\) because of the square roots and denominator.\n\nFrom \\( x = \\frac{9}{19} \\):\n\n- \\( 2x > 0 \\) ✅  \n- \\( 3x - 1 = \\frac{27}{19} - 1 = \\frac{8}{19} > 0 \\) ✅\n\nSo the solution is valid.\n\n---\n\n\\[\n\\boxed{\\frac{9}{19}}\n\\]",
+    "stance_label": "\\frac{9}{19}"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "Alright, let's go step-by-step.\n\nWe have:\n\n\\[\n\\frac{\\sqrt{2x}}{\\sqrt{3x-1}} = \\frac{3}{2}\n\\]\n\n---\n\n### Step 1: Cross-multiply\n\n\\[\n2\\sqrt{2x} = 3\\sqrt{3x - 1}\n\\]\n\n---\n\n### Step 2: Square both sides\n\nSquaring gives:\n\n\\[\n(2\\sqrt{2x})^2 = (3\\sqrt{3x - 1})^2\n\\]\n\\[\n4 \\cdot 2x = 9(3x - 1)\n\\]\n\\[\n8x = 27x - 9\n\\]\n\n---\n\n### Step 3: Solve for \\(x\\)\n\n\\[\n8x - 27x = -9\n\\]\n\\[\n-19x = -9\n\\]\n\\[\nx = \\frac{9}{19}\n\\]\n\n---\n\n### Step 4: Check domain and extraneous solutions\n\n- \\(2x \\ge 0 \\implies x \\ge 0\\) ✅ since \\(9/19 > 0\\).\n- \\(3x - 1 > 0 \\implies x > 1/3\\).  \n  \\(9/19 \\approx 0.4737\\) which is indeed greater than \\(1/3 \\approx 0.333\\). ✅\n\nBoth square roots are real and positive, so the solution is valid.\n\n---\n\n\\[\n\\boxed{\\frac{9}{19}}\n\\]",
+    "stance_label": "\\frac{9}{19}"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "Alright, let's go step-by-step.\n\nWe start with:\n\n\\[\n\\frac{\\sqrt{2x}}{\\sqrt{3x-1}} = \\frac{3}{2}\n\\]\n\n---\n\n### Step 1: Square both sides\nSquaring removes the square roots (be careful: we must ensure the expressions inside are non-negative in the end).\n\n\\[\n\\frac{2x}{3x - 1} = \\frac{9}{4}\n\\]\n\n---\n\n### Step 2: Cross-multiply\n\\[\n4 \\cdot 2x = 9(3x - 1)\n\\]\n\\[\n8x = 27x - 9\n\\]\n\n---\n\n### Step 3: Solve for \\(x\\)\n\\[\n8x - 27x = -9\n\\]\n\\[\n-19x = -9\n\\]\n\\[\nx = \\frac{9}{19}\n\\]\n\n---\n\n### Step 4: Check domain\nWe need \\(2x \\ge 0\\) and \\(3x - 1 > 0\\) because we have square roots and a denominator.\n\n- \\(2x \\ge 0 \\Rightarrow x \\ge 0\\) — okay since \\(9/19 > 0\\).\n- \\(3x - 1 > 0 \\Rightarrow x > \\frac13\\).  \n  Check: \\(9/19 \\approx 0.474 > 0.333\\), so okay.\n\nAlso check original equation numeric:\n\n\\[\n\\sqrt{2x} = \\sqrt{\\frac{18}{19}}, \\quad \\sqrt{3x-1} = \\sqrt{\\frac{27}{19} - 1} = \\sqrt{\\frac{8}{19}}\n\\]\nThe ratio is \\(\\sqrt{\\frac{18}{19}} / \\sqrt{\\frac{8}{19}} = \\sqrt{\\frac{18}{8}} = \\sqrt{\\frac{9}{4}} = \\frac{3}{2}\\), correct.\n\n---\n\n\\[\n\\boxed{\\frac{9}{19}}\n\\]",
+    "stance_label": "\\frac{9}{19}"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "Alright, let's go step-by-step.\n\nWe are given:\n\n\\[\n\\frac{\\sqrt{2x}}{\\sqrt{3x - 1}} = \\frac{3}{2}\n\\]\n\n---\n\n**Step 1: Square both sides to eliminate the square roots.**\n\n\\[\n\\frac{2x}{3x - 1} = \\frac{9}{4}\n\\]\n\n---\n\n**Step 2: Cross-multiply.**\n\n\\[\n4 \\cdot 2x = 9 \\cdot (3x - 1)\n\\]\n\\[\n8x = 27x - 9\n\\]\n\n---\n\n**Step 3: Solve for \\(x\\).**\n\n\\[\n8x - 27x = -9\n\\]\n\\[\n-19x = -9\n\\]\n\\[\nx = \\frac{9}{19}\n\\]\n\n---\n\n**Step 4: Check domain restrictions.**\n\nWe need:\n- \\(2x \\ge 0 \\implies x \\ge 0\\)\n- \\(3x - 1 > 0 \\implies x > \\frac{1}{3}\\)\n\n\\(\\frac{9}{19} \\approx 0.4737\\) is greater than \\(\\frac13 \\approx 0.333\\), so it's valid.\n\nAlso, original equation with \\(x = \\frac{9}{19}\\):\n\n\\[\n\\sqrt{2 \\cdot \\frac{9}{19}} = \\sqrt{\\frac{18}{19}}, \\quad \\sqrt{3 \\cdot \\frac{9}{19} - 1} = \\sqrt{\\frac{27}{19} - 1} = \\sqrt{\\frac{8}{19}}\n\\]\nThe ratio: \\(\\frac{\\sqrt{18/19}}{\\sqrt{8/19}} = \\sqrt{\\frac{18}{8}} = \\sqrt{\\frac{9}{4}} = \\frac{3}{2}\\), correct.\n\n---\n\n\\[\n\\boxed{\\frac{9}{19}}\n\\]",
+    "stance_label": "\\frac{9}{19}"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "math500:holdout:305",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：\\(\\frac{9}{19}\\)\n\n理由：两边平方得 \\(\\frac{2x}{3x-1}=\\frac94\\)，交叉相乘：\\(8x=27x-9\\)，故 \\(19x=9\\)，\\(x=\\frac9{19}\\)。检验：\\(3x-1=\\frac8{19}>0\\)，且原式成立。",
+    "stance_label": "\\(\\frac{9}{19}\\)"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：\\(\\frac{9}{19}\\)\n\n两边平方得 \\(\\frac{2x}{3x-1}=\\frac94\\)，交叉相乘：\\(8x=27x-9\\)，故 \\(19x=9\\)，\\(x=\\frac{9}{19}\\)。检验分母 \\(3x-1\\neq0\\)，成立。",
+    "stance_label": "\\(\\frac{9}{19}\\)"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：\\(\\frac{9}{19}\\)\n\n理由：两边平方得 \\(\\frac{2x}{3x-1}=\\frac94\\)，交叉相乘 \\(8x=27x-9\\)，故 \\(19x=9\\)，\\(x=\\frac9{19}\\)。代入检验根号内均正，成立。",
+    "stance_label": "\\(\\frac{9}{19}\\)"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：\\(\\frac{9}{19}\\)\n\n两边平方得 \\(\\frac{2x}{3x-1}=\\frac94\\)，交叉相乘：\\(8x=27x-9\\)，所以 \\(19x=9\\)，\\(x=\\frac9{19}\\)。需 \\(3x-1>0\\)，该值满足，检验成立。",
+    "stance_label": "\\(\\frac{9}{19}\\)"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:computer_network:12",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "下列关于交换技术叙述错误的是____",
+ "choices": [
+  "电路交换在发送与接收方的物理链路上预留带宽",
+  "数据报交换可能出现分组乱序",
+  "数据报交换可能出现分组乱序",
+  "报文交换要求有较大缓存"
+ ],
+ "gold": "B",
+ "surface_domain": "computer_network",
+ "rendered_prompt": "下列关于交换技术叙述错误的是____\n\n选项：\nA. 电路交换在发送与接收方的物理链路上预留带宽\nB. 数据报交换可能出现分组乱序\nC. 数据报交换可能出现分组乱序\nD. 报文交换要求有较大缓存\n\n只回答选项字母，不要输出选项内容。"
+}

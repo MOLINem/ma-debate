@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:10281",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：D\n理由：太阳常数约 1400 W/m²，动量密度 = 强度/c² ≈ 1400/(3×10⁸)² ≈ 1.56×10⁻¹⁴ kg·m⁻¹·s⁻²，即 kg-m/sec/m³，接近 D。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 384.0
+ },
+ {
+  "qid": "mmlupro:control:10281",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：D\n\n太阳光强约1400 W/m²，动量密度=光强/c²≈1400/(9×10^16)≈1.6×10^-14 kg·m/s/m³，与D一致。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 352.0
+ },
+ {
+  "qid": "mmlupro:control:10281",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：D\n\n理由：太阳常数约1400 W/m²，动量密度=能流密度/c²≈1400/(9×10¹⁶)≈1.6×10⁻¹⁴ kg·m/s/m³，故选D。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 360.0
+ },
+ {
+  "qid": "mmlupro:control:10281",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：D\n\n太阳常数约 1360 W/m²，光动量密度 = 能流密度/c ≈ 1360/(3×10⁸) ≈ 4.5×10⁻⁶ Pa·(s/m)，换算为 kg·m⁻¹·s⁻² 除以 c 得动量密度 ≈ 1.5×10⁻¹⁴ kg·m/s/m³，最接近 D。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 432.0
+ },
+ {
+  "qid": "mmlupro:control:10281",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:10281",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:10281",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:10281",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

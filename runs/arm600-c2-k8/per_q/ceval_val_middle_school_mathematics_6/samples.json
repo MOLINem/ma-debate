@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:middle_school_mathematics:6",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：B\nAB=9，AC=3；M为AB中点，AM=4.5，所以MC=AM-AC=4.5-3=1.5=3/2。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 241.0
+ },
+ {
+  "qid": "ceval:val:middle_school_mathematics:6",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：B\nAB=9，AC=3，AM=9/2，所以MC=AM-AC=9/2-3=3/2。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 223.0
+ },
+ {
+  "qid": "ceval:val:middle_school_mathematics:6",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：B\n\nAB=9，AC=9/3=3，AM=9/2=4.5，故MC=AM−AC=4.5−3=1.5=3/2。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 247.0
+ },
+ {
+  "qid": "ceval:val:middle_school_mathematics:6",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：B\n\nAB=9，AC=3，M为AB中点，所以AM=4.5。MC=AM-AC=4.5-3=1.5=\\frac{3}{2}。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 247.0
+ },
+ {
+  "qid": "ceval:val:middle_school_mathematics:6",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:middle_school_mathematics:6",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:middle_school_mathematics:6",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:middle_school_mathematics:6",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

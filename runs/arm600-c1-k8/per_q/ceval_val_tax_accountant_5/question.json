@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:tax_accountant:5",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "下列各项中，属于土地增值税征税范围的是____。",
+ "choices": [
+  "房地产出租",
+  "房地产评估增值",
+  "房地产的代建房行为",
+  "合作建房后，建成后转让的"
+ ],
+ "gold": "D",
+ "surface_domain": "tax_accountant",
+ "rendered_prompt": "下列各项中，属于土地增值税征税范围的是____。\n\n选项：\nA. 房地产出租\nB. 房地产评估增值\nC. 房地产的代建房行为\nD. 合作建房后，建成后转让的\n\n只回答选项字母，不要输出选项内容。"
+}

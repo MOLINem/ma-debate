@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:416",
+ "source": "theoremqa",
+ "answer_type": "numeric",
+ "question": "Suppose a fair coin is tossed 50 times. The bound on the probability that the number of heads will be greater than 35 or less than 15 can be found using Chebyshev's Inequality. What is the upper bound of the probability?",
+ "choices": null,
+ "gold": "0.125",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "Suppose a fair coin is tossed 50 times. The bound on the probability that the number of heads will be greater than 35 or less than 15 can be found using Chebyshev's Inequality. What is the upper bound of the probability?"
+}

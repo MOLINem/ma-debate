@@ -1,0 +1,39 @@
+{
+ "qid": "theoremqa:test:526",
+ "arm": "c2",
+ "k": 2,
+ "tie": true,
+ "tie_type": "T3",
+ "counts": [
+  {
+   "rep": "。",
+   "n": 2,
+   "idxs": [
+    0,
+    3
+   ]
+  },
+  {
+   "rep": "Yes",
+   "n": 2,
+   "idxs": [
+    1,
+    2
+   ]
+  }
+ ],
+ "equiv_merges": [
+  [
+   "Yes",
+   "Yes"
+  ],
+  [
+   "。",
+   "。"
+  ]
+ ],
+ "chosen": "。",
+ "earliest_idx": 0,
+ "gold": "True",
+ "tie_contains_correct": false
+}

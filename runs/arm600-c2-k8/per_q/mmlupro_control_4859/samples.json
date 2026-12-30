@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:4859",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：E\n\n理由：蒙古统治使俄罗斯长期与西欧相对隔绝，错过了文艺复兴等西方发展进程，这是其历史后果之一。",
+  "extracted": "E",
+  "extract": "answer_line",
+  "wtok": 480.0
+ },
+ {
+  "qid": "mmlupro:control:4859",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：A\n\n蒙古统治促使俄罗斯各公国整合，莫斯科逐渐崛起并建立中央集权官僚体制，这是长期后果之一。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 480.0
+ },
+ {
+  "qid": "mmlupro:control:4859",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：E\n理由：蒙古统治使俄罗斯与西欧的相对隔绝加深，错过了文艺复兴等西方发展进程；A虽常被提及，但长期中央集权更多源于莫斯科公国自身崛起。",
+  "extracted": "E",
+  "extract": "answer_line",
+  "wtok": 506.0
+ },
+ {
+  "qid": "mmlupro:control:4859",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：A\n\n蒙古统治促使俄罗斯诸公国整合，莫斯科借为蒙古征税而崛起，逐步形成中央集权官僚体制。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 480.0
+ },
+ {
+  "qid": "mmlupro:control:4859",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:4859",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "E",
+  "extracted": "E",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:4859",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:4859",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

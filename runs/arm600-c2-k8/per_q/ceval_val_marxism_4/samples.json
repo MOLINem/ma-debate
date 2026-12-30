@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:marxism:4",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：A\n列宁指出“物质是标志客观实在的哲学范畴，这种客观实在是人通过感觉感知的，它不依赖于我们的感觉而存在”，正是从物质与意识的关系（何者为第一性）来界定物质范畴。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 225.0
+ },
+ {
+  "qid": "ceval:val:marxism:4",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：A\n列宁在《唯物主义和经验批判主义》中通过物质与意识的关系界定物质范畴，指出物质是不依赖于人的意识并能为人的意识所反映的客观实在。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 201.0
+ },
+ {
+  "qid": "ceval:val:marxism:4",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：A\n列宁指出“物质是标志客观实在的哲学范畴，这种客观实在是人通过感觉感知的，它不依赖于我们的感觉而存在”，正是从物质与意识的关系（谁是第一性）来界定物质范畴。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 223.0
+ },
+ {
+  "qid": "ceval:val:marxism:4",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：A\n\n列宁在《唯物主义和经验批判主义》中从物质与意识的对立关系出发，指出物质是标志客观实在的哲学范畴，它不依赖于人的意识而存在并为意识所反映，故通过物质和意识的关系来界定。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 231.0
+ },
+ {
+  "qid": "ceval:val:marxism:4",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:marxism:4",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:marxism:4",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:marxism:4",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

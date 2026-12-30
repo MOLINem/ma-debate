@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:civil_servant:41",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：A\n\n理由：文段以60年代为界，对比此前偏重工程措施与之后重视非工程措施，核心是防洪理念由单一工程控制转向工程与非工程结合，故选“理念的转变”。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 303.0
+ },
+ {
+  "qid": "ceval:val:civil_servant:41",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：A\n\n理由：文段以“60年代以前”与“60年代以后”对比，说明各国从注重工程措施转向重视非工程措施，核心是防洪理念的转变；B、C、D均属片面或过度推断。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 315.0
+ },
+ {
+  "qid": "ceval:val:civil_servant:41",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：A\n理由：文段以“60年代以前……但60年代以后……”为转折，对比各国从重视工程措施到重视非工程措施的转变，核心是防洪理念变化，A最全面。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 299.0
+ },
+ {
+  "qid": "ceval:val:civil_servant:41",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：A\n理由：文段以60年代为界，对比此前偏重工程措施与之后重视非工程措施，核心是防洪理念的转变；B偏重新途径，C、D均属片面推断。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 303.0
+ },
+ {
+  "qid": "ceval:val:civil_servant:41",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:civil_servant:41",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:civil_servant:41",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:civil_servant:41",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

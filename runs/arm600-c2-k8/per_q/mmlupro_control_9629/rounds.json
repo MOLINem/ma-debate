@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "mmlupro:control:9629",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "H",
+    "stance_label": "H"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "H",
+    "stance_label": "H"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "H",
+    "stance_label": "H"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "H",
+    "stance_label": "H"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "mmlupro:control:9629",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：H\n\n理由：连接前后电路与外界没有电荷交换，电荷守恒；灯泡发光只是电荷在闭合回路中定向移动，净电荷总量不变。",
+    "stance_label": "H"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：H\n\n理由：连接前后电路整体与外界无电荷交换，电流只是使电荷在电路元件间重新分布；电池和灯泡等组成的整个电路净电荷守恒，因此净电荷不变。",
+    "stance_label": "H"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：H\n\n理由：电路连接后形成闭合回路，电荷守恒使电路元件总净电荷不变；电流只是把电荷重新分布，灯泡发光并不消耗或产生净电荷。",
+    "stance_label": "H"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：H\n\n电路整体与外界绝缘，连接前后总电荷守恒；电池只驱动内部电荷重新分布，灯泡发光不改变电路元件的净电荷。",
+    "stance_label": "H"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:computer_architecture:19",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "关于通用寄存器，下列说法正确的是____。",
+ "choices": [
+  "可存放指令的寄存器",
+  "可存放程序状态字的寄存器",
+  "本身具有计数逻辑与移位逻辑的寄存器",
+  "可存放运算结果的寄存器"
+ ],
+ "gold": "D",
+ "surface_domain": "computer_architecture",
+ "rendered_prompt": "关于通用寄存器，下列说法正确的是____。\n\n选项：\nA. 可存放指令的寄存器\nB. 可存放程序状态字的寄存器\nC. 本身具有计数逻辑与移位逻辑的寄存器\nD. 可存放运算结果的寄存器\n\n只回答选项字母，不要输出选项内容。"
+}

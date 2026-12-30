@@ -1,0 +1,42 @@
+{
+ "qid": "math500:calib:60",
+ "arm": "c2",
+ "k": 4,
+ "tie": true,
+ "tie_type": "T4",
+ "counts": [
+  {
+   "rep": "\\((-9,27,-1)\\)",
+   "n": 1,
+   "idxs": [
+    0
+   ]
+  },
+  {
+   "rep": "\\((p,q,r)=(3,-4,1)\\)",
+   "n": 1,
+   "idxs": [
+    1
+   ]
+  },
+  {
+   "rep": "\\((p,q,r)=(3,3,1)\\)",
+   "n": 1,
+   "idxs": [
+    2
+   ]
+  },
+  {
+   "rep": "\\((3,3,-1)\\)",
+   "n": 1,
+   "idxs": [
+    3
+   ]
+  }
+ ],
+ "equiv_merges": [],
+ "chosen": "\\((-9,27,-1)\\)",
+ "earliest_idx": 0,
+ "gold": "(6,31,-1)",
+ "tie_contains_correct": false
+}

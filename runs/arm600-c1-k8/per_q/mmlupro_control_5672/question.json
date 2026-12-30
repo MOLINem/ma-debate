@@ -1,0 +1,21 @@
+{
+ "qid": "mmlupro:control:5672",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "Secretions of Cowper's gland fluid at the tip of the penis are first evident:",
+ "choices": [
+  "during vasocongestion",
+  "prior to the refractory period",
+  "during the resolution phase",
+  "immediately after orgasm",
+  "during the excitement phase",
+  "during the plateau phase",
+  "prior to vasocongestion",
+  "immediately before orgasm",
+  "following orgasm",
+  "following the refractory period"
+ ],
+ "gold": "F",
+ "surface_domain": "other",
+ "rendered_prompt": "Secretions of Cowper's gland fluid at the tip of the penis are first evident:\n\n选项：\nA. during vasocongestion\nB. prior to the refractory period\nC. during the resolution phase\nD. immediately after orgasm\nE. during the excitement phase\nF. during the plateau phase\nG. prior to vasocongestion\nH. immediately before orgasm\nI. following orgasm\nJ. following the refractory period\n\n只回答选项字母，不要输出选项内容。"
+}

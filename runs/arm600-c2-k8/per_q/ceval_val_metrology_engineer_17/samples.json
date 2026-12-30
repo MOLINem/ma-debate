@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:metrology_engineer:17",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：C\n《注册计量师制度暂行规定》明确注册证有效期为5年，有效期内是注册计量师执业的凭证，由本人保管使用。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 208.0
+ },
+ {
+  "qid": "ceval:val:metrology_engineer:17",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：C\n\n理由：《注册计量师制度暂行规定》明确注册证有效期为5年，且在有效期内是注册计量师执业的凭证，由本人保管使用。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 212.0
+ },
+ {
+  "qid": "ceval:val:metrology_engineer:17",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：C\n\n理由：《注册计量师注册管理规定》明确，注册证每一注册有效期为5年；有效期限内是注册计量师执业的凭证，由本人保管和使用。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 214.0
+ },
+ {
+  "qid": "ceval:val:metrology_engineer:17",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：C\n理由：《注册计量师注册管理规定》明确，注册证每一注册有效期为5年；有效期内是注册计量师执业的凭证，由本人保管使用。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 214.0
+ },
+ {
+  "qid": "ceval:val:metrology_engineer:17",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:metrology_engineer:17",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:metrology_engineer:17",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:metrology_engineer:17",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

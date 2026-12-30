@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:mao_zedong_thought:19",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：B\n1945年中共七大确立毛泽东思想为党的指导思想并写入党章。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 295.0
+ },
+ {
+  "qid": "ceval:val:mao_zedong_thought:19",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：B\n1945年中共七大正式确立毛泽东思想为党的指导思想并写入党章。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 289.0
+ },
+ {
+  "qid": "ceval:val:mao_zedong_thought:19",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：B\n1945年中共七大正式将毛泽东思想确立为党的指导思想并写入党章。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 297.0
+ },
+ {
+  "qid": "ceval:val:mao_zedong_thought:19",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：B\n中共七大（1945年）确立毛泽东思想为党的指导思想，并首次写入党章。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 309.0
+ },
+ {
+  "qid": "ceval:val:mao_zedong_thought:19",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:mao_zedong_thought:19",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:mao_zedong_thought:19",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:mao_zedong_thought:19",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

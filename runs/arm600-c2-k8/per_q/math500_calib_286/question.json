@@ -1,0 +1,10 @@
+{
+ "qid": "math500:calib:286",
+ "source": "math500",
+ "answer_type": "symbolic",
+ "question": "Let $T$ be the set of all triples $(a,b,c)$ of positive integers for which there exist triangles with side lengths $a,$ $b,$ $c.$  Compute\n\\[\\sum_{(a,b,c) \\in T} \\frac{2^a}{3^b 5^c}.\\]",
+ "choices": null,
+ "gold": "\\frac{17}{21}",
+ "surface_domain": "intermediate_algebra",
+ "rendered_prompt": "Let $T$ be the set of all triples $(a,b,c)$ of positive integers for which there exist triangles with side lengths $a,$ $b,$ $c.$  Compute\n\\[\\sum_{(a,b,c) \\in T} \\frac{2^a}{3^b 5^c}.\\]"
+}

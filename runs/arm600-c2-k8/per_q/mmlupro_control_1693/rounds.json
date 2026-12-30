@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "mmlupro:control:1693",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "B",
+    "stance_label": "B"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "B",
+    "stance_label": "B"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "B",
+    "stance_label": "B"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "B",
+    "stance_label": "B"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "mmlupro:control:1693",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：B\n\n理由：州法院在判决前仅要求存入“可能赔偿的足额款项”即交付占有，属于预先占用程序；第五修正案征收条款经第十四修正案适用于各州，并不要求征收前实际支付补偿，事后补偿亦可，故B最能支持该命令。",
+    "stance_label": "B"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：B\n\n理由：第五修正案征收条款经第十四修正案适用于各州，只要求“公正补偿”，并不要求征收前先行支付；法院将补偿金提存即可，故该命令合宪。",
+    "stance_label": "B"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：B\n\n理由：第五修正案征收条款经第十四修正案适用于各州，但仅要求最终给予公正补偿，并不要求征收前即支付；法院先行占有并存入法院足以覆盖可能赔偿的款项，符合宪法要求，故B是最佳维持理由。",
+    "stance_label": "B"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：B\n理由：征收权须有公正补偿，但不要求征收前即支付；存入法院足以保障补偿，故州法院命令合宪。",
+    "stance_label": "B"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "mmlupro:control:11945",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "C",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "C",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "C",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "C",
+    "stance_label": "C"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "mmlupro:control:11945",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：C\n\n按 308 球面滚子轴承额定动载荷约 44000 N，将径向 2000 lb、轴向 1400 lb 折算为当量动载荷并考虑外圈旋转系数，L10 约 697 h；96% 可靠度用寿命修正系数约 0.55，得约 384 h，与 C 相符。",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：C\n\n理由：按308球面滚子轴承额定动载荷、当量动载荷（含径向与推力系数）、外圈旋转系数及转速换算寿命，90%可靠度约697小时，96%可靠度按寿命修正系数约384小时，对应C。",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：C\n\n理由：按308球面滚子轴承额定动载荷与当量动载荷计算，外圈旋转取载荷系数，稳态工况下基本额定寿命约697小时；96%可靠度对应寿命折减系数约0.55，得约384小时，与C一致。",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：C\n\n按308球面滚子轴承额定动载荷约 C≈100 kN，计入径向与轴向当量载荷、外圈旋转系数及转速换算，得 L10 约 697 h；96%可靠度按寿命修正系数约 0.55，得约 384 h，对应 C。",
+    "stance_label": "C"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

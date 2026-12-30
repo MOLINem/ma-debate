@@ -1,0 +1,21 @@
+{
+ "qid": "mmlupro:control:5342",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "A practitioner is engaged to express an opinion on management’s assertion that the square footage of a warehouse offered for sale is 150,000 square feet. The practitioner should refer to which of the following sources for professional guidance?",
+ "choices": [
+  "Statements on Standards for Personal Financial Planning Services",
+  "Statements on Standards for Accounting and Review Services",
+  "Statements on Standards for Financial Advisory Services",
+  "Statements on Standards for Forensic Accounting Services",
+  "Statements on Standards for Information Technology Services",
+  "Statements on Standards for Tax Services",
+  "Statements on Standards for Consulting Services",
+  "Statements on Auditing Standards",
+  "Statements on Standards for Business Valuation Services",
+  "Statements on Standards for Attestation Engagements"
+ ],
+ "gold": "J",
+ "surface_domain": "other",
+ "rendered_prompt": "A practitioner is engaged to express an opinion on management’s assertion that the square footage of a warehouse offered for sale is 150,000 square feet. The practitioner should refer to which of the following sources for professional guidance?\n\n选项：\nA. Statements on Standards for Personal Financial Planning Services\nB. Statements on Standards for Accounting and Review Services\nC. Statements on Standards for Financial Advisory Services\nD. Statements on Standards for Forensic Accounting Services\nE. Statements on Standards for Information Technology Services\nF. Statements on Standards for Tax Services\nG. Statements on Standards for Consulting Services\nH. Statements on Auditing Standards\nI. Statements on Standards for Business Valuation Services\nJ. Statements on Standards for Attestation Engagements\n\n只回答选项字母，不要输出选项内容。"
+}

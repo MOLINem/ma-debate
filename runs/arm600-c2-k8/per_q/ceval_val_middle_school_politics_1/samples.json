@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:middle_school_politics:1",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：C\n\n理由：①错误，国有经济才是国民经济的主导力量；③错误，公有制经济是我国社会主义经济制度的基础并占主体地位。②④正确，非公有制经济在税收、就业、经济增长及大众创业万众创新方面作用重要。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 283.0
+ },
+ {
+  "qid": "ceval:val:middle_school_politics:1",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：C\n理由：①错误，国有经济是国民经济的主导力量；③错误，公有制经济是社会主义经济制度的基础并占主体地位。②④正确，非公有制经济有利于增税收、扩就业、促增长，并在大众创业、万众创新中发挥重要作用。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 293.0
+ },
+ {
+  "qid": "ceval:val:middle_school_politics:1",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：C\n\n理由：非公有制经济不是国民经济的主导力量，①错误；公有制经济才是社会主义经济制度的基础并占主体地位，③错误。②④正确说明非公有制经济在税收、就业、经济增长及创新创业方面的作用。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 277.0
+ },
+ {
+  "qid": "ceval:val:middle_school_politics:1",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：C\n理由：①错误，国有经济是国民经济的主导力量；③错误，公有制经济是社会主义经济制度的基础并占主体地位。②④正确，非公有制经济有利于增税收、扩就业、促增长，并在创新创业中发挥重要作用。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 285.0
+ },
+ {
+  "qid": "ceval:val:middle_school_politics:1",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:middle_school_politics:1",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:middle_school_politics:1",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:middle_school_politics:1",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

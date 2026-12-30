@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "mmlupro:control:5342",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "J",
+    "stance_label": "J"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "J",
+    "stance_label": "J"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "J",
+    "stance_label": "J"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "J",
+    "stance_label": "J"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "mmlupro:control:5342",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：J\n\n理由：对管理层关于仓库面积（150,000平方英尺）的认定发表意见，属于鉴证业务，应遵循《鉴证业务准则》（SSAE）。",
+    "stance_label": "J"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：J\n\n理由：对管理层关于仓库面积认定的意见属于鉴证业务，应遵循《鉴证业务准则》（SSAE），而非审计、审阅、咨询或专项服务准则。",
+    "stance_label": "J"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：J\n\n理由：对管理层关于仓库面积（150,000平方英尺）的认定发表意见，属于对非财务信息的鉴证业务，应参照《鉴证业务准则》（SSAE）。",
+    "stance_label": "J"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：J\n该业务是对管理层关于仓库面积认定的鉴证业务，应遵循鉴证业务准则（SSAE），而非审计、审阅、咨询或评估等其他准则。",
+    "stance_label": "J"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

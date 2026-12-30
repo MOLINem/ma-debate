@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "theoremqa:test:452",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：\\(-12\\sqrt{29}\\)\n\n理由：令 \\(x=12\\cos\\theta,\\ y=12\\sin\\theta\\)，则 \\(f=24\\cos\\theta-60\\sin\\theta\\)。其最小值为 \\(-\\sqrt{24^2+60^2}=-\\sqrt{4176}=-12\\sqrt{29}\\)，当方向与 \\((2,-5)\\) 相反时取得。",
+  "extracted": "\\(-12\\sqrt{29}\\)",
+  "extract": "answer_line",
+  "wtok": 273.0
+ },
+ {
+  "qid": "theoremqa:test:452",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：\\(-12\\sqrt{29}\\)\n\n理由：约束为圆半径 \\(12\\)。线性函数在圆上的最小值为 \\(-12\\sqrt{2^2+(-5)^2}=-12\\sqrt{29}\\)，在 \\((x,y)\\) 与 \\((2,-5)\\) 反向时取得。",
+  "extracted": "\\(-12\\sqrt{29}\\)",
+  "extract": "answer_line",
+  "wtok": 241.0
+ },
+ {
+  "qid": "theoremqa:test:452",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：\\(-12\\sqrt{29}\\)\n\n理由：线性函数在圆上的极值在梯度平行处取得。令 \\((2,-5)=\\lambda(2x,2y)\\)，得方向 \\((x,y)\\parallel(2,-5)\\)。取反方向使 \\(2x-5y\\) 最小，即 \\((x,y)=\\frac{12}{\\sqrt{29}}(-2,5)\\)，代入得 \\(f=-12\\sqrt{29}\\)。",
+  "extracted": "\\(-12\\sqrt{29}\\)",
+  "extract": "answer_line",
+  "wtok": 306.0
+ },
+ {
+  "qid": "theoremqa:test:452",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：\\(-12\\sqrt{29}\\)\n\n理由：由柯西不等式，\\((2x-5y)^2\\le(2^2+(-5)^2)(x^2+y^2)=29\\cdot144\\)，故 \\(2x-5y\\ge -12\\sqrt{29}\\)；取 \\((x,y)=\\frac{12}{\\sqrt{29}}(-2,5)\\) 时取等号。",
+  "extracted": "\\(-12\\sqrt{29}\\)",
+  "extract": "answer_line",
+  "wtok": 290.0
+ },
+ {
+  "qid": "theoremqa:test:452",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "Alright, let's go step-by-step.\n\nWe want to minimize:\n\n\\[\nf(x,y) = 2x - 5y\n\\]\nsubject to:\n\\[\nx^2 + y^2 = 144\n\\]\n\n---\n\n### Step 1 – Recognize the constraint\nThe constraint \\( x^2 + y^2 = 144 \\) is a circle of radius \\( 12 \\) centered at the origin. We are minimizing a linear function over a circle.\n\n---\n\n### Step 2 – Use Lagrange multipliers\nLet\n\\[\ng(x,y) = x^2 + y^2 - 144 = 0\n\\]\n\nSet up gradients:\n\\[\n\\nabla f = (2, -5)\n\\]\n\\[\n\\nabla g = (2x, 2y)\n\\]\n\nLagrange equations:\n\\[\n2 = \\lambda (2x) \\quad\\Rightarrow\\quad 1 = \\lambda x\n\\]\n\\[\n-5 = \\lambda (2y) \\quad\\Rightarrow\\quad -\\frac{5}{2} = \\lambda y\n\\]\n\n---\n\n### Step 3 – Solve for \\(x\\) and \\(y\\) in terms of \\(\\lambda\\)\nFrom \\( 1 = \\lambda x \\), we get:\n\\[\nx = \\frac{1}{\\lambda}\n\\]\nFrom \\( -\\frac{5}{2} = \\lambda y \\), we get:\n\\[\ny = -\\frac{5}{2\\lambda}\n\\]\n\n---\n\n### Step 4 – Use constraint\nPlug into \\(x^2 + y^2 = 144\\):\n\\[\n\\frac{1}{\\lambda^2} + \\frac{25}{4\\lambda^2} = 144\n\\]\n\\[\n\\frac{1 + 25/4}{\\lambda^2} = 144\n\\]\n\\[\n\\frac{29/4}{\\lambda^2} = 144\n\\]\n\\[\n\\frac{29}{4\\lambda^2} = 144\n\\]\n\\[\n\\lambda^2 = \\frac{29}{576}\n\\]\n\\[\n\\lambda = \\pm \\frac{\\sqrt{29}}{24}\n\\]\n\n---\n\n### Step 5 – Find \\(x, y\\) for each \\(\\lambda\\)\n\nFor \\(\\lambda = \\frac{\\sqrt{29}}{24}\\):\n\\[\nx = \\frac{24}{\\sqrt{29}}, \\quad y = -\\frac{5}{2} \\cdot \\frac{24}{\\sqrt{29}} = -\\frac{60}{\\sqrt{29}}\n\\]\nCheck: \\(x^2+y^2 = \\frac{576 + 3600}{29} = \\frac{4176}{29} = 144\\), correct.\n\nFor \\(\\lambda = -\\frac{\\sqrt{29}}{24}\\):\n\\[\nx = -\\frac{24}{\\sqrt{29}}, \\quad y = \\frac{60}{\\sqrt{29}}\n\\]\n\n---\n\n### Step 6 – Evaluate \\(f\\)\n\nCase 1:\n\\[\nf = 2 \\cdot \\frac{24}{\\sqrt{29}} - 5 \\cdot \\left(-\\frac{60}{\\sqrt{29}}\\right) = \\frac{48 + 300}{\\sqrt{29}} = \\frac{348}{\\sqrt{29}}\n\\]\n\nCase 2:\n\\[\nf = 2 \\cdot \\left(-\\frac{24}{\\sqrt{29}}\\right) - 5 \\cdot \\frac{60}{\\sqrt{29}} = \\frac{-48 - 300}{\\sqrt{29}} = -\\frac{348}{\\sqrt{29}}\n\\]\n\nThe minimum is the more negative value: \\(-\\frac{348}{\\sqrt{29}}\\).\n\n---\n\n### Step 7 – Simplify\n\\[\n\\frac{348}{\\sqrt{29}} = \\frac{348\\sqrt{29}}{29} = 12\\sqrt{29}\n\\]\nWait: \\(348/29 = 12\\), yes. So:\n\\[\n-\\frac{348}{\\sqrt{29}} = -12\\sqrt{29}\n\\]\n\n---\n\n### Step 8 – Conclusion\nThe minimum value is:\n\\[\n\\boxed{-12\\sqrt{29}}\n\\]",
+  "extracted": "-12\\sqrt{29}",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:452",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "Alright, let's go step-by-step.\n\nWe’re given:\n\n\\[\nf(x, y) = 2x - 5y\n\\]\nwith the constraint:\n\n\\[\nx^2 + y^2 = 144\n\\]\n\n---\n\n**Step 1: Recognize the problem type**\n\nWe want the **minimum** of a linear function subject to a circle constraint. This is suited for Lagrange multipliers or geometric reasoning.\n\n---\n\n**Step 2: Geometric reasoning**\n\nThe function \\(f(x,y) = 2x - 5y\\) is linear, so level curves are straight lines with slope \\(2/5\\)? Let's check:\n\nSet \\(f(x,y) = c\\) → \\(2x - 5y = c\\) → \\(y = \\frac{2}{5}x - \\frac{c}{5}\\).  \nSo the slope of the level lines is \\(2/5\\).\n\nWe’re on the circle \\(x^2 + y^2 = 144\\), radius \\(R = 12\\).\n\nThe minimum value of \\(f\\) will occur where the level line is tangent to the circle.  \nThe gradient of \\(f\\) is \\(\\nabla f = (2, -5)\\), which is perpendicular to the level line.\n\nAt the tangent point, \\(\\nabla f\\) is parallel to \\(\\nabla g\\), where \\(g(x,y) = x^2+y^2\\) and \\(\\nabla g = (2x, 2y)\\).\n\n---\n\n**Step 3: Lagrange multipliers setup**\n\nWe solve:\n\n\\[\n\\nabla f = \\lambda \\nabla g\n\\]\n\\[\n(2, -5) = \\lambda (2x, 2y)\n\\]\n\nFrom the first component:  \n\\(2 = \\lambda (2x) \\) → \\(1 = \\lambda x\\) → \\(x = 1/\\lambda\\).\n\nFrom the second component:  \n\\(-5 = \\lambda (2y)\\) → \\(-5 = 2\\lambda y\\) → \\(y = -\\frac{5}{2\\lambda}\\).\n\n---\n\n**Step 4: Apply the constraint**\n\n\\(x^2 + y^2 = 144\\) gives:\n\n\\[\n\\frac{1}{\\lambda^2} + \\frac{25}{4\\lambda^2} = 144\n\\]\n\\[\n\\frac{1 + 25/4}{\\lambda^2} = 144\n\\]\n\\[\n\\frac{29/4}{\\lambda^2} = 144\n\\]\n\\[\n\\lambda^2 = \\frac{29}{4 \\cdot 144} = \\frac{29}{576}\n\\]\nSo:\n\\[\n\\lambda = \\pm \\frac{\\sqrt{29}}{24}\n\\]\n\n---\n\n**Step 5: Find corresponding \\(x, y\\)**\n\nIf \\(\\lambda = \\frac{\\sqrt{29}}{24}\\):\n\n\\(x = \\frac{1}{\\lambda} = \\frac{24}{\\sqrt{29}}\\)  \n\\(y = -\\frac{5}{2\\lambda} = -\\frac{5}{2} \\cdot \\frac{24}{\\sqrt{29}} = -\\frac{60}{\\sqrt{29}}\\)\n\nIf \\(\\lambda = -\\frac{\\sqrt{29}}{24}\\):\n\n\\(x = -\\frac{24}{\\sqrt{29}}\\)  \n\\(y = \\frac{60}{\\sqrt{29}}\\)\n\n---\n\n**Step 6: Evaluate \\(f\\) at both points**\n\nFirst point:  \n\\(f = 2x - 5y = 2 \\cdot \\frac{24}{\\sqrt{29}} - 5 \\cdot \\left(-\\frac{60}{\\sqrt{29}}\\right) = \\frac{48 + 300}{\\sqrt{29}} = \\frac{348}{\\sqrt{29}}\\).\n\nSecond point:  \n\\(f = 2 \\cdot \\left(-\\frac{24}{\\sqrt{29}}\\right) - 5 \\cdot \\frac{60}{\\sqrt{29}} = \\frac{-48 - 300}{\\sqrt{29}} = -\\frac{348}{\\sqrt{29}}\\).\n\n---\n\n**Step 7: Choose the minimum**\n\nClearly the minimum is \\(-\\frac{348}{\\sqrt{29}}\\).\n\nWe can rationalize:  \n\\(-\\frac{348}{\\sqrt{29}} = -\\frac{348\\sqrt{29}}{29}\\).  \nNote \\(348/29 = 12\\), so \\(-\\frac{348}{\\sqrt{29}} = -12\\sqrt{29}\\).\n\n---\n\n\\[\n\\boxed{-12\\sqrt{29}}\n\\]",
+  "extracted": "-12\\sqrt{29}",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:452",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "Alright, let's go through this step-by-step.\n\nWe want to find the **minimum** of\n\n\\[\nf(x, y) = 2x - 5y\n\\]\nsubject to  \n\\[\nx^2 + y^2 = 144.\n\\]\n\n---\n\n## Step 1 – Recognize the problem type\nWe have a linear function \\(f(x, y)\\) and a circular constraint (radius 12).  \nWe can solve it using **Lagrange multipliers** or by parametrizing the circle.\n\nLet's use **Lagrange multipliers**.\n\n---\n\n## Step 2 – Set up Lagrange equations\nLet\n\\[\n\\mathcal{L} = 2x - 5y + \\lambda (144 - x^2 - y^2).\n\\]\n\nTake partial derivatives and set to zero:\n\n1. \\(\\frac{\\partial \\mathcal{L}}{\\partial x} = 2 - 2\\lambda x = 0 \\)  \n\\(\\Rightarrow \\lambda x = 1\\).  \n\n2. \\(\\frac{\\partial \\mathcal{L}}{\\partial y} = -5 - 2\\lambda y = 0 \\)  \n\\(\\Rightarrow \\lambda y = -\\frac{5}{2}\\).\n\n---\n\n## Step 3 – Relationship between \\(x\\) and \\(y\\)\nFrom the above:\n\n\\[\nx = \\frac{1}{\\lambda}, \\quad y = -\\frac{5}{2\\lambda}.\n\\]\n\nDividing \\(y\\) by \\(x\\):\n\n\\[\n\\frac{y}{x} = \\frac{-5/(2\\lambda)}{1/\\lambda} = -\\frac{5}{2}.\n\\]\n\nSo \\(y = -\\frac{5}{2}x\\).\n\n---\n\n## Step 4 – Apply the constraint\n\\[\nx^2 + y^2 = x^2 + \\left(-\\frac{5}{2}x\\right)^2 = x^2 + \\frac{25}{4}x^2 = \\frac{29}{4}x^2 = 144.\n\\]\n\nSo:\n\n\\[\nx^2 = \\frac{144 \\cdot 4}{29} = \\frac{576}{29}.\n\\]\n\nThus:\n\n\\[\nx = \\pm \\frac{24}{\\sqrt{29}}, \\quad y = \\mp \\frac{60}{\\sqrt{29}}.\n\\]\n\nNote the opposite signs: if \\(x\\) is positive, \\(y\\) is negative, and vice versa.\n\n---\n\n## Step 5 – Evaluate \\(f\\) at both points\nCase 1: \\(x = \\frac{24}{\\sqrt{29}}\\), \\(y = -\\frac{60}{\\sqrt{29}}\\):\n\n\\[\nf = 2\\cdot\\frac{24}{\\sqrt{29}} - 5\\cdot\\left(-\\frac{60}{\\sqrt{29}}\\right)\n= \\frac{48 + 300}{\\sqrt{29}} = \\frac{348}{\\sqrt{29}}.\n\\]\n\nCase 2: \\(x = -\\frac{24}{\\sqrt{29}}\\), \\(y = \\frac{60}{\\sqrt{29}}\\):\n\n\\[\nf = 2\\cdot\\left(-\\frac{24}{\\sqrt{29}}\\right) - 5\\cdot\\frac{60}{\\sqrt{29}}\n= \\frac{-48 - 300}{\\sqrt{29}} = -\\frac{348}{\\sqrt{29}}.\n\\]\n\n---\n\n## Step 6 – Identify the minimum\nClearly \\(-\\frac{348}{\\sqrt{29}}\\) is smaller than \\(\\frac{348}{\\sqrt{29}}\\).\n\nSo the minimum value is:\n\n\\[\n-\\frac{348}{\\sqrt{29}}.\n\\]\n\nWe can rationalize if desired:\n\n\\[\n-\\frac{348}{\\sqrt{29}} = -\\frac{348\\sqrt{29}}{29}.\n\\]\n\n---\n\n**Final answer**:\n\n\\[\n\\boxed{-\\frac{348}{\\sqrt{29}}}\n\\]",
+  "extracted": "-\\frac{348}{\\sqrt{29}}",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:452",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "Alright, let's go step-by-step.\n\nWe have the function:\n\n\\[\nf(x, y) = 2x - 5y\n\\]\n\nwith the constraint:\n\n\\[\nx^2 + y^2 = 144\n\\]\n\n---\n\n### Step 1 – Use Lagrange multipliers\n\nWe want to minimize \\(f(x, y)\\) subject to \\(g(x, y) = x^2 + y^2 - 144 = 0\\).\n\nThe Lagrange equations are:\n\n\\[\n\\nabla f = \\lambda \\nabla g\n\\]\n\nThat is:\n\n\\[\n(2, -5) = \\lambda (2x, 2y)\n\\]\n\nSo:\n\n\\[\n2 = 2\\lambda x \\quad\\Rightarrow\\quad \\lambda x = 1\n\\]\n\\[\n-5 = 2\\lambda y \\quad\\Rightarrow\\quad \\lambda y = -\\frac{5}{2}\n\\]\n\n---\n\n### Step 2 – Solve for \\(x\\), \\(y\\), and \\(\\lambda\\)\n\nFrom \\(\\lambda x = 1\\):\n\\[\nx = \\frac{1}{\\lambda}\n\\]\n\nFrom \\(\\lambda y = -\\frac{5}{2}\\):\n\\[\ny = -\\frac{5}{2\\lambda}\n\\]\n\n---\n\n### Step 3 – Apply the constraint\n\nThe constraint gives:\n\n\\[\nx^2 + y^2 = 144\n\\]\n\\[\n\\left( \\frac{1}{\\lambda} \\right)^2 + \\left( -\\frac{5}{2\\lambda} \\right)^2 = 144\n\\]\n\\[\n\\frac{1}{\\lambda^2} + \\frac{25}{4\\lambda^2} = 144\n\\]\n\\[\n\\frac{1 + \\frac{25}{4}}{\\lambda^2} = 144\n\\]\n\\[\n\\frac{\\frac{4+25}{4}}{\\lambda^2} = 144\n\\]\n\\[\n\\frac{29}{4\\lambda^2} = 144\n\\]\n\\[\n29 = 576 \\lambda^2\n\\]\n\\[\n\\lambda^2 = \\frac{29}{576}\n\\]\n\\[\n\\lambda = \\pm \\frac{\\sqrt{29}}{24}\n\\]\n\n---\n\n### Step 4 – Find the two possible \\((x, y)\\) points\n\nFor \\(\\lambda = \\frac{\\sqrt{29}}{24}\\):\n\n\\[\nx = \\frac{1}{\\lambda} = \\frac{24}{\\sqrt{29}}\n\\]\n\\[\ny = -\\frac{5}{2\\lambda} = -\\frac{5}{2} \\cdot \\frac{24}{\\sqrt{29}} = -\\frac{60}{\\sqrt{29}}\n\\]\n\nCheck:  \n\\[\nx^2 + y^2 = \\frac{576 + 3600}{29} = \\frac{4176}{29} = 144\n\\]\nGood.\n\n---\n\nFor \\(\\lambda = -\\frac{\\sqrt{29}}{24}\\):\n\n\\[\nx = -\\frac{24}{\\sqrt{29}}\n\\]\n\\[\ny = \\frac{60}{\\sqrt{29}}\n\\]\n\nBoth satisfy the constraint.\n\n---\n\n### Step 5 – Evaluate \\(f\\) at both points\n\nFirst point:  \n\\[\nf = 2\\left( \\frac{24}{\\sqrt{29}} \\right) - 5\\left( -\\frac{60}{\\sqrt{29}} \\right)\n= \\frac{48}{\\sqrt{29}} + \\frac{300}{\\sqrt{29}} = \\frac{348}{\\sqrt{29}}\n\\]\n\n---\n\nSecond point:  \n\\[\nf = 2\\left( -\\frac{24}{\\sqrt{29}} \\right) - 5\\left( \\frac{60}{\\sqrt{29}} \\right)\n= -\\frac{48}{\\sqrt{29}} - \\frac{300}{\\sqrt{29}} = -\\frac{348}{\\sqrt{29}}\n\\]\n\n---\n\n### Step 6 – Determine the minimum\n\nSince \\(\\frac{348}{\\sqrt{29}} > 0\\) and \\(-\\frac{348}{\\sqrt{29}} < 0\\), the minimum is:\n\n\\[\n-\\frac{348}{\\sqrt{29}}\n\\]\n\nThis can also be written as:\n\n\\[\n-\\frac{348\\sqrt{29}}{29}\n\\]\n\n---\n\n\\[\n\\boxed{-\\frac{348}{\\sqrt{29}}}\n\\]",
+  "extracted": "-\\frac{348}{\\sqrt{29}}",
+  "extract": "boxed",
+  "wtok": 0.0
+ }
+]

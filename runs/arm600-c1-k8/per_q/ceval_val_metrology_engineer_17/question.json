@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:metrology_engineer:17",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "《注册证》每一注册有效期为____年。在有效期限内是注册计量师的____凭证，由注册计量师本人保管和使用。",
+ "choices": [
+  "5，资质",
+  "3，资质",
+  "5，执业",
+  "3，执业"
+ ],
+ "gold": "C",
+ "surface_domain": "metrology_engineer",
+ "rendered_prompt": "《注册证》每一注册有效期为____年。在有效期限内是注册计量师的____凭证，由注册计量师本人保管和使用。\n\n选项：\nA. 5，资质\nB. 3，资质\nC. 5，执业\nD. 3，执业\n\n只回答选项字母，不要输出选项内容。"
+}

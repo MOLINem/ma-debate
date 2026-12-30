@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:6282",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：E\n理由：一般健康指南建议静态拉伸每个动作保持约10-30秒，重复数次即可，过短无效、过长收益有限。",
+  "extracted": "E",
+  "extract": "answer_line",
+  "wtok": 236.0
+ },
+ {
+  "qid": "mmlupro:control:6282",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：E\n理由：一般静态拉伸建议每个动作保持约10-30秒，重复数次；这是运动指南中常见的“最低有效时长”表述，与多数成员选择一致。",
+  "extracted": "E",
+  "extract": "answer_line",
+  "wtok": 250.0
+ },
+ {
+  "qid": "mmlupro:control:6282",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：E\n\n静态拉伸通常建议每个动作保持约10–30秒，重复数次即可；过短效果有限，过长并无额外明显收益。",
+  "extracted": "E",
+  "extract": "answer_line",
+  "wtok": 234.0
+ },
+ {
+  "qid": "mmlupro:control:6282",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：E\n\n理由：一般建议静态拉伸每个动作保持约10–30秒，重复数次；过短效果有限，过长并非必要。",
+  "extracted": "E",
+  "extract": "answer_line",
+  "wtok": 232.0
+ },
+ {
+  "qid": "mmlupro:control:6282",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "E",
+  "extracted": "E",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:6282",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "E",
+  "extracted": "E",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:6282",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "E",
+  "extracted": "E",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:6282",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "E",
+  "extracted": "E",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

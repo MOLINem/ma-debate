@@ -1,0 +1,42 @@
+{
+ "qid": "math500:holdout:494",
+ "arm": "c2",
+ "k": 4,
+ "tie": true,
+ "tie_type": "T4",
+ "counts": [
+  {
+   "rep": "\\dfrac{3}{2}-\\ln 2",
+   "n": 1,
+   "idxs": [
+    0
+   ]
+  },
+  {
+   "rep": "1/4",
+   "n": 1,
+   "idxs": [
+    1
+   ]
+  },
+  {
+   "rep": "\\(2-\\ln 4\\)（即 \\(2-\\ln 4\\approx 0.6137\\)）。",
+   "n": 1,
+   "idxs": [
+    2
+   ]
+  },
+  {
+   "rep": "\\ln 2",
+   "n": 1,
+   "idxs": [
+    3
+   ]
+  }
+ ],
+ "equiv_merges": [],
+ "chosen": "\\dfrac{3}{2}-\\ln 2",
+ "earliest_idx": 0,
+ "gold": "\\frac{1}{4}",
+ "tie_contains_correct": true
+}

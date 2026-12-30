@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "theoremqa:test:187",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：7.5\n\n理由：因 EB ∥ DC，△ABE ∽ △ACD，故 AB/AC = AE/AD。AB/AC = 3/5。又 AE = AD − ED = AD − 3，代入得 (AD−3)/AD = 3/5，解得 AD = 7.5。",
+  "extracted": "7.5",
+  "extract": "answer_line",
+  "wtok": 283.0
+ },
+ {
+  "qid": "theoremqa:test:187",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：7.5\n\n理由：因 \\(EB\\parallel DC\\)，所以 \\(\\triangle ABE\\sim\\triangle ACD\\)。于是  \n\\[\n\\frac{AB}{AC}=\\frac{AE}{AD}.\n\\]\n设 \\(AD=x\\)，则 \\(AE=x-3\\)。代入得  \n\\[\n\\frac{3}{5}=\\frac{x-3}{x}\\Rightarrow 3x=5x-15\\Rightarrow x=7.5.\n\\]",
+  "extracted": "7.5",
+  "extract": "answer_line",
+  "wtok": 325.0
+ },
+ {
+  "qid": "theoremqa:test:187",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：7.5\n\n因为 EB ∥ DC，所以 △AEB ∽ △ACD。于是 AE/AD = AB/AC = 3/5。设 AD = x，则 AE = ED 已知为 3，且 AE/AD = 3/5，即 3/x = 3/5，得 x = 5？等等需重新核对：ED=3，AE=AD−3，则 (AD−3)/AD=3/5，解得 AD=7.5。",
+  "extracted": "7.5",
+  "extract": "answer_line",
+  "wtok": 355.0
+ },
+ {
+  "qid": "theoremqa:test:187",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：7.5\n\n理由：因 EB ∥ DC，△ABE ∽ △ACD。AB/AC = 3/5，故 AE/AD = 3/5。又 AE = AD − ED = AD − 3，所以 (AD−3)/AD = 3/5，解得 AD = 7.5。",
+  "extracted": "7.5",
+  "extract": "answer_line",
+  "wtok": 283.0
+ },
+ {
+  "qid": "theoremqa:test:187",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "We have triangle \\(ACD\\), with \\(B\\) on side \\(AC\\) and \\(E\\) on side \\(AD\\).  \n\nGiven:\n- \\(AB = 3\\)\n- \\(AC = 5\\)\n- \\(CD = 3.5\\)\n- \\(ED = 3\\)\n- \\(EB \\parallel DC\\)\n\n---\n\n**Step 1 – Interpret the parallel lines**\n\nSince \\(EB \\parallel DC\\), triangles \\(AEB\\) and \\(ADC\\) are similar by the basic proportionality theorem (Thales' theorem in triangle context):  \n- \\(E\\) corresponds to \\(D\\)  \n- \\(B\\) corresponds to \\(C\\)  \n- \\(A\\) corresponds to \\(A\\)\n\nSo \\(\\triangle AEB \\sim \\triangle ADC\\).\n\n---\n\n**Step 2 – Determine scale factor**\n\nFrom similarity:\n\\[\n\\frac{AB}{AC} = \\frac{AE}{AD} = \\frac{EB}{DC}\n\\]\n\nWe know \\(AB = 3\\) and \\(AC = 5\\), so:\n\\[\n\\frac{AB}{AC} = \\frac{3}{5}\n\\]\nThis is the scale factor from \\(\\triangle ADC\\) to \\(\\triangle AEB\\).\n\n---\n\n**Step 3 – Relate AE to AD**\n\nFrom similarity:\n\\[\n\\frac{AE}{AD} = \\frac{3}{5}\n\\]\nSo:\n\\[\nAE = \\frac{3}{5} AD\n\\]\n\n---\n\n**Step 4 – Use \\(ED = 3\\)**\n\nSince \\(E\\) is between \\(A\\) and \\(D\\):\n\\[\nAD = AE + ED\n\\]\nSubstitute \\(AE = \\frac{3}{5}AD\\) and \\(ED = 3\\):\n\\[\nAD = \\frac{3}{5}AD + 3\n\\]\n\n---\n\n**Step 5 – Solve for AD**\n\n\\[\nAD - \\frac{3}{5}AD = 3\n\\]\n\\[\n\\frac{2}{5}AD = 3\n\\]\n\\[\nAD = 3 \\times \\frac{5}{2} = \\frac{15}{2} = 7.5\n\\]\n\n---\n\n\\[\n\\boxed{7.5}\n\\]",
+  "extracted": "7.5",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:187",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "Let’s go through the problem step-by-step.\n\n---\n\nWe have triangle \\( ACD \\):\n\n- \\( B \\) is on side \\( AC \\), with \\( AB = 3 \\) and \\( AC = 5 \\).  \n  Therefore \\( BC = 5 - 3 = 2 \\).\n\n- \\( E \\) is on side \\( AD \\), with \\( ED = 3 \\). We don’t yet know \\( AE \\) or \\( AD \\).\n\n- \\( EB \\parallel DC \\).\n\n- \\( CD = 3.5 \\).\n\n---\n\n**Step 1 – Recognize the similar triangles**\n\nSince \\( EB \\parallel DC \\), and \\( B \\) is on \\( AC \\) while \\( E \\) is on \\( AD \\), triangles \\( ABE \\) and \\( ACD \\) are similar.\n\nThat means:\n\n\\[\n\\frac{AB}{AC} = \\frac{AE}{AD} = \\frac{BE}{CD}.\n\\]\n\n---\n\n**Step 2 – Use the ratio from AB/AC**\n\nWe know:\n\n\\[\n\\frac{AB}{AC} = \\frac{3}{5}.\n\\]\n\nSo the similarity ratio is \\( \\frac{3}{5} \\).\n\nThus:\n\n\\[\n\\frac{AE}{AD} = \\frac{3}{5}.\n\\]\n\n---\n\n**Step 3 – Relate AE, ED, and AD**\n\nWe have \\( ED = 3 \\) and \\( AD = AE + ED \\).\n\nFrom the ratio:\n\n\\[\n\\frac{AE}{AD} = \\frac{3}{5}.\n\\]\n\nLet \\( AE = 3k \\), \\( AD = 5k \\). Then \\( ED = AD - AE = 5k - 3k = 2k \\).\n\nWe know \\( ED = 3 \\), so:\n\n\\[\n2k = 3 \\implies k = 1.5.\n\\]\n\n---\n\n**Step 4 – Find AD**\n\n\\( AD = 5k = 5 \\times 1.5 = 7.5 \\).\n\n---\n\n\\[\n\\boxed{7.5}\n\\]",
+  "extracted": "7.5",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:187",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "Let’s go through the problem step-by-step.\n\n---\n\nWe have triangle \\( ACD \\).\n\n- **B** is on side \\( AC \\), with \\( AB = 3 \\) and \\( AC = 5 \\).  \nSo \\( BC = 5 - 3 = 2 \\).\n\n- **E** is on side \\( AD \\).\n\n- \\( EB \\parallel DC \\).\n\n- \\( CD = 3.5 \\).\n\n- \\( ED = 3 \\).\n\nWe need to find \\( AD \\).\n\n---\n\n**Step 1 – Understanding the parallel lines**\n\nSince \\( EB \\parallel DC \\), triangles \\( ABE \\) and \\( ACD \\) are similar.  \nWait carefully:  \nIn triangle \\( ACD \\), \\( B \\) is on \\( AC \\), \\( E \\) is on \\( AD \\), so segment \\( BE \\) is inside triangle \\( ACD \\), parallel to side \\( DC \\) (which is the base in some orientation), so indeed \\( \\triangle ABE \\) is similar to \\( \\triangle ACD \\).\n\nThe similarity ratio comes from corresponding sides:\n\n\\( \\frac{AB}{AC} = \\frac{AE}{AD} = \\frac{BE}{CD} \\).\n\n---\n\n**Step 2 – Using the known lengths**\n\nFrom \\( AB = 3 \\) and \\( AC = 5 \\),  \nratio \\( \\frac{AB}{AC} = \\frac{3}{5} \\).\n\nSo \\( \\frac{AE}{AD} = \\frac{3}{5} \\) and also \\( \\frac{BE}{CD} = \\frac{3}{5} \\).\n\n---\n\n**Step 3 – Finding AE in terms of AD**\n\nLet \\( AD = x \\).\n\nWe know \\( ED = 3 \\), so \\( AE = x - 3 \\) (since \\( E \\) lies between \\( A \\) and \\( D \\)).\n\nFrom similarity: \\( \\frac{AE}{AD} = \\frac{3}{5} \\)  \nSo  \n\\[\n\\frac{x - 3}{x} = \\frac{3}{5}\n\\]\n\n---\n\n**Step 4 – Solve for \\( x \\)**\n\nCross-multiply:\n\n\\[\n5(x - 3) = 3x\n\\]  \n\\[\n5x - 15 = 3x\n\\]  \n\\[\n2x = 15\n\\]  \n\\[\nx = 7.5\n\\]\n\n---\n\n**Step 5 – Conclusion**\n\nThe length of \\( AD \\) is \\( 7.5 \\).\n\n\\[\n\\boxed{7.5}\n\\]",
+  "extracted": "7.5",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:187",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "Alright, let's go through it step-by-step.\n\nWe have triangle \\(ACD\\), with:\n\n- \\(B\\) on side \\(AC\\),\n- \\(E\\) on side \\(AD\\),\n- \\(EB \\parallel DC\\),\n- \\(AB = 3\\), \\(AC = 5\\), \\(CD = 3.5\\), \\(ED = 3\\).\n\nBecause \\(B\\) is between \\(A\\) and \\(C\\), \\(BC = AC - AB = 5 - 3 = 2\\).\n\n---\n\n### Step 1 – Parallel lines and similar triangles\nSince \\(EB \\parallel DC\\) and they are within triangle \\(ACD\\), triangle \\(AEB\\) is similar to triangle \\(ADC\\).\n\nThe similarity comes from:\n\n- angle at \\(A\\) is common,\n- \\(EB \\parallel DC \\implies\\) corresponding angles equal.\n\nThus:\n\\[\n\\frac{AE}{AD} = \\frac{AB}{AC} = \\frac{EB}{DC}\n\\]\n\n---\n\n### Step 2 – Use the ratios\nWe know:\n\\[\n\\frac{AB}{AC} = \\frac{3}{5}\n\\]\nSo:\n\\[\n\\frac{AE}{AD} = \\frac{3}{5}\n\\]\n\n---\n\n### Step 3 – Express \\(AE\\) using \\(ED\\)\nSince \\(E\\) is on \\(AD\\), \\(AD = AE + ED\\).\n\nWe know \\(ED = 3\\).\n\nLet \\(AE = x\\). Then \\(AD = x+3\\).\n\nFrom ratio \\(\\frac{AE}{AD} = \\frac{3}{5}\\):\n\\[\n\\frac{x}{x+3} = \\frac{3}{5}\n\\]\n\n---\n\n### Step 4 – Solve\nCross-multiply:\n\\[\n5x = 3(x+3)\n\\]\n\\[\n5x = 3x + 9\n\\]\n\\[\n2x = 9\n\\]\n\\[\nx = 4.5\n\\]\n\n---\n\n### Step 5 – Find \\(AD\\)\n\\[\nAD = x + 3 = 4.5 + 3 = 7.5\n\\]\n\n---\n\n\\[\n\\boxed{7.5}\n\\]",
+  "extracted": "7.5",
+  "extract": "boxed",
+  "wtok": 0.0
+ }
+]

@@ -1,0 +1,10 @@
+{
+ "qid": "math500:calib:36",
+ "source": "math500",
+ "answer_type": "symbolic",
+ "question": "Find the roots of $(x - 3)^3 + (x -7)^3 = (2x - 10)^3.$",
+ "choices": null,
+ "gold": "3, 5, 7",
+ "surface_domain": "intermediate_algebra",
+ "rendered_prompt": "Find the roots of $(x - 3)^3 + (x -7)^3 = (2x - 10)^3.$"
+}

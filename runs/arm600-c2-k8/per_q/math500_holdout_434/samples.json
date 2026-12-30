@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "math500:holdout:434",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：32\n\n理由：等腰直角三角形中，斜边上的高等于斜边的一半。设高为 \\(4\\sqrt2\\)，则斜边为 \\(8\\sqrt2\\)。面积为 \\(\\frac12 \\times 8\\sqrt2 \\times 4\\sqrt2=32\\)。",
+  "extracted": "32",
+  "extract": "answer_line",
+  "wtok": 215.0
+ },
+ {
+  "qid": "math500:holdout:434",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：32\n\n理由：等腰直角三角形斜边上的高也是中线，设斜边为 \\(c\\)，则高为 \\(c/2=4\\sqrt2\\)，故 \\(c=8\\sqrt2\\)。两直角边为 \\(c/\\sqrt2=8\\)，面积为 \\(\\tfrac12\\cdot 8\\cdot 8=32\\)。",
+  "extracted": "32",
+  "extract": "answer_line",
+  "wtok": 243.0
+ },
+ {
+  "qid": "math500:holdout:434",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：32\n\n等腰直角三角形的斜边中线（即斜边上的高）等于斜边的一半，故斜边 $=8\\sqrt2$。面积 $=\\frac12\\cdot(8\\sqrt2)\\cdot(4\\sqrt2)=32$。",
+  "extracted": "32",
+  "extract": "answer_line",
+  "wtok": 203.0
+ },
+ {
+  "qid": "math500:holdout:434",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：32\n\n理由：等腰直角三角形的斜边上的高也是中线，设斜边为 \\(c\\)，则高 \\(h=c/2=4\\sqrt2\\)，故 \\(c=8\\sqrt2\\)。面积 \\(=\\frac12 c h=\\frac12\\cdot8\\sqrt2\\cdot4\\sqrt2=32\\)。",
+  "extracted": "32",
+  "extract": "answer_line",
+  "wtok": 235.0
+ },
+ {
+  "qid": "math500:holdout:434",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "We have an isosceles right triangle. Let's go step-by-step.\n\n---\n\n**Step 1: Understanding the triangle**\n\nIn an isosceles right triangle, the two legs are equal, and the angles are \\(45^\\circ, 45^\\circ, 90^\\circ\\).\n\nLet the legs have length \\(x\\). Then the hypotenuse has length \\(x\\sqrt{2}\\).\n\n---\n\n**Step 2: Altitude to the hypotenuse**\n\nThe altitude to the hypotenuse in a right triangle can be found using the area formula:\n\n- Area using legs:  \n\\[\n\\text{Area} = \\frac12 x^2\n\\]\n- Area using hypotenuse as base and altitude \\(h\\):  \n\\[\n\\text{Area} = \\frac12 (x\\sqrt{2}) \\cdot h\n\\]\n\nGiven \\(h = 4\\sqrt{2}\\), we have:\n\\[\n\\frac12 x^2 = \\frac12 (x\\sqrt{2}) (4\\sqrt{2})\n\\]\n\n---\n\n**Step 3: Simplify the equation**\n\nThe right side:\n\\[\n\\frac12 (x\\sqrt{2})(4\\sqrt{2}) = \\frac12 (x \\cdot 4 \\cdot 2) = \\frac12 (8x) = 4x\n\\]\n\nSo:\n\\[\n\\frac12 x^2 = 4x\n\\]\n\nMultiply both sides by 2:\n\\[\nx^2 = 8x\n\\]\n\n---\n\n**Step 4: Solve for \\(x\\)**\n\n\\[\nx^2 - 8x = 0\n\\]\n\\[\nx(x - 8) = 0\n\\]\nSince \\(x > 0\\), we have \\(x = 8\\).\n\n---\n\n**Step 5: Find the area**\n\n\\[\n\\text{Area} = \\frac12 x^2 = \\frac12 (64) = 32\n\\]\n\n---\n\n\\[\n\\boxed{32}\n\\]",
+  "extracted": "32",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:holdout:434",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "Alright, let's go step-by-step.\n\n---\n\nWe have an **isosceles right triangle**. That means the two legs are equal, and the angles are \\(45^\\circ, 45^\\circ, 90^\\circ\\).\n\nLet the legs be of length \\(x\\). The hypotenuse will be \\(x\\sqrt{2}\\).\n\n---\n\n**Step 1 – Understanding the altitude to the hypotenuse**\n\nIn an isosceles right triangle, the altitude drawn from the right angle to the hypotenuse is also the median and the angle bisector.\n\nThe altitude divides the triangle into two smaller congruent right triangles.\n\nThe length of this altitude can be expressed in terms of the legs.\n\nThe area can be computed in two ways:\n\n1. Using legs:  \n\\[\n\\text{Area} = \\frac12 x^2\n\\]\n\n2. Using hypotenuse as base and altitude \\(h\\) to hypotenuse:  \n\\[\n\\text{Area} = \\frac12 \\cdot (x\\sqrt{2}) \\cdot h\n\\]\nwhere \\(h\\) is the altitude to the hypotenuse.\n\n---\n\n**Step 2 – Equating the two area expressions**\n\n\\[\n\\frac12 x^2 = \\frac12 (x\\sqrt{2}) h\n\\]\n\nCancel \\(\\frac12\\) and \\(x\\) (assuming \\(x > 0\\)):\n\n\\[\nx = \\sqrt{2} \\, h\n\\]\n\n---\n\n**Step 3 – Use given altitude**\n\nWe are told \\(h = 4\\sqrt{2}\\).\n\nSo:\n\n\\[\nx = \\sqrt{2} \\cdot (4\\sqrt{2}) = 4 \\cdot 2 = 8\n\\]\n\n---\n\n**Step 4 – Find the area**\n\nArea = \\(\\frac12 x^2 = \\frac12 \\cdot 64 = 32\\).\n\n---\n\n\\[\n\\boxed{32}\n\\]",
+  "extracted": "32",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:holdout:434",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "Alright, let's go step-by-step.\n\n---\n\nWe have an **isosceles right triangle**.  \nLet's first recall: in an isosceles right triangle, the two legs are equal, and the hypotenuse is the side opposite the right angle.\n\n---\n\n**Step 1 – Recall properties**\n\nFor an isosceles right triangle,  \nif the legs have length \\(a\\), the hypotenuse has length \\(a\\sqrt{2}\\).\n\n---\n\n**Step 2 – Altitude to the hypotenuse**\n\nThe altitude to the hypotenuse in an isosceles right triangle is drawn from the right angle to the midpoint of the hypotenuse.\n\nIn fact, in any right triangle, the altitude to the hypotenuse \\(h\\) satisfies:\n\n\\[\nh = \\frac{a b}{c}\n\\]\n\nwhere \\(a\\) and \\(b\\) are the legs and \\(c\\) is the hypotenuse.\n\nHere \\(a = b\\), so:\n\n\\[\nh = \\frac{a^2}{a\\sqrt{2}} = \\frac{a}{\\sqrt{2}}\n\\]\n\n---\n\n**Step 3 – Use given altitude**\n\nGiven: \\(h = 4\\sqrt{2}\\).\n\nThus:\n\n\\[\n\\frac{a}{\\sqrt{2}} = 4\\sqrt{2}\n\\]\n\nMultiply both sides by \\(\\sqrt{2}\\):\n\n\\[\na = 4 \\cdot 2 = 8\n\\]\n\n---\n\n**Step 4 – Area**\n\nArea of a right triangle = \\(\\frac12 \\times\\) (legs product) = \\(\\frac12 a^2\\).\n\nHere \\(a = 8\\):\n\n\\[\n\\text{Area} = \\frac12 \\times 64 = 32\n\\]\n\n---\n\n**Step 5 – Final answer**\n\n\\[\n\\boxed{32}\n\\]",
+  "extracted": "32",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:holdout:434",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "Let's go step-by-step.\n\n---\n\nWe have an **isosceles right triangle**.\n\nIn an isosceles right triangle, the two legs are equal, and the hypotenuse is the side opposite the right angle.\n\nLet the legs be of length \\( a \\).\n\nThe hypotenuse will then have length:\n\\[\na\\sqrt{2}.\n\\]\n\n---\n\n### Step 1 – Altitude to the hypotenuse\nIn an isosceles right triangle, the altitude to the hypotenuse is also the median to the hypotenuse, and it also bisects the right angle.\n\nLength of altitude to hypotenuse \\( h \\) in an isosceles right triangle:\n\nThe area can be computed two ways:\n\n1. Using legs as base and height:\n\\[\n\\text{Area} = \\frac{1}{2} a^2.\n\\]\n\n2. Using hypotenuse as base and the altitude \\( h \\) as height:\n\\[\n\\text{Area} = \\frac{1}{2} \\times (\\text{hypotenuse}) \\times h.\n\\]\nHypotenuse \\( = a\\sqrt{2} \\), so:\n\\[\n\\text{Area} = \\frac{1}{2} (a\\sqrt{2}) h.\n\\]\n\nEquating the two:\n\\[\n\\frac{1}{2} a^2 = \\frac{1}{2} (a\\sqrt{2}) h.\n\\]\nMultiply both sides by 2:\n\\[\na^2 = a\\sqrt{2} \\cdot h.\n\\]\nIf \\(a \\neq 0\\), divide both sides by \\(a\\):\n\\[\na = \\sqrt{2} \\cdot h.\n\\]\n\n---\n\n### Step 2 – Use given \\(h\\)\nWe know \\(h = 4\\sqrt{2}\\).\n\nThen:\n\\[\na = \\sqrt{2} \\cdot 4\\sqrt{2} = 4 \\cdot 2 = 8.\n\\]\n\n---\n\n### Step 3 – Area\nArea \\(= \\frac{1}{2} a^2 = \\frac{1}{2} (8^2) = \\frac{1}{2} (64) = 32\\).\n\n---\n\n\\[\n\\boxed{32}\n\\]",
+  "extracted": "32",
+  "extract": "boxed",
+  "wtok": 0.0
+ }
+]

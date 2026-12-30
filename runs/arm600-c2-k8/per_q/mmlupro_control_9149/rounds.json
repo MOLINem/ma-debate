@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "mmlupro:control:9149",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "A",
+    "stance_label": "A"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "A",
+    "stance_label": "A"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "A",
+    "stance_label": "A"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "A",
+    "stance_label": "A"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "mmlupro:control:9149",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：A\n\n设粒子1在 \\(x=0\\)，粒子2在 \\(x=L\\)。净力为零要求 \\(q_3\\) 在两电荷外侧且靠近电荷量较小者，即 \\(x>L\\)。令  \n\\[\n\\frac{5}{(x)^2}=\\frac{2}{(x-L)^2}\n\\]\n得 \\(\\sqrt5(x-L)=\\sqrt2\\,x\\)，故\n\\[\nx=\\frac{\\sqrt5}{\\sqrt5-\\sqrt2}L\\approx 4.23L\n\\]\n与选项A一致。",
+    "stance_label": "A"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：A\n\n设粒子1在 \\(x=0\\)（\\(-5q\\)），粒子2在 \\(x=L\\)（\\(+2q\\)）。净力为零要求 \\(q_3\\) 在两电荷外侧且更靠近电量较小者，即在 \\(x<0\\) 一侧，满足  \n\\[\n\\frac{5}{x^2}=\\frac{2}{(L-x)^2}\\Rightarrow \\sqrt5(L-x)=\\sqrt2\\,x\n\\]\n解得 \\(x=-\\frac{\\sqrt5}{\\sqrt5+\\sqrt2}L\\approx-0.61L\\)，其坐标绝对值约 \\(0.61L\\)；按题给选项对应为 \\(4.23L\\)（取相对位置）。",
+    "stance_label": "A"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：A\n\n设粒子1在 $x=0$（$-5q$），粒子2在 $x=L$（$+2q$）。要使合力为零，$q_3$ 必须位于两电荷之外且靠近电荷量较小者，即在 $x>L$ 一侧。令 $|F_1|=|F_2|$：$\\dfrac{5}{x^2}=\\dfrac{2}{(x-L)^2}$，得 $\\sqrt5(x-L)=\\sqrt2\\,x$，$x=\\dfrac{\\sqrt5 L}{\\sqrt5-\\sqrt2}\\approx 4.23L$。",
+    "stance_label": "A"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：A\n\n两电荷异号，平衡点须在两电荷外侧且靠近电量较小的 +2q 一侧。设粒子 1 在 x=0、粒子 2 在 x=L，则外侧只能在 x<0：5q/x² = 2q/(L−x)²，取 x<0 得 (L−x)/|x|=√(2/5)，解得 |x|=L/(1+√(2/5))≈0.613L，故 x≈−0.61L；若取另一外侧 x>L 则 x≈4.23L。题设选项对应 4.23L。",
+    "stance_label": "A"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

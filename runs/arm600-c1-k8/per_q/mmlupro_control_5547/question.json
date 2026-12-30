@@ -1,0 +1,21 @@
+{
+ "qid": "mmlupro:control:5547",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "Who wrote the lyrics of the Frank Sinatra anthem 'My Way'?",
+ "choices": [
+  "Frank Sinatra",
+  "Johnny Cash",
+  "Leonard Cohen",
+  "Carole King",
+  "Bob Dylan",
+  "Kris Krist offerson",
+  "Paul Anka",
+  "Elton John",
+  "Tom Waits",
+  "Neil Diamond"
+ ],
+ "gold": "G",
+ "surface_domain": "other",
+ "rendered_prompt": "Who wrote the lyrics of the Frank Sinatra anthem 'My Way'?\n\n选项：\nA. Frank Sinatra\nB. Johnny Cash\nC. Leonard Cohen\nD. Carole King\nE. Bob Dylan\nF. Kris Krist offerson\nG. Paul Anka\nH. Elton John\nI. Tom Waits\nJ. Neil Diamond\n\n只回答选项字母，不要输出选项内容。"
+}

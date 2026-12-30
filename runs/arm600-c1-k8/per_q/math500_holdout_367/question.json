@@ -1,0 +1,10 @@
+{
+ "qid": "math500:holdout:367",
+ "source": "math500",
+ "answer_type": "numeric",
+ "question": "Suppose that $f$ is a function and $f^{-1}$ is the inverse of $f$.  If $f(1)=2$, $f(2) = 6$, and $f(3)=5$, then what is $f^{-1}(f^{-1}(6))$?",
+ "choices": null,
+ "gold": "1",
+ "surface_domain": "algebra",
+ "rendered_prompt": "Suppose that $f$ is a function and $f^{-1}$ is the inverse of $f$.  If $f(1)=2$, $f(2) = 6$, and $f(3)=5$, then what is $f^{-1}(f^{-1}(6))$?"
+}

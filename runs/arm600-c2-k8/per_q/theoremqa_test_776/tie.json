@@ -1,0 +1,42 @@
+{
+ "qid": "theoremqa:test:776",
+ "arm": "c2",
+ "k": 4,
+ "tie": true,
+ "tie_type": "T4",
+ "counts": [
+  {
+   "rep": "约 \\(4.4\\times10^{-8}\\)（约 \\(4\\times10^{-8}\\)）。",
+   "n": 1,
+   "idxs": [
+    0
+   ]
+  },
+  {
+   "rep": "\\(T \\approx 4.0\\times 10^{-8}\\)（约 \\(4\\times10^{-8}\\)）",
+   "n": 1,
+   "idxs": [
+    1
+   ]
+  },
+  {
+   "rep": "\\(T\\approx 4.4\\times10^{-8}\\)（约 \\(4\\times10^{-8}\\)）。",
+   "n": 1,
+   "idxs": [
+    2
+   ]
+  },
+  {
+   "rep": "\\(T\\approx 4\\times10^{-8}\\)（约 \\(3.9\\times10^{-8}\\)）。",
+   "n": 1,
+   "idxs": [
+    3
+   ]
+  }
+ ],
+ "equiv_merges": [],
+ "chosen": "约 \\(4.4\\times10^{-8}\\)（约 \\(4\\times10^{-8}\\)）。",
+ "earliest_idx": 0,
+ "gold": "4.1e-08",
+ "tie_contains_correct": false
+}

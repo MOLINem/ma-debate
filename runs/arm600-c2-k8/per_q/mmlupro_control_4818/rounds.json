@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "mmlupro:control:4818",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "C",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "C",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "C",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "C",
+    "stance_label": "C"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "mmlupro:control:4818",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：C\n理由： parietal与mobiliary艺术（洞穴壁画与便携艺术品）直接体现象征思维、抽象表达与审美，是旧石器晚期人类智力进步最有力的标志；其余多为技术或生计变化。",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：C\n\n理由：旧石器时代晚期最直接体现人类智力飞跃的是洞穴壁画与便携式艺术品，反映抽象思维、象征表达和审美能力的发展。",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：C\n理由：旧石器时代晚期出现洞穴壁画与可移动艺术（如雕刻、骨角器装饰），被视为象征思维和抽象认知能力显著发展的最强证据；其他选项多为更晚或更早的现象。",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：C\n理由：旧石器时代晚期的壁画与便携艺术（parietal and mobiliary art）体现了象征思维、抽象表达与审美能力，是智识进步最直接的标志；其余多属更晚或技术/生计层面。",
+    "stance_label": "C"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

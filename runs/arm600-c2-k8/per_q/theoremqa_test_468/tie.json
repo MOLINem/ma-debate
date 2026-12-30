@@ -1,0 +1,42 @@
+{
+ "qid": "theoremqa:test:468",
+ "arm": "c2",
+ "k": 4,
+ "tie": true,
+ "tie_type": "T4",
+ "counts": [
+  {
+   "rep": "\\(h_1=\\dfrac{2}{9}\\)。",
+   "n": 1,
+   "idxs": [
+    0
+   ]
+  },
+  {
+   "rep": "\\(h_1=\\dfrac{1}{2}-\\dfrac{\\ln(1+r)}{\\sigma\\sqrt{2}}\\) 型关系代入得约 \\(0.352\\)（即 \\(h_1\\approx0.35\\)）。",
+   "n": 1,
+   "idxs": [
+    1
+   ]
+  },
+  {
+   "rep": "\\(h_1=\\dfrac{5}{9}\\)。",
+   "n": 1,
+   "idxs": [
+    2
+   ]
+  },
+  {
+   "rep": "h_1=\\dfrac{5}{18}",
+   "n": 1,
+   "idxs": [
+    3
+   ]
+  }
+ ],
+ "equiv_merges": [],
+ "chosen": "\\(h_1=\\dfrac{2}{9}\\)。",
+ "earliest_idx": 0,
+ "gold": "1.51",
+ "tie_contains_correct": false
+}

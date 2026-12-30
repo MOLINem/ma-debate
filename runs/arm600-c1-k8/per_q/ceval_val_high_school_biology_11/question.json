@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:high_school_biology:11",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "下列有关细胞与细胞结构的叙述正确的是____",
+ "choices": [
+  "细胞核是细胞的控制中心,能控制细胞遗传和代谢",
+  "能分解衰老、损伤细胞器的酶是在溶酶体中合成的",
+  "核仁与tRNA的合成有关",
+  "可用高倍显微镜观察内质网和高尔基体"
+ ],
+ "gold": "A",
+ "surface_domain": "high_school_biology",
+ "rendered_prompt": "下列有关细胞与细胞结构的叙述正确的是____\n\n选项：\nA. 细胞核是细胞的控制中心,能控制细胞遗传和代谢\nB. 能分解衰老、损伤细胞器的酶是在溶酶体中合成的\nC. 核仁与tRNA的合成有关\nD. 可用高倍显微镜观察内质网和高尔基体\n\n只回答选项字母，不要输出选项内容。"
+}

@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "mmlupro:control:11016",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "J",
+    "stance_label": "J"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "J",
+    "stance_label": "J"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "J",
+    "stance_label": "J"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "J",
+    "stance_label": "J"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "mmlupro:control:11016",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：J\n\n亚里士多德认为本质或形式不能脱离个体而存在；若某物种所有成员都被毁灭，其本质或形式也随之毁灭。",
+    "stance_label": "J"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：J\n\n亚里士多德认为本质（形式）不能脱离个体而存在；若物种所有成员被毁灭，其本质或形式也随之毁灭。",
+    "stance_label": "J"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：J\n\n亚里士多德认为本质不能脱离个体存在；若物种所有成员毁灭，其本质或形式也随之毁灭。",
+    "stance_label": "J"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：J\n亚里士多德认为本质/形式不能脱离个体而存在；物种成员全灭，则其形式也随个体一同消亡，故为J。",
+    "stance_label": "J"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

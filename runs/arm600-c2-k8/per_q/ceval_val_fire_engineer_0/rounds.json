@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "ceval:val:fire_engineer:0",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "A",
+    "stance_label": "A"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "A",
+    "stance_label": "A"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "A",
+    "stance_label": "A"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "A",
+    "stance_label": "A"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "ceval:val:fire_engineer:0",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：A\n理由：通讯故障排除应先检查线路、通讯板及探测器/模块等设备。A中“更换设备，使设备供电正常，关闭报警控制器”并非通讯故障的规范排除方法，且关闭控制器与排查通讯故障无直接对应关系，叙述有误。",
+    "stance_label": "A"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：A\n理由：通讯故障排除应先检查线路、通讯板及设备，不应“关闭报警控制器”；A中“更换设备，使设备供电正常，关闭报警控制器”表述错误。",
+    "stance_label": "A"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：A\n理由：A中“关闭报警控制器”并非排除通讯故障的正确做法；通讯故障应检查线路、通讯板及探测器或模块等设备，A的表述有误。",
+    "stance_label": "A"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：A\n理由：故障排除应先保证供电正常并检查通讯线路、通讯板及设备，而不是更换设备后关闭报警控制器，该做法不符合排除方法。",
+    "stance_label": "A"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

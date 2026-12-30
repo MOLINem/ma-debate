@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:college_economics:13",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：A\n科斯定理的标准表述假定交易成本为零（或无摩擦），在此条件下产权初始配置不影响资源配置效率。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 166.0
+ },
+ {
+  "qid": "ceval:val:college_economics:13",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：A\n科斯定理的核心假设是交易成本为零，产权清晰界定且可自由交易时，资源配置不受初始产权分配影响。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 174.0
+ },
+ {
+  "qid": "ceval:val:college_economics:13",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：A\n科斯定理的核心假设是交易成本为零（或可忽略），在此条件下，无论产权初始如何界定，当事人通过自愿协商都能达到资源配置的帕累托最优。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 194.0
+ },
+ {
+  "qid": "ceval:val:college_economics:13",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：A\n科斯定理的标准表述以交易成本为零为前提，产权明晰时资源配置与初始分配无关。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 162.0
+ },
+ {
+  "qid": "ceval:val:college_economics:13",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:college_economics:13",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:college_economics:13",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:college_economics:13",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

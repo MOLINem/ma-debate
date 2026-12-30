@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:7663",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：C  \n调整后GNP＝名义GNP÷价格指数×100。逐年计算得1946年约475.7、1951年576.6、1958年679.5、1964年874.3、1968年1051.8、1972年1171.5、1974年1210.8、1975年1186.1，与C最接近。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 723.0
+ },
+ {
+  "qid": "mmlupro:control:7663",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：C\n\n理由：调整后GNP=名义GNP÷(价格指数/100)。1946年209.6÷0.4406≈475.7，1951年330.2÷0.5727≈576.6，1972年1171.5÷1.0=1171.5≈1171.1，1975年1498.9÷1.2637≈1186.1，与C吻合。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 743.0
+ },
+ {
+  "qid": "mmlupro:control:7663",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：C\n\n理由：调整后GNP＝名义GNP÷价格指数×100。逐项计算得1946年约475.7、1951年576.6、1958年679.5、1964年874.3、1968年1051.8、1972年1171.1、1974年1210.8、1975年1186.1，与C一致。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 727.0
+ },
+ {
+  "qid": "mmlupro:control:7663",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：C\n理由：调整后GNP=名义GNP÷（价格指数÷100）。1946年209.6÷0.4406≈475.7，其余各年计算也与C一致。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 639.0
+ },
+ {
+  "qid": "mmlupro:control:7663",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:7663",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:7663",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:7663",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

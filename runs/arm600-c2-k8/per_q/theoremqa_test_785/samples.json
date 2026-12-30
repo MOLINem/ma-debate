@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "theoremqa:test:785",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：c\n\n理由：投影矩阵为 \\(P=\\Phi(\\Phi^T\\Phi)^{-1}\\Phi^T\\)，它满足 \\(P^2=P\\)、\\(P^T=P\\)，且像空间为 \\(\\Phi\\) 的列空间。",
+  "extracted": "c",
+  "extract": "answer_line",
+  "wtok": 281.0
+ },
+ {
+  "qid": "theoremqa:test:785",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：C\n\n理由：列空间投影矩阵为 $\\Phi(\\Phi^T\\Phi)^{-1}\\Phi^T$，它对称且幂等，可将任意向量正交投影到 $\\Phi$ 的列空间（假设 $\\Phi$ 列满秩）。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 283.0
+ },
+ {
+  "qid": "theoremqa:test:785",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：C\n\n理由：投影到 \\(\\Phi\\) 列空间的正交投影矩阵为 \\(\\Phi(\\Phi^T\\Phi)^{-1}\\Phi^T\\)，前提是 \\(\\Phi\\) 列满秩；它满足幂等且对称，能将任意向量投影到列空间。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 302.0
+ },
+ {
+  "qid": "theoremqa:test:785",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：(c)\n\n理由：列空间的正交投影矩阵为 \\(\\Phi(\\Phi^T\\Phi)^{-1}\\Phi^T\\)。它满足对称幂等，且对任意 \\(v\\) 给出 \\(\\Phi\\) 列向量的线性组合，仅当 \\(\\Phi\\) 列满秩时可逆。",
+  "extracted": "(c)",
+  "extract": "answer_line",
+  "wtok": 312.0
+ },
+ {
+  "qid": "theoremqa:test:785",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "The correct answer is **(c)**.\n\nThe orthogonal projection matrix onto the column space of $\\Phi$ is:\n\n$$P = \\Phi(\\Phi^T\\Phi)^{-1}\\Phi^T$$\n\nThis works because:\n- $\\Phi(\\Phi^T\\Phi)^{-1}\\Phi^T$ is symmetric and idempotent ($P^2 = P$), which are the defining properties of an orthogonal projection matrix.\n- For any vector $v$, $Pv = \\Phi(\\Phi^T\\Phi)^{-1}\\Phi^T v$ lies in the column space of $\\Phi$ (since it's $\\Phi$ times some vector).\n- $v - Pv$ is orthogonal to the column space of $\\Phi$.\n\nLet's check the others:\n- **(a)** $(\\Phi^T\\Phi)^{-1}$ — this is a $p \\times p$ matrix (where $\\Phi$ is $n \\times p$), not even the right dimension to act on $v \\in \\mathbb{R}^n$ in general, and it's not a projection.\n- **(b)** $\\Phi(\\Phi^T\\Phi)^{-1}$ — this is $n \\times p$, wrong dimensions to be a projection matrix on $\\mathbb{R}^n$; it's related to the pseudoinverse but not a projection.\n- **(d)** $\\Phi^T(\\Phi^T\\Phi)^{-1}\\Phi^T$ — dimensions don't even conform properly, and it's not symmetric.\n\nSo the answer is **(c)**.",
+  "extracted": null,
+  "extract": "no_answer_line",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:785",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "The matrix that projects any vector \\( v \\) onto the column space of \\( \\Phi \\) is the **orthogonal projection matrix**:\n\n\\[\nP = \\Phi (\\Phi^T \\Phi)^{-1} \\Phi^T\n\\]\n\nThis is assuming \\( \\Phi \\) has full column rank so that \\( \\Phi^T \\Phi \\) is invertible.\n\n**Explanation:**\n\n- The projection of \\( v \\) onto the column space of \\( \\Phi \\) is \\( \\hat{v} = \\Phi \\hat{x} \\), where \\( \\hat{x} \\) solves the least squares problem.\n- The normal equations give \\( \\hat{x} = (\\Phi^T \\Phi)^{-1} \\Phi^T v \\).\n- So \\( \\hat{v} = \\Phi (\\Phi^T \\Phi)^{-1} \\Phi^T v \\).\n- Thus the projection matrix is \\( \\Phi (\\Phi^T \\Phi)^{-1} \\Phi^T \\).\n\n**Correct answer:** **(c)** \\( \\Phi(\\Phi^T\\Phi)^{-1}\\Phi^T \\).",
+  "extracted": null,
+  "extract": "no_answer_line",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:785",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "The correct answer is **(c)**.\n\nLet’s break it down:\n\nWe want the **projection matrix** that projects any vector \\( v \\) onto the column space of \\(\\Phi\\).\n\n- For a full column rank matrix \\(\\Phi\\), the projection matrix onto its column space is:\n\n\\[\nP = \\Phi (\\Phi^T \\Phi)^{-1} \\Phi^T\n\\]\n\nWhy?\n\n- We are looking for \\(\\hat{v} = \\Phi x\\) such that \\(v - \\Phi x\\) is orthogonal to the column space of \\(\\Phi\\).  \n- The normal equations give \\( \\Phi^T (v - \\Phi x) = 0 \\), so \\(x = (\\Phi^T\\Phi)^{-1} \\Phi^T v\\).\n- Then \\(\\hat{v} = \\Phi x = \\Phi (\\Phi^T\\Phi)^{-1} \\Phi^T v\\).\n\nThus the matrix that performs this operation is:\n\n\\[\n\\Phi (\\Phi^T\\Phi)^{-1} \\Phi^T\n\\]\n\nSo the answer is **(c)**.\n\n- (a) is just \\((\\Phi^T\\Phi)^{-1}\\) — not a projection matrix in general.\n- (b) is missing the \\(\\Phi^T\\) on the right.\n- (d) has wrong dimensions for a projection matrix in general.\n\n\\[\n\\boxed{c}\n\\]",
+  "extracted": "c",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:785",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "The matrix that projects any vector \\( v \\) onto the column space of \\(\\Phi\\) is the **orthogonal projection matrix**:\n\n\\[\nP = \\Phi (\\Phi^T \\Phi)^{-1} \\Phi^T\n\\]\n\nThis matrix satisfies \\(P^2 = P\\) and \\(P^T = P\\), and it maps any vector \\(v\\) to its projection onto \\(\\text{Col}(\\Phi)\\).\n\nChecking the options:\n\n- (a) \\((\\Phi^T\\Phi)^{-1}\\) — just the inverse of the Gram matrix, not a projection matrix on \\(\\mathbb{R}^n\\).\n- (b) \\(\\Phi(\\Phi^T\\Phi)^{-1}\\) — this is a pseudoinverse-like factor but not a projection matrix (dimension mismatch unless square, and doesn't project).\n- (c) \\(\\Phi(\\Phi^T\\Phi)^{-1}\\Phi^T\\) — **correct**, this is the orthogonal projection onto the column space.\n- (d) \\(\\Phi^T(\\Phi^T\\Phi)^{-1}\\Phi^T\\) — dimensionally inconsistent for general \\(\\Phi\\), not a projection.\n\n\\[\n\\boxed{C}\n\\]",
+  "extracted": "C",
+  "extract": "boxed",
+  "wtok": 0.0
+ }
+]

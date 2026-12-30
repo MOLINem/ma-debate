@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "math500:calib:249",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：17\n\n理由：需解 \\(t(t+2)\\equiv1\\pmod{23}\\)，即 \\(t^2+2t-1\\equiv0\\)。配方得 \\((t+1)^2\\equiv2\\pmod{23}\\)。\\(5^2\\equiv2\\)，故 \\(t+1\\equiv\\pm5\\)，得 \\(t\\equiv4\\) 或 \\(17\\pmod{23}\\)。其中奇数且 \\(0<t<23\\) 的只有 \\(17\\)。",
+  "extracted": "17",
+  "extract": "answer_line",
+  "wtok": 326.0
+ },
+ {
+  "qid": "math500:calib:249",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：17\n\n理由：需满足 \\(t(t+2)\\equiv1\\pmod{23}\\)，即 \\(t^2+2t-1\\equiv0\\pmod{23}\\)。检验奇数得 \\(t=17\\)：\\(17\\cdot19=323=14\\cdot23+1\\)，故 \\(19\\equiv17^{-1}\\pmod{23}\\)，且 \\(17\\) 为奇数并满足 \\(0<17<23\\)。",
+  "extracted": "17",
+  "extract": "answer_line",
+  "wtok": 302.0
+ },
+ {
+  "qid": "math500:calib:249",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：17\n\n理由：需满足 \\(t(t+2)\\equiv 1\\pmod{23}\\)，即 \\(t^2+2t-1\\equiv0\\)。检验奇数：\\(t=17\\) 时 \\(17\\cdot19=323\\equiv1\\pmod{23}\\)（\\(23\\cdot14=322\\)），且 \\(0<17<23\\)。",
+  "extracted": "17",
+  "extract": "answer_line",
+  "wtok": 270.0
+ },
+ {
+  "qid": "math500:calib:249",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：17  \n理由：需 \\(t(t+2)\\equiv1\\pmod{23}\\)，即 \\(t^2+2t-1\\equiv0\\)。检验奇数 \\(t<23\\)，得 \\(t=17\\)：\\(17\\cdot19=323\\equiv1\\pmod{23}\\)，且 \\(17\\) 为奇数、在范围内。",
+  "extracted": "17",
+  "extract": "answer_line",
+  "wtok": 264.0
+ },
+ {
+  "qid": "math500:calib:249",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "We want \\( t \\) odd, \\( 0 < t < 23 \\), and  \n\\[\nt+2 \\equiv t^{-1} \\pmod{23}.\n\\]  \n\n---\n\n### Step 1: Write the modular equation\nThe inverse condition means:\n\\[\nt(t+2) \\equiv 1 \\pmod{23}.\n\\]\n\nSo:\n\\[\nt^2 + 2t \\equiv 1 \\pmod{23}.\n\\]\n\\[\nt^2 + 2t - 1 \\equiv 0 \\pmod{23}.\n\\]\n\n---\n\n### Step 2: Solve the quadratic modulo 23\nWe can solve by completing the square:\n\nWe have:\n\\[\nt^2 + 2t - 1 \\equiv 0.\n\\]\nAdd 1 to both sides:\n\\[\nt^2 + 2t \\equiv 1.\n\\]\nAdd 1 again to complete the square:\n\\[\nt^2 + 2t + 1 \\equiv 2.\n\\]\n\\[\n(t+1)^2 \\equiv 2 \\pmod{23}.\n\\]\n\n---\n\n### Step 3: Check if 2 is a quadratic residue mod 23\nWe check squares mod 23:\n\n\\(1^2=1\\), \\(2^2=4\\), \\(3^2=9\\), \\(4^2=16\\), \\(5^2=25\\equiv 2\\). Yes! \\(5^2 \\equiv 2\\).\n\nSo \\( t+1 \\equiv \\pm 5 \\pmod{23} \\).\n\n---\n\n### Step 4: Find possible \\(t\\)\nCase 1: \\(t+1 \\equiv 5\\) → \\(t \\equiv 4\\).\n\nCase 2: \\(t+1 \\equiv -5 \\equiv 18\\) → \\(t \\equiv 17\\).\n\n---\n\n### Step 5: Check oddness and range\nBoth \\(t=4\\) and \\(t=17\\) are between 0 and 23. But \\(t\\) must be odd, so only \\(t=17\\) works.\n\n---\n\n### Step 6: Verify\nFor \\(t=17\\):\n\\(t+2 = 19\\).  \nCheck \\(17 \\times 19 = 323\\).  \n\\(323 \\div 23 = 14\\) remainder \\(1\\) (since \\(23\\times 14=322\\)), so indeed \\(17\\times 19 \\equiv 1 \\pmod{23}\\).  \nAlso 19 is the inverse of 17, matching \\(t+2\\).\n\n---\n\n\\[\n\\boxed{17}\n\\]",
+  "extracted": "17",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:calib:249",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "Alright, let’s go step-by-step.\n\n---\n\nWe are given:\n\n- \\( t \\) is an odd integer,  \n- \\( 0 < t < 23 \\),  \n- \\( t + 2 \\) is the inverse of \\( t \\) modulo 23.\n\nThat means:\n\n\\[\n(t+2) \\cdot t \\equiv 1 \\pmod{23}\n\\]\n\n---\n\n**Step 1: Write the congruence equation.**\n\n\\[\nt(t+2) \\equiv 1 \\pmod{23}\n\\]\n\\[\nt^2 + 2t \\equiv 1 \\pmod{23}\n\\]\n\\[\nt^2 + 2t - 1 \\equiv 0 \\pmod{23}\n\\]\n\n---\n\n**Step 2: Solve \\( t^2 + 2t - 1 \\equiv 0 \\pmod{23} \\).**\n\nWe can complete the square:\n\n\\[\nt^2 + 2t - 1 = (t+1)^2 - 2\n\\]\nSo:\n\n\\[\n(t+1)^2 - 2 \\equiv 0 \\pmod{23}\n\\]\n\\[\n(t+1)^2 \\equiv 2 \\pmod{23}\n\\]\n\n---\n\n**Step 3: Check if 2 is a quadratic residue mod 23.**\n\nWe can just test squares mod 23:\n\n- \\(1^2 = 1\\)\n- \\(2^2 = 4\\)\n- \\(3^2 = 9\\)\n- \\(4^2 = 16\\)\n- \\(5^2 = 25 \\equiv 2\\) ← Bingo.\n\nSo \\(5^2 \\equiv 2\\), and \\( (-5)^2 \\equiv 2\\) as well (i.e., \\(18^2 \\equiv 2\\)).\n\n---\n\n**Step 4: Solve for \\(t+1\\).**\n\nFrom \\((t+1)^2 \\equiv 2\\), we get:\n\n\\[\nt+1 \\equiv 5 \\quad\\text{or}\\quad t+1 \\equiv -5 \\equiv 18 \\pmod{23}\n\\]\n\nSo:\n\n1. \\(t+1 \\equiv 5 \\implies t \\equiv 4 \\pmod{23}\\)\n2. \\(t+1 \\equiv 18 \\implies t \\equiv 17 \\pmod{23}\\)\n\n---\n\n**Step 5: Apply conditions.**\n\nThe range is \\(0 < t < 23\\), so possible \\(t\\) are 4 or 17.\n\nWe need \\(t\\) odd. 4 is even, 17 is odd.\n\nSo \\(t = 17\\).\n\n---\n\n**Step 6: Verify.**\n\nCheck \\(t+2 = 19\\) is inverse of \\(17\\) mod 23:\n\n\\(17 \\times 19 = 323\\).  \n\\(23 \\times 14 = 322\\), so \\(323 \\equiv 1 \\pmod{23}\\). Works.\n\n---\n\n\\[\n\\boxed{17}\n\\]",
+  "extracted": "17",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:calib:249",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "Let's go step-by-step.\n\nWe’re told:\n\n- \\( t \\) is odd,\n- \\( 0 < t < 23 \\),\n- \\( t + 2 \\) is the inverse of \\( t \\) modulo 23.\n\n---\n\n### Step 1: Translate wording into equations\n\"Inverse of \\( t \\) modulo 23\" means:\n\n\\[\nt \\cdot (t + 2) \\equiv 1 \\pmod{23}.\n\\]\n\nSo the equation is:\n\n\\[\nt^2 + 2t \\equiv 1 \\pmod{23}.\n\\]\n\n---\n\n### Step 2: Rearrange the congruence\nBring \\( 1 \\) to the left side:\n\n\\[\nt^2 + 2t - 1 \\equiv 0 \\pmod{23}.\n\\]\n\n---\n\n### Step 3: Solve the quadratic modulo 23\nWe can complete the square:\n\n\\( t^2 + 2t - 1 \\equiv 0 \\).\n\nAdd 1 to both sides for completing the square better:\n\n\\[\nt^2 + 2t \\equiv 1\n\\]\nAdd 1: \\( t^2 + 2t + 1 \\equiv 2 \\), so:\n\n\\[\n(t + 1)^2 \\equiv 2 \\pmod{23}.\n\\]\n\n---\n\n### Step 4: Find square roots of 2 mod 23\nWe need \\( x^2 \\equiv 2 \\pmod{23} \\), where \\( x = t+1 \\).\n\nCheck small squares mod 23:\n\n- \\(1^2=1\\)\n- \\(2^2=4\\)\n- \\(3^2=9\\)\n- \\(4^2=16\\)\n- \\(5^2=25\\equiv 2\\) — yes, \\(5^2 \\equiv 2\\) mod 23.\n\nSo \\( x \\equiv 5 \\) or \\( x \\equiv -5 \\equiv 18 \\) mod 23.\n\n---\n\n### Step 5: Solve for \\( t \\)\nSince \\( x = t+1 \\):\n\nCase 1: \\( t+1 \\equiv 5 \\) → \\( t \\equiv 4 \\) mod 23.\nCase 2: \\( t+1 \\equiv 18 \\) → \\( t \\equiv 17 \\) mod 23.\n\n---\n\n### Step 6: Check conditions\n- \\( t \\) must be odd.  \n  Case 1: \\( t = 4 \\) is even → reject.  \n  Case 2: \\( t = 17 \\) is odd → valid.\n\nAlso \\( 0 < 17 < 23 \\) holds.\n\nCheck: \\( t+2 = 19 \\). Is 19 the inverse of 17 mod 23?  \n17 × 19 = 323.  \n23 × 14 = 322, remainder 1. Yes.\n\n---\n\n\\[\n\\boxed{17}\n\\]",
+  "extracted": "17",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:calib:249",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "We are told:  \n\n- \\( t \\) is odd, \\( 0 < t < 23 \\).  \n- \\( t + 2 \\) is the inverse of \\( t \\) modulo 23.\n\nThe second condition means:  \n\\[\nt(t+2) \\equiv 1 \\pmod{23}\n\\]\n\n---\n\n### Step 1 – Set up equation\n\\[\nt^2 + 2t \\equiv 1 \\pmod{23}\n\\]\n\\[\nt^2 + 2t - 1 \\equiv 0 \\pmod{23}\n\\]\n\n---\n\n### Step 2 – Solve quadratic  \nThe quadratic formula over integers mod 23:  \n\\[\nt \\equiv \\frac{-2 \\pm \\sqrt{4 + 4}}{2} \\pmod{23}\n\\]\nWait carefully: The discriminant of \\( t^2 + 2t - 1 \\) is \\( 2^2 - 4(1)(-1) = 4 + 4 = 8 \\).\n\nWe need \\(\\sqrt{8} \\mod 23\\).\n\n---\n\n### Step 3 – Find square root of 8 mod 23  \nCheck squares mod 23:\n\n1² = 1  \n2² = 4  \n3² = 9  \n4² = 16  \n5² = 25 ≡ 2  \n6² = 36 ≡ 13  \n7² = 49 ≡ 3  \n8² = 64 ≡ 18  \n9² = 81 ≡ 12  \n10² = 100 ≡ 8 ← bingo  \n11² = 121 ≡ 6  \n\nSo 8 is a quadratic residue, with square roots 10 and 13 (since \\( -10 \\equiv 13 \\) mod 23).\n\n---\n\n### Step 4 – Apply quadratic formula\nWe have:\n\\[\nt \\equiv \\frac{-2 \\pm 10}{2} \\pmod{23}\n\\]\nBut division by 2 mod 23 means multiply by inverse of 2 mod 23, which is 12.\n\nCase 1: \\( -2 + 10 = 8 \\), \\( 8/2 = 4 \\) in normal arithmetic, mod 23 also 4.  \nSo \\( t \\equiv 4 \\).\n\nCase 2: \\( -2 - 10 = -12 \\equiv 11 \\) mod 23.  \nThen \\( 11/2 \\) mod 23: multiply by 12 → \\( 11 \\times 12 = 132 \\equiv 132 - 115 = 17 \\) mod 23.\n\nRoots: \\( t \\equiv 4 \\) or \\( t \\equiv 17 \\) mod 23.\n\n---\n\n### Step 5 – Check conditions\nBoth are in range \\( 0 < t < 23 \\). But \\( t \\) must be odd.  \n4 is even (discard), 17 is odd.\n\n---\n\n### Step 6 – Verify\nCheck \\( t = 17 \\), \\( t+2 = 19\\).  \n\\( 17 \\times 19 = 323 \\).  \n\\( 323 / 23 = 14\\) remainder \\( 323 - 322 = 1\\). Yes, it is 1 mod 23. Good.\n\n---\n\n\\[\n\\boxed{17}\n\\]",
+  "extracted": "17",
+  "extract": "boxed",
+  "wtok": 0.0
+ }
+]

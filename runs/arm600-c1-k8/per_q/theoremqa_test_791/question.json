@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:791",
+ "source": "theoremqa",
+ "answer_type": "numeric",
+ "question": "what is the value of \\int_a^b \\frac{dx}{\\sqrt{(x-a)(b-x)}}? Round the answer to the thousands decimal.",
+ "choices": null,
+ "gold": "3.1415926",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "what is the value of \\int_a^b \\frac{dx}{\\sqrt{(x-a)(b-x)}}? Round the answer to the thousands decimal."
+}

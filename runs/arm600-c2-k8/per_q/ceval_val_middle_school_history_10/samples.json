@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:middle_school_history:10",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：C\n理由：武则天时期社会经济继续发展，但“前所未有极盛”通常指唐玄宗开元盛世，表述不准确。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 208.0
+ },
+ {
+  "qid": "ceval:val:middle_school_history:10",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：C\n\n理由：武则天时期社会经济确有发展，但“达到前所未有的极盛时期”表述不准确，唐代极盛一般指唐玄宗开元年间。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 216.0
+ },
+ {
+  "qid": "ceval:val:middle_school_history:10",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：C\n理由：武则天时期社会经济虽有发展，但“达到前所未有的极盛时期”不准确，唐代极盛通常指唐玄宗开元盛世。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 214.0
+ },
+ {
+  "qid": "ceval:val:middle_school_history:10",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：C\n理由：武则天时期社会经济继续发展，但“达到前所未有的极盛时期”通常指唐玄宗开元盛世，表述不准确。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 210.0
+ },
+ {
+  "qid": "ceval:val:middle_school_history:10",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:middle_school_history:10",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:middle_school_history:10",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:middle_school_history:10",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

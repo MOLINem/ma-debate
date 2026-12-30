@@ -1,0 +1,10 @@
+{
+ "qid": "math500:holdout:415",
+ "source": "math500",
+ "answer_type": "numeric",
+ "question": "What is the remainder when $129^{34}+96^{38}$ is divided by $11$?",
+ "choices": null,
+ "gold": "9",
+ "surface_domain": "number_theory",
+ "rendered_prompt": "What is the remainder when $129^{34}+96^{38}$ is divided by $11$?"
+}

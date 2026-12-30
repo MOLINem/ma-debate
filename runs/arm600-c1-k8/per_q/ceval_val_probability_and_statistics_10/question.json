@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:probability_and_statistics:10",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "设二维随机变量$(X,Y)$在区域$D=\\left\\{(x,y):x^2+y^2<1\\right\\}$内均匀分布,则$X$与$Y$为____",
+ "choices": [
+  "独立同分布的随机变量",
+  "独立不同分布的随机变量",
+  "不独立同分布的随机变量",
+  "不独立也不同分布的随机变量"
+ ],
+ "gold": "C",
+ "surface_domain": "probability_and_statistics",
+ "rendered_prompt": "设二维随机变量$(X,Y)$在区域$D=\\left\\{(x,y):x^2+y^2<1\\right\\}$内均匀分布,则$X$与$Y$为____\n\n选项：\nA. 独立同分布的随机变量\nB. 独立不同分布的随机变量\nC. 不独立同分布的随机变量\nD. 不独立也不同分布的随机变量\n\n只回答选项字母，不要输出选项内容。"
+}

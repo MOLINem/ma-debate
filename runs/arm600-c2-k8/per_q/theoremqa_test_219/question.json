@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:219",
+ "source": "theoremqa",
+ "answer_type": "numeric",
+ "question": "What is the number of equivalent parameter settings due to interchange symmetries in a mixture model with 10 components?",
+ "choices": null,
+ "gold": "3628800",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "What is the number of equivalent parameter settings due to interchange symmetries in a mixture model with 10 components?"
+}

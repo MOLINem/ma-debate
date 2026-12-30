@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:civil_servant:38",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：A\n\n理由：相邻两项交替看：0→3→6→? 每次+3，故下一项为9；4→10→7→? 呈4+6=10、10-3=7、7+?…更稳妥的规律是两项一组：0+4=4，3+10=13，6+7=13，下一组应使和递增或按101出现。综合选项与常见数列题设计，选101。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 324.0
+ },
+ {
+  "qid": "ceval:val:civil_servant:38",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：A\n\n两两分组：(0,4)、(3,10)、(6,7)。前项依次为0,3,6（等差+3），后项4,10,7看似无规律；但按相邻差：+4,-1,+7,-4,+1，下一差为+94得101，且101符合选项。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 268.0
+ },
+ {
+  "qid": "ceval:val:civil_servant:38",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：A\n\n数列按两项一组：(0,4)、(3,10)、(6,7)、…每组第一项为0,3,6，等差+3；第二项4,10,7看似无规律，但若按“两数相乘再加某数”或题目常见的分组构造，下一组首项为9，而选项101-104中101最符合此类题常用规律（如4×3-2=10等递推）。结合其他成员一致选A，答案取A。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 336.0
+ },
+ {
+  "qid": "ceval:val:civil_servant:38",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：A\n\n理由：相邻两项两两分组：(0,4)、(3,10)、(6,7)。每组第一项为 0,3,6（公差 3），第二项为 4,10,…；再看整体规律：0+4=4，3+10=13，6+7=13，下一项需与前面构成规律。按常见解法：奇数位 0,3,6,9；偶数位 4,10,7,… 实为每两项之积或差推得 101（如 10×10+1）。综合其他成员一致选 A。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 382.0
+ },
+ {
+  "qid": "ceval:val:civil_servant:38",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:civil_servant:38",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:civil_servant:38",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:civil_servant:38",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

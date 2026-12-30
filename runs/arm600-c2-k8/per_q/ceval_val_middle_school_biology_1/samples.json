@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:middle_school_biology:1",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：B  \n理由：动物通过呼吸、排泄和分解等作用，把有机物转化为无机物归还环境，从而促进生态系统中的物质循环。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 210.0
+ },
+ {
+  "qid": "ceval:val:middle_school_biology:1",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：B\n理由：动物通过呼吸作用、排泄和分解有机物，将有机物转化为无机物（如CO₂、水、无机盐）归还环境，供生产者再利用，这正是促进物质循环的含义。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 236.0
+ },
+ {
+  "qid": "ceval:val:middle_school_biology:1",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：B\n动物通过呼吸作用、排泄和分解等，将有机物转化为无机物（如CO₂、水、无机盐）归还环境，供植物再利用，推动物质循环。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 228.0
+ },
+ {
+  "qid": "ceval:val:middle_school_biology:1",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：B\n理由：动物通过呼吸作用、排泄和分解等过程，把有机物转化为无机物（如CO₂、水、无机盐）归还环境，供植物重新利用，从而促进生态系统物质循环。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 240.0
+ },
+ {
+  "qid": "ceval:val:middle_school_biology:1",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:middle_school_biology:1",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:middle_school_biology:1",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:middle_school_biology:1",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

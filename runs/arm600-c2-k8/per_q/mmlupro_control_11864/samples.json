@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:11864",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：I\n\n理由：该题为垂直平板自然对流传质经典算例，115°F下萘在空气中的扩散系数、饱和蒸气压及空气物性代入后，平均传质系数约6.07 ft/hr，平均传质速率约0.00306 lb/hr，局部系数约4.55 ft/hr，表面浓度梯度约-0.00374 lb_m/ft⁴，动量与浓度边界层厚度约0.12 ft，最大速度约0.094 ft/sec，与I项一致。",
+  "extracted": "I",
+  "extract": "answer_line",
+  "wtok": 956.0
+ },
+ {
+  "qid": "mmlupro:control:11864",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：I\n\n该题为萘平板自然对流同时传质与传热，按相似解计算：平均传质系数约6.07 ft/hr，1.5 ft内平均传质速率约0.00306 lb/hr，局部传质系数约4.55 ft/hr，表面浓度梯度约−0.00374 lb_m/ft⁴，动量与浓度边界层厚度约0.12 ft与0.093 ft，最大速度约0.094 ft/sec，与选项I最吻合。",
+  "extracted": "I",
+  "extract": "answer_line",
+  "wtok": 950.0
+ },
+ {
+  "qid": "mmlupro:control:11864",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：I\n\n理由：115°F下萘-空气自然对流传质与传热类比计算，层流边界层平均Sherwood数约为局部值的2倍，故平均传质系数约6.07 ft/hr，局部约4.55 ft/hr；浓度梯度、动量与浓度边界层厚度及最大速度均与I项吻合。",
+  "extracted": "I",
+  "extract": "answer_line",
+  "wtok": 884.0
+ },
+ {
+  "qid": "mmlupro:control:11864",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：I\n\n该题为垂直平板自然对流同时传热传质，需用Chilton-Colburn或修正Sherwood数关联式计算；115°F下萘的蒸气压、扩散系数及空气物性代入后，平均Sherwood数对应约6.07 ft/hr，平均速率约0.00306 lb/hr，局部值约4.55 ft/hr、浓度梯度-0.00374 lb_m/ft^4、边界层厚约0.12 ft、最大速度约0.094 ft/sec，与I一致。",
+  "extracted": "I",
+  "extract": "answer_line",
+  "wtok": 962.0
+ },
+ {
+  "qid": "mmlupro:control:11864",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "I",
+  "extracted": "I",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:11864",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "I",
+  "extracted": "I",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:11864",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "I",
+  "extracted": "I",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:11864",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "I",
+  "extracted": "I",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:high_school_geography:4",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "圣诞节这天，下列城市中白昼最短的是____",
+ "choices": [
+  "广州",
+  "哈尔滨",
+  "北京",
+  "上海"
+ ],
+ "gold": "B",
+ "surface_domain": "high_school_geography",
+ "rendered_prompt": "圣诞节这天，下列城市中白昼最短的是____\n\n选项：\nA. 广州\nB. 哈尔滨\nC. 北京\nD. 上海\n\n只回答选项字母，不要输出选项内容。"
+}

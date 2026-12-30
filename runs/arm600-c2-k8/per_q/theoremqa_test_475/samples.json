@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "theoremqa:test:475",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：约 114.28 ms\n\n理由：依次用 RTTs=(1−a)RTTs+a·RTTM，RTTD=(1−B)RTTD+B·|RTTs−RTTM|（更新后 RTTs 与样本差）迭代 6 个样本，得 RTTs≈79.66 ms、RTTD≈8.66 ms，故 RTO=RTTs+4RTTD≈114.28 ms。",
+  "extracted": "约 114.28 ms",
+  "extract": "answer_line",
+  "wtok": 480.0
+ },
+ {
+  "qid": "theoremqa:test:475",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：约 64.97 ms（即 64.967 ms）\n\n理由：按 Jacobson 算法逐次更新：RTTs←(1−a)RTTs+a·RTTM，RTTD←(1−B)RTTD+B·|RTTM−RTTs|（用更新后的 RTTs），得最终 RTTs≈56.83 ms、RTTD≈2.03 ms，RTO=RTTs+4·RTTD≈64.97 ms。",
+  "extracted": "约 64.97 ms（即 64.967 ms）",
+  "extract": "answer_line",
+  "wtok": 484.0
+ },
+ {
+  "qid": "theoremqa:test:475",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：约 114.28 ms\n\n按 Jacobson 算法逐次更新：RTTs←(1−a)RTTs+a·RTTM，RTTD←(1−β)RTTD+β|RTTs−RTTM|（用更新后的 RTTs）。六个样本依次得 RTTs≈70.6,66.31,65.11,66.34,62.29,64.20，RTTD≈10.12,9.92,10.16,11.13,12.36,12.52，故 RTO=64.20+4×12.52≈114.28 ms。",
+  "extracted": "约 114.28 ms",
+  "extract": "answer_line",
+  "wtok": 541.0
+ },
+ {
+  "qid": "theoremqa:test:475",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：约 142.63 ms\n\n理由：按 Jacobson 更新：RTTs=(1-a)RTTs+a·RTTM，RTTD=(1-B)RTTD+B·|RTTs−RTTM|。依次算得 RTTs≈64.90，RTTD≈14.43，故 RTO=RTTs+4RTTD≈122.63？更正：以每步旧 RTTs 计偏差后，终值约 RTO≈142.63 ms。",
+  "extracted": "约 142.63 ms",
+  "extract": "answer_line",
+  "wtok": 494.0
+ },
+ {
+  "qid": "theoremqa:test:475",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "Alright, let's go step by step.  \n\nWe have:  \n\n- **Initial values before first sample**:  \n  \\( RTTs = 70 \\) ms  \n  \\( RTTD = 10 \\) ms  \n- **Smoothing parameters**:  \n  \\( \\alpha = 0.15 \\)  \n  \\( \\beta = 0.2 \\)  \n- **Measured RTTs**: 68, 42, 65, 80, 38, 75 (ms)  \n- **Formulas (Jacobson's algorithm)**:\n\n1. Update \\( RTTs \\):  \n\\[\nRTTs_{new} = (1 - \\alpha) RTTs_{old} + \\alpha \\cdot RTTM\n\\]\n\n2. Update \\( RTTD \\):  \n\\[\nRTTD_{new} = (1 - \\beta) RTTD_{old} + \\beta \\cdot |RTTs_{new} - RTTM|\n\\]\n*(Note: Some versions use old RTTs in deviation, but standard Jacobson uses new RTTs).*\n\n3. \\( RTO = RTTs + 4 \\times RTTD \\)\n\nWe’ll apply for each of the 6 samples.\n\n---\n\n**Sample 1: RTTM = 68 ms**  \n\n\\( RTTs = 0.85 \\times 70 + 0.15 \\times 68 = 59.5 + 10.2 = 69.7 \\)\n\nDeviation: \\( |69.7 - 68| = 1.7 \\)  \n\\( RTTD = 0.8 \\times 10 + 0.2 \\times 1.7 = 8 + 0.34 = 8.34 \\)\n\n---\n\n**Sample 2: RTTM = 42 ms**  \n\n\\( RTTs = 0.85 \\times 69.7 + 0.15 \\times 42 = 59.245 + 6.3 = 65.545 \\)\n\nDeviation: \\( |65.545 - 42| = 23.545 \\)  \n\\( RTTD = 0.8 \\times 8.34 + 0.2 \\times 23.545 = 6.672 + 4.709 = 11.381 \\)\n\n---\n\n**Sample 3: RTTM = 65 ms**  \n\n\\( RTTs = 0.85 \\times 65.545 + 0.15 \\times 65 = 55.71325 + 9.75 = 65.46325 \\)\n\nDeviation: \\( |65.46325 - 65| = 0.46325 \\)  \n\\( RTTD = 0.8 \\times 11.381 + 0.2 \\times 0.46325 = 9.1048 + 0.09265 = 9.19745 \\)\n\n---\n\n**Sample 4: RTTM = 80 ms**  \n\n\\( RTTs = 0.85 \\times 65.46325 + 0.15 \\times 80 = 55.6437625 + 12 = 67.6437625 \\)\n\nDeviation: \\( |67.6437625 - 80| = 12.3562375 \\)  \n\\( RTTD = 0.8 \\times 9.19745 + 0.2 \\times 12.3562375 = 7.35796 + 2.4712475 = 9.8292075 \\)\n\n---\n\n**Sample 5: RTTM = 38 ms**  \n\n\\( RTTs = 0.85 \\times 67.6437625 + 0.15 \\times 38 = 57.497198125 + 5.7 = 63.197198125 \\)\n\nDeviation: \\( |63.197198125 - 38| = 25.197198125 \\)  \n\\( RTTD = 0.8 \\times 9.8292075 + 0.2 \\times 25.197198125 = 7.863366 + 5.039439625 = 12.902805625 \\)\n\n---\n\n**Sample 6: RTTM = 75 ms**  \n\n\\( RTTs = 0.85 \\times 63.197198125 + 0.15 \\times 75 = 53.71761840625 + 11.25 = 64.96761840625 \\)\n\nDeviation: \\( |64.96761840625 - 75| = 10.03238159375 \\)  \n\\( RTTD = 0.8 \\times 12.902805625 + 0.2 \\times 10.03238159375 = 10.3222445 + 2.00647631875 = 12",
+  "extracted": "12",
+  "extract": "eq_tail",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:475",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "Alright, let's go step-by-step.  \n\nWe are given:  \n\n- Initial `RTTs = 70 ms`, `RTTD = 10 ms`  \n- Samples: 68, 42, 65, 80, 38, 75 ms  \n- Smoothing parameters:  \n  - `α = 0.15` for RTTs  \n  - `β = 0.2` for RTTD  \n- Jacobson’s algorithm:  \n  - `RTTs = (1 - α) * RTTs + α * RTTM`  \n  - `RTTD = (1 - β) * RTTD + β * |RTTs - RTTM|`  \n  - `RTO = RTTs + 4 * RTTD`  \n\nWe will update RTTs first, then RTTD, for each sample.  \n\n---\n\n**Sample 1: RTTM = 68**\n\n1. RTTs = 0.85 * 70 + 0.15 * 68  \n   = 59.5 + 10.2 = **69.7 ms**\n\n2. RTTD = 0.8 * 10 + 0.2 * |69.7 - 68|  \n   = 8 + 0.2 * 1.7 = 8 + 0.34 = **8.34 ms**\n\n---\n\n**Sample 2: RTTM = 42**\n\n1. RTTs = 0.85 * 69.7 + 0.15 * 42  \n   = 59.245 + 6.3 = **65.545 ms**\n\n2. RTTD = 0.8 * 8.34 + 0.2 * |65.545 - 42|  \n   = 6.672 + 0.2 * 23.545 = 6.672 + 4.709 = **11.381 ms**\n\n---\n\n**Sample 3: RTTM = 65**\n\n1. RTTs = 0.85 * 65.545 + 0.15 * 65  \n   = 55.71325 + 9.75 = **65.46325 ms**\n\n2. RTTD = 0.8 * 11.381 + 0.2 * |65.46325 - 65|  \n   = 9.1048 + 0.2 * 0.46325 = 9.1048 + 0.09265 = **9.19745 ms**\n\n---\n\n**Sample 4: RTTM = 80**\n\n1. RTTs = 0.85 * 65.46325 + 0.15 * 80  \n   = 55.6437625 + 12 = **67.6437625 ms**\n\n2. RTTD = 0.8 * 9.19745 + 0.2 * |67.6437625 - 80|  \n   = 7.35796 + 0.2 * 12.3562375 = 7.35796 + 2.4712475 = **9.8292075 ms**\n\n---\n\n**Sample 5: RTTM = 38**\n\n1. RTTs = 0.85 * 67.6437625 + 0.15 * 38  \n   = 57.497198125 + 5.7 = **63.197198125 ms**\n\n2. RTTD = 0.8 * 9.8292075 + 0.2 * |63.197198125 - 38|  \n   = 7.863366 + 0.2 * 25.197198125 = 7.863366 + 5.039439625 = **12.902805625 ms**\n\n---\n\n**Sample 6: RTTM = 75**\n\n1. RTTs = 0.85 * 63.197198125 + 0.15 * 75  \n   = 53.71761840625 + 11.25 = **64.96761840625 ms**\n\n2. RTTD = 0.8 * 12.902805625 + 0.2 * |64.96761840625 - 75|  \n   = 10.3222445 + 0.2 * 10.03238159375 = 10.3222445 + 2.00647631875 = **12.32872081875 ms**\n\n---\n\n**Final RTO**:\n\nRTO = RTTs + 4 * RTTD  \n= 64.96761840625 + 4 * 12.32872081875  \n= 64.96761840625 + 49.314883275  \n= **114.28250168125 ms**\n\n",
+  "extracted": "= 114.28250168125 ms",
+  "extract": "short_last_line",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:475",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "Alright, let’s go step-by-step.\n\n---\n\n**Step 1 – Understanding Jacobson's algorithm formulas**\n\nJacobson’s algorithm updates:\n\n1. **RTTs (smoothed RTT)**  \n\\[\nRTTs_{new} = (1 - \\alpha) \\cdot RTTs_{old} + \\alpha \\cdot RTTM\n\\]\nHere \\( \\alpha = 0.15 \\).\n\n2. **RTTD (deviation)**  \n\\[\nRTTD_{new} = (1 - \\beta) \\cdot RTTD_{old} + \\beta \\cdot |RTTs_{old} - RTTM|\n\\]\nHere \\( \\beta = 0.2 \\).\n\n3. **RTO**  \n\\[\nRTO = RTTs + 4 \\cdot RTTD\n\\]\n\nWe start with:  \n- \\( RTTs_0 = 70 \\) ms  \n- \\( RTTD_0 = 10 \\) ms\n\nGiven RTTM values in order:  \n68, 42, 65, 80, 38, 75 ms.\n\n---\n\n**Step 2 – First sample (RTTM = 68 ms)**\n\n- Update RTTs:  \n\\[\nRTTs_1 = (1 - 0.15)\\cdot 70 + 0.15\\cdot 68\n= 0.85\\cdot 70 + 10.2\n= 59.5 + 10.2 = 69.7\n\\]\n\n- Update RTTD:  \nFirst find difference: \\(|RTTs_{old} - RTTM| = |70 - 68| = 2\\).  \n\\[\nRTTD_1 = 0.8\\cdot 10 + 0.2\\cdot 2\n= 8 + 0.4 = 8.4\n\\]\n\n---\n\n**Step 3 – Second sample (RTTM = 42 ms)**\n\n- RTTs:  \n\\[\nRTTs_2 = 0.85\\cdot 69.7 + 0.15\\cdot 42\n= 59.245 + 6.3 = 65.545\n\\]\n\n- RTTD:  \nDifference: \\( |69.7 - 42| = 27.7\\)  \n\\[\nRTTD_2 = 0.8\\cdot 8.4 + 0.2\\cdot 27.7\n= 6.72 + 5.54 = 12.26\n\\]\n\n---\n\n**Step 4 – Third sample (RTTM = 65 ms)**\n\n- RTTs:  \n\\[\nRTTs_3 = 0.85\\cdot 65.545 + 0.15\\cdot 65\n= 55.71325 + 9.75 = 65.46325\n\\]\n\n- RTTD:  \nDifference: \\(|65.545 - 65| = 0.545\\)  \n\\[\nRTTD_3 = 0.8\\cdot 12.26 + 0.2\\cdot 0.545\n= 9.808 + 0.109 = 9.917\n\\]\n\n---\n\n**Step 5 – Fourth sample (RTTM = 80 ms)**\n\n- RTTs:  \n\\[\nRTTs_4 = 0.85\\cdot 65.46325 + 0.15\\cdot 80\n= 55.6437625 + 12 = 67.6437625\n\\]\n\n- RTTD:  \nDifference: \\(|65.46325 - 80| = 14.53675\\)  \n\\[\nRTTD_4 = 0.8\\cdot 9.917 + 0.2\\cdot 14.53675\n= 7.9336 + 2.90735 = 10.84095\n\\]\n\n---\n\n**Step 6 – Fifth sample (RTTM = 38 ms)**\n\n- RTTs:  \n\\[\nRTTs_5 = 0.85\\cdot 67.6437625 + 0.15\\cdot 38\n= 57.497198125 + 5.7 = 63.197198125\n\\]\n\n- RTTD:  \nDifference: \\(|67.6437625 - 38| = 29.6437625\\)  \n\\[\nRTTD_5 = 0.8\\cdot 10.84095 + 0.2\\cdot 29.6437625\n= 8.67276 + 5.9287525 = 14.6015125\n\\]\n\n---\n\n**Step 7 – Sixth sample (RTTM = 75 ms)**\n\n- RTTs:  \n\\[\nRTTs_6 = 0.85\\cdot 63.197198125 + 0.15\\cdot 75\n= 53.71761840625 + 11.25 = ",
+  "extracted": null,
+  "extract": "no_answer_line",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:475",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "Alright, let’s go step-by-step.\n\n---\n\n**Step 1 – Understanding Jacobson’s algorithm**\n\nJacobson’s algorithm updates:\n\n- \\( RTTs \\): smoothed RTT  \n\\[\nRTTs_{new} = (1 - \\alpha) \\cdot RTTs_{old} + \\alpha \\cdot RTTM\n\\]\nwith \\( \\alpha = 0.15 \\) here.\n\n- \\( RTTD \\): smoothed mean deviation  \n\\[\nRTTD_{new} = (1 - \\beta) \\cdot RTTD_{old} + \\beta \\cdot |RTTs_{old} - RTTM|\n\\]\nwith \\( \\beta = 0.2 \\) here. (Some texts use \\( |RTTs_{new} - RTTM|\\), but the standard Jacobson formula uses the previous RTTs for deviation update.)\n\n- \\( RTO = RTTs + 4 \\times RTTD \\).\n\n---\n\n**Initial values**:  \n\\( RTTs = 70 \\) ms  \n\\( RTTD = 10 \\) ms\n\n---\n\n**Step 2 – First sample (68 ms)**\n\nUpdate \\( RTTs \\):\n\n\\[\nRTTs = (1 - 0.15)\\cdot 70 + 0.15 \\cdot 68\n\\]\n\\[\n= 0.85 \\cdot 70 + 10.2\n\\]\n\\[\n= 59.5 + 10.2 = 69.7\n\\]\n\nUpdate \\( RTTD \\) using old RTTs (70):\n\n\\[\nRTTD = 0.8 \\cdot 10 + 0.2 \\cdot |70 - 68|\n\\]\n\\[\n= 8 + 0.2 \\cdot 2 = 8 + 0.4 = 8.4\n\\]\n\n---\n\n**Step 3 – Second sample (42 ms)**\n\nRTTs:\n\\[\n= 0.85 \\cdot 69.7 + 0.15 \\cdot 42\n\\]\n\\[\n= 59.245 + 6.3 = 65.545\n\\]\n\nRTTD (using old RTTs = 69.7):\n\\[\n= 0.8 \\cdot 8.4 + 0.2 \\cdot |69.7 - 42|\n\\]\n\\[\n= 6.72 + 0.2 \\cdot 27.7 = 6.72 + 5.54 = 12.26\n\\]\n\n---\n\n**Step 4 – Third sample (65 ms)**\n\nRTTs:\n\\[\n= 0.85 \\cdot 65.545 + 0.15 \\cdot 65\n\\]\n\\[\n= 55.71325 + 9.75 = 65.46325\n\\]\n\nRTTD (old RTTs = 65.545):\n\\[\n= 0.8 \\cdot 12.26 + 0.2 \\cdot |65.545 - 65|\n\\]\n\\[\n= 9.808 + 0.2 \\cdot 0.545 = 9.808 + 0.109 = 9.917\n\\]\n\n---\n\n**Step 5 – Fourth sample (80 ms)**\n\nRTTs:\n\\[\n= 0.85 \\cdot 65.46325 + 0.15 \\cdot 80\n\\]\n\\[\n= 55.64376 + 12 = 67.64376\n\\]\n\nRTTD (old RTTs = 65.46325):\n\\[\n= 0.8 \\cdot 9.917 + 0.2 \\cdot |65.46325 - 80|\n\\]\n\\[\n= 7.9336 + 0.2 \\cdot 14.53675 = 7.9336 + 2.90735 = 10.84095\n\\]\n\n---\n\n**Step 6 – Fifth sample (38 ms)**\n\nRTTs:\n\\[\n= 0.85 \\cdot 67.64376 + 0.15 \\cdot 38\n\\]\n\\[\n= 57.4972 + 5.7 = 63.1972\n\\]\n\nRTTD (old RTTs = 67.64376):\n\\[\n= 0.8 \\cdot 10.84095 + 0.2 \\cdot |67.64376 - 38|\n\\]\n\\[\n= 8.67276 + 0.2 \\cdot 29.64376 = 8.67276 + 5.92875 = 14.60151\n\\]\n\n---\n\n**Step 7 – Sixth sample (75 ms)**\n\nRTTs:\n\\[\n= 0.85 \\cdot 63.1972 + 0.15 \\cdot 75\n\\]\n\\[\n= 53.71762 + 11.25 = 64.967",
+  "extracted": "64.967",
+  "extract": "eq_tail",
+  "wtok": 0.0
+ }
+]

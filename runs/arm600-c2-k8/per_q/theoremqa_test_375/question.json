@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:375",
+ "source": "theoremqa",
+ "answer_type": "symbolic",
+ "question": "The following signal $x_1(t)=\\cos (3 \\pi t)-4 \\cos (5 \\pi t-0.5 \\pi)$ can be expressed as $x_1(t)=\\operatorname{Real}\\left(A e^{j \\pi B t}\\right)+\\operatorname{Real}\\left(D e^{j \\pi E t}\\right)$. What are B,E?",
+ "choices": null,
+ "gold": "[3, 5]",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "The following signal $x_1(t)=\\cos (3 \\pi t)-4 \\cos (5 \\pi t-0.5 \\pi)$ can be expressed as $x_1(t)=\\operatorname{Real}\\left(A e^{j \\pi B t}\\right)+\\operatorname{Real}\\left(D e^{j \\pi E t}\\right)$. What are B,E?"
+}

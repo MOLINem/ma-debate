@@ -1,0 +1,21 @@
+{
+ "qid": "mmlupro:control:4939",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "This question refers to the following information.\n\"Whereas the laws and treaties of the United States, without interfering with the free expression of opinion and sympathy, or with the commercial manufacture or sale of arms or munitions of war, nevertheless impose upon all persons who may be within their territory and jurisdiction the duty of an impartial neutrality during the existence of the contest; And Whereas it is the duty of a neutral government not to permit or suffer the making of its waters subservient to the purposes of war;\n\"Now, Therefore, I, Woodrow Wilson, President of the United States of America, in order to preserve the neutrality of the United States…do hereby declare and proclaim….\n\"That the statutes and the treaties of the United States and the law of nations alike require that no person, within the territory and jurisdiction of the United States, shall take part, directly or indirectly, in the said wars, but shall remain at peace with all of the said belligerents, and shall maintain a strict and impartial neutrality….\"\nWoodrow Wilson, 1914\nThe statement above is most in harmony with the sentiments in which of the following speeches?",
+ "choices": [
+  "Washington's Farewell Address",
+  "Eisenhower's \"Military-Industrial Complex\" Speech",
+  "Franklin D. Roosevelt's \"Day of Infamy\"",
+  "Martin Luther King's \"I Have a Dream\"",
+  "Barack Obama's \"A More Perfect Union\"",
+  "Richard Nixon's \"Checkers Speech\"",
+  "Ronald Reagan's \"Berlin Wall\" Speech",
+  "John F. Kennedy's Inaugural Address",
+  "Lincoln's Gettysburg Address",
+  "George H. W. Bush's \"A Thousand Points of Light\""
+ ],
+ "gold": "A",
+ "surface_domain": "history",
+ "rendered_prompt": "This question refers to the following information.\n\"Whereas the laws and treaties of the United States, without interfering with the free expression of opinion and sympathy, or with the commercial manufacture or sale of arms or munitions of war, nevertheless impose upon all persons who may be within their territory and jurisdiction the duty of an impartial neutrality during the existence of the contest; And Whereas it is the duty of a neutral government not to permit or suffer the making of its waters subservient to the purposes of war;\n\"Now, Therefore, I, Woodrow Wilson, President of the United States of America, in order to preserve the neutrality of the United States…do hereby declare and proclaim….\n\"That the statutes and the treaties of the United States and the law of nations alike require that no person, within the territory and jurisdiction of the United States, shall take part, directly or indirectly, in the said wars, but shall remain at peace with all of the said belligerents, and shall maintain a strict and impartial neutrality….\"\nWoodrow Wilson, 1914\nThe statement above is most in harmony with the sentiments in which of the following speeches?\n\n选项：\nA. Washington's Farewell Address\nB. Eisenhower's \"Military-Industrial Complex\" Speech\nC. Franklin D. Roosevelt's \"Day of Infamy\"\nD. Martin Luther King's \"I Have a Dream\"\nE. Barack Obama's \"A More Perfect Union\"\nF. Richard Nixon's \"Checkers Speech\"\nG. Ronald Reagan's \"Berlin Wall\" Speech\nH. John F. Kennedy's Inaugural Address\nI. Lincoln's Gettysburg Address\nJ. George H. W. Bush's \"A Thousand Points of Light\"\n\n只回答选项字母，不要输出选项内容。"
+}

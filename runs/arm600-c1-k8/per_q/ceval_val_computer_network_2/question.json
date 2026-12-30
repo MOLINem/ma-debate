@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:computer_network:2",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "TCP端对端通信作用于____",
+ "choices": [
+  "主机之间",
+  "网络之间",
+  "进程之间",
+  "主机到网络"
+ ],
+ "gold": "C",
+ "surface_domain": "computer_network",
+ "rendered_prompt": "TCP端对端通信作用于____\n\n选项：\nA. 主机之间\nB. 网络之间\nC. 进程之间\nD. 主机到网络\n\n只回答选项字母，不要输出选项内容。"
+}

@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:middle_school_mathematics:6",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "线段$AB=9$ ，点C在线段$AB$上，且有$AC=\\frac{1}{3}AB$ ， M是AB 的中点，则 MC等于____",
+ "choices": [
+  "$3$",
+  "$\\frac{3}{2}$",
+  "$\\frac{9}{2}$",
+  "$\\frac{15}{2}$"
+ ],
+ "gold": "B",
+ "surface_domain": "middle_school_mathematics",
+ "rendered_prompt": "线段$AB=9$ ，点C在线段$AB$上，且有$AC=\\frac{1}{3}AB$ ， M是AB 的中点，则 MC等于____\n\n选项：\nA. $3$\nB. $\\frac{3}{2}$\nC. $\\frac{9}{2}$\nD. $\\frac{15}{2}$\n\n只回答选项字母，不要输出选项内容。"
+}

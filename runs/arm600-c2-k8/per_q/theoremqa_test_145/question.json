@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:145",
+ "source": "theoremqa",
+ "answer_type": "numeric",
+ "question": "Astrophysical theory suggests that a burned-out star whose mass is at least three solar masses will collapse under its own gravity to form a black hole. If it does, the radius of its event horizon is X * 10^3 m, what is X?",
+ "choices": null,
+ "gold": "8.9",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "Astrophysical theory suggests that a burned-out star whose mass is at least three solar masses will collapse under its own gravity to form a black hole. If it does, the radius of its event horizon is X * 10^3 m, what is X?"
+}

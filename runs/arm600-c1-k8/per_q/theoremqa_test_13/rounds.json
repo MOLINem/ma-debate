@@ -1,0 +1,75 @@
+[
+ {
+  "qid": "theoremqa:test:13",
+  "round": 1,
+  "arm": "c1",
+  "positions": [
+   {
+    "agent_id": "s0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "We need to compute two line integrals of the form ∫ xy dx:\n\n1. **For K**: straight line from (0,0) to (1,1).  \n   Parameterize: \\( x = t, y = t \\), \\( t \\in [0,1] \\).  \n   Then \\( dx = dt \\), \\( xy = t \\cdot t = t^2 \\).  \n   Integral:  \n   \\[\n   \\int_0^1 t^2 \\, dt = \\frac{1}{3}.\n   \\]\n\n2. **For L**: parabola \\( y = x^2 \\), from (0,0) to (1,1).  \n   Parameterize with \\( x = t, y = t^2 \\), \\( t \\in [0,1] \\).  \n   \\( dx = dt \\), \\( xy = t \\cdot t^2 = t^3 \\).  \n   Integral:  \n   \\[\n   \\int_0^1 t^3 \\, dt = \\frac{1}{4}.\n   \\]\n\nFinal answer as a list:\n\n\\[\n\\boxed{[\\frac{1}{3}, \\frac{1}{4}]}\n\\]",
+    "stance_label": "[\\frac{1}{3}, \\frac{1}{4}]"
+   },
+   {
+    "agent_id": "s1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "We need to compute two line integrals of the vector field form \\( \\int xy \\, dx \\) along two different paths from \\((0,0)\\) to \\((1,1)\\).\n\n---\n\n### 1. Path \\(K\\): straight line from \\((0,0)\\) to \\((1,1)\\)\n\nParametrize:\n\\[\nx = t, \\quad y = t, \\quad t \\in [0,1]\n\\]\nThen \\(dx = dt\\), and \\(xy = t \\cdot t = t^2\\).\n\nIntegral:\n\\[\n\\int_K xy \\, dx = \\int_0^1 t^2 \\, dt = \\frac{1}{3}\n\\]\n\n---\n\n### 2. Path \\(L\\): parabola \\(y = x^2\\) from \\((0,0)\\) to \\((1,1)\\)\n\nParametrize with \\(x = t\\), \\(y = t^2\\), \\(t \\in [0,1]\\).\n\nThen \\(dx = dt\\), \\(xy = t \\cdot t^2 = t^3\\).\n\nIntegral:\n\\[\n\\int_L xy \\, dx = \\int_0^1 t^3 \\, dt = \\frac{1}{4}\n\\]\n\n---\n\n**Final answer**:\n\\[\n\\boxed{\\left[\\frac{1}{3}, \\frac{1}{4}\\right]}\n\\]",
+    "stance_label": "\\left[\\frac{1}{3}, \\frac{1}{4}\\right]"
+   },
+   {
+    "agent_id": "s2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "We are given:\n\nWe need to compute:\n\n1. \\( \\int_K xy \\, dx \\), where \\(K\\) is the straight line from \\((0,0)\\) to \\((1,1)\\).\n2. \\( \\int_L xy \\, dx \\), where \\(L\\) is the parabola \\(y = x^2\\) from \\((0,0)\\) to \\((1,1)\\).\n\n---\n\n### 1. For \\(K\\) (straight line)\n\nThe straight line from \\((0,0)\\) to \\((1,1)\\) has equation \\(y = x\\), with \\(x\\) from 0 to 1.\n\nSo:\n\n\\[\n\\int_K xy \\, dx = \\int_0^1 x \\cdot x \\, dx = \\int_0^1 x^2 \\, dx = \\left[ \\frac{x^3}{3} \\right]_0^1 = \\frac{1}{3}.\n\\]\n\n---\n\n### 2. For \\(L\\) (parabola \\(y = x^2\\))\n\nOn \\(L\\), \\(y = x^2\\), and \\(x\\) goes from 0 to 1.\n\nSo:\n\n\\[\n\\int_L xy \\, dx = \\int_0^1 x \\cdot x^2 \\, dx = \\int_0^1 x^3 \\, dx = \\left[ \\frac{x^4}{4} \\right]_0^1 = \\frac{1}{4}.\n\\]\n\n---\n\n### Final answer:\n\n\\[\n\\boxed{\\left[\\frac{1}{3}, \\frac{1}{4}\\right]}\n\\]",
+    "stance_label": "\\left[\\frac{1}{3}, \\frac{1}{4}\\right]"
+   },
+   {
+    "agent_id": "s3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "We are tasked with computing two line integrals:\n\n1. \\( \\int_K xy \\, dx \\), where \\( K \\) is the straight line from \\((0,0)\\) to \\((1,1)\\).\n2. \\( \\int_L xy \\, dx \\), where \\( L \\) is the parabola \\( y = x^2 \\) from \\((0,0)\\) to \\((1,1)\\).\n\n---\n\n### 1. For \\(K\\) (straight line)\nThe straight line from \\((0,0)\\) to \\((1,1)\\) can be parametrized as:\n\\[\nx = t, \\quad y = t, \\quad t \\in [0,1]\n\\]\nThen \\( dx = dt \\).\n\nThe integrand is:\n\\[\nxy \\, dx = (t)(t) \\, dt = t^2 \\, dt\n\\]\nSo:\n\\[\n\\int_K xy \\, dx = \\int_{0}^1 t^2 \\, dt = \\frac{1}{3}\n\\]\n\n---\n\n### 2. For \\(L\\) (parabola \\(y = x^2\\))\nWe can parametrize directly with \\(x = t\\), \\(y = t^2\\), \\(t \\in [0,1]\\), \\(dx = dt\\).\n\nIntegrand:\n\\[\nxy \\, dx = (t)(t^2) \\, dt = t^3 \\, dt\n\\]\nThus:\n\\[\n\\int_L xy \\, dx = \\int_{0}^1 t^3 \\, dt = \\frac{1}{4}\n\\]\n\n---\n\n**Final Answer**:\n\\[\n\\boxed{[1/3, 1/4]}\n\\]",
+    "stance_label": "[1/3, 1/4]"
+   },
+   {
+    "agent_id": "s4",
+    "slot": 4,
+    "persona": "llama",
+    "answer": "We are computing two line integrals of the vector field \\( F = (xy, 0) \\) along two different paths from \\((0,0)\\) to \\((1,1)\\):\n\n---\n\n## 1. Path \\(K\\): straight line from \\((0,0)\\) to \\((1,1)\\)\n\nParametrize:\n\\[\nx = t, \\quad y = t, \\quad 0 \\le t \\le 1\n\\]\nThen \\( dx = dt \\), and \\( xy = t^2 \\).\n\nThe integral:\n\\[\n\\int_K xy \\, dx = \\int_0^1 t^2 \\, dt = \\left[ \\frac{t^3}{3} \\right]_0^1 = \\frac{1}{3}\n\\]\n\n---\n\n## 2. Path \\(L\\): parabola \\(y = x^2\\) from \\((0,0)\\) to \\((1,1)\\)\n\nParametrize with \\(x = t\\), \\(y = t^2\\), \\(0 \\le t \\le 1\\).\n\nThen \\(dx = dt\\), and \\(xy = t \\cdot t^2 = t^3\\).\n\nThe integral:\n\\[\n\\int_L xy \\, dx = \\int_0^1 t^3 \\, dt = \\left[ \\frac{t^4}{4} \\right]_0^1 = \\frac{1}{4}\n\\]\n\n---\n\n**Final answer:**\n\\[\n\\boxed{\\left[\\frac{1}{3}, \\frac{1}{4}\\right]}\n\\]",
+    "stance_label": "\\left[\\frac{1}{3}, \\frac{1}{4}\\right]"
+   },
+   {
+    "agent_id": "s5",
+    "slot": 5,
+    "persona": "mistral",
+    "answer": "We are given two paths from \\((0,0)\\) to \\((1,1)\\):\n\n1. **K**: straight line from \\((0,0)\\) to \\((1,1)\\).  \n2. **L**: parabola \\(y = x^2\\) from \\((0,0)\\) to \\((1,1)\\).\n\nWe want:\n\n\\[\n\\int_K xy \\, dx\n\\]\nand\n\\[\n\\int_L xy \\, dx\n\\]\n\n---\n\n### **For K** (straight line)\n\nThe line from \\((0,0)\\) to \\((1,1)\\):\n\nParametrize:  \n\\(x = t, \\quad y = t\\), with \\(t\\) from 0 to 1.\n\nThen \\(dx = dt\\).\n\n\\[\n\\int_K xy \\, dx = \\int_{0}^{1} (t)(t) \\, dt = \\int_{0}^{1} t^2 \\, dt = \\frac{1}{3}.\n\\]\n\n---\n\n### **For L** (parabola \\(y = x^2\\))\n\nParametrize: \\(x = t, \\quad y = t^2\\), \\(t \\in [0,1]\\), \\(dx = dt\\).\n\n\\[\n\\int_L xy \\, dx = \\int_0^1 (t)(t^2) \\, dt = \\int_0^1 t^3 \\, dt = \\frac{1}{4}.\n\\]\n\n---\n\n**Final answer**:\n\n\\[\n\\boxed{\\left[\\frac{1}{3}, \\frac{1}{4}\\right]}\n\\]",
+    "stance_label": "\\left[\\frac{1}{3}, \\frac{1}{4}\\right]"
+   },
+   {
+    "agent_id": "s6",
+    "slot": 6,
+    "persona": "deepseek",
+    "answer": "Alright, let's go step-by-step.\n\nWe want:\n\n1. \\(\\int_K xy \\, dx\\) where \\(K\\) is the straight line from \\((0,0)\\) to \\((1,1)\\).\n2. \\(\\int_L xy \\, dx\\) where \\(L\\) is the parabola \\(y = x^2\\) from \\((0,0)\\) to \\((1,1)\\).\n\n---\n\n## 1. For \\(K\\): Straight line from \\((0,0)\\) to \\((1,1)\\)\n\nWe can parametrize the line segment:\n\nLet \\(x = t\\), \\(y = t\\), with \\(t \\in [0, 1]\\).\n\nThen \\(dx = dt\\), and \\(xy = t \\cdot t = t^2\\).\n\nSo:\n\n\\[\n\\int_K xy \\, dx = \\int_{0}^{1} t^2 \\, dt = \\left[ \\frac{t^3}{3} \\right]_{0}^{1} = \\frac{1}{3}.\n\\]\n\n---\n\n## 2. For \\(L\\): Parabola \\(y = x^2\\)\n\nHere \\(y = x^2\\), so \\(xy = x \\cdot x^2 = x^3\\), and \\(dx = dx\\).\n\nThe limits for \\(x\\) are from 0 to 1.\n\nThus:\n\n\\[\n\\int_L xy \\, dx = \\int_{0}^{1} x^3 \\, dx = \\left[ \\frac{x^4}{4} \\right]_{0}^{1} = \\frac{1}{4}.\n\\]\n\n---\n\n**Final answer**:\n\n\\[\n\\boxed{\\left[\\frac{1}{3}, \\frac{1}{4}\\right]}\n\\]",
+    "stance_label": "\\left[\\frac{1}{3}, \\frac{1}{4}\\right]"
+   },
+   {
+    "agent_id": "s7",
+    "slot": 7,
+    "persona": "grok",
+    "answer": "Let's go step-by-step.\n\nWe want:\n\n\\[\n\\int_K xy \\, dx\n\\]\nwhere \\(K\\) is the straight line from \\((0,0)\\) to \\((1,1)\\).\n\n---\n\n## 1. Integral over \\(K\\)\n\nParametrize the straight line \\(K\\):\n\\[\nx = t, \\quad y = t, \\quad t \\in [0, 1]\n\\]\nThen \\(dx = dt\\), and \\(xy = t \\cdot t = t^2\\).\n\nSo the integral becomes:\n\\[\n\\int_0^1 t^2 \\, dt = \\frac{1}{3}\n\\]\n\nSo:\n\\[\n\\int_K xy \\, dx = \\frac{1}{3}\n\\]\n\n---\n\n## 2. Integral over \\(L\\)\n\nThe curve \\(L\\) is the parabola \\(y = x^2\\) from \\((0,0)\\) to \\((1,1)\\).\n\nParametrize by \\(x\\) itself:\n\\[\nx = t, \\quad y = t^2, \\quad t \\in [0,1]\n\\]\nThen \\(dx = dt\\), and \\(xy = t \\cdot t^2 = t^3\\).\n\nSo:\n\\[\n\\int_L xy \\, dx = \\int_0^1 t^3 \\, dt = \\frac{1}{4}\n\\]\n\n---\n\n**Final answer:**\n\\[\n\\boxed{[1/3, 1/4]}\n\\]",
+    "stance_label": "[1/3, 1/4]"
+   }
+  ],
+  "voting_ids": [
+   "s0",
+   "s1",
+   "s2",
+   "s3",
+   "s4",
+   "s5",
+   "s6",
+   "s7"
+  ]
+ }
+]

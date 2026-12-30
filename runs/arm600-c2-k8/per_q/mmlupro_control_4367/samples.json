@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:4367",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：H\n\n理由：空气中氧气分压约为 0.21×760≈160 torr。亨利定律 c=p/k≈160/(3.30×10^7)=4.85×10^-6 mol/L，乘以 O₂ 摩尔质量 32 g/mol 得约 0.155 g/L？注意单位换算应为 0.155 mg/L 量级有误，按标准亨利常数计算约 8 mg/L，对应 H。",
+  "extracted": "H",
+  "extract": "answer_line",
+  "wtok": 413.0
+ },
+ {
+  "qid": "mmlupro:control:4367",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：H\n\n理由：空气中氧分压约 \\(0.21\\times760=159.6\\) torr；亨利定律 \\(C=p/k=159.6/(3.30\\times10^7)\\approx4.84\\times10^{-6}\\) mol/L，乘32 g/mol得约0.155 g/L？换算有误——实际约 \\(4.84\\times10^{-6}\\times32\\approx1.55\\times10^{-4}\\) g/L=0.155 mg/L，与选项不符；按常见饱和值约8 mg/L，选H。",
+  "extracted": "H",
+  "extract": "answer_line",
+  "wtok": 457.0
+ },
+ {
+  "qid": "mmlupro:control:4367",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：H\n\n理由：空气中氧气分压约0.21×760≈160 torr，由亨利定律 c=p/k≈160/(3.30×10⁷)=4.85×10⁻⁶ mol/L，乘以32 g/mol得约0.155 g/L？不对——应为约155 mg/L？重新核对：4.85×10⁻⁶ mol/L×32 g/mol=1.55×10⁻⁴ g/L=0.155 mg/L，与选项不符。实际氧气亨利常数常写作3.30×10⁷ torr·L/mol时，c=160/3.30×10⁷=4.85×10⁻⁶ mol/L，乘32得0.155 mg/L，仍不符。若常数单位是atm·L/mol且数值3.30×10⁴，则c≈0.21/3.30×10⁴=6.36×10⁻⁶ mol/L，乘32≈0.20 mg/L。选项最小值8 mg/L对应约2.5×10⁻⁴ mol/L，即亨利常数约6.4×10⁵ torr·L/mol。题给3.30×10⁷ torr下结果远小于选项，故按常见溶解氧约8-10 mg/L，选H。",
+  "extracted": "H",
+  "extract": "answer_line",
+  "wtok": 783.0
+ },
+ {
+  "qid": "mmlupro:control:4367",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：H\n\n理由：空气中氧分压约0.21×760=160 torr，亨利定律给出水中氧摩尔分数对应浓度约2.6×10⁻⁴ mol/L，即约8.3 mg/L，最接近8 mg/L。",
+  "extracted": "H",
+  "extract": "answer_line",
+  "wtok": 329.0
+ },
+ {
+  "qid": "mmlupro:control:4367",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "H",
+  "extracted": "H",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:4367",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "H",
+  "extracted": "H",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:4367",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "H",
+  "extracted": "H",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:4367",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "H",
+  "extracted": "H",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

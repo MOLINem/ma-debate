@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:middle_school_history:10",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "下列与武则天有关的表述不准确的一项是____。",
+ "choices": [
+  "代唐高宗视政，初显管理才能",
+  "自立为帝，改国号为“周”",
+  "“武周政治”时期，社会经济达到前所未有的极盛时期",
+  "以残酷诛杀的手段对付李唐宗室"
+ ],
+ "gold": "C",
+ "surface_domain": "middle_school_history",
+ "rendered_prompt": "下列与武则天有关的表述不准确的一项是____。\n\n选项：\nA. 代唐高宗视政，初显管理才能\nB. 自立为帝，改国号为“周”\nC. “武周政治”时期，社会经济达到前所未有的极盛时期\nD. 以残酷诛杀的手段对付李唐宗室\n\n只回答选项字母，不要输出选项内容。"
+}

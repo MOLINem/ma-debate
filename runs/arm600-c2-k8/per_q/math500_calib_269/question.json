@@ -1,0 +1,10 @@
+{
+ "qid": "math500:calib:269",
+ "source": "math500",
+ "answer_type": "numeric",
+ "question": "A mathematical prodigy wishes to put 2 of his indistinguishable IMO gold medals and 2 of his indistinguishable IPhO gold medals in one row. How many distinct arrangements are possible?",
+ "choices": null,
+ "gold": "6",
+ "surface_domain": "counting_&_probability",
+ "rendered_prompt": "A mathematical prodigy wishes to put 2 of his indistinguishable IMO gold medals and 2 of his indistinguishable IPhO gold medals in one row. How many distinct arrangements are possible?"
+}

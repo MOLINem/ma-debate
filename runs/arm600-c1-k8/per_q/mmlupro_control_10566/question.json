@@ -1,0 +1,20 @@
+{
+ "qid": "mmlupro:control:10566",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "When does a buffer overflow occur, generally speaking?",
+ "choices": [
+  "when copying a buffer from the stack to the heap",
+  "when writing to a pointer that has been freed",
+  "when the program runs out of memory",
+  "when a pointer is used to access memory not allocated to it",
+  "when a buffer is not initialized before being used",
+  "when reading from a buffer that has been freed",
+  "when a program tries to access a buffer that has not been declared",
+  "when a buffer is empty and a read operation is attempted",
+  "when the program notices a buffer has filled up, and so starts to reject requests"
+ ],
+ "gold": "D",
+ "surface_domain": "computer science",
+ "rendered_prompt": "When does a buffer overflow occur, generally speaking?\n\n选项：\nA. when copying a buffer from the stack to the heap\nB. when writing to a pointer that has been freed\nC. when the program runs out of memory\nD. when a pointer is used to access memory not allocated to it\nE. when a buffer is not initialized before being used\nF. when reading from a buffer that has been freed\nG. when a program tries to access a buffer that has not been declared\nH. when a buffer is empty and a read operation is attempted\nI. when the program notices a buffer has filled up, and so starts to reject requests\n\n只回答选项字母，不要输出选项内容。"
+}

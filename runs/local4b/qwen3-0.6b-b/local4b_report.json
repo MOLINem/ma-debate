@@ -1,0 +1,79 @@
+{
+ "adapter": "openai_compat",
+ "runs": 2,
+ "invariants": {
+  "n_valid": 0,
+  "n_parse_fail": 0,
+  "n_run_fail": 2,
+  "requests": 6,
+  "covered_scenarios": [
+   "run_fail:timeout"
+  ]
+ },
+ "config": {
+  "model": "qwen3:0.6b-q4_K_M",
+  "base_url": "http://127.0.0.1:11999/v1",
+  "seed": 7,
+  "temperature": 0.0
+ },
+ "inputs": {
+  "questions_sha256": "7b4398238251131f5ec87bee2851499024d492893cda5bc59f0516ef8d740a1b",
+  "key_sha256": "84fd4cf811f9638f1e26d53ca4d7556aaf839b8b36d1cad9202b993fa63739c7"
+ },
+ "n_records": 2,
+ "n_failures": 2,
+ "n_parse_fail": 0,
+ "scored": {
+  "r7:magnetic-tweezers-saltbridge": {
+   "answers": [
+    null,
+    null
+   ],
+   "per_arm_exact_keys": [
+    null,
+    null
+   ],
+   "exact_keys": {
+    "representative": null,
+    "ok": null,
+    "reason": "sigfig.v1|sigfig_parse_fail",
+    "counts": {}
+   },
+   "per_arm_complete_link": [
+    null,
+    null
+   ],
+   "complete_link": {
+    "representative": null,
+    "ok": null,
+    "reason": "sigfig.v1|sigfig_parse_fail",
+    "counts": {}
+   }
+  }
+ },
+ "records": [
+  {
+   "qid": "r7:magnetic-tweezers-saltbridge",
+   "run": 0,
+   "stage": "run_fail:timeout",
+   "work": null,
+   "final_answer": null,
+   "attempts": 3,
+   "status": null
+  },
+  {
+   "qid": "r7:magnetic-tweezers-saltbridge",
+   "run": 1,
+   "stage": "run_fail:timeout",
+   "work": null,
+   "final_answer": null,
+   "attempts": 3,
+   "status": null
+  }
+ ],
+ "vote_labels": {
+  "exact_keys": "默认主投票（判定器 RTOL 并桶）",
+  "complete_link": "声明政策等价并桶（描述性对照，非默认）"
+ },
+ "caveat": "描述性单臂试点，不作显著性结论；不与既有臂混算；rc=0 只代表报告生成成功，不代表所有调用成功"
+}

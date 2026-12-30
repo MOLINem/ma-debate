@@ -1,0 +1,21 @@
+{
+ "qid": "mmlupro:control:9509",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "What is the energy of a photon of green light (frequency = 6 × 10^14vps)?",
+ "choices": [
+  "7.5 x 10^-20 joules",
+  "4.8 x 10^-19 joules",
+  "8.0 x 10^-19 joules",
+  "2.0 x 10^-18 joules",
+  "3.98 x 10^-19 joules",
+  "2.5 x 10^-19 joules",
+  "6 x 10^14vps",
+  "1.2 x 10^-19 joules",
+  "5.5 x 10^-34 joule-sec",
+  "6.63 x 10^-34 joule-sec"
+ ],
+ "gold": "E",
+ "surface_domain": "physics",
+ "rendered_prompt": "What is the energy of a photon of green light (frequency = 6 × 10^14vps)?\n\n选项：\nA. 7.5 x 10^-20 joules\nB. 4.8 x 10^-19 joules\nC. 8.0 x 10^-19 joules\nD. 2.0 x 10^-18 joules\nE. 3.98 x 10^-19 joules\nF. 2.5 x 10^-19 joules\nG. 6 x 10^14vps\nH. 1.2 x 10^-19 joules\nI. 5.5 x 10^-34 joule-sec\nJ. 6.63 x 10^-34 joule-sec\n\n只回答选项字母，不要输出选项内容。"
+}

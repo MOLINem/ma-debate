@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "math500:calib:192",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：30\n\n理由：等腰三角形 $PQR$ 中 $PQ=QR=34$，底边 $PR=32$。$M$ 为 $PR$ 中点，故 $PM=16$。由勾股定理，$QM=\\sqrt{34^2-16^2}=\\sqrt{1156-256}=\\sqrt{900}=30$。",
+  "extracted": "30",
+  "extract": "answer_line",
+  "wtok": 264.0
+ },
+ {
+  "qid": "math500:calib:192",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：30\n\n理由：因 $PQ=QR$，$\\triangle PQR$ 为等腰三角形，$M$ 是 $PR$ 中点，故 $QM\\perp PR$。于是 $PM=16$，由勾股定理：\n\\[\nQM=\\sqrt{34^2-16^2}=\\sqrt{1156-256}=\\sqrt{900}=30.\n\\]",
+  "extracted": "30",
+  "extract": "answer_line",
+  "wtok": 268.0
+ },
+ {
+  "qid": "math500:calib:192",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：30\n\n理由：因 \\(PQ=QR\\)，\\(\\triangle PQR\\) 是等腰三角形，\\(QM\\) 是底边 \\(PR\\) 上的中线，也是高。故 \\(PM=\\frac{PR}{2}=16\\)。在直角三角形 \\(PQM\\) 中，\n\\[\nQM=\\sqrt{PQ^2-PM^2}=\\sqrt{34^2-16^2}=\\sqrt{1156-256}=\\sqrt{900}=30.\n\\]",
+  "extracted": "30",
+  "extract": "answer_line",
+  "wtok": 304.0
+ },
+ {
+  "qid": "math500:calib:192",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：30\n\n理由：$PQ=QR=34$，所以 $\\triangle PQR$ 是等腰三角形，$M$ 为 $PR$ 中点，$QM\\perp PR$。于是 $PM=16$，由勾股定理：\n$$QM=\\sqrt{34^2-16^2}=\\sqrt{1156-256}=\\sqrt{900}=30.$$",
+  "extracted": "30",
+  "extract": "answer_line",
+  "wtok": 268.0
+ },
+ {
+  "qid": "math500:calib:192",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "We have triangle \\(PQR\\) with \\(PQ = QR = 34\\), so it’s isosceles with equal sides meeting at \\(Q\\), and base \\(PR = 32\\).  \n\\(M\\) is the midpoint of \\(PR\\), so \\(PM = MR = 16\\).\n\n---\n\n**Step 1 – Understand the geometry**\n\nIn an isosceles triangle, the median from the vertex between the equal sides to the base is also an altitude and angle bisector.\n\nSo \\(QM\\) is perpendicular to \\(PR\\).\n\n---\n\n**Step 2 – Apply the Pythagorean theorem**\n\nIn right triangle \\(QMP\\):\n- Hypotenuse \\(QP = 34\\)\n- Leg \\(PM = 16\\)\n- Leg \\(QM\\) is unknown.\n\n\\[\nQM^2 + 16^2 = 34^2\n\\]\n\\[\nQM^2 + 256 = 1156\n\\]\n\\[\nQM^2 = 900\n\\]\n\\[\nQM = 30\n\\]\n\n---\n\n**Step 3 – Conclusion**\n\n\\[\n\\boxed{30}\n\\]",
+  "extracted": "30",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:calib:192",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "Alright — let’s go step-by-step.\n\n---\n\nWe have triangle \\(PQR\\) with:\n\n\\[\nPQ = QR = 34,\\quad PR = 32\n\\]\n\nWe’re finding the length of median \\(QM\\), where \\(M\\) is the midpoint of \\(PR\\).\n\n---\n\n**Step 1: Understand the geometry**\n\nSince \\(PQ = QR\\), triangle \\(PQR\\) is isosceles with base \\(PR\\).\n\nMedian \\(QM\\) goes from vertex \\(Q\\) to midpoint \\(M\\) of base \\(PR\\).\n\nIn an isosceles triangle, the median to the base is also the altitude, so \\(QM \\perp PR\\).\n\n---\n\n**Step 2: Find \\(PM\\)**\n\nSince \\(M\\) is the midpoint of \\(PR\\):\n\n\\[\nPM = \\frac{PR}{2} = \\frac{32}{2} = 16\n\\]\n\n---\n\n**Step 3: Use the Pythagorean theorem in right triangle \\(QMP\\)**\n\nIn \\(\\triangle QMP\\):\n\n- \\(PQ = 34\\) is the hypotenuse (since \\(QM\\) is perpendicular to \\(PR\\)),\n- \\(PM = 16\\) is one leg,\n- \\(QM\\) is the other leg.\n\nSo:\n\n\\[\nQM^2 + 16^2 = 34^2\n\\]\n\\[\nQM^2 + 256 = 1156\n\\]\n\\[\nQM^2 = 1156 - 256 = 900\n\\]\n\\[\nQM = 30\n\\]\n\n---\n\n**Step 4: Conclusion**\n\n\\[\n\\boxed{30}\n\\]",
+  "extracted": "30",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:calib:192",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "Alright, let's go step-by-step.\n\n---\n\n**Step 1 – Understanding the problem**  \nWe have triangle \\(PQR\\) with:\n\n\\[\nPQ = QR = 34\n\\]\n\\[\nPR = 32\n\\]\nWe need the length of median \\(QM\\), where \\(M\\) is the midpoint of \\(PR\\).\n\n---\n\n**Step 2 – Identify triangle properties**  \nSince \\(PQ = QR\\), triangle \\(PQR\\) is isosceles with \\(Q\\) as the apex, and base \\(PR = 32\\).\n\nMedian \\(QM\\) goes from vertex \\(Q\\) to midpoint \\(M\\) of base \\(PR\\).  \nIn an isosceles triangle, the median from the apex to the base is also the altitude and angle bisector.\n\nThus \\(QM \\perp PR\\), and \\(M\\) is midpoint so:\n\n\\[\nPM = MR = \\frac{32}{2} = 16\n\\]\n\n---\n\n**Step 3 – Use the Pythagorean theorem**  \nConsider right triangle \\(QMP\\):\n\n- Hypotenuse \\(QP = 34\\)\n- Leg \\(PM = 16\\)\n- Leg \\(QM\\) unknown.\n\n\\[\nQM^2 + 16^2 = 34^2\n\\]\n\\[\nQM^2 + 256 = 1156\n\\]\n\\[\nQM^2 = 1156 - 256 = 900\n\\]\n\\[\nQM = 30\n\\]\n\n---\n\n**Step 4 – Conclusion**  \nThe length of median \\(QM\\) is:\n\n\\[\n\\boxed{30}\n\\]",
+  "extracted": "30",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:calib:192",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "Alright, let's go step-by-step.\n\nWe are told:  \nTriangle \\(PQR\\) with \\(PQ = QR = 34\\) and \\(PR = 32\\).  \nWe need the length of median \\(\\overline{QM}\\), where \\(M\\) is the midpoint of side \\(PR\\).\n\n---\n\n**Step 1 – Identify the median**  \nMedian \\(QM\\) goes from vertex \\(Q\\) to midpoint \\(M\\) of \\(PR\\). Since \\(M\\) is the midpoint of \\(PR\\), we have:\n\n\\[\nPM = MR = \\frac{PR}{2} = \\frac{32}{2} = 16.\n\\]\n\nSo the base \\(PR\\) is split into two equal segments of length 16.\n\n---\n\n**Step 2 – Decide method**  \nWe know all sides of the triangle. The median length formula for median from \\(Q\\) to side \\(PR\\) is:\n\n\\[\nQM = \\frac{1}{2} \\sqrt{2PQ^2 + 2QR^2 - PR^2}.\n\\]\n\n---\n\n**Step 3 – Check formula**  \nThe standard median formula for triangle \\(ABC\\) with median from \\(A\\) to side \\(BC\\):\n\n\\[\nm_a = \\frac12 \\sqrt{2b^2 + 2c^2 - a^2},\n\\]\nwhere \\(a = BC\\), \\(b = AC\\), \\(c = AB\\).\n\nHere, the side opposite \\(Q\\) is \\(PR = 32\\), so \\(a = 32\\). The other sides: \\(PQ = 34\\) and \\(QR = 34\\).\n\nIn terms of \\(m_a\\) being median from \\(Q\\), we have:\n\n- \\(a = PR = 32\\) (side opposite \\(Q\\))\n- \\(b = PQ = 34\\)  \n- \\(c = QR = 34\\)\n\nBut careful: In the formula \\(b\\) and \\(c\\) are the sides that meet at \\(A\\) (vertex \\(Q\\)), so yes \\(b=PQ=34\\), \\(c=QR=34\\). This formula works regardless of labeling because \\(b\\) and \\(c\\) symmetric here anyway.\n\n---\n\n**Step 4 – Apply formula**  \n\\[\nQM = \\frac12 \\sqrt{2(34)^2 + 2(34)^2 - (32)^2}.\n\\]\n\nFirst compute squares:  \n\\(34^2 = 1156\\).  \nSo \\(2(34)^2 = 2(1156) = 2312\\).\n\nThus \\(2(34)^2 + 2(34)^2\\) = \\(2312 + 2312 = 4624\\).\n\nNow subtract \\(32^2 = 1024\\):\n\n\\(4624 - 1024 = 3600\\).\n\n---\n\n**Step 5 – Square root and divide by 2**  \n\\[\nQM = \\frac12 \\sqrt{3600} = \\frac12 \\times 60 = 30.\n\\]\n\n---\n\n**Step 6 – Conclusion**  \nThe length of the median \\(QM\\) is:\n\n\\[\n\\boxed{30}\n\\]",
+  "extracted": "30",
+  "extract": "boxed",
+  "wtok": 0.0
+ }
+]

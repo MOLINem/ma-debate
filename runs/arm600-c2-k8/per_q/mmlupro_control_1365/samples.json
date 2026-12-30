@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:1365",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：H\n\n理由：Jones的回复虽增加分期付款请求，但明确表示接受，属于附请求的承诺而非反要约，合同于承诺送达时即3月15日成立。",
+  "extracted": "H",
+  "extract": "answer_line",
+  "wtok": 401.0
+ },
+ {
+  "qid": "mmlupro:control:1365",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：H\n\n理由：Jones的回复虽附加付款请求，但明确表示接受，且未将该请求作为承诺条件，属于询问而非反要约；承诺信于3月15日到达时生效，合同成立。",
+  "extracted": "H",
+  "extract": "answer_line",
+  "wtok": 413.0
+ },
+ {
+  "qid": "mmlupro:control:1365",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：H\n\nJones的回复虽附加付款请求，但措辞为“接受但希望请求”，属询问而非附加条件，不构成反要约，承诺于Berg收到信件的3月15日生效。",
+  "extracted": "H",
+  "extract": "answer_line",
+  "wtok": 409.0
+ },
+ {
+  "qid": "mmlupro:control:1365",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：H\n\n理由：Jones的回复虽加了付款请求，但明确表示接受，属于询问而非反要约；承诺于3月15日到达时生效，合同成立。",
+  "extracted": "H",
+  "extract": "answer_line",
+  "wtok": 395.0
+ },
+ {
+  "qid": "mmlupro:control:1365",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "H",
+  "extracted": "H",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:1365",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:1365",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "H",
+  "extracted": "H",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:1365",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "H",
+  "extracted": "H",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

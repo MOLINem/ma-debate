@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:tax_accountant:6",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "针对查账的顺序不同，纳税审查的方法可分为____。",
+ "choices": [
+  "顺查法和逆查法",
+  "详查法和抽查法",
+  "核对法和查询法",
+  "比较分析法和控制计算法"
+ ],
+ "gold": "A",
+ "surface_domain": "tax_accountant",
+ "rendered_prompt": "针对查账的顺序不同，纳税审查的方法可分为____。\n\n选项：\nA. 顺查法和逆查法\nB. 详查法和抽查法\nC. 核对法和查询法\nD. 比较分析法和控制计算法\n\n只回答选项字母，不要输出选项内容。"
+}

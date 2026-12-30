@@ -1,0 +1,10 @@
+{
+ "qid": "math500:calib:121",
+ "source": "math500",
+ "answer_type": "numeric",
+ "question": "Solve for $x$: $\\frac{x}2 + \\frac{x}3 = 5$",
+ "choices": null,
+ "gold": "6",
+ "surface_domain": "prealgebra",
+ "rendered_prompt": "Solve for $x$: $\\frac{x}2 + \\frac{x}3 = 5$"
+}

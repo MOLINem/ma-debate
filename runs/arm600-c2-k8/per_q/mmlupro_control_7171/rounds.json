@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "mmlupro:control:7171",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "A",
+    "stance_label": "A"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "A",
+    "stance_label": "A"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "A",
+    "stance_label": "A"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "A",
+    "stance_label": "A"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "mmlupro:control:7171",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：F\n\n寡头市场中厂商行为相互依存，信息不完全，难以具备完全知识；P=MC是完全竞争特征，但题目问“不是寡头特征”，完全知识同样不是。",
+    "stance_label": "F"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：F\n\n寡头垄断中厂商数量少、进入壁垒强、可能存在非价格竞争和产品同质或差异化，价格具有一定影响力；但“完全信息/完全知识”是竞争市场的特征，不是寡头垄断的典型特征。A（P=MC）也非寡头特征，但题中“不属于”最典型的是F。",
+    "stance_label": "F"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：F\n理由：寡头市场中信息不完全，企业决策相互依赖，“完全知识”并非其特征；P=MC是完全竞争的特征，但题目单选通常以完全知识为最不符合寡头特征者。",
+    "stance_label": "F"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：A\n\n理由：寡头市场中企业不是完全竞争下的价格接受者，通常存在定价能力，且价格未必等于边际成本；P=MC 是完全竞争的特征。",
+    "stance_label": "A"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

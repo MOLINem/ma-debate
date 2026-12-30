@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:660",
+ "source": "theoremqa",
+ "answer_type": "numeric",
+ "question": "Compute the integral $\\iint_D xy^2 dA$, where $D$ is the rectangle defined by 0 <= x <= 2 and 0 <= y <= 1.",
+ "choices": null,
+ "gold": "0.66667",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "Compute the integral $\\iint_D xy^2 dA$, where $D$ is the rectangle defined by 0 <= x <= 2 and 0 <= y <= 1."
+}

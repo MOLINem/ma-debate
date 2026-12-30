@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:fire_engineer:25",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "下列几种常见的易燃或可燃液体中，火灾危险性最大的是____。",
+ "choices": [
+  "甲醇",
+  "酒精",
+  "丙酮",
+  "苯"
+ ],
+ "gold": "C",
+ "surface_domain": "fire_engineer",
+ "rendered_prompt": "下列几种常见的易燃或可燃液体中，火灾危险性最大的是____。\n\n选项：\nA. 甲醇\nB. 酒精\nC. 丙酮\nD. 苯\n\n只回答选项字母，不要输出选项内容。"
+}

@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:1896",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：E\n\n理由：该问题超出直接询问范围。原告仅就“是否为灰身黑尾公马的主人兼驯马师”发问，被告肯定回答后直接询问即结束；关于马性情温和、非受激不踢人的问题属于新事项，超出直接询问范围，故以范围外为由反对最强。",
+  "extracted": "E",
+  "extract": "answer_line",
+  "wtok": 510.0
+ },
+ {
+  "qid": "mmlupro:control:1896",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：E\n\n理由：该问题超出直接询问范围。对方作为敌意证人仅就被问及是否拥有并训练该马作答，未就马性情作证；交叉询问应限于直接询问所涉事项，故属越界。",
+  "extracted": "E",
+  "extract": "answer_line",
+  "wtok": 472.0
+ },
+ {
+  "qid": "mmlupro:control:1896",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：E\n\n理由：该问题超出直接询问范围。对方作为敌意证人仅确认了身份，未就马匹性情作证；交叉询问应限于直接询问所涉事项，故属超出范围，而非传闻或实质证据问题。",
+  "extracted": "E",
+  "extract": "answer_line",
+  "wtok": 474.0
+ },
+ {
+  "qid": "mmlupro:control:1896",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：E\n\n理由：该问题涉及马是否温顺、是否需被激怒才踢人，超出先前直接询问“是否为灰马黑尾马的主人兼驯马师”的范围，属诱导性辩方证人交叉询问超出直接询问范围，故最强反对理由是超越直接询问范围。",
+  "extracted": "E",
+  "extract": "answer_line",
+  "wtok": 496.0
+ },
+ {
+  "qid": "mmlupro:control:1896",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "E",
+  "extracted": "E",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:1896",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "E",
+  "extracted": "E",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:1896",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "E",
+  "extracted": "E",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:1896",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "E",
+  "extracted": "E",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

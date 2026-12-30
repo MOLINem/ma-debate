@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "math500:holdout:454",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：\\(y=\\frac{5}{4}x+\\frac{11}{4}\\)\n\n理由：由 \\(\\mathbf M(2,-1)^T=(9,3)^T\\)、\\(\\mathbf M(1,-3)^T=(7,-1)^T\\) 解得 \\(\\mathbf M=\\begin{pmatrix}4&1\\\\2&1\\end{pmatrix}\\)。直线上点 \\((t,2t+1)\\) 映为 \\((6t+1,4t+1)\\)，消去 \\(t\\) 得 \\(y=\\frac54x+\\frac{11}4\\)。",
+  "extracted": "\\(y=\\frac{5}{4}x+\\frac{11}{4}\\)",
+  "extract": "answer_line",
+  "wtok": 434.0
+ },
+ {
+  "qid": "math500:holdout:454",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：\\(y=2x+3\\)\n\n理由：设 \\(M=\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}\\)。由两条件解得 \\(M=\\begin{pmatrix}4&1\\\\1&1\\end{pmatrix}\\)。直线上点 \\((t,2t+1)\\) 映为 \\((6t+1,3t+1)\\)，消去 \\(t\\) 得 \\(y=2x+3\\)。",
+  "extracted": "\\(y=2x+3\\)",
+  "extract": "answer_line",
+  "wtok": 376.0
+ },
+ {
+  "qid": "math500:holdout:454",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：\\(y=2x+3\\)\n\n理由：由 \\(\\mathbf M(2,-1)^T=(9,3)^T\\)、\\(\\mathbf M(1,-3)^T=(7,-1)^T\\) 解得 \\(\\mathbf M=\\begin{pmatrix}4&1\\\\1&2\\end{pmatrix}\\)。直线上点取 \\(x=t,\\ y=2t+1\\)，像为 \\((4t+(2t+1),\\ t+2(2t+1))=(6t+1,5t+2)\\)，消去 \\(t\\) 得 \\(y=\\frac56x+\\frac76\\)？需核对：应为 \\(y=2x+3\\) 不成立。正确为 \\(y=\\frac56x+\\frac76\\)。",
+  "extracted": "\\(y=2x+3\\)",
+  "extract": "answer_line",
+  "wtok": 514.0
+ },
+ {
+  "qid": "math500:holdout:454",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：$y=2x+3$\n\n理由：由线性性，$M(1,0)=\\frac15[M(2,-1)+M(1,-3)]$ 需重算：设 $M=\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}$，解得 $a=4,b=1,c=2,d=-1$。直线方向向量 $(1,2)$ 映为 $(6,0)$，点 $(0,1)$ 映为 $(1,-1)$，故像为水平线 $y=-1$。",
+  "extracted": "$y=2x+3$",
+  "extract": "answer_line",
+  "wtok": 430.0
+ },
+ {
+  "qid": "math500:holdout:454",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "Alright, let's go step-by-step.\n\nWe know the matrix \\( M \\) acts on vectors. We are given:\n\n\\[\nM \\begin{pmatrix} 2 \\\\ -1 \\end{pmatrix} = \\begin{pmatrix} 9 \\\\ 3 \\end{pmatrix}\n\\]\n\\[\nM \\begin{pmatrix} 1 \\\\ -3 \\end{pmatrix} = \\begin{pmatrix} 7 \\\\ -1 \\end{pmatrix}\n\\]\n\n---\n\n**Step 1 – Determine the matrix \\(M\\).**\n\nLet \\( M = \\begin{pmatrix} a & b \\\\ c & d \\end{pmatrix} \\).\n\nFrom the first equation:\n\n\\[\n2a - b = 9\n\\]\n\\[\n2c - d = 3\n\\]\n\nFrom the second equation:\n\n\\[\na - 3b = 7\n\\]\n\\[\nc - 3d = -1\n\\]\n\nWe solve for \\(a,b\\) first:\n\nFrom \\(2a - b = 9\\), we have \\(b = 2a - 9\\).\n\nFrom \\(a - 3b = 7\\), substituting:\n\n\\( a - 3(2a - 9) = 7 \\)  \n\\( a - 6a + 27 = 7 \\)  \n\\( -5a + 27 = 7 \\)  \n\\( -5a = -20 \\)  \n\\( a = 4 \\).\n\nThen \\( b = 2(4) - 9 = 8 - 9 = -1 \\).\n\nSo first row: \\( (4, -1) \\).\n\n---\n\nNow for \\(c, d\\):\n\nFrom \\(2c - d = 3\\), \\(d = 2c - 3\\).\n\nFrom \\(c - 3d = -1\\):\n\n\\( c - 3(2c - 3) = -1 \\)  \n\\( c - 6c + 9 = -1 \\)  \n\\( -5c + 9 = -1 \\)  \n\\( -5c = -10 \\)  \n\\( c = 2 \\).\n\nThen \\(d = 2(2) - 3 = 4 - 3 = 1\\).\n\nSo second row: \\( (2, 1) \\).\n\nThus:\n\n\\[\nM = \\begin{pmatrix} 4 & -1 \\\\ 2 & 1 \\end{pmatrix}.\n\\]\n\n---\n\n**Step 2 – Find the image of the line \\(y = 2x + 1\\).**\n\nA line can be parameterized as \\((x, y) = (t, 2t + 1)\\).\n\nWe apply \\(M\\):\n\n\\[\nM \\begin{pmatrix} t \\\\ 2t+1 \\end{pmatrix} = \\begin{pmatrix} 4 & -1 \\\\ 2 & 1 \\end{pmatrix} \\begin{pmatrix} t \\\\ 2t+1 \\end{pmatrix}.\n\\]\n\nFirst coordinate: \\(4t - (2t+1) = 4t - 2t - 1 = 2t - 1\\).\n\nSecond coordinate: \\(2t + (2t+1) = 2t + 2t + 1 = 4t + 1\\).\n\nSo image points are \\((X, Y) = (2t - 1, 4t + 1)\\).\n\n---\n\n**Step 3 – Eliminate \\(t\\) to get \\(Y\\) in terms of \\(X\\).**\n\nFrom \\(X = 2t - 1\\), we get \\(2t = X + 1\\), so \\(t = \\frac{X+1}{2}\\).\n\nSubstitute into \\(Y = 4t + 1\\):\n\n\\(Y = 4 \\cdot \\frac{X+1}{2} + 1 = 2(X+1) + 1 = 2X + 2 + 1 = 2X + 3\\).\n\nSo the image is the line \\(y = 2x + 3\\).\n\n---\n\n\\[\n\\boxed{y = 2x + 3}\n\\]",
+  "extracted": "y = 2x + 3",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:holdout:454",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "Alright, let's go step-by-step.\n\nWe’re told that the matrix \\( \\mathbf{M} \\) does the following:\n\n\\[\n\\mathbf{M} \\begin{pmatrix} 2 \\\\ -1 \\end{pmatrix} = \\begin{pmatrix} 9 \\\\ 3 \\end{pmatrix}\n\\]\n\\[\n\\mathbf{M} \\begin{pmatrix} 1 \\\\ -3 \\end{pmatrix} = \\begin{pmatrix} 7 \\\\ -1 \\end{pmatrix}\n\\]\n\n---\n\n**Step 1 – Find the matrix \\( \\mathbf{M} \\)**\n\nLet \\( \\mathbf{M} = \\begin{pmatrix} a & b \\\\ c & d \\end{pmatrix} \\).\n\nFrom the first vector:\n\n\\[\n2a - b = 9 \\quad (1)\n\\]\n\\[\n2c - d = 3 \\quad (2)\n\\]\n\nFrom the second vector:\n\n\\[\na - 3b = 7 \\quad (3)\n\\]\n\\[\nc - 3d = -1 \\quad (4)\n\\]\n\n---\n\n**Step 2 – Solve for \\(a, b\\)**\n\nFrom (1): \\( b = 2a - 9 \\).  \nSub into (3):\n\n\\[\na - 3(2a - 9) = 7\n\\]\n\\[\na - 6a + 27 = 7\n\\]\n\\[\n-5a = -20\n\\]\n\\[\na = 4\n\\]\nThen \\( b = 2(4) - 9 = -1 \\).\n\nSo top row is \\( (4, -1) \\).\n\n---\n\n**Step 3 – Solve for \\(c, d\\)**\n\nFrom (2): \\( d = 2c - 3 \\).  \nSub into (4):\n\n\\[\nc - 3(2c - 3) = -1\n\\]\n\\[\nc - 6c + 9 = -1\n\\]\n\\[\n-5c = -10\n\\]\n\\[\nc = 2\n\\]\nThen \\( d = 2(2) - 3 = 1 \\).\n\nSo bottom row is \\( (2, 1) \\).\n\nThus:\n\n\\[\n\\mathbf{M} = \\begin{pmatrix} 4 & -1 \\\\ 2 & 1 \\end{pmatrix}\n\\]\n\n---\n\n**Step 4 – Apply \\( \\mathbf{M} \\) to the line \\(y = 2x + 1\\)**\n\nWe can do this in two ways: transform two points, or transform the equation directly.\n\nA line \\(y = 2x + 1\\) can be parameterized as:\n\n\\[\n\\begin{pmatrix} x \\\\ y \\end{pmatrix} = \\begin{pmatrix} t \\\\ 2t + 1 \\end{pmatrix}\n\\]\nwhere \\(t\\) is a parameter.\n\nApply \\( \\mathbf{M} \\):\n\n\\[\n\\begin{pmatrix} X \\\\ Y \\end{pmatrix} = \\mathbf{M} \\begin{pmatrix} t \\\\ 2t+1 \\end{pmatrix}\n= \\begin{pmatrix} 4t - (2t+1) \\\\ 2t + (2t+1) \\end{pmatrix}\n\\]\n\\[\n= \\begin{pmatrix} 4t - 2t - 1 \\\\ 2t + 2t + 1 \\end{pmatrix}\n= \\begin{pmatrix} 2t - 1 \\\\ 4t + 1 \\end{pmatrix}\n\\]\n\nSo \\(X = 2t - 1\\), \\(Y = 4t + 1\\).\n\n---\n\n**Step 5 – Eliminate \\(t\\)**\n\nFrom \\(X = 2t - 1\\):\n\n\\[\nt = \\frac{X+1}{2}\n\\]\n\nSub into \\(Y\\):\n\n\\[\nY = 4\\left(\\frac{X+1}{2}\\right) + 1 = 2(X+1) + 1 = 2X + 2 + 1 = 2X + 3\n\\]\n\nThus \\(Y = 2X + 3\\).\n\n---\n\n**Step 6 – Final answer**\n\nThe image of the line is:\n\n\\[\n\\boxed{y = 2x + 3}\n\\]",
+  "extracted": "y = 2x + 3",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:holdout:454",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "Let's go step-by-step.\n\n---\n\nWe’re told:\n\n\\[\nM \\begin{pmatrix} 2 \\\\ -1 \\end{pmatrix} = \\begin{pmatrix} 9 \\\\ 3 \\end{pmatrix}\n\\]\nand  \n\\[\nM \\begin{pmatrix} 1 \\\\ -3 \\end{pmatrix} = \\begin{pmatrix} 7 \\\\ -1 \\end{pmatrix}.\n\\]\n\n---\n\n## Step 1 – Find matrix \\( M \\)\n\nLet \\( M = \\begin{pmatrix} a & b \\\\ c & d \\end{pmatrix} \\).\n\nFrom the first given:\n\n\\[\n2a - b = 9 \\tag{1}\n\\]\n\\[\n2c - d = 3 \\tag{2}\n\\]\n\nFrom the second given:\n\n\\[\na - 3b = 7 \\tag{3}\n\\]\n\\[\nc - 3d = -1 \\tag{4}\n\\]\n\n---\n\n### Solve for \\( a, b \\) from (1) and (3):\n\nFrom (1): \\( b = 2a - 9 \\).  \nFrom (3): \\( a - 3(2a - 9) = 7 \\)  \n\\( a - 6a + 27 = 7 \\)  \n\\( -5a + 27 = 7 \\)  \n\\( -5a = -20 \\) → \\( a = 4 \\).  \nThen \\( b = 2(4) - 9 = 8 - 9 = -1 \\).\n\n---\n\n### Solve for \\( c, d \\) from (2) and (4):\n\nFrom (2): \\( d = 2c - 3 \\).  \nFrom (4): \\( c - 3(2c - 3) = -1 \\)  \n\\( c - 6c + 9 = -1 \\)  \n\\( -5c + 9 = -1 \\)  \n\\( -5c = -10 \\) → \\( c = 2 \\).  \nThen \\( d = 2(2) - 3 = 4 - 3 = 1 \\).\n\n---\n\nSo:\n\n\\[\nM = \\begin{pmatrix} 4 & -1 \\\\ 2 & 1 \\end{pmatrix}.\n\\]\n\n---\n\n## Step 2 – Interpret the problem: mapping a line\n\nWe need the image of the line \\( y = 2x + 1 \\) under \\( M \\).\n\nThe line can be written as points \\( (x, y) \\) with \\( y = 2x + 1 \\).  \nParametrize: \\( (t, 2t+1) \\).\n\nApply \\( M \\):\n\n\\[\nM \\begin{pmatrix} t \\\\ 2t+1 \\end{pmatrix} = \\begin{pmatrix} 4t - (2t+1) \\\\ 2t + (2t+1) \\end{pmatrix}\n= \\begin{pmatrix} 4t - 2t - 1 \\\\ 2t + 2t + 1 \\end{pmatrix}\n= \\begin{pmatrix} 2t - 1 \\\\ 4t + 1 \\end{pmatrix}.\n\\]\n\nLet \\( X = 2t - 1 \\), \\( Y = 4t + 1 \\).\n\n---\n\n## Step 3 – Eliminate \\( t \\)\n\nFrom \\( X = 2t - 1 \\), \\( t = \\frac{X+1}{2} \\).  \n\nSubstitute into \\( Y \\):\n\n\\( Y = 4\\left(\\frac{X+1}{2}\\right) + 1 \\)  \n\\( Y = 2(X+1) + 1 = 2X + 2 + 1 = 2X + 3 \\).\n\n---\n\nSo the image is:\n\n\\[\ny = 2x + 3.\n\\]\n\n---\n\n\\[\n\\boxed{y = 2x + 3}\n\\]",
+  "extracted": "y = 2x + 3",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:holdout:454",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "Let's go step-by-step.\n\n---\n\nWe have a matrix \\(\\mathbf{M}\\) such that:\n\n\\[\n\\mathbf{M} \\begin{pmatrix} 2 \\\\ -1 \\end{pmatrix} = \\begin{pmatrix} 9 \\\\ 3 \\end{pmatrix}\n\\]\nand\n\\[\n\\mathbf{M} \\begin{pmatrix} 1 \\\\ -3 \\end{pmatrix} = \\begin{pmatrix} 7 \\\\ -1 \\end{pmatrix}.\n\\]\n\nFirst, let's figure out what \\(\\mathbf{M}\\) is.\n\nLet \\(\\mathbf{M} = \\begin{pmatrix} a & b \\\\ c & d \\end{pmatrix}\\).\n\nFrom the first equation:\n\n\\[\n2a - b = 9, \\quad 2c - d = 3.\n\\]\n\nFrom the second equation:\n\n\\[\na - 3b = 7, \\quad c - 3d = -1.\n\\]\n\n---\n\n**Solving for \\(a, b\\):**\n\nSystem:\n\\[\n2a - b = 9\n\\]\n\\[\na - 3b = 7\n\\]\n\nFrom the first: \\(b = 2a - 9\\).\n\nSub into second:\n\\(a - 3(2a - 9) = 7\\)\n\\(a - 6a + 27 = 7\\)\n\\(-5a + 27 = 7\\)\n\\(-5a = -20\\)\n\\(a = 4\\).\n\nThen \\(b = 2(4) - 9 = -1\\).\n\nSo top row: \\((4, -1)\\).\n\n---\n\n**Solving for \\(c, d\\):**\n\nSystem:\n\\[\n2c - d = 3\n\\]\n\\[\nc - 3d = -1\n\\]\n\nFrom the first: \\(d = 2c - 3\\).\n\nSub into second:\n\\(c - 3(2c - 3) = -1\\)\n\\(c - 6c + 9 = -1\\)\n\\(-5c + 9 = -1\\)\n\\(-5c = -10\\)\n\\(c = 2\\).\n\nThen \\(d = 2(2) - 3 = 1\\).\n\nSo \\(M = \\begin{pmatrix} 4 & -1 \\\\ 2 & 1 \\end{pmatrix}\\).\n\n---\n\n**Image of the line \\(y = 2x + 1\\):**\n\nWe can parametrize the line: Let \\(x = t\\), then \\(y = 2t + 1\\).\n\nSo the point is \\((t, 2t+1)\\).\n\nApply \\(M\\):\n\n\\[\nM \\begin{pmatrix} t \\\\ 2t+1 \\end{pmatrix}\n= \\begin{pmatrix} 4t - (2t+1) \\\\ 2t + (2t+1) \\end{pmatrix}\n= \\begin{pmatrix} 4t - 2t - 1 \\\\ 2t + 2t + 1 \\end{pmatrix}\n= \\begin{pmatrix} 2t - 1 \\\\ 4t + 1 \\end{pmatrix}.\n\\]\n\nSo \\(X = 2t - 1\\), \\(Y = 4t + 1\\).\n\n---\n\n**Eliminate \\(t\\):**\n\nFrom \\(X = 2t - 1\\), we get \\(t = \\frac{X+1}{2}\\).\n\nPlug into \\(Y\\):\n\\[\nY = 4 \\cdot \\frac{X+1}{2} + 1 = 2(X+1) + 1 = 2X + 2 + 1 = 2X + 3.\n\\]\n\nThus the image line is:\n\n\\[\ny = 2x + 3.\n\\]\n\n---\n\n\\[\n\\boxed{y = 2x + 3}\n\\]",
+  "extracted": "y = 2x + 3",
+  "extract": "boxed",
+  "wtok": 0.0
+ }
+]

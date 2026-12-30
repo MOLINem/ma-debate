@@ -1,0 +1,16 @@
+{
+ "qid": "mmlupro:control:11342",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "A wet bulb thermometer is showing15.55°C when dry airat atmosphericpressure is blowing across the thermometer. Estimate the dry air temperature.",
+ "choices": [
+  "15.55°C",
+  "55.85°C",
+  "18.00°C",
+  "45.75°C",
+  "25.00°C"
+ ],
+ "gold": "D",
+ "surface_domain": "engineering",
+ "rendered_prompt": "A wet bulb thermometer is showing15.55°C when dry airat atmosphericpressure is blowing across the thermometer. Estimate the dry air temperature.\n\n选项：\nA. 15.55°C\nB. 55.85°C\nC. 18.00°C\nD. 45.75°C\nE. 25.00°C\n\n只回答选项字母，不要输出选项内容。"
+}

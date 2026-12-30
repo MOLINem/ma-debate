@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:college_economics:26",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：A\n新凯恩斯主义强调工资黏性，劳动供过于求时工资不能迅速下调，因而产生非自愿性失业。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 200.0
+ },
+ {
+  "qid": "ceval:val:college_economics:26",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：A\n\n新凯恩斯主义强调工资黏性，劳动供过于求时工资不能迅速下调，因而出现非自愿性失业，而非工资跌落。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 208.0
+ },
+ {
+  "qid": "ceval:val:college_economics:26",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：A\n新凯恩斯主义强调工资黏性，劳动供过于求时工资不能迅速下降，因而产生非自愿性失业。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 200.0
+ },
+ {
+  "qid": "ceval:val:college_economics:26",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：A\n\n新凯恩斯主义强调工资黏性：劳动供过于求时，工资因合同、效率工资等因素难以下调，市场无法通过工资下跌出清，从而产生非自愿性失业。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 230.0
+ },
+ {
+  "qid": "ceval:val:college_economics:26",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:college_economics:26",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:college_economics:26",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:college_economics:26",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

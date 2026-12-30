@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "ceval:val:middle_school_mathematics:7",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "C",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "C",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "C",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "C",
+    "stance_label": "C"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "ceval:val:middle_school_mathematics:7",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：C\n理由：A错，重心是三条中线交点；B错，等腰三角形底边中线垂直底边；D错，如√4=2是有理数；C是线段垂直平分线的性质，正确。",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：C\n理由：重心是三条中线的交点，非高线交点；等腰三角形底边上的中线垂直底边；垂直平分线上的点到两端距离相等，正确；含根号的数如√4=2是有理数。",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：C\n理由：重心是中线交点，非高线交点，A错；等腰三角形底边中线垂直底边，B错；垂直平分线上的点到两端距离相等，C对；如√4=2是有理数，D错。",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：C\n\n理由：重心是中线交点，A错；等腰三角形底边中线垂直底边，B错；线段垂直平分线上的点到两端距离相等，C对；含根号的数未必是无理数，如√4=2，D错。",
+    "stance_label": "C"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

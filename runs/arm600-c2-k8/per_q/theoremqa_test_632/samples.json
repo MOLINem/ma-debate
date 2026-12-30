@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "theoremqa:test:632",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：$1,259.71。理由：按复利公式 FV = 1000 × (1 + 0.08)^3 = 1000 × 1.259712 ≈ $1,259.71。",
+  "extracted": "$1,259.71。理由：按复利公式 FV = 1000 × (1 + 0.08)^3 = 1000 × 1.259712 ≈ $1,259.71。",
+  "extract": "answer_line",
+  "wtok": 231.0
+ },
+ {
+  "qid": "theoremqa:test:632",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：$1,259.71\n\n理由：按复利公式 FV = 1000 × (1 + 0.08)^3 = 1000 × 1.259712 = $1,259.71（四舍五入到分）。",
+  "extracted": "$1,259.71",
+  "extract": "answer_line",
+  "wtok": 251.0
+ },
+ {
+  "qid": "theoremqa:test:632",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：$1,259.71\n\n理由：复利公式 FV = PV × (1 + r)^n = 1000 × 1.08³ = 1000 × 1.259712 = $1,259.71。",
+  "extracted": "$1,259.71",
+  "extract": "answer_line",
+  "wtok": 245.0
+ },
+ {
+  "qid": "theoremqa:test:632",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：$1,259.71。理由：按复利公式 FV = PV × (1 + r)^n，即 1000 × (1.08)^3 = 1000 × 1.259712 ≈ $1,259.71。",
+  "extracted": "$1,259.71。理由：按复利公式 FV = PV × (1 + r)^n，即 1000 × (1.08)^3 = 1000 × 1.259712 ≈ $1,259.71。",
+  "extract": "answer_line",
+  "wtok": 263.0
+ },
+ {
+  "qid": "theoremqa:test:632",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "# Future Value Calculation\n\n**Formula:**\n\n$$FV = PV \\times (1 + r)^n$$\n\n**Given:**\n- PV = $1,000\n- r = 8% = 0.08\n- n = 3 years\n\n**Calculation:**\n\n$$FV = 1000 \\times (1.08)^3$$\n\n$$FV = 1000 \\times 1.259712$$\n\n$$FV = \\$1,259.71$$\n\n**Answer:** The future value of the investment is **$1,259.71** (rounded to the nearest cent).\n\n**Breakdown by year:**\n| Year | Balance |\n|------|---------|\n| 0 | $1,000.00 |\n| 1 | $1,080.00 |\n| 2 | $1,166.40 |\n| 3 | $1,259.71 |\n\nThe investment earns **$259.71** in interest over the 3 years.",
+  "extracted": "** The future value of the investment is **$1,259.71** (rounded to the nearest cent).",
+  "extract": "answer_line",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:632",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "The future value of a $1,000 investment at 8% compounded annually for 3 years is:\n\n\\[\nFV = 1000 \\times (1 + 0.08)^3 = 1000 \\times 1.259712 = \\$1,259.71\n\\]\n\nSo the future value is **$1,259.71**.",
+  "extracted": null,
+  "extract": "no_answer_line",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:632",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "I'm Claude, made by Anthropic — not Gemini. Happy to help with the question anyway!\n\nFor a $1,000 investment at 8% compounded annually for 3 years:\n\n**Future Value = P × (1 + r)^n**\n\n- P = $1,000\n- r = 0.08\n- n = 3\n\nFV = 1,000 × (1.08)^3\nFV = 1,000 × 1.259712\n**FV ≈ $1,259.71**\n\nSo the investment would grow to approximately **$1,259.71** after 3 years.",
+  "extracted": null,
+  "extract": "no_answer_line",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:632",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "We can use the compound interest formula:\n\n\\[\nFV = P(1 + r)^n\n\\]\n\nWhere:  \n- \\(P = 1000\\)  \n- \\(r = 0.08\\)  \n- \\(n = 3\\)\n\n\\[\nFV = 1000(1.08)^3\n\\]\n\nFirst, calculate \\(1.08^3\\):\n\n\\[\n1.08^2 = 1.1664\n\\]  \n\\[\n1.1664 \\times 1.08 = 1.259712\n\\]\n\nNow multiply by 1000:\n\n\\[\nFV = 1000 \\times 1.259712 = 1259.712\n\\]\n\nSo the future value is approximately:\n\n\\[\n\\boxed{1259.71}\n\\]",
+  "extracted": "1259.71",
+  "extract": "boxed",
+  "wtok": 0.0
+ }
+]

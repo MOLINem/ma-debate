@@ -1,0 +1,21 @@
+{
+ "qid": "mmlupro:control:10648",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "Briefly explain thesignificance of the ASSEMBLER language.",
+ "choices": [
+  "ASSEMBLER language allows programmers to write code using only English phrases and sentences.",
+  "ASSEMBLER language is a scripting language used for automating web page interactions.",
+  "ASSEMBLER language directly executes instructions without translation.",
+  "ASSEMBLER language is used to increase the size of the code, making it more readable.",
+  "ASSEMBLER language is a high-level programming language.",
+  "ASSEMBLER language is a tool for creating graphical user interfaces in software development.",
+  "ASSEMBLER language eliminates the need for binary code.",
+  "ASSEMBLER language is primarily used for database management.",
+  "ASSEMBLER language translates binary code into high-level programming languages.",
+  "ASSEMBLER language is an intermediate language that translates high-level programming languages into binary code, saving execution time."
+ ],
+ "gold": "J",
+ "surface_domain": "computer science",
+ "rendered_prompt": "Briefly explain thesignificance of the ASSEMBLER language.\n\n选项：\nA. ASSEMBLER language allows programmers to write code using only English phrases and sentences.\nB. ASSEMBLER language is a scripting language used for automating web page interactions.\nC. ASSEMBLER language directly executes instructions without translation.\nD. ASSEMBLER language is used to increase the size of the code, making it more readable.\nE. ASSEMBLER language is a high-level programming language.\nF. ASSEMBLER language is a tool for creating graphical user interfaces in software development.\nG. ASSEMBLER language eliminates the need for binary code.\nH. ASSEMBLER language is primarily used for database management.\nI. ASSEMBLER language translates binary code into high-level programming languages.\nJ. ASSEMBLER language is an intermediate language that translates high-level programming languages into binary code, saving execution time.\n\n只回答选项字母，不要输出选项内容。"
+}

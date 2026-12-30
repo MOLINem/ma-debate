@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "ceval:val:college_economics:45",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "C, D",
+    "stance_label": null
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "C、D",
+    "stance_label": null
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "C、D",
+    "stance_label": null
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "C、D",
+    "stance_label": null
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "ceval:val:college_economics:45",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：C、D\n\n序数效用论对偏好的基本假设包括完备性、传递性和不饱和性（单调性）。边际效用递减属于基数效用论的分析工具，货币边际效用不变也是基数效用论的假设，故不选A、B。",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：C, D\n\n序数效用论假设偏好具有完备性、传递性（C）和不饱和性（D）；边际效用递减与货币边际效用不变属于基数效用论相关假设，不是序数偏好的基本公理。",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：C、D\n\n序数效用论对偏好的假设包括完备性、传递性（C）和不饱和性（D）；边际效用递减与货币边际效用不变属于基数效用论或特定分析假设。",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：C、D\n\n序数效用论对偏好的基本假设包括完备性、传递性（C）和不饱和性（D）；边际效用递减属于基数效用论的分析工具，货币边际效用不变是分析消费者剩余等时的假定，不属于序数效用论的偏好假设。",
+    "stance_label": "C"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

@@ -1,0 +1,10 @@
+{
+ "qid": "math500:holdout:381",
+ "source": "math500",
+ "answer_type": "symbolic",
+ "question": "Two numbers, $x$ and $y$ are selected at random from the interval $(0,3)$.  What is the probability that a triangle with sides of length 1, $x$, and $y$ exists?",
+ "choices": null,
+ "gold": "\\frac{1}{2}",
+ "surface_domain": "counting_&_probability",
+ "rendered_prompt": "Two numbers, $x$ and $y$ are selected at random from the interval $(0,3)$.  What is the probability that a triangle with sides of length 1, $x$, and $y$ exists?"
+}

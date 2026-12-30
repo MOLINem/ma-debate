@@ -1,0 +1,23 @@
+{
+ "qid": "theoremqa:test:452",
+ "arm": "c2",
+ "answer_type": "numeric",
+ "final_answer": "\\(-12\\sqrt{29}\\)",
+ "correct": false,
+ "reason": "numeric|pred_symbolic_sympy",
+ "tie": false,
+ "tie_type": null,
+ "calls_n": 8,
+ "wtok": 8109.0,
+ "budget_k": 8,
+ "B": 3520.0,
+ "rel_gap": 1.3036931818181818,
+ "equal_cost_quality": "reference",
+ "first_round_agreement": false,
+ "rounds_n": 2,
+ "over_budget": true,
+ "ref_wtok": 3520.0,
+ "n_samples": 8,
+ "cost_usd_total": 0.0011352600000000001,
+ "ts": "2026-12-28T14:03:53Z"
+}

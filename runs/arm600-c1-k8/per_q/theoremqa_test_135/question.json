@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:135",
+ "source": "theoremqa",
+ "answer_type": "numeric",
+ "question": "Consider $x(t)$ to be given as, $$ x(t)=10 \\cos (20 \\pi-\\pi / 4)-5 \\cos (50 \\pi t) $$ What is minimum sampling rate (/Hz) such that $y(t)=x(t)$ ?",
+ "choices": null,
+ "gold": "50",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "Consider $x(t)$ to be given as, $$ x(t)=10 \\cos (20 \\pi-\\pi / 4)-5 \\cos (50 \\pi t) $$ What is minimum sampling rate (/Hz) such that $y(t)=x(t)$ ?"
+}

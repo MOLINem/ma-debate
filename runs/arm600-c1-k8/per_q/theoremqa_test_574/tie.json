@@ -1,0 +1,63 @@
+{
+ "qid": "theoremqa:test:574",
+ "arm": "c1",
+ "k": 4,
+ "tie": true,
+ "tie_type": "T2",
+ "counts": [
+  {
+   "rep": "A",
+   "n": 3,
+   "idxs": [
+    0,
+    4,
+    6
+   ]
+  },
+  {
+   "rep": "\\text{True}",
+   "n": 3,
+   "idxs": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "rep": null,
+   "n": 1,
+   "idxs": [
+    5
+   ]
+  },
+  {
+   "rep": null,
+   "n": 1,
+   "idxs": [
+    7
+   ]
+  }
+ ],
+ "equiv_merges": [
+  [
+   "\\text{True}",
+   "\\text{True}"
+  ],
+  [
+   "\\text{True}",
+   "\\text{True}"
+  ],
+  [
+   "A",
+   "A"
+  ],
+  [
+   "A",
+   "A"
+  ]
+ ],
+ "chosen": "A",
+ "earliest_idx": 0,
+ "gold": "True",
+ "tie_contains_correct": false
+}

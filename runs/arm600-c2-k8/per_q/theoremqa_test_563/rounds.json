@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "theoremqa:test:563",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "Alright, let's go step by step.\n\n---\n\n**Step 1: Set up the problem**\n\nWe know:\n\n- Initial height \\( y_0 = 8.0 \\, \\text{m} \\) above the ground.\n- Initial speed \\( v_0 = 10.0 \\, \\text{m/s} \\).\n- Launch angle \\( \\theta = 20^\\circ \\) **below** the horizontal.\n\nThat means the initial velocity has:\n\n- Horizontal component:  \n\\( v_{0x} = v_0 \\cos(20^\\circ) \\)  \n- Vertical component (downward):  \n\\( v_{0y} = - v_0 \\sin(20^\\circ) \\) (taking upward as positive).\n\n---\n\n**Step 2: Compute velocity components**\n\n\\[\nv_{0x} = 10.0 \\times \\cos 20^\\circ\n\\]\n\\(\\cos 20^\\circ \\approx 0.9397\\)  \nSo:\n\\[\nv_{0x} \\approx 9.397 \\, \\text{m/s}\n\\]\n\n\\[\nv_{0y} = -10.0 \\times \\sin 20^\\circ\n\\]\n\\(\\sin 20^\\circ \\approx 0.3420\\)  \nSo:\n\\[\nv_{0y} \\approx -3.420 \\, \\text{m/s}\n\\]\n\n---\n\n**Step 3: Time to hit the ground**\n\nWe use the vertical motion equation:\n\n\\[\ny = y_0 + v_{0y} t - \\frac{1}{2} g t^2\n\\]\nHere \\(y = 0\\) at ground level, \\(y_0 = 8.0\\), \\(g = 9.8\\).\n\nSo:\n\\[\n0 = 8.0 + (-3.420) t - 4.9 t^2\n\\]\nThis rearranges to:\n\\[\n4.9 t^2 + 3.420 t - 8.0 = 0\n\\]\n\n---\n\n**Step 4: Solve quadratic**\n\nUsing the quadratic formula:\n\n\\[\nt = \\frac{-3.420 \\pm \\sqrt{(3.420)^2 - 4(4.9)(-8.0)}}{2(4.9)}\n\\]\n\\[\n(3.420)^2 \\approx 11.6964\n\\]\n\\[\n-4(4.9)(-8.0) = +156.8\n\\]\nSo discriminant:\n\\[\n11.6964 + 156.8 = 168.4964\n\\]\nSquare root:\n\\[\n\\sqrt{168.4964} \\approx 12.9806\n\\]\n\nThus:\n\\[\nt = \\frac{-3.420 + 12.9806}{9.8} \\quad (\\text{positive root})\n\\]\n\\[\nt \\approx \\frac{9.5606}{9.8} \\approx 0.9756 \\, \\text{s}\n\\]\n(The negative root is unphysical here.)\n\n---\n\n**Step 5: Horizontal distance**\n\nHorizontal velocity is constant:\n\\[\nx = v_{0x} \\times t \\approx 9.397 \\times 0.9756\n\\]\n\\[\nx \\approx 9.166 \\, \\text{m}\n\\]\n\n---\n\n**Step 6: Final answer**\n\n\\[\n\\boxed{9.17}\n\\]",
+    "stance_label": "9.17"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "Alright, let's go step-by-step.\n\n---\n\n**Step 1: Break the initial velocity into components**\n\nWe have:\n\n- Initial speed: \\( v_0 = 10.0 \\, \\text{m/s} \\)\n- Launch angle: \\(20^\\circ \\) *below* the horizontal.  \nThis means the vertical component points downward.\n\nHorizontal velocity:\n\\[\nv_{0x} = v_0 \\cos(20^\\circ) = 10.0 \\times \\cos 20^\\circ\n\\]\n\\(\\cos 20^\\circ \\approx 0.9397\\), so:\n\\[\nv_{0x} \\approx 9.397 \\, \\text{m/s}\n\\]\n\nVertical velocity (downward taken as positive here for convenience):\n\\[\nv_{0y} = v_0 \\sin(20^\\circ) = 10.0 \\times \\sin 20^\\circ\n\\]\n\\(\\sin 20^\\circ \\approx 0.3420\\), so:\n\\[\nv_{0y} \\approx 3.420 \\, \\text{m/s} \\ \\text{(downward)}\n\\]\n\n---\n\n**Step 2: Find time to hit the ground**\n\nLet’s take downward as positive.  \nInitial vertical velocity \\(v_{0y} = 3.420 \\, \\text{m/s}\\) (downward).  \nVertical displacement \\(y = 8.0 \\, \\text{m}\\) downward.\n\nEquation of motion:\n\\[\ny = v_{0y} t + \\frac{1}{2} g t^2\n\\]\nHere \\(g \\approx 9.8 \\, \\text{m/s}^2\\), and \\(y = 8.0\\).\n\nSo:\n\\[\n8.0 = 3.420 t + 4.9 t^2\n\\]\nThis is:\n\\[\n4.9 t^2 + 3.420 t - 8.0 = 0\n\\]\n\n---\n\n**Step 3: Solve quadratic**\n\nDiscriminant:\n\\[\nD = (3.420)^2 - 4(4.9)(-8.0) = 11.6964 + 156.8 = 168.4964\n\\]\n\\(\\sqrt{D} \\approx 12.9806\\)\n\nPositive root:\n\\[\nt = \\frac{-3.420 + 12.9806}{2 \\times 4.9} = \\frac{9.5606}{9.8} \\approx 0.9756 \\, \\text{s}\n\\]\n(The negative root is unphysical.)\n\n---\n\n**Step 4: Horizontal distance**\n\nHorizontal motion is constant velocity:\n\\[\nx = v_{0x} \\times t \\approx 9.397 \\times 0.9756\n\\]\nFirst, \\( 9.397 \\times 0.9756 \\approx 9.166 \\, \\text{m} \\)\n\n---\n\n**Step 5: Final Answer**\n\n\\[\n\\boxed{9.17}\n\\]\nThis is the horizontal distance in meters.",
+    "stance_label": "9.17"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "Let's go step-by-step.\n\n---\n\n**Step 1: Known values**  \n- Initial height: \\( y_0 = 8.0 \\, \\text{m} \\) (above ground)  \n- Initial speed: \\( v_0 = 10.0 \\, \\text{m/s} \\)  \n- Launch angle: \\( 20^\\circ \\) *below* horizontal → so vertical component is downward.  \n- Acceleration due to gravity: \\( g = 9.8 \\, \\text{m/s}^2 \\) downward.  \n- We want horizontal distance until it hits ground.\n\n---\n\n**Step 2: Break velocity into components**  \nHorizontal velocity:  \n\\[\nv_{0x} = v_0 \\cos(20^\\circ) = 10.0 \\times 0.9397 \\approx 9.397 \\, \\text{m/s}\n\\]  \n\nVertical velocity (downward is negative in usual convention):  \nIf we take upward as positive, then initial vertical velocity is  \n\\[\nv_{0y} = - v_0 \\sin(20^\\circ) = -10.0 \\times 0.3420 \\approx -3.420 \\, \\text{m/s}\n\\]\n\n---\n\n**Step 3: Vertical motion equation**  \nLet’s set ground as \\( y=0 \\), initial height \\( y_0 = 8.0 \\, \\text{m} \\).  \nEquation:  \n\\[\ny = y_0 + v_{0y} t - \\frac{1}{2} g t^2\n\\]  \nAt impact, \\( y=0 \\):  \n\\[\n0 = 8.0 - 3.420\\, t - 4.9\\, t^2\n\\]  \nRewriting:  \n\\[\n4.9 t^2 + 3.420 t - 8.0 = 0\n\\]\n\n---\n\n**Step 4: Solve quadratic**  \n\\[\nt = \\frac{-3.420 \\pm \\sqrt{(3.420)^2 - 4(4.9)(-8.0)}}{2(4.9)}\n\\]  \n\\[\n(3.420)^2 \\approx 11.6964\n\\]  \n\\[\n-4(4.9)(-8.0) = +156.8\n\\]  \nSum under root: \\( 11.6964 + 156.8 = 168.4964 \\)  \n\\(\\sqrt{168.4964} \\approx 12.9806\\)\n\nPositive root:  \n\\[\nt = \\frac{-3.420 + 12.9806}{9.8} = \\frac{9.5606}{9.8} \\approx 0.9756 \\, \\text{s}\n\\]  \n(The negative root is unphysical.)\n\n---\n\n**Step 5: Horizontal distance**  \n\\[\nx = v_{0x} \\times t \\approx 9.397 \\times 0.9756 \\approx 9.17 \\, \\text{m}\n\\]\n\n---\n\n**Step 6: Conclusion**  \nThe ball hits about  \n\\[\n\\boxed{9.2}\n\\]  \nmeters horizontally from the window.",
+    "stance_label": "9.2"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "We need to find the horizontal distance traveled before the ball hits the ground.  \n\n---\n\n**Step 1 – Set up coordinates**  \nLet’s take the starting point as \\((x_0, y_0) = (0, 8.0 \\, \\text{m})\\) above ground, with \\(y\\) positive upward.\n\nInitial velocity:  \n\\[\nv_0 = 10.0\\ \\text{m/s}\n\\]  \nAngle is \\(20^\\circ\\) *below* horizontal, so:\n\n\\[\nv_{0x} = v_0 \\cos 20^\\circ\n\\]  \n\\[\nv_{0y} = - v_0 \\sin 20^\\circ\n\\]  \n\n---\n\n**Step 2 – Find the time of flight**  \nThe vertical motion equation (taking \\(g = 9.8\\ \\text{m/s}^2\\) downward):\n\nThe ground is at \\(y = 0\\). Starting from \\(y_0 = 8.0\\) m, final \\(y = 0\\):\n\n\\[\ny = y_0 + v_{0y} t - \\frac12 g t^2\n\\]  \n\\[\n0 = 8.0 + (-10 \\sin 20^\\circ) t - \\frac12 (9.8) t^2\n\\]  \n\nFirst, compute \\(v_{0y}\\):\n\n\\[\n\\sin 20^\\circ \\approx 0.3420\n\\]  \n\\[\nv_{0y} \\approx -10 \\times 0.3420 = -3.420\\ \\text{m/s}\n\\]  \n\nSo:  \n\\[\n0 = 8.0 - 3.420 t - 4.9 t^2\n\\]  \nThis rearranges to:  \n\\[\n4.9 t^2 + 3.420 t - 8.0 = 0\n\\]  \n\n---\n\n**Step 3 – Solve quadratic**  \n\\[\nt = \\frac{-3.420 \\pm \\sqrt{(3.420)^2 + 4 \\times 4.9 \\times 8.0}}{2 \\times 4.9}\n\\]  \n\\[\n(3.420)^2 = 11.6964\n\\]  \n\\[\n4 \\times 4.9 \\times 8.0 = 156.8\n\\]  \nSum: \\(11.6964 + 156.8 = 168.4964\\)  \n\\[\n\\sqrt{168.4964} \\approx 12.9806\n\\]  \n\nPositive root:  \n\\[\nt = \\frac{-3.420 + 12.9806}{9.8} = \\frac{9.5606}{9.8} \\approx 0.9756\\ \\text{s}\n\\]  \n\n---\n\n**Step 4 – Horizontal distance**  \n\\[\nv_{0x} = 10 \\cos 20^\\circ \\approx 10 \\times 0.9397 = 9.397\\ \\text{m/s}\n\\]  \n\\[\nx = v_{0x} t \\approx 9.397 \\times 0.9756 \\approx 9.17\\ \\text{m}\n\\]  \n\n---\n\n**Step 5 – Conclusion**  \nThe ball lands about  \n\\[\n\\boxed{9.2}\n\\]  \nmeters from the window horizontally.",
+    "stance_label": "9.2"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "theoremqa:test:563",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：9.19\n\n理由：初速度分量 \\(v_x=10\\cos20^\\circ=9.397\\ \\mathrm{m/s}\\)，\\(v_{y0}=-10\\sin20^\\circ=-3.420\\ \\mathrm{m/s}\\)。由 \\(8.0=-3.420t-\\tfrac12(9.8)t^2\\) 得 \\(t\\approx0.978\\ \\mathrm{s}\\)，水平距离 \\(x=v_xt\\approx9.19\\ \\mathrm{m}\\)。",
+    "stance_label": "9.19"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：9.2\n\n理由：初速度水平分量 \\(v_x=10\\cos20^\\circ\\approx9.40\\ \\mathrm{m/s}\\)，竖直向下分量 \\(v_y=10\\sin20^\\circ\\approx3.42\\ \\mathrm{m/s}\\)。由 \\(8=3.42t+\\tfrac12(9.8)t^2\\) 得 \\(t\\approx0.980\\ \\mathrm{s}\\)，水平距离 \\(x=v_xt\\approx9.2\\ \\mathrm{m}\\)。",
+    "stance_label": "9.2"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：9.17\n\n理由：初速度分解：\\(v_{0x}=10\\cos20^\\circ\\approx9.397\\ \\mathrm{m/s}\\)，\\(v_{0y}=10\\sin20^\\circ\\approx3.420\\ \\mathrm{m/s}\\)（向下）。由 \\(8=3.420t+\\frac12(9.8)t^2\\) 得 \\(t\\approx0.976\\ \\mathrm{s}\\)，故水平距离 \\(x=v_{0x}t\\approx9.17\\ \\mathrm{m}\\)。",
+    "stance_label": "9.17"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：9.17\n\n理由：取向下为正，竖直初速度 \\(v_{y0}=10\\sin20^\\circ=3.42\\ \\mathrm{m/s}\\)。由 \\(8=3.42t+4.9t^2\\) 解得 \\(t=0.9756\\ \\mathrm{s}\\)。水平速度 \\(v_x=10\\cos20^\\circ=9.397\\ \\mathrm{m/s}\\)，故水平距离 \\(x=v_xt\\approx9.17\\ \\mathrm{m}\\)。",
+    "stance_label": "9.17"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

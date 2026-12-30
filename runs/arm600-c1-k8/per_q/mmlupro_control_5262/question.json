@@ -1,0 +1,21 @@
+{
+ "qid": "mmlupro:control:5262",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "If the objective of an auditor's test of details is to detect the overstatement of sales the auditor should trace transactions from the",
+ "choices": [
+  "Customer's purchase orders to the sales journal.",
+  "Shipping documents to the cash receipts journal.",
+  "Cash receipts journal to the shipping documents.",
+  "Sales journal to the cash receipts journal.",
+  "Sales journal to the shipping documents.",
+  "Shipping documents to the sales journal.",
+  "Customer's purchase orders to the cash receipts journal.",
+  "Cash receipts journal to the customer's purchase orders.",
+  "Shipping documents to the customer's purchase orders.",
+  "Customer's purchase orders to the shipping documents."
+ ],
+ "gold": "E",
+ "surface_domain": "other",
+ "rendered_prompt": "If the objective of an auditor's test of details is to detect the overstatement of sales the auditor should trace transactions from the\n\n选项：\nA. Customer's purchase orders to the sales journal.\nB. Shipping documents to the cash receipts journal.\nC. Cash receipts journal to the shipping documents.\nD. Sales journal to the cash receipts journal.\nE. Sales journal to the shipping documents.\nF. Shipping documents to the sales journal.\nG. Customer's purchase orders to the cash receipts journal.\nH. Cash receipts journal to the customer's purchase orders.\nI. Shipping documents to the customer's purchase orders.\nJ. Customer's purchase orders to the shipping documents.\n\n只回答选项字母，不要输出选项内容。"
+}

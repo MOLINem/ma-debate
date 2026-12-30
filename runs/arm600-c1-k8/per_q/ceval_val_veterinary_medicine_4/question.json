@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:veterinary_medicine:4",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "动物体内组成的化学元素中，下列所占比例最多的是____",
+ "choices": [
+  "碳",
+  "氯",
+  "钠",
+  "氢"
+ ],
+ "gold": "A",
+ "surface_domain": "veterinary_medicine",
+ "rendered_prompt": "动物体内组成的化学元素中，下列所占比例最多的是____\n\n选项：\nA. 碳\nB. 氯\nC. 钠\nD. 氢\n\n只回答选项字母，不要输出选项内容。"
+}

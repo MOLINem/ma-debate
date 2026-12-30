@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:268",
+ "source": "theoremqa",
+ "answer_type": "numeric",
+ "question": "As shown in ./mingyin/integral1.png line $y=c$, $x=0$, and parabola $y=2x-3x^3$ splits the plane into the two shaded regions. Suppose two regions have the same areas. What is the value $c$?",
+ "choices": null,
+ "gold": "0.444444",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "As shown in ./mingyin/integral1.png line $y=c$, $x=0$, and parabola $y=2x-3x^3$ splits the plane into the two shaded regions. Suppose two regions have the same areas. What is the value $c$?"
+}

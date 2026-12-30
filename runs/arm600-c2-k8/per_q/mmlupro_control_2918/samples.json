@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:2918",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：E\n\n理由：3TC治疗前HIV群体中已存在少量耐药突变株；药物杀死敏感株后，耐药株在自然选择下存活并大量繁殖，数周内成为主导群体。",
+  "extracted": "E",
+  "extract": "answer_line",
+  "wtok": 386.0
+ },
+ {
+  "qid": "mmlupro:control:2918",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：E\n理由：治疗前HIV群体中已存在少量3TC耐药变异；药物杀死敏感病毒后，耐药株获得选择优势并迅速扩增，属自然选择而非药物诱导突变。",
+  "extracted": "E",
+  "extract": "answer_line",
+  "wtok": 384.0
+ },
+ {
+  "qid": "mmlupro:control:2918",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：E\n理由：3TC治疗前HIV群体中已存在少数耐药突变株，药物杀灭敏感株后，耐药株因选择优势大量繁殖，频率迅速升高。",
+  "extracted": "E",
+  "extract": "answer_line",
+  "wtok": 376.0
+ },
+ {
+  "qid": "mmlupro:control:2918",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：E\n\n理由：治疗前HIV群体中已存在少数3TC耐药突变株，药物杀灭敏感株后，耐药株被选择并大量繁殖，这是自然选择的结果。",
+  "extracted": "E",
+  "extract": "answer_line",
+  "wtok": 378.0
+ },
+ {
+  "qid": "mmlupro:control:2918",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "E",
+  "extracted": "E",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:2918",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "E",
+  "extracted": "E",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:2918",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "E",
+  "extracted": "E",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:2918",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "E",
+  "extracted": "E",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

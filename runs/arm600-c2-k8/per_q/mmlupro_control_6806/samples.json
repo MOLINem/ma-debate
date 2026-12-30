@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:6806",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：G\n该患者有高热、咽痛、吞咽痛、声音改变、软腭右侧前移、悬雍垂左偏、扁桃体渗出及牙关紧闭，提示右侧扁桃体周围脓肿。除抗生素外，首选切开引流。",
+  "extracted": "G",
+  "extract": "answer_line",
+  "wtok": 479.0
+ },
+ {
+  "qid": "mmlupro:control:6806",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：G\n\n右侧扁桃体周围脓肿（软腭前移、悬雍垂左偏、牙关紧闭、高热），需在抗生素基础上行切开引流。",
+  "extracted": "G",
+  "extract": "answer_line",
+  "wtok": 441.0
+ },
+ {
+  "qid": "mmlupro:control:6806",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：G\n\n理由：症状和体征（单侧软腭前移、悬雍垂偏斜、扁桃体渗出、牙关紧闭、高热）提示右侧扁桃体周围脓肿。除抗生素外，主要处理为切开引流。",
+  "extracted": "G",
+  "extract": "answer_line",
+  "wtok": 473.0
+ },
+ {
+  "qid": "mmlupro:control:6806",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：G\n\n理由：右侧扁桃体周围脓肿，表现为软腭前移、悬雍垂左偏、牙关紧闭；除抗生素外需切开引流。",
+  "extracted": "G",
+  "extract": "answer_line",
+  "wtok": 441.0
+ },
+ {
+  "qid": "mmlupro:control:6806",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "G",
+  "extracted": "G",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:6806",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "G",
+  "extracted": "G",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:6806",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "G",
+  "extracted": "G",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:6806",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "G",
+  "extracted": "G",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

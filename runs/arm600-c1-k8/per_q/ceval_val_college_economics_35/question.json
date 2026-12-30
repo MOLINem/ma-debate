@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:college_economics:35",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "已知某商品的需求量增加80%，而同期消费者的收入却增加了40%，则该商品很可能是____。",
+ "choices": [
+  "必需品",
+  "奢侈品",
+  "一般低档商品",
+  "吉芬商品"
+ ],
+ "gold": "B",
+ "surface_domain": "college_economics",
+ "rendered_prompt": "已知某商品的需求量增加80%，而同期消费者的收入却增加了40%，则该商品很可能是____。\n\n选项：\nA. 必需品\nB. 奢侈品\nC. 一般低档商品\nD. 吉芬商品\n\n只回答选项字母，不要输出选项内容。"
+}

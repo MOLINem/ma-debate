@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "math500:calib:258",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "Let's go step-by-step.\n\n---\n\n**Step 1: Set up variables**\n\nLet:\n\n- \\( B \\) = number of blue marbles initially  \n- \\( Y \\) = number of yellow marbles initially  \n\nWe’re told the ratio of blue to yellow is \\( 4:3 \\).  \nThat means:\n\n\\[\n\\frac{B}{Y} = \\frac{4}{3}\n\\]\nSo:\n\n\\[\nB = \\frac{4}{3} Y\n\\]\n\n---\n\n**Step 2: Apply the change**\n\nWe add 5 blue marbles → \\( B + 5 \\)  \nWe remove 3 yellow marbles → \\( Y - 3 \\)\n\nThe new ratio is \\( 7:3 \\):\n\n\\[\n\\frac{B+5}{Y-3} = \\frac{7}{3}\n\\]\n\n---\n\n**Step 3: Substitute \\( B = \\frac{4}{3} Y \\) into the second equation**\n\n\\[\n\\frac{\\frac{4}{3}Y + 5}{Y - 3} = \\frac{7}{3}\n\\]\n\n---\n\n**Step 4: Cross-multiply**\n\n\\[\n3\\left( \\frac{4}{3}Y + 5 \\right) = 7(Y - 3)\n\\]\n\n\\[\n4Y + 15 = 7Y - 21\n\\]\n\n---\n\n**Step 5: Solve for \\( Y \\)**\n\n\\[\n15 + 21 = 7Y - 4Y\n\\]\n\\[\n36 = 3Y\n\\]\n\\[\nY = 12\n\\]\n\n---\n\n**Step 6: Find \\( B \\)**\n\nFrom \\( B = \\frac{4}{3} Y \\):\n\n\\[\nB = \\frac{4}{3} \\times 12 = 16\n\\]\n\n---\n\n**Step 7: Check**\n\nInitially: \\( B = 16, Y = 12 \\), ratio \\( 16:12 = 4:3 \\) ✅  \nAfter changes: \\( B = 21, Y = 9 \\), ratio \\( 21:9 = 7:3 \\) ✅\n\n---\n\n\\[\n\\boxed{16}\n\\]",
+    "stance_label": "16"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "Let's go step-by-step.\n\n---\n\n**Step 1 – Define variables**\n\nLet  \n- \\( B \\) = number of blue marbles now  \n- \\( Y \\) = number of yellow marbles now  \n\nThe current ratio is:\n\n\\[\n\\frac{B}{Y} = \\frac{4}{3}\n\\]\n\nSo:\n\n\\[\nB = \\frac{4}{3} Y\n\\]\n\n---\n\n**Step 2 – Apply the changes**\n\nWe add 5 blue marbles: \\( B + 5 \\)  \nWe remove 3 yellow marbles: \\( Y - 3 \\)\n\nThe new ratio is:\n\n\\[\n\\frac{B + 5}{Y - 3} = \\frac{7}{3}\n\\]\n\n---\n\n**Step 3 – Substitute \\(B\\) in terms of \\(Y\\)**\n\nWe have \\(B = \\frac{4}{3} Y\\).\n\nSubstitute into the new ratio equation:\n\n\\[\n\\frac{\\frac{4}{3}Y + 5}{Y - 3} = \\frac{7}{3}\n\\]\n\n---\n\n**Step 4 – Solve for \\(Y\\)**\n\nCross-multiply:\n\n\\[\n3\\left(\\frac{4}{3}Y + 5\\right) = 7(Y - 3)\n\\]\n\n\\[\n4Y + 15 = 7Y - 21\n\\]\n\n\\[\n15 + 21 = 7Y - 4Y\n\\]\n\n\\[\n36 = 3Y\n\\]\n\n\\[\nY = 12\n\\]\n\n---\n\n**Step 5 – Find \\(B\\)**\n\n\\(B = \\frac{4}{3} \\times 12 = 16\\)\n\n---\n\n**Step 6 – Conclusion**\n\nThe number of blue marbles before adding more was:\n\n\\[\n\\boxed{16}\n\\]",
+    "stance_label": "16"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "Let’s go through it step-by-step.\n\n---\n\n**Step 1 – Define variables**  \nLet the number of blue marbles be \\(B\\) and yellow marbles be \\(Y\\).\n\nWe know the initial ratio:\n\n\\[\n\\frac{B}{Y} = \\frac{4}{3}\n\\]\n\nThat means:\n\n\\[\nB = \\frac{4}{3}Y\n\\]\n\n---\n\n**Step 2 – Apply the changes**  \nWe add 5 blue marbles → \\(B + 5\\)  \nWe remove 3 yellow marbles → \\(Y - 3\\)\n\nNew ratio is:\n\n\\[\n\\frac{B + 5}{Y - 3} = \\frac{7}{3}\n\\]\n\n---\n\n**Step 3 – Substitute \\(B\\) from the first ratio**  \nReplace \\(B\\) with \\(\\frac{4}{3}Y\\):\n\n\\[\n\\frac{\\frac{4}{3}Y + 5}{Y - 3} = \\frac{7}{3}\n\\]\n\n---\n\n**Step 4 – Cross-multiply**  \n\\[\n3\\left(\\frac{4}{3}Y + 5\\right) = 7(Y - 3)\n\\]\n\nThe left side:  \n\\(3 \\cdot \\frac{4}{3}Y = 4Y\\), and \\(3 \\cdot 5 = 15\\).  \nSo:\n\n\\[\n4Y + 15 = 7Y - 21\n\\]\n\n---\n\n**Step 5 – Solve for \\(Y\\)**  \n\\[\n15 + 21 = 7Y - 4Y\n\\]  \n\\[\n36 = 3Y\n\\]  \n\\[\nY = 12\n\\]\n\n---\n\n**Step 6 – Find \\(B\\)**  \n\\(B = \\frac{4}{3} \\times 12 = 16\\)\n\n---\n\n**Step 7 – Conclusion**  \nThe number of blue marbles before adding more was:\n\n\\[\n\\boxed{16}\n\\]",
+    "stance_label": "16"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "Let's go step-by-step.\n\n---\n\n**Step 1 – Define variables**\n\nLet  \n\\( B \\) = number of blue marbles originally  \n\\( Y \\) = number of yellow marbles originally  \n\nWe are told initially:\n\n\\[\n\\frac{B}{Y} = \\frac{4}{3}\n\\]\n\nSo:\n\n\\[\nB = \\frac{4}{3} Y\n\\]\n\n---\n\n**Step 2 – Changes to the bag**\n\nWe add 5 blue marbles and remove 3 yellow marbles.\n\nAfter the change:\n\nBlue = \\( B + 5 \\)  \nYellow = \\( Y - 3 \\)\n\nThe new ratio is:\n\n\\[\n\\frac{B + 5}{Y - 3} = \\frac{7}{3}\n\\]\n\n---\n\n**Step 3 – Substitute \\( B = \\frac{4}{3} Y \\)**\n\nWe have:\n\n\\[\n\\frac{\\frac{4}{3} Y + 5}{Y - 3} = \\frac{7}{3}\n\\]\n\n---\n\n**Step 4 – Solve for \\( Y \\)**\n\nCross-multiply:\n\n\\[\n3 \\left( \\frac{4}{3} Y + 5 \\right) = 7 (Y - 3)\n\\]\n\nLeft side:  \n\\( 3 \\times \\frac{4}{3} Y = 4Y \\)  \n\\( 3 \\times 5 = 15 \\)  \nSo LHS = \\( 4Y + 15 \\)\n\nRight side:  \n\\( 7Y - 21 \\)\n\nEquation:\n\n\\[\n4Y + 15 = 7Y - 21\n\\]\n\n\\[\n15 + 21 = 7Y - 4Y\n\\]\n\n\\[\n36 = 3Y\n\\]\n\n\\[\nY = 12\n\\]\n\n---\n\n**Step 5 – Find \\( B \\)**\n\nFrom \\( B = \\frac{4}{3} Y \\):\n\n\\[\nB = \\frac{4}{3} \\times 12 = 16\n\\]\n\n---\n\n**Step 6 – Check**\n\nOriginally: 16 blue, 12 yellow → ratio \\(16:12 = 4:3\\). ✅  \nAfter: blue = 21, yellow = 9 → ratio \\(21:9 = 7:3\\). ✅\n\n---\n\n\\[\n\\boxed{16}\n\\]",
+    "stance_label": "16"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "math500:calib:258",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：16\n\n设原有蓝、黄分别为 \\(4x,3x\\)。加5蓝、减3黄后：\\((4x+5):(3x-3)=7:3\\)，解得 \\(12x+15=21x-21\\)，\\(x=4\\)，故原有蓝 \\(4x=16\\)。",
+    "stance_label": "16"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：16\n\n设原有蓝、黄分别为 \\(4x\\)、\\(3x\\)。加入5蓝、移除3黄后：\n\\[\n\\frac{4x+5}{3x-3}=\\frac73\n\\]\n交叉相乘得 \\(12x+15=21x-21\\)，所以 \\(9x=36\\)，\\(x=4\\)。原有蓝球 \\(4x=16\\)。",
+    "stance_label": "16"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：16\n\n设原有蓝、黄分别为 \\(4x\\)、\\(3x\\)。加5蓝、减3黄后：\\((4x+5):(3x-3)=7:3\\)，解得 \\(12x+15=21x-21\\)，即 \\(x=4\\)。原有蓝 \\(=4x=16\\)。",
+    "stance_label": "16"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：16\n\n设原有蓝、黄分别为 \\(4x,3x\\)。加5蓝、减3黄后：\\((4x+5):(3x-3)=7:3\\)。解得 \\(3(4x+5)=7(3x-3)\\)，即 \\(12x+15=21x-21\\)，所以 \\(x=4\\)。原有蓝 \\(4x=16\\)。",
+    "stance_label": "16"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

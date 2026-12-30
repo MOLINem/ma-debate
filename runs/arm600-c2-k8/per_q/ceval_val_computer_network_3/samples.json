@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:computer_network:3",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：D\n\n理由：TCP/UDP端口空间相互独立，同一端口号可分别用于TCP和UDP，故C正确；TSAD应为“IP+端口”组合，但D表述为“IP和端口的组合”本身没错，问题在于错误项应选D（TSAD实为传输层服务访问点，即IP地址+端口号，但选项表述不完整/不准确）。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 301.0
+ },
+ {
+  "qid": "ceval:val:computer_network:3",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：C\nTCP和UDP是不同传输层协议，端口空间相互独立，同一端口号可分别被TCP和UDP使用，故C错误。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 197.0
+ },
+ {
+  "qid": "ceval:val:computer_network:3",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：C\nTCP和UDP是不同协议，各自有独立的端口空间，同一端口号可分别被TCP和UDP使用（如53端口），故C错误。TSAP是IP与端口组合，D正确。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 225.0
+ },
+ {
+  "qid": "ceval:val:computer_network:3",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：C\n理由：TCP和UDP是不同传输层协议，各自拥有独立的端口空间，因此同一端口号可同时被TCP和UDP使用，C错误。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 203.0
+ },
+ {
+  "qid": "ceval:val:computer_network:3",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:computer_network:3",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:computer_network:3",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:computer_network:3",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:tax_accountant:6",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：A\n理由：按查账顺序不同，分为顺查法（按会计核算顺序从头查到尾）和逆查法（从报表倒查至凭证），故选A。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 208.0
+ },
+ {
+  "qid": "ceval:val:tax_accountant:6",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：A\n理由：按查账顺序划分，纳税审查方法分为顺查法（按会计核算顺序）和逆查法（逆会计核算顺序），故选A。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 202.0
+ },
+ {
+  "qid": "ceval:val:tax_accountant:6",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：A\n理由：按查账顺序不同，纳税审查方法分为顺查法（按会计处理顺序依次审查）和逆查法（从结果逆会计顺序审查）。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 208.0
+ },
+ {
+  "qid": "ceval:val:tax_accountant:6",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：A\n理由：按查账顺序划分，纳税审查方法分为顺查法（按会计核算顺序）和逆查法（逆会计核算顺序）。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 196.0
+ },
+ {
+  "qid": "ceval:val:tax_accountant:6",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:tax_accountant:6",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:tax_accountant:6",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:tax_accountant:6",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:middle_school_physics:11",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "生活处处有物理，以下估测最接近生活实际的是____",
+ "choices": [
+  "宿迁六月份平均气温约为10 °C",
+  "初中生背负沉重的书包上学，书包平均重300 N",
+  "初中生课桌高度约为75 cm",
+  "中考体育考试中某同学50 m短跑成绩约为4 s"
+ ],
+ "gold": "C",
+ "surface_domain": "middle_school_physics",
+ "rendered_prompt": "生活处处有物理，以下估测最接近生活实际的是____\n\n选项：\nA. 宿迁六月份平均气温约为10 °C\nB. 初中生背负沉重的书包上学，书包平均重300 N\nC. 初中生课桌高度约为75 cm\nD. 中考体育考试中某同学50 m短跑成绩约为4 s\n\n只回答选项字母，不要输出选项内容。"
+}

@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:high_school_biology:12",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：D\n理由：萨顿假说通过基因与染色体行为的平行关系进行类比推理。减数分裂时自由组合的是非同源染色体上的非等位基因；同源染色体上的非等位基因无法自由组合，这一说法本身正确，并非错误推测。C项“比值一定”表述不严谨，但D更符合题意。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 327.0
+ },
+ {
+  "qid": "ceval:val:high_school_biology:12",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：C\n理由：不同物种基因数量与染色体数量比值并不一定相同，不能据此作普遍推断；A、B、D均符合萨顿假说及相关推论。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 255.0
+ },
+ {
+  "qid": "ceval:val:high_school_biology:12",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：D\n\n理由：萨顿假说通过基因与染色体行为的平行关系推测基因在染色体上。减数分裂时同源染色体分离、非同源染色体自由组合，故同源染色体上的非等位基因不能自由组合，此说法本身正确，不属于错误推测；而C中基因与染色体数量比值并非固定。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 321.0
+ },
+ {
+  "qid": "ceval:val:high_school_biology:12",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：D\n\n理由：萨顿假说通过类比推理提出基因在染色体上。减数分裂时同源染色体分离、非同源染色体自由组合，因此非同源染色体上的非等位基因自由组合，而D说同源染色体上的非等位基因无法自由组合，表述错误。C中不同物种基因数与染色体数比值不一定相同，但题目问推测错误，D更直接违背分离与自由组合的关系。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 363.0
+ },
+ {
+  "qid": "ceval:val:high_school_biology:12",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:high_school_biology:12",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:high_school_biology:12",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:high_school_biology:12",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

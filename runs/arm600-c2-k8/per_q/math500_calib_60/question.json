@@ -1,0 +1,10 @@
+{
+ "qid": "math500:calib:60",
+ "source": "math500",
+ "answer_type": "symbolic",
+ "question": "The polynomial $x^3 - 3x^2 + 4x - 1$ is a factor of $x^9 + px^6 + qx^3 + r.$  Enter the ordered triple $(p,q,r).$",
+ "choices": null,
+ "gold": "(6,31,-1)",
+ "surface_domain": "intermediate_algebra",
+ "rendered_prompt": "The polynomial $x^3 - 3x^2 + 4x - 1$ is a factor of $x^9 + px^6 + qx^3 + r.$  Enter the ordered triple $(p,q,r).$"
+}

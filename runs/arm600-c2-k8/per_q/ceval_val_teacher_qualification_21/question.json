@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:teacher_qualification:21",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "中小学教科书不同于其他任何书籍的基本特点是内容的____。",
+ "choices": [
+  "准确性",
+  "示范性",
+  "新颖性",
+  "基础性"
+ ],
+ "gold": "D",
+ "surface_domain": "teacher_qualification",
+ "rendered_prompt": "中小学教科书不同于其他任何书籍的基本特点是内容的____。\n\n选项：\nA. 准确性\nB. 示范性\nC. 新颖性\nD. 基础性\n\n只回答选项字母，不要输出选项内容。"
+}

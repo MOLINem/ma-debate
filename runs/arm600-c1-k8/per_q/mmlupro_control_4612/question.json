@@ -1,0 +1,21 @@
+{
+ "qid": "mmlupro:control:4612",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "Calculate the uncertainty $\\Delta L_z$ for the hydrogen-atom stationary state: $2 p_z$.",
+ "choices": [
+  "1",
+  "0.75",
+  "2",
+  "4",
+  "0.5",
+  "3",
+  "0",
+  "2.5",
+  "0.25",
+  "1.5"
+ ],
+ "gold": "G",
+ "surface_domain": "chemistry",
+ "rendered_prompt": "Calculate the uncertainty $\\Delta L_z$ for the hydrogen-atom stationary state: $2 p_z$.\n\n选项：\nA. 1\nB. 0.75\nC. 2\nD. 4\nE. 0.5\nF. 3\nG. 0\nH. 2.5\nI. 0.25\nJ. 1.5\n\n只回答选项字母，不要输出选项内容。"
+}

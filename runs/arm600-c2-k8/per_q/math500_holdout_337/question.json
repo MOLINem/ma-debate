@@ -1,0 +1,10 @@
+{
+ "qid": "math500:holdout:337",
+ "source": "math500",
+ "answer_type": "numeric",
+ "question": "The product of three consecutive integers is 120. That product divided by the mean of the three integers is 24. What is the largest of the three consecutive integers?",
+ "choices": null,
+ "gold": "6",
+ "surface_domain": "prealgebra",
+ "rendered_prompt": "The product of three consecutive integers is 120. That product divided by the mean of the three integers is 24. What is the largest of the three consecutive integers?"
+}

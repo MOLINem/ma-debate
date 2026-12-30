@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:physician:13",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：C\n肺炎球菌主要引起大叶性肺炎，以肺泡内纤维素性渗出为主，一般不引起肺组织化脓、坏死；金黄色葡萄球菌、肺炎杆菌、军团杆菌均可导致化脓性病变。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 209.0
+ },
+ {
+  "qid": "ceval:val:physician:13",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：C\n金黄色葡萄球菌、肺炎杆菌、嗜肺军团杆菌均可引起肺部化脓性坏死性病变，而肺炎球菌主要引起大叶性肺炎（纤维素性炎），一般不形成化脓性病变。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 209.0
+ },
+ {
+  "qid": "ceval:val:physician:13",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：C\n理由：肺炎球菌主要引起大叶性肺炎，以肺泡纤维素性渗出为主，一般不形成化脓性病变；金黄色葡萄球菌、肺炎杆菌、嗜肺军团杆菌均可引起肺部化脓性坏死性病变。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 217.0
+ },
+ {
+  "qid": "ceval:val:physician:13",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：C\n理由：金黄色葡萄球菌、肺炎杆菌、嗜肺军团菌均可引起化脓性或坏死性肺部病变；肺炎球菌主要引起大叶性肺炎，以纤维素性炎为主，一般不引起肺部化脓性病变。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 217.0
+ },
+ {
+  "qid": "ceval:val:physician:13",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:physician:13",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:physician:13",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:physician:13",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

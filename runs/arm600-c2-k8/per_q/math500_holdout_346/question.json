@@ -1,0 +1,10 @@
+{
+ "qid": "math500:holdout:346",
+ "source": "math500",
+ "answer_type": "numeric",
+ "question": "Solve for the positive value of $x$ such that $\\sqrt[3]{x^2 - 4x + 4} = 16$.",
+ "choices": null,
+ "gold": "66",
+ "surface_domain": "algebra",
+ "rendered_prompt": "Solve for the positive value of $x$ such that $\\sqrt[3]{x^2 - 4x + 4} = 16$."
+}

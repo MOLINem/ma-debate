@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:art_studies:25",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "《安提戈涅》是____的作品。",
+ "choices": [
+  "埃斯库罗斯",
+  "索福克勒斯",
+  "阿里斯托芬",
+  "欧里庇得斯"
+ ],
+ "gold": "B",
+ "surface_domain": "art_studies",
+ "rendered_prompt": "《安提戈涅》是____的作品。\n\n选项：\nA. 埃斯库罗斯\nB. 索福克勒斯\nC. 阿里斯托芬\nD. 欧里庇得斯\n\n只回答选项字母，不要输出选项内容。"
+}

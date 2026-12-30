@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "math500:holdout:472",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "Let’s go step-by-step.\n\nWe know:\n\n- Speed = 50 miles per hour  \n- Time = \\( 2\\frac{3}{4} \\) hours\n\n---\n\n**Step 1: Convert the mixed number to an improper fraction**  \n\\[\n2\\frac{3}{4} = \\frac{2 \\times 4 + 3}{4} = \\frac{8 + 3}{4} = \\frac{11}{4}\n\\]\n\n---\n\n**Step 2: Distance formula**  \n\\[\n\\text{Distance} = \\text{Speed} \\times \\text{Time}\n\\]\n\\[\n\\text{Distance} = 50 \\times \\frac{11}{4}\n\\]\n\n---\n\n**Step 3: Multiply**  \n\\[\n50 \\times \\frac{11}{4} = \\frac{550}{4}\n\\]\n\n---\n\n**Step 4: Simplify**  \n\\[\n\\frac{550}{4} = 137.5\n\\]\nAs a mixed number:\n\\[\n137.5 = 137\\frac{1}{2}\n\\]\n\n---\n\n\\[\n\\boxed{137\\frac{1}{2}}\n\\]",
+    "stance_label": "137\\frac{1}{2}"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "Let's go step-by-step.\n\n---\n\nWe know:\n\n- Speed = \\( 50 \\) miles per hour  \n- Time = \\( 2\\frac{3}{4} \\) hours  \n\nFirst, convert \\( 2\\frac{3}{4} \\) to an improper fraction:\n\n\\[\n2\\frac{3}{4} = \\frac{2 \\times 4 + 3}{4} = \\frac{8 + 3}{4} = \\frac{11}{4}\n\\]\n\nNow, distance = speed × time:\n\n\\[\n50 \\times \\frac{11}{4} = \\frac{50 \\times 11}{4} = \\frac{550}{4}\n\\]\n\nSimplify:\n\n\\[\n\\frac{550}{4} = 137.5\n\\]\n\nAs a mixed number:\n\n\\( 137.5 = 137\\frac{1}{2} \\)\n\n---\n\n\\[\n\\boxed{137\\frac{1}{2}}\n\\]",
+    "stance_label": "137\\frac{1}{2}"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "Let's go step-by-step.\n\nWe are traveling at \\( 50 \\) miles per hour for \\( 2\\frac{3}{4} \\) hours.\n\n---\n\n**Step 1: Convert \\( 2\\frac{3}{4} \\) to an improper fraction.**\n\n\\[\n2\\frac{3}{4} = \\frac{2 \\times 4 + 3}{4} = \\frac{11}{4}\n\\]\n\n---\n\n**Step 2: Distance = speed × time.**\n\n\\[\n\\text{Distance} = 50 \\times \\frac{11}{4}\n\\]\n\n---\n\n**Step 3: Multiply.**\n\n\\[\n50 \\times \\frac{11}{4} = \\frac{550}{4}\n\\]\n\n---\n\n**Step 4: Simplify.**\n\n\\[\n\\frac{550}{4} = 137.5\n\\]\n\n---\n\n**Step 5: Convert to mixed number.**\n\n\\( 137.5 \\) as a mixed number is:\n\n\\[\n137\\frac{1}{2}\n\\]\n\n---\n\n\\[\n\\boxed{137\\frac{1}{2}}\n\\]",
+    "stance_label": "137\\frac{1}{2}"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "Alright, let's go step-by-step.  \n\nWe know:\n\n- Speed = 50 miles per hour  \n- Time = \\( 2\\frac{3}{4} \\) hours\n\n---\n\n**Step 1: Convert the mixed number to an improper fraction.**  \n\\( 2\\frac{3}{4} = \\frac{2 \\times 4 + 3}{4} = \\frac{8 + 3}{4} = \\frac{11}{4} \\) hours.\n\n---\n\n**Step 2: Use the formula distance = speed × time.**\n\n\\[\n\\text{Distance} = 50 \\times \\frac{11}{4}\n\\]\n\n---\n\n**Step 3: Multiply.**\n\n\\[\n50 \\times \\frac{11}{4} = \\frac{550}{4}\n\\]\n\n---\n\n**Step 4: Simplify the fraction.**\n\n\\[\n\\frac{550}{4} = 137.5\n\\]\n\n---\n\n**Step 5: Write as a mixed number.**\n\n137.5 means \\(137\\) and \\(0.5\\), or \\(137\\frac{1}{2}\\).\n\n---\n\n\\[\n\\boxed{137\\frac{1}{2}}\n\\]",
+    "stance_label": "137\\frac{1}{2}"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "math500:holdout:472",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：\\(137\\frac{1}{2}\\) 英里\n\n理由：路程＝速度×时间＝\\(50\\times 2\\frac{3}{4}=50\\times\\frac{11}{4}=\\frac{550}{4}=137\\frac{1}{2}\\)。",
+    "stance_label": "\\(137\\frac{1}{2}\\) 英里"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：\\(137\\frac{1}{2}\\) 英里\n\n理由：路程＝速度×时间＝\\(50\\times 2\\frac34=50\\times\\frac{11}{4}=\\frac{550}{4}=137\\frac12\\)。",
+    "stance_label": "\\(137\\frac{1}{2}\\) 英里"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：\\(137\\frac{1}{2}\\)\n\n理由：路程＝速度×时间，\\(50\\times 2\\frac{3}{4}=50\\times\\frac{11}{4}=\\frac{550}{4}=137\\frac{1}{2}\\) 英里。",
+    "stance_label": "\\(137\\frac{1}{2}\\)"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：\\(137\\frac{1}{2}\\)\n\n理由：路程＝速度×时间＝\\(50\\times 2\\frac{3}{4}=50\\times\\frac{11}{4}=\\frac{550}{4}=137\\frac{1}{2}\\) 英里。",
+    "stance_label": "\\(137\\frac{1}{2}\\)"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

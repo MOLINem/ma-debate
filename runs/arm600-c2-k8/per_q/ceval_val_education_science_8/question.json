@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:education_science:8",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "个体品德的核心部分是____。",
+ "choices": [
+  "道德认知",
+  "道德观念",
+  "道德情感",
+  "道德行为"
+ ],
+ "gold": "A",
+ "surface_domain": "education_science",
+ "rendered_prompt": "个体品德的核心部分是____。\n\n选项：\nA. 道德认知\nB. 道德观念\nC. 道德情感\nD. 道德行为\n\n只回答选项字母，不要输出选项内容。"
+}

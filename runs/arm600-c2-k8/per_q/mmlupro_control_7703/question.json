@@ -1,0 +1,21 @@
+{
+ "qid": "mmlupro:control:7703",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "The number of customers served per day by a large department store is normally distributed, with a mean of 3,250 customers and a standard deviation of 320. Find the range of customers served on the middle 50 percent of days.",
+ "choices": [
+  "(3,100, 3,400)",
+  "(3,034, 3,466)",
+  "(3,000, 3,500)",
+  "(3,200, 3,300)",
+  "(2,610, 3,890)",
+  "(2,930, 3,570)",
+  "(2,700, 3,800)",
+  "(2,450, 4,050)",
+  "(2,800, 3,700)",
+  "(2,900, 3,600)"
+ ],
+ "gold": "B",
+ "surface_domain": "math",
+ "rendered_prompt": "The number of customers served per day by a large department store is normally distributed, with a mean of 3,250 customers and a standard deviation of 320. Find the range of customers served on the middle 50 percent of days.\n\n选项：\nA. (3,100, 3,400)\nB. (3,034, 3,466)\nC. (3,000, 3,500)\nD. (3,200, 3,300)\nE. (2,610, 3,890)\nF. (2,930, 3,570)\nG. (2,700, 3,800)\nH. (2,450, 4,050)\nI. (2,800, 3,700)\nJ. (2,900, 3,600)\n\n只回答选项字母，不要输出选项内容。"
+}

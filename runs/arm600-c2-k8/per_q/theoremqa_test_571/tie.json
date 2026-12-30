@@ -1,0 +1,42 @@
+{
+ "qid": "theoremqa:test:571",
+ "arm": "c2",
+ "k": 4,
+ "tie": true,
+ "tie_type": "T4",
+ "counts": [
+  {
+   "rep": "\\(y(t)=\\dfrac{t^3}{2}\\cos(2t)+\\dfrac{t^4}{4}+t^2+\\dfrac{\\pi^4}{4}\\)，故 \\(y(\\pi/2)=\\dfrac{\\pi^4}{4}+\\dfrac{\\pi^2}{4}\\)（约 26.82）。",
+   "n": 1,
+   "idxs": [
+    0
+   ]
+  },
+  {
+   "rep": "\\(y(\\pi/2)=\\dfrac{3\\pi^4}{16}+\\dfrac{\\pi^5}{8}\\)（约 \\(29.5\\)）。",
+   "n": 1,
+   "idxs": [
+    1
+   ]
+  },
+  {
+   "rep": "\\(y(t)=t^2\\left(-\\frac12\\cos(2t)+\\frac18\\sin(2t)-t+4\\ln|t|+C\\right)\\)，由 \\(y(\\pi)=\\frac{3\\pi^4}{2}\\) 得 \\(C=\\frac{3\\pi^2}{8}+\\frac12-\\frac{4\\ln\\pi}{\\pi}\\)（因 \\(\\sin2\\pi=0,\\cos2\\pi=1\\)）。故 \\(y(\\pi/2)=\\frac{\\pi^2}{4}\\left(\\frac12\\cdot\\frac{\\pi^2}{?}\\right)\\) 需代入：\\(\\cos\\pi=-1,\\sin\\pi=0\\)，得 \\(y(\\pi/2)=\\frac{\\pi^2}{4}\\left(\\frac12-\\frac{\\pi}{2}+4\\ln\\frac{\\pi}{2}+\\frac{3\\pi^2}{8}+\\frac12-\\frac{4\\ln\\pi}{\\pi}\\right)\\)。",
+   "n": 1,
+   "idxs": [
+    2
+   ]
+  },
+  {
+   "rep": "\\(y(t)=\\dfrac{t^2}{2}\\bigl(-\\cos 2t+2\\sin 2t\\bigr)+t^4+4t^3\\)，故 \\(y(\\pi/2)=\\dfrac{\\pi^2}{2}(2)+\\dfrac{\\pi^4}{16}+\\dfrac{\\pi^3}{2}=\\pi^2+\\dfrac{\\pi^4}{16}+\\dfrac{\\pi^3}{2}\\)。",
+   "n": 1,
+   "idxs": [
+    3
+   ]
+  }
+ ],
+ "equiv_merges": [],
+ "chosen": "\\(y(t)=\\dfrac{t^3}{2}\\cos(2t)+\\dfrac{t^4}{4}+t^2+\\dfrac{\\pi^4}{4}\\)，故 \\(y(\\pi/2)=\\dfrac{\\pi^4}{4}+\\dfrac{\\pi^2}{4}\\)（约 26.82）。",
+ "earliest_idx": 0,
+ "gold": "19.095",
+ "tie_contains_correct": false
+}

@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:fire_engineer:3",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：B\n\n理由：建筑高度大于50m的住宅建筑，其消防用电应按一级负荷供电；46m谷物加工房、室外消防用水量>30L/s的厂房、3500座体育馆均属二级负荷。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 272.0
+ },
+ {
+  "qid": "ceval:val:fire_engineer:3",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：B\n\n理由：建筑高度大于50m的住宅建筑，其消防用电应按一级负荷供电；46m谷物加工房、室外消防用水量>30L/s的厂房、座位数>3000的体育馆均属二级负荷。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 278.0
+ },
+ {
+  "qid": "ceval:val:fire_engineer:3",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：B\n\n理由：建筑高度大于54m的住宅建筑，其消防用电应按一级负荷供电；55m住宅符合。A为谷物加工房（丙类厂房）46m未达一级负荷条件，C、D均不构成一级负荷。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 284.0
+ },
+ {
+  "qid": "ceval:val:fire_engineer:3",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：B\n\n理由：建筑高度超过54m的住宅建筑，其消防用电应按一级负荷供电；46m谷物加工房、室外消防用水量>30L/s的厂房、3500座体育馆均不满足一级负荷条件。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 276.0
+ },
+ {
+  "qid": "ceval:val:fire_engineer:3",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:fire_engineer:3",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:fire_engineer:3",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:fire_engineer:3",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

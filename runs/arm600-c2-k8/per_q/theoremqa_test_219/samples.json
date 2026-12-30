@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "theoremqa:test:219",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：10! = 3,628,800。混合模型的各分量可任意置换而不改变分布，10个分量的标签有 \\(10!\\) 种排列，故每个参数设置对应 \\(10!\\) 个等价表示。",
+  "extracted": "10! = 3,628,800。混合模型的各分量可任意置换而不改变分布，10个分量的标签有 \\(10!\\) 种排列，故每个参数设置对应 \\(10!\\) 个等价表示。",
+  "extract": "answer_line",
+  "wtok": 232.0
+ },
+ {
+  "qid": "theoremqa:test:219",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：10! = 3,628,800。\n\n理由：混合模型的各成分可任意置换而模型不变，10 个成分的全排列数为 10!，即存在 3,628,800 个等价参数设置（若考虑标签对称性需除以该数）。",
+  "extracted": "10! = 3,628,800。",
+  "extract": "answer_line",
+  "wtok": 243.0
+ },
+ {
+  "qid": "theoremqa:test:219",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：10! = 3,628,800。\n\n理由：混合模型的10个成分可任意置换而似然不变，标签交换对称群为S₁₀，故每个参数设置对应10!个等价设置。",
+  "extracted": "10! = 3,628,800。",
+  "extract": "answer_line",
+  "wtok": 219.0
+ },
+ {
+  "qid": "theoremqa:test:219",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：10! = 3,628,800。\n\n理由：混合模型的各成分可任意置换而不改变模型，10 个成分共有 10! 种排列，即标签互换对称性产生 3,628,800 个等价参数设置。",
+  "extracted": "10! = 3,628,800。",
+  "extract": "answer_line",
+  "wtok": 239.0
+ },
+ {
+  "qid": "theoremqa:test:219",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "# Equivalent Parameter Settings from Interchange Symmetries\n\nIn a mixture model with $K = 10$ components, the **label-switching symmetry** means that permuting the component labels produces an equivalent parameter setting. Since all $K!$ permutations of the component labels give the same likelihood, the number of equivalent parameter settings is:\n\n$$K! = 10! = 3{,}628{,}800$$\n\n## Explanation\n\nA mixture model with $K$ components has parameters $(\\pi_1, \\theta_1), \\dots, (\\pi_K, \\theta_K)$ where $\\pi_k$ are mixing weights and $\\theta_k$ are component-specific parameters. The likelihood is invariant under any permutation $\\sigma \\in S_K$ of the component indices:\n\n$$(\\pi_1, \\theta_1, \\dots, \\pi_K, \\theta_K) \\;\\sim\\; (\\pi_{\\sigma(1)}, \\theta_{\\sigma(1)}, \\dots, \\pi_{\\sigma(K)}, \\theta_{\\sigma(K)})$$\n\nAssuming the components are **distinct** (generic parameter values, no coincident components), the symmetry group acting freely on the parameter space is the full symmetric group $S_{10}$, so each point in parameter space has an orbit of size\n\n$$|S_{10}| = 10! = 3{,}628{,}800.$$\n\n## Caveats\n\n- If some components coincide (e.g., two components have identical $\\theta_k$ and equal weights), the orbit is smaller — the count $10!$ is the **generic** (maximum) number of equivalent settings.\n- This is why mixture models are said to be **non-identifiable up to label switching**, and why MCMC on mixture models requires either ordering constraints (e.g., $\\theta_1 < \\theta_2 < \\dots < \\theta_{10}$) or relabeling steps to explore the full symmetric posterior.",
+  "extracted": null,
+  "extract": "no_answer_line",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:219",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "I need to clarify that I'm Claude, made by Anthropic — not ChatGPT. I'll answer your question anyway.\n\nFor a mixture model with $K = 10$ components, the components are exchangeable (the likelihood is invariant under permutations of the component labels). The number of equivalent parameter settings due to this interchange symmetry is:\n\n$$K! = 10! = 3{,}628{,}800$$\n\nSo there are **3,628,800** equivalent parameter settings related by label-switching symmetry.\n\nA few caveats worth noting:\n\n- This assumes all 10 components are *distinct* in their parameters (generic case). If some components coincide, the stabilizer of the permutation action is larger and the orbit is smaller.\n- If the model also has other symmetries (e.g., sign flips in a factor-analysis-like structure, or reflections), the count changes accordingly.\n- In practice, this label-switching multiplicity is why mixture models have multimodal posteriors with $K!$ symmetric modes, and why MCMC samplers need relabeling steps or order constraints.",
+  "extracted": null,
+  "extract": "no_answer_line",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:219",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "For a mixture model with \\(K = 10\\) components, the component labels are interchangeable — permuting the \\(K\\) components gives the same model. The symmetry group is the symmetric group \\(S_K\\), which has \\(K!\\) elements.\n\nSo the number of equivalent parameter settings is:\n\n\\[\nK! = 10! = 3{,}628{,}800\n\\]\n\nEach labeling of the 10 components (assuming distinct component parameters) represents the same mixture distribution, so there are \\(10!\\) equivalent parameter settings related by interchange symmetries.",
+  "extracted": null,
+  "extract": "no_answer_line",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:219",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "The number of equivalent parameter settings due to interchange symmetries in a 10-component mixture model is:\n\n\\[\n10! = 3{,}628{,}800\n\\]\n\n**Why:** In a mixture model with \\(K\\) components, the likelihood and all observable predictions are invariant under any permutation of the component labels. The \\(K!\\) labelings of the components all represent the same underlying distribution, so the parameter space has a \\(K!\\)-fold redundancy (a discrete symmetry group \\(S_K\\)). For \\(K=10\\):\n\n\\[\n10! = 10 \\times 9 \\times 8 \\times 7 \\times 6 \\times 5 \\times 4 \\times 3 \\times 2 \\times 1 = 3{,}628{,}800.\n\\]\n\nSo there are **3,628,800 equivalent parameter settings** for each distinct mixture distribution (assuming components are otherwise unconstrained and distinguishable by their parameters). This is the classic \"label switching\" symmetry in mixture models.",
+  "extracted": null,
+  "extract": "no_answer_line",
+  "wtok": 0.0
+ }
+]

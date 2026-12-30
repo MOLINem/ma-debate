@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:343",
+ "source": "theoremqa",
+ "answer_type": "numeric",
+ "question": "\\lim_{x \\to c} |f(x)| = 0. What is \\lim_{x \\to c} f(x)?",
+ "choices": null,
+ "gold": "0",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "\\lim_{x \\to c} |f(x)| = 0. What is \\lim_{x \\to c} f(x)?"
+}

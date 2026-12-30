@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "theoremqa:test:429",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "Let's go through this step by step.\n\n---\n\n**Step 1 – Understand the setup**\n\nWe have two firms:\n\n1. **Universal Fur** — produces bow ties using pelts.\n   - Production function: \\( q = 240x - 2x^2 \\)\n   - Sells bow ties at \\( p_q = 5 \\) (price taker in output market)\n   - Buys pelts from Dan’s Trading Post at price \\( p_x \\).\n\n2. **Dan’s Trading Post** — produces pelts using Eskimo labor.\n   - Production function: \\( x = \\sqrt{l} \\)\n   - Pays Eskimo trappers $10 per day → wage \\( w = 10 \\)\n   - Sells pelts at price \\( p_x \\) (price taker in pelt market).\n\nThey are both **price takers** in the pelt market — quasi-competitive case. This means each maximizes profit given \\( p_x \\), and the market clears when quantity demanded by Universal Fur equals quantity supplied by Dan’s.\n\n---\n\n**Step 2 – Universal Fur’s pelt demand**\n\nUniversal Fur’s profit:\n\n\\[\n\\pi_U = p_q \\cdot q - p_x \\cdot x\n\\]\nSubstitute \\( q \\):\n\n\\[\n\\pi_U = 5(240x - 2x^2) - p_x x\n\\]\n\\[\n\\pi_U = 1200x - 10x^2 - p_x x\n\\]\n\nTake derivative wrt \\( x \\) and set to zero:\n\n\\[\n\\frac{d\\pi_U}{dx} = 1200 - 20x - p_x = 0\n\\]\nSo:\n\\[\np_x = 1200 - 20x\n\\]\nThat’s the **inverse demand for pelts** by Universal Fur.\n\n---\n\n**Step 3 – Dan’s pelt supply**\n\nDan’s profit:\n\n\\[\n\\pi_D = p_x \\cdot x - w \\cdot l\n\\]\nGiven \\( x = \\sqrt{l} \\), we have \\( l = x^2 \\).\n\nSo:\n\\[\n\\pi_D = p_x x - 10x^2\n\\]\n\nDerivative wrt \\( x \\):\n\n\\[\n\\frac{d\\pi_D}{dx} = p_x - 20x = 0\n\\]\nSo:\n\\[\np_x = 20x\n\\]\nThat’s Dan’s **inverse supply of pelts**.\n\n---\n\n**Step 4 – Equilibrium**\n\nSet demand price = supply price:\n\n\\[\n1200 - 20x = 20x\n\\]\n\\[\n1200 = 40x\n\\]\n\\[\nx = 30\n\\]\n\nThen:\n\\[\np_x = 20(30) = 600\n\\]\n\n---\n\n**Step 5 – Check plausibility**\n\n- Universal Fur’s marginal revenue product of pelts at \\( x=30 \\):\n  \\( MRP = 5 \\cdot (240 - 4x) = 5 \\cdot (240 - 120) = 5 \\cdot 120 = 600 \\) — matches \\( p_x \\).\n- Dan’s marginal cost of producing a pelt at \\( x=30 \\):\n  \\( MC = 20x = 600 \\) — matches \\( p_x \\).\n\nEverything checks out.\n\n---\n\n\\[\n\\boxed{600}\n\\]",
+    "stance_label": "600"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "Let’s go through it step-by-step.\n\n---\n\n**Step 1: Understand the setup**\n\n- Universal Fur sells bow ties at \\( p_q = 5 \\) dollars each.\n- Universal Fur’s production function:  \n  \\( q = 240x - 2x^2 \\)  \n  where \\( x \\) = pelts per week.\n- Dan’s Trading Post produces pelts with:  \n  \\( x = \\sqrt{l} \\)  \n  where \\( l \\) = days of Eskimo labor per week, and they pay \\( w = 10 \\) per day.\n- Both firms are price takers in the pelt market (quasi-competitive case).\n\nWe want equilibrium price \\( p_x \\) for a pelt.\n\n---\n\n**Step 2: Universal Fur’s willingness to pay for pelts (derived demand)**\n\nUniversal Fur maximizes profit:\n\n\\[\n\\pi_U = p_q \\cdot q - p_x \\cdot x\n\\]\nSubstitute \\( q \\):\n\n\\[\n\\pi_U = 5(240x - 2x^2) - p_x x\n\\]\n\\[\n= 1200x - 10x^2 - p_x x\n\\]\n\nTake derivative with respect to \\( x \\):\n\n\\[\n\\frac{d\\pi_U}{dx} = 1200 - 20x - p_x = 0\n\\]\nSo:\n\n\\[\np_x = 1200 - 20x\n\\]\nThis is Universal Fur’s inverse demand for pelts (marginal value).\n\n---\n\n**Step 3: Dan’s Trading Post’s supply behavior**\n\nDan’s production: \\( x = \\sqrt{l} \\) ⇒ \\( l = x^2 \\).\n\nCost: \\( C = w \\cdot l = 10x^2 \\).\n\nMarginal cost:\n\n\\[\nMC = \\frac{dC}{dx} = 20x\n\\]\n\nDan, as a price taker, will supply where \\( p_x = MC \\):\n\n\\[\np_x = 20x\n\\]\n\n---\n\n**Step 4: Market equilibrium**\n\nSet Universal Fur’s demand equal to Dan’s supply:\n\n\\[\n1200 - 20x = 20x\n\\]\n\\[\n1200 = 40x\n\\]\n\\[\nx = 30\n\\]\n\nNow find \\( p_x \\):\n\nFrom supply: \\( p_x = 20(30) = 600 \\).\n\n---\n\n**Step 5: Final answer**\n\n\\[\n\\boxed{600}\n\\]\n\nThe equilibrium price for a pelt is **$600**.",
+    "stance_label": "600"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "Let's go step-by-step.\n\n---\n\n**Step 1 – Universal Fur’s demand for pelts**\n\nUniversal Fur produces bow ties with production function:\n\\[\nq = 240x - 2x^2\n\\]\nwhere \\( x \\) = pelts per week.\n\nThey sell bow ties at \\( P_q = 5 \\).\n\nUniversal Fur is a price-taker in the pelt market, so it chooses \\( x \\) to maximize profit given pelt price \\( p_x \\):\n\nRevenue:\n\\[\nTR = 5(240x - 2x^2) = 1200x - 10x^2\n\\]\n\nMarginal revenue product of pelts:\n\\[\nMRP_x = \\frac{dTR}{dx} = 1200 - 20x\n\\]\n\nProfit-maximizing condition for a price-taking buyer of pelts:\n\\[\nMRP_x = p_x\n\\]\nSo:\n\\[\np_x = 1200 - 20x\n\\]\nThat’s Universal Fur’s **inverse demand for pelts**: \\( p_x = 1200 - 20x \\).\n\n---\n\n**Step 2 – Dan’s Trading Post’s supply of pelts**\n\nDan’s production function for pelts:  \n\\[\nx = \\sqrt{l}\n\\]\nwhere \\( l \\) = days of Eskimo labor.\n\nCost: They pay $10 per day per trapper, so labor cost = \\( 10l \\).\n\nFrom production function: \\( l = x^2 \\).  \nTotal cost for Dan:  \n\\[\nTC = 10x^2\n\\]\nMarginal cost:\n\\[\nMC = \\frac{dTC}{dx} = 20x\n\\]\n\nDan is a price-taker in the pelt market, so supply condition:\n\\[\np_x = MC = 20x\n\\]\nThat’s Dan’s **inverse supply**: \\( p_x = 20x \\).\n\n---\n\n**Step 3 – Equilibrium in the pelt market (quasi-competitive)**\n\nSet demand = supply:\n\\[\n1200 - 20x = 20x\n\\]\n\\[\n1200 = 40x\n\\]\n\\[\nx = 30\n\\]\n\nEquilibrium price:\n\\[\np_x = 20(30) = 600\n\\]\n\n---\n\n**Step 4 – Final answer**\n\n\\[\n\\boxed{600}\n\\]",
+    "stance_label": "600"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "Alright, let's go through the problem carefully.  \n\nWe have:  \n\n**Universal Fur** (final good producer)  \n- Price per bow tie: \\( p_q = 5 \\)  \n- Production function: \\( q = 240x - 2x^2 \\)  \n- \\( x \\) = pelts used per week  \n- They are price-takers in the pelt market.  \n\n**Dan’s Trading Post** (pelt supplier)  \n- Production function: \\( x = \\sqrt{l} \\)  \n- \\( l \\) = days of Eskimo labor per week  \n- Cost of labor: \\( w = 10 \\) per day  \n- Also acts as a price-taker for pelts.  \n\n---\n\n### Step 1: Universal Fur’s pelt demand\nUniversal Fur maximizes profit:\n\n\\[\n\\pi_U = p_q \\cdot q - p_x \\cdot x\n\\]\nSubstitute \\( q \\):\n\n\\[\n\\pi_U = 5(240x - 2x^2) - p_x x\n\\]\n\\[\n= 1200x - 10x^2 - p_x x\n\\]\n\nTake derivative wrt \\( x \\):\n\n\\[\n\\frac{d\\pi_U}{dx} = 1200 - 20x - p_x = 0\n\\]\nSo their inverse demand for pelts:\n\n\\[\np_x = 1200 - 20x\n\\]\n\n---\n\n### Step 2: Dan’s supply of pelts\nDan maximizes profit:\n\n\\[\n\\pi_D = p_x \\cdot x - w \\cdot l\n\\]\nWith \\( x = \\sqrt{l} \\) ⇒ \\( l = x^2 \\)  \nSo cost = \\( 10 x^2 \\)\n\n\\[\n\\pi_D = p_x x - 10x^2\n\\]\n\nDerivative wrt \\( x \\):\n\n\\[\np_x - 20x = 0\n\\]\nSo Dan’s inverse supply:\n\n\\[\np_x = 20x\n\\]\n\n---\n\n### Step 3: Equilibrium in pelt market\nSet demand = supply:\n\n\\[\n1200 - 20x = 20x\n\\]\n\\[\n1200 = 40x\n\\]\n\\[\nx = 30\n\\]\n\nThen equilibrium price:\n\n\\[\np_x = 20 \\cdot 30 = 600\n\\]\n\nWait — that’s $600 per pelt, which seems huge relative to the bow tie price of $5. Let’s check:  \n\nMarginal product of a pelt for Universal Fur = \\( 240 - 4x \\). At \\( x=30 \\), \\( MP = 240-120=120\\) bow ties per pelt. Value of marginal product = \\( 5 \\times 120 = 600\\). Marginal cost of pelt to Dan = \\( 20x = 600\\) at \\(x=30\\) — consistent.  \n\nThe reason the pelt price is high: one pelt yields many bow ties, so the value is high.\n\n---\n\n\\[\n\\boxed{600}\n\\]",
+    "stance_label": "600"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "theoremqa:test:429",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：600\n\n理由：Universal Fur 对毛皮的反需求由边际产品价值决定：VMP_x=5(240-4x)=1200-20x。Dan 的边际成本为 MC_x=10/(dx/dl)=10/(1/(2√l))=20√l=20x。令二者相等得 1200-20x=20x，x=30，故 p_x=20×30=600。",
+    "stance_label": "600"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：600\n\n理由：Universal Fur 对兽皮的反需求由边际收益产品决定：MRP_x = 5·(240−4x)=1200−20x。Dan 的边际成本为 MC_x = 10/(dx/dl)=10/(1/(2√l))=20√l=20x。令二者相等：1200−20x=20x，得 x=30；均衡价 p_x=20x=600。",
+    "stance_label": "600"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：600\n\n理由：Universal Fur 对兽皮的反需求由边际收益产品决定：\\(p_x=5(240-4x)=1200-20x\\)。Dan's 的边际成本：由 \\(x=\\sqrt l\\) 得 \\(l=x^2\\)，成本 \\(10x^2\\)，\\(MC=20x\\)。令供需相等：\\(1200-20x=20x\\)，得 \\(x=30\\)，故 \\(p_x=600\\)。",
+    "stance_label": "600"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：600\n\n理由：Universal Fur 对 pelts 的需求由边际收益产品决定：\\(p_q \\cdot MP_x=5(240-4x)=p_x\\)，即 \\(p_x=1200-20x\\)。Dan 的供给价格由边际成本决定：\\(l=x^2\\)，成本 \\(10l=10x^2\\)，\\(MC=20x\\)。均衡时 \\(1200-20x=20x\\)，得 \\(x=30\\)，故 \\(p_x=20\\times30=600\\)。",
+    "stance_label": "600"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

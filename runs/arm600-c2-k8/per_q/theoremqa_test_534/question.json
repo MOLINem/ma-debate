@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:534",
+ "source": "theoremqa",
+ "answer_type": "numeric",
+ "question": "Let $X$ be uniformly distributed over $\\{1, 2, \\ldots, 256\\}$. We ask random questions: Is $X\\in S_1$? Is $X\\in S_2$? ... until only one integer remains. All $2^256$ subsets of $\\{1, 2, \\ldots, 256\\}$ are equally likely. How many deterministic questions are needed to determine $X$?",
+ "choices": null,
+ "gold": "8",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "Let $X$ be uniformly distributed over $\\{1, 2, \\ldots, 256\\}$. We ask random questions: Is $X\\in S_1$? Is $X\\in S_2$? ... until only one integer remains. All $2^256$ subsets of $\\{1, 2, \\ldots, 256\\}$ are equally likely. How many deterministic questions are needed to determine $X$?"
+}

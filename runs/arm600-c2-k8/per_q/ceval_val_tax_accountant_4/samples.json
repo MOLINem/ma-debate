@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:tax_accountant:4",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：C\n理由：自产白酒用于职工福利视同销售，按同类售价计消费税。白酒消费税=从价20%+从量0.5元/500克。1吨=1000千克=2000斤，从量税=2000×0.5=1000元；从价=50000×20%=10000元；合计11000元？——应选D。更正：答案为D。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 344.0
+ },
+ {
+  "qid": "ceval:val:tax_accountant:4",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：B\n\n自产白酒用于职工福利视同销售，按同类售价计税：50000×20%＋1×2000×0.5＝10000＋1000＝11000元。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 246.0
+ },
+ {
+  "qid": "ceval:val:tax_accountant:4",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：B\n理由：自产白酒用于职工福利视同销售，消费税按同类不含税售价计征。白酒消费税比例税率20%加定额税0.5元/500克。1吨=2000斤，定额税=2000×0.5=1000元；从价税=50000×20%=10000元；合计11000元？——应为11000，选D。\n\n更正：答案：D\n理由：视同销售按同类售价：从价50000×20%=10000元，定额1吨=2000斤×0.5=1000元，合计11000元。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 430.0
+ },
+ {
+  "qid": "ceval:val:tax_accountant:4",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：C\n\n白酒消费税复合计税：从价20%＋从量0.5元/500克。自产自用视同销售按同类售价：50000×20%＝10000元；1吨＝1000千克，从量税＝1000×2×0.5＝1000元；合计11000元。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 306.0
+ },
+ {
+  "qid": "ceval:val:tax_accountant:4",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:tax_accountant:4",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:tax_accountant:4",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:tax_accountant:4",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

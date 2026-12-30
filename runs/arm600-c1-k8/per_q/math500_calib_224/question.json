@@ -1,0 +1,10 @@
+{
+ "qid": "math500:calib:224",
+ "source": "math500",
+ "answer_type": "symbolic",
+ "question": "Find $\\sin 20^\\circ \\sin 40^\\circ \\sin 60^\\circ \\sin 80^\\circ \\sin 100^\\circ \\sin 120^\\circ \\sin 140^\\circ \\sin 160^\\circ.$",
+ "choices": null,
+ "gold": "\\frac{9}{256}",
+ "surface_domain": "precalculus",
+ "rendered_prompt": "Find $\\sin 20^\\circ \\sin 40^\\circ \\sin 60^\\circ \\sin 80^\\circ \\sin 100^\\circ \\sin 120^\\circ \\sin 140^\\circ \\sin 160^\\circ.$"
+}

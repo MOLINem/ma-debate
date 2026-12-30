@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:525",
+ "source": "theoremqa",
+ "answer_type": "symbolic",
+ "question": "For matrix A = [[3, 1, 1], [2, 4, 2], [1, 1, 3]], what are its eigen values?",
+ "choices": null,
+ "gold": "[2, 6]",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "For matrix A = [[3, 1, 1], [2, 4, 2], [1, 1, 3]], what are its eigen values?"
+}

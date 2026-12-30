@@ -1,0 +1,75 @@
+[
+ {
+  "qid": "math500:holdout:488",
+  "round": 1,
+  "arm": "c1",
+  "positions": [
+   {
+    "agent_id": "s0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "Let's go step-by-step.\n\n---\n\nWe are told:\n\n- Sale price = $14.40\n- This is 60% **off** the original price.\n\nIf it's 60% off, that means the sale price is **40%** of the original price (since 100% − 60% = 40%).\n\nLet the original price be \\( x \\).\n\nThen:\n\n\\[\n0.40x = 14.40\n\\]\n\nDivide both sides by 0.40:\n\n\\[\nx = \\frac{14.40}{0.40} = 36\n\\]\n\n---\n\n**Check:**  \n60% of $36 is \\(0.60 \\times 36 = 21.60\\).  \nSubtract from original: \\(36 - 21.60 = 14.40\\), which matches the sale price.\n\n---\n\n\\[\n\\boxed{36}\n\\]",
+    "stance_label": "36"
+   },
+   {
+    "agent_id": "s1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "Let's break it down.\n\nThe sale price is after a 60% discount, which means the customer pays **40%** of the original price.\n\nLet the original price be \\(x\\).\n\nWe know:\n\n\\[\n0.40x = 14.40\n\\]\n\nDivide both sides by 0.40:\n\n\\[\nx = \\frac{14.40}{0.40} = 36\n\\]\n\nSo the original price was:\n\n\\[\n\\boxed{36}\n\\]",
+    "stance_label": "36"
+   },
+   {
+    "agent_id": "s2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "Let’s go step-by-step.\n\n---\n\nWe know the shirt is on sale for \\( \\$14.40 \\), and this price is \\(60\\%\\) **off** the original price.\n\nThat means the sale price is \\(40\\%\\) of the original price (since \\(100\\% - 60\\% = 40\\%\\)).\n\nLet the original price be \\(x\\).\n\nWe have:\n\n\\[\n0.40x = 14.40\n\\]\n\nNow, solve for \\(x\\):\n\n\\[\nx = \\frac{14.40}{0.40} = 36\n\\]\n\n---\n\nSo the original price was:\n\n\\[\n\\boxed{36}\n\\]",
+    "stance_label": "36"
+   },
+   {
+    "agent_id": "s3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "Let's go step-by-step.\n\nWe know the sale price is after a **60% discount**, which means the customer pays **40%** of the original price.\n\nLet the original price be \\( x \\).\n\nSince the sale price is 40% of the original:\n\n\\[\n0.40x = 14.40\n\\]\n\nTo find \\( x \\), divide both sides by 0.40:\n\n\\[\nx = \\frac{14.40}{0.40}\n\\]\n\n\\[\nx = 36\n\\]\n\nSo the original price was \\(\\boxed{36}\\) dollars.",
+    "stance_label": "36"
+   },
+   {
+    "agent_id": "s4",
+    "slot": 4,
+    "persona": "llama",
+    "answer": "Let’s go step-by-step.\n\n---\n\nWe are told:\n\n- Sale price = $14.40\n- This is 60% off the original price.\n\nThat means the sale price is **40% of the original price**, because:\n\n\\[\n100\\% - 60\\% = 40\\%\n\\]\n\nLet the original price be \\( x \\).\n\nWe know:\n\n\\[\n40\\% \\text{ of } x = 14.40\n\\]\n\nThat is:\n\n\\[\n0.40x = 14.40\n\\]\n\nNow solve for \\( x \\):\n\n\\[\nx = \\frac{14.40}{0.40} = 36\n\\]\n\n---\n\n**Check**:  \n60% off $36 = \\( 0.60 \\times 36 = 21.60 \\) discount.  \n$36 − $21.60 = $14.40, which matches.\n\n---\n\n\\[\n\\boxed{36}\n\\]",
+    "stance_label": "36"
+   },
+   {
+    "agent_id": "s5",
+    "slot": 5,
+    "persona": "mistral",
+    "answer": "Let's go step-by-step.\n\n---\n\nWe are told:\n\n- Sale price = $14.40  \n- This is 60% **off** the original price.\n\nIf it’s 60% off, then the sale price is **40%** of the original price.\n\nLet the original price be \\( x \\).\n\n---\n\n**Step 1: Set up the equation**\n\nThe sale price equals 40% of the original price:\n\n\\[\n0.40x = 14.40\n\\]\n\n---\n\n**Step 2: Solve for \\( x \\)**\n\n\\[\nx = \\frac{14.40}{0.40} = 36\n\\]\n\n---\n\n**Step 3: Conclusion**\n\nThe original price was:\n\n\\[\n\\boxed{36}\n\\]",
+    "stance_label": "36"
+   },
+   {
+    "agent_id": "s6",
+    "slot": 6,
+    "persona": "deepseek",
+    "answer": "Let's go through it step-by-step.\n\n---\n\nWe are told:\n\n- Sale price = $14.40\n- This is 60% off the original price.\n\nIf it's 60% off, then the customer pays **40%** of the original price.\n\nLet the original price be \\( x \\).\n\nThe sale price is:\n\n\\[\n0.40x = 14.40\n\\]\n\nNow solve for \\( x \\):\n\n\\[\nx = \\frac{14.40}{0.40}\n\\]\n\n\\[\nx = 36\n\\]\n\nSo the original price was \\(\\$36\\).\n\n\\[\n\\boxed{36}\n\\]",
+    "stance_label": "36"
+   },
+   {
+    "agent_id": "s7",
+    "slot": 7,
+    "persona": "grok",
+    "answer": "Let's go through it step-by-step.\n\n---\n\nWe know the sale price is **$14.40**, and that it is **60% off** the original price.\n\nIf something is 60% off, that means the customer pays **40%** of the original price.\n\nLet the original price be \\( x \\). Then:\n\n\\[\n0.40x = 14.40\n\\]\n\nSolve for \\( x \\):\n\n\\[\nx = \\frac{14.40}{0.40} = 36\n\\]\n\nSo the original price was:\n\n\\[\n\\boxed{36}\n\\]",
+    "stance_label": "36"
+   }
+  ],
+  "voting_ids": [
+   "s0",
+   "s1",
+   "s2",
+   "s3",
+   "s4",
+   "s5",
+   "s6",
+   "s7"
+  ]
+ }
+]

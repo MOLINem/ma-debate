@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "theoremqa:test:650",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：5\n\n理由：预算约束为 0.10t + 0.25s = 1。最大化 √(ts) 等价于最大化 ts，由边际条件得 s = 0.4t，代入预算得 0.10t + 0.25×0.4t = 0.20t = 1，故 t = 5、s = 2，恰好用完 1 美元。",
+  "extracted": "5",
+  "extract": "answer_line",
+  "wtok": 343.0
+ },
+ {
+  "qid": "theoremqa:test:650",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：4\n\n理由：预算约束 0.10t + 0.25s = 1。最大化 √(ts) 等价于最大化 ts，代入 s = 4 − 0.4t，得 t(4 − 0.4t)，顶点在 t = 4/(0.8) = 5。但 t 必须为整数且 s ≥ 0，t=5 时 s=2，ts=10；t=4 时 s=2.4，ts=9.6。故 t=5 更优，答案为 5。\n\n（更正：按上式计算，t=5 时 s=(1−0.5)/0.25=2，ts=10，优于 t=4 的 9.6，故应买 5 个 Twinkies。）",
+  "extracted": "4",
+  "extract": "answer_line",
+  "wtok": 513.0
+ },
+ {
+  "qid": "theoremqa:test:650",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：5\n\n理由：预算约束为 0.10t＋0.25s＝1。最大化 √(ts) 等价于最大化 ts，由边际条件得 t 的支出应等于 s 的支出，各占 0.5 美元，所以 t＝0.5/0.10＝5 个。",
+  "extracted": "5",
+  "extract": "answer_line",
+  "wtok": 301.0
+ },
+ {
+  "qid": "theoremqa:test:650",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：10\n\n理由：预算约束为 0.10t + 0.25s = 1。最大化 √(ts) 等价于最大化 ts，按支出比例各占一半预算：Twinkie 花 $0.50 买 5 个，汽水花 $0.50 买 2 杯。故应买 5 个 Twinkies（不是 10 个）。",
+  "extracted": "10",
+  "extract": "answer_line",
+  "wtok": 337.0
+ },
+ {
+  "qid": "theoremqa:test:650",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "Let's go step-by-step.\n\n---\n\n**Step 1: Set up the problem**\n\nPaul’s utility function is:\n\n\\[\nU(t,s) = \\sqrt{t s}\n\\]\n\nPrices:  \n- Twinkies: \\( p_t = 0.10 \\) dollars  \n- Soda: \\( p_s = 0.25 \\) dollars  \n\nBudget: \\( I = 1.00 \\) dollar.\n\nBudget constraint:\n\n\\[\n0.10 t + 0.25 s = 1\n\\]\n\n---\n\n**Step 2: Use utility maximization condition**\n\nFor Cobb-Douglas-style utility \\( U = t^{0.5} s^{0.5} \\), the demand functions have a known form: Paul will spend half his budget on Twinkies and half on soda (since the exponents are equal).\n\nLet's verify:\n\nMarginal utilities:\n\n\\[\nMU_t = \\frac{\\partial U}{\\partial t} = \\frac{1}{2} t^{-0.5} s^{0.5}\n\\]\n\\[\nMU_s = \\frac{\\partial U}{\\partial s} = \\frac{1}{2} t^{0.5} s^{-0.5}\n\\]\n\nAt the optimum:\n\n\\[\n\\frac{MU_t}{MU_s} = \\frac{p_t}{p_s}\n\\]\n\nThat is:\n\n\\[\n\\frac{\\frac{1}{2} t^{-0.5} s^{0.5}}{\\frac{1}{2} t^{0.5} s^{-0.5}} = \\frac{s}{t}\n\\]\n\nSo:\n\n\\[\n\\frac{s}{t} = \\frac{0.10}{0.25} = 0.4\n\\]\n\nThus:\n\n\\[\ns = 0.4 t\n\\]\n\n---\n\n**Step 3: Plug into budget constraint**\n\n\\[\n0.10 t + 0.25 (0.4 t) = 1\n\\]\n\\[\n0.10 t + 0.10 t = 1\n\\]\n\\[\n0.20 t = 1\n\\]\n\\[\nt = 5\n\\]\n\n---\n\n**Step 4: Check soda amount**\n\n\\( s = 0.4 \\times 5 = 2 \\) cups.\n\nCost check: \\( 0.10(5) + 0.25(2) = 0.50 + 0.50 = 1.00 \\). Good.\n\n---\n\n**Step 5: Conclusion**\n\nPaul should buy **5 Twinkies**.\n\n\\[\n\\boxed{5}\n\\]",
+  "extracted": "5",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:650",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "Alright, let's break this down step-by-step.\n\n---\n\n**Step 1: Understanding the problem**\n\nWe have:\n\n- Utility function:  \n\\[\nU(t, s) = \\sqrt{t \\cdot s}\n\\]\n- Prices:  \nTwinkies: \\(p_t = 0.10\\) dollars  \nSoda: \\(p_s = 0.25\\) dollars\n- Budget: \\(m = 1.00\\) dollar\n\nPaul wants to maximize utility subject to his budget.\n\n---\n\n**Step 2: Setting up the budget constraint**\n\nThe budget constraint is:\n\n\\[\n0.10 t + 0.25 s = 1.00\n\\]\n\n---\n\n**Step 3: Using the utility maximization condition**\n\nFor Cobb-Douglas-type utility \\(U = t^{0.5} s^{0.5}\\), the demand functions come from:\n\n\\[\n\\frac{MU_t}{MU_s} = \\frac{p_t}{p_s}\n\\]\n\nFirst, marginal utilities:\n\n\\[\nMU_t = \\frac{\\partial U}{\\partial t} = 0.5 t^{-0.5} s^{0.5}\n\\]\n\\[\nMU_s = \\frac{\\partial U}{\\partial s} = 0.5 t^{0.5} s^{-0.5}\n\\]\n\nThe ratio:\n\n\\[\n\\frac{MU_t}{MU_s} = \\frac{s}{t}\n\\]\n\nAt the optimum:\n\n\\[\n\\frac{s}{t} = \\frac{p_t}{p_s} = \\frac{0.10}{0.25} = 0.4\n\\]\n\nSo:\n\n\\[\ns = 0.4 t\n\\]\n\n---\n\n**Step 4: Substitute into budget constraint**\n\nBudget:  \n\\[\n0.10 t + 0.25 (0.4 t) = 1.00\n\\]\n\\[\n0.10 t + 0.10 t = 1.00\n\\]\n\\[\n0.20 t = 1.00\n\\]\n\\[\nt = 5\n\\]\n\n---\n\n**Step 5: Check soda**\n\n\\( s = 0.4 \\times 5 = 2 \\) cups.\n\nCheck cost: \\(0.10(5) + 0.25(2) = 0.50 + 0.50 = 1.00\\). Correct.\n\n---\n\n**Step 6: Conclusion**\n\nPaul should buy **5 Twinkies**.\n\n\\[\n\\boxed{5}\n\\]",
+  "extracted": "5",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:650",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "Let’s go through the problem step-by-step.\n\n---\n\n**Step 1 – Understanding the utility function and budget**\n\nWe have:\n\n- Utility:  \n\\( U(t, s) = \\sqrt{t s} \\)\n\n- Prices:  \nTwinkies: \\( p_t = 0.10 \\)  \nSoda: \\( p_s = 0.25 \\)\n\n- Income (budget): \\( m = 1.00 \\)\n\nBudget constraint:  \n\\[\n0.10 t + 0.25 s = 1\n\\]\n\n---\n\n**Step 2 – Utility maximization condition**\n\nFor Cobb–Douglas–style utility \\( U = t^{0.5} s^{0.5} \\), the demand functions can be derived using the condition that marginal utility per dollar is equal for both goods.\n\nMarginal utilities:\n\n\\[\nMU_t = \\frac{\\partial U}{\\partial t} = \\frac{1}{2} t^{-0.5} s^{0.5}\n\\]\n\\[\nMU_s = \\frac{\\partial U}{\\partial s} = \\frac{1}{2} t^{0.5} s^{-0.5}\n\\]\n\nAt the optimum:\n\n\\[\n\\frac{MU_t}{p_t} = \\frac{MU_s}{p_s}\n\\]\n\nSo:\n\n\\[\n\\frac{\\frac{1}{2} t^{-0.5} s^{0.5}}{0.10} = \\frac{\\frac{1}{2} t^{0.5} s^{-0.5}}{0.25}\n\\]\n\nCancel the \\( \\frac{1}{2} \\):\n\n\\[\n\\frac{t^{-0.5} s^{0.5}}{0.10} = \\frac{t^{0.5} s^{-0.5}}{0.25}\n\\]\n\n---\n\n**Step 3 – Simplify the ratio**\n\nCross-multiply:\n\n\\[\n0.25 \\cdot t^{-0.5} s^{0.5} = 0.10 \\cdot t^{0.5} s^{-0.5}\n\\]\n\nDivide both sides by \\( t^{-0.5} s^{-0.5} \\):\n\n\\[\n0.25 \\cdot s = 0.10 \\cdot t\n\\]\n\nSo:\n\n\\[\n\\frac{s}{t} = \\frac{0.10}{0.25} = 0.4\n\\]\n\nMeaning:\n\n\\[\ns = 0.4 t\n\\]\n\n---\n\n**Step 4 – Use the budget constraint**\n\nSubstitute \\( s = 0.4t \\) into \\( 0.10 t + 0.25 s = 1 \\):\n\n\\[\n0.10 t + 0.25 (0.4 t) = 1\n\\]\n\\[\n0.10 t + 0.10 t = 1\n\\]\n\\[\n0.20 t = 1\n\\]\n\\[\nt = 5\n\\]\n\nThen \\( s = 0.4 \\times 5 = 2 \\).\n\n---\n\n**Step 5 – Check integer constraint**\n\nPaul can only buy whole Twinkies and cups of soda — 5 Twinkies and 2 sodas works perfectly with his $1 (since \\( 5 \\times 0.10 + 2 \\times 0.25 = 0.50 + 0.50 = 1.00 \\)).\n\n---\n\n**Step 6 – Conclusion**\n\nPaul should buy **5 Twinkies**.\n\n\\[\n\\boxed{5}\n\\]",
+  "extracted": "5",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:650",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "Alright, let's go through this step-by-step.  \n\nWe know Paul’s utility function is:\n\n\\[\nU(t, s) = \\sqrt{t \\cdot s}\n\\]\n\nPrices:  \n- Twinkies: \\( p_t = 0.10 \\) dollars  \n- Soda: \\( p_s = 0.25 \\) dollars  \nBudget: \\( I = 1.00 \\) dollar  \n\n---\n\n**Step 1 – Utility maximization condition**\n\nFor a Cobb-Douglas-like utility \\( U = t^{0.5} s^{0.5} \\), the demand functions come from:\n\n\\[\n\\text{MRS} = \\frac{MU_t}{MU_s} = \\frac{p_t}{p_s}\n\\]\n\nFirst compute marginal utilities:\n\n\\[\nMU_t = \\frac{\\partial U}{\\partial t} = \\frac{1}{2} t^{-0.5} s^{0.5}\n\\]\n\\[\nMU_s = \\frac{\\partial U}{\\partial s} = \\frac{1}{2} t^{0.5} s^{-0.5}\n\\]\n\n---\n\n**Step 2 – Marginal Rate of Substitution**\n\n\\[\nMRS = \\frac{MU_t}{MU_s} = \\frac{s}{t}\n\\]\n\nAt the optimum:\n\n\\[\n\\frac{s}{t} = \\frac{p_t}{p_s} = \\frac{0.10}{0.25} = 0.4\n\\]\n\nSo:\n\n\\[\ns = 0.4 t\n\\]\n\n---\n\n**Step 3 – Budget constraint**\n\nPaul’s budget:\n\n\\[\n0.10 t + 0.25 s = 1.00\n\\]\n\nSubstitute \\( s = 0.4 t \\):\n\n\\[\n0.10 t + 0.25(0.4 t) = 1.00\n\\]\n\\[\n0.10 t + 0.10 t = 1.00\n\\]\n\\[\n0.20 t = 1.00\n\\]\n\\[\nt = 5\n\\]\n\n---\n\n**Step 4 – Check soda**\n\n\\( s = 0.4 \\times 5 = 2 \\) sodas.  \nCost check: \\( 0.10 \\times 5 + 0.25 \\times 2 = 0.50 + 0.50 = 1.00 \\) ✔\n\n---\n\n**Conclusion:**  \nPaul should buy **5 Twinkies**.\n\n\\[\n\\boxed{5}\n\\]",
+  "extracted": "5",
+  "extract": "boxed",
+  "wtok": 0.0
+ }
+]

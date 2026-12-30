@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:9710",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：A\n\n光在介质中的速度 v = c/n。c ≈ 3.00 × 10^10 cm/s，n = 1.5，故 v ≈ 2.00 × 10^10 cm/s。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 336.0
+ },
+ {
+  "qid": "mmlupro:control:9710",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：A\n光在真空速度约 3.00×10^10 cm/s，介质中 v=c/n=3.00×10^10/1.5=2.00×10^10 cm/s。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 332.0
+ },
+ {
+  "qid": "mmlupro:control:9710",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：A\n\n理由：光在介质中的速度 v = c/n = 3.00×10^10 cm/s ÷ 1.5 = 2.00×10^10 cm/s，对应选项 A。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 330.0
+ },
+ {
+  "qid": "mmlupro:control:9710",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：A\n\n光在玻璃中的速度 v = c/n = (3.00 × 10^10 cm/s)/1.5 = 2.00 × 10^10 cm/s。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 320.0
+ },
+ {
+  "qid": "mmlupro:control:9710",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:9710",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:9710",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:9710",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

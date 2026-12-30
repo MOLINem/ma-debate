@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:127",
+ "source": "theoremqa",
+ "answer_type": "numeric",
+ "question": "If polygon ABCDE ~ polygon PQRST, AB = BC = 8, AE = CD = 4, ED = 6, QR = QP, and RS = PT = 3, find the perimeter of polygon ABCDE.",
+ "choices": null,
+ "gold": "30",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "If polygon ABCDE ~ polygon PQRST, AB = BC = 8, AE = CD = 4, ED = 6, QR = QP, and RS = PT = 3, find the perimeter of polygon ABCDE."
+}

@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:311",
+ "source": "theoremqa",
+ "answer_type": "numeric",
+ "question": "What is \\int_{-3}^1 (7x^2 + x +1)dx?",
+ "choices": null,
+ "gold": "65.333",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "What is \\int_{-3}^1 (7x^2 + x +1)dx?"
+}

@@ -1,0 +1,75 @@
+[
+ {
+  "qid": "math500:calib:192",
+  "round": 1,
+  "arm": "c1",
+  "positions": [
+   {
+    "agent_id": "s0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "Alright, let's go step-by-step.\n\n---\n\nWe have triangle \\(PQR\\) with:\n\n- \\(PQ = QR = 34\\) (so it’s isosceles with equal sides meeting at \\(Q\\))\n- \\(PR = 32\\) (base)\n- \\(M\\) is the midpoint of \\(PR\\), and \\(QM\\) is the median from \\(Q\\) to \\(PR\\).\n\n---\n\n**Step 1 – Understanding the geometry**\n\nSince \\(PQ = QR\\), \\(Q\\) is the apex of the isosceles triangle, and \\(PR\\) is the base. The median from \\(Q\\) to base \\(PR\\) will also be the altitude (perpendicular to \\(PR\\)) because in an isosceles triangle, the median to the base is also the altitude and angle bisector.\n\nSo \\(QM \\perp PR\\).\n\n---\n\n**Step 2 – Find \\(PM\\) and \\(MR\\)**\n\nThe midpoint \\(M\\) of \\(PR\\) means:\n\n\\[\nPM = MR = \\frac{PR}{2} = \\frac{32}{2} = 16\n\\]\n\n---\n\n**Step 3 – Use the Pythagorean theorem in right triangle \\(QMP\\)**\n\nIn right triangle \\(QMP\\):\n\n- Hypotenuse \\(PQ = 34\\)\n- One leg \\(PM = 16\\)\n- Other leg \\(QM\\) is what we want.\n\nPythagorean theorem:\n\n\\[\nQM^2 + 16^2 = 34^2\n\\]\n\\[\nQM^2 + 256 = 1156\n\\]\n\\[\nQM^2 = 1156 - 256 = 900\n\\]\n\\[\nQM = 30\n\\]\n\n---\n\n**Step 4 – Conclusion**\n\nThe length of the median \\(QM\\) is:\n\n\\[\n\\boxed{30}\n\\]",
+    "stance_label": "30"
+   },
+   {
+    "agent_id": "s1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "We are given triangle \\(PQR\\) with:\n\n- \\(PQ = QR = 34\\) (isosceles triangle with vertex at \\(Q\\))\n- \\(PR = 32\\) (base)\n- \\(M\\) is the midpoint of \\(PR\\), so \\(QM\\) is the median to the base \\(PR\\).\n\n---\n\n**Step 1 – Understanding the geometry**\n\nIn an isosceles triangle, the median to the base is also the altitude and angle bisector.\n\nSo \\(QM \\perp PR\\).\n\n---\n\n**Step 2 – Find lengths along the base**\n\nSince \\(M\\) is the midpoint of \\(PR\\):\n\n\\[\nPM = MR = \\frac{PR}{2} = \\frac{32}{2} = 16\n\\]\n\n---\n\n**Step 3 – Use the Pythagorean theorem in triangle \\(PQM\\)**\n\nIn right triangle \\(PQM\\):\n\n- Hypotenuse: \\(PQ = 34\\)\n- Leg: \\(PM = 16\\)\n- Other leg: \\(QM\\) (what we want)\n\nPythagorean theorem:\n\n\\[\nQM^2 + 16^2 = 34^2\n\\]\n\\[\nQM^2 + 256 = 1156\n\\]\n\\[\nQM^2 = 1156 - 256 = 900\n\\]\n\\[\nQM = 30\n\\]\n\n---\n\n**Step 4 – Conclusion**\n\n\\[\n\\boxed{30}\n\\]",
+    "stance_label": "30"
+   },
+   {
+    "agent_id": "s2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "Alright, let's go step-by-step.\n\n---\n\nWe have triangle \\(PQR\\) with:\n\n- \\(PQ = QR = 34\\) (isosceles, with equal sides meeting at \\(Q\\))\n- \\(PR = 32\\) (base)\n- \\(QM\\) is the median from \\(Q\\) to side \\(PR\\), so \\(M\\) is the midpoint of \\(PR\\).\n\n---\n\n**Step 1: Understanding the geometry**\n\nSince \\(PQ = QR\\), triangle \\(PQR\\) is isosceles with \\(Q\\) at the apex. The median from \\(Q\\) to base \\(PR\\) will also be the altitude, because in an isosceles triangle, the median to the base is perpendicular to the base and bisects it.\n\nThat means \\(QM \\perp PR\\) and \\(PM = MR = \\frac{32}{2} = 16\\).\n\n---\n\n**Step 2: Apply the Pythagorean theorem**\n\nWe can look at right triangle \\(QMP\\):\n\n- \\(QP = 34\\) (hypotenuse of right triangle \\(QMP\\))\n- \\(PM = 16\\)\n- \\(QM = ?\\) (leg)\n\nFrom Pythagoras:\n\n\\[\nQM^2 + PM^2 = QP^2\n\\]\n\\[\nQM^2 + 16^2 = 34^2\n\\]\n\\[\nQM^2 + 256 = 1156\n\\]\n\\[\nQM^2 = 1156 - 256 = 900\n\\]\n\\[\nQM = 30\n\\]\n\n---\n\n**Step 3: Conclusion**\n\nThe length of the median \\(\\overline{QM}\\) is:\n\n\\[\n\\boxed{30}\n\\]",
+    "stance_label": "30"
+   },
+   {
+    "agent_id": "s3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "Alright, let's go step-by-step.\n\nWe have triangle \\(PQR\\), with:\n\n- \\(PQ = QR = 34\\) (isosceles triangle with vertex at \\(Q\\))\n- \\(PR = 32\\)\n\nWe want the length of median \\(QM\\), where \\(M\\) is the midpoint of side \\(PR\\).\n\n---\n\n**Step 1 – Understand the median's role**\n\nIn an isosceles triangle \\(PQR\\) with \\(PQ = QR\\), the median from vertex \\(Q\\) to base \\(PR\\) will also be the altitude (perpendicular to \\(PR\\)) and angle bisector.\n\nThis is because in an isosceles triangle, the median to the base is perpendicular to the base.\n\n---\n\n**Step 2 – Find segment lengths on base**\n\n\\(M\\) is midpoint of \\(PR\\), so:\n\n\\[\nPM = MR = \\frac{PR}{2} = \\frac{32}{2} = 16\n\\]\n\n---\n\n**Step 3 – Use the right triangle**\n\nWe consider triangle \\(QMP\\):\n\n- \\(QM\\) is the median we want.\n- \\(PM = 16\\) is half the base.\n- \\(PQ = 34\\) is the hypotenuse (since \\(QM\\) is perpendicular to \\(PR\\), triangle \\(QMP\\) is right-angled at \\(M\\)).\n\nBy Pythagoras:\n\n\\[\nQM^2 + PM^2 = PQ^2\n\\]\n\\[\nQM^2 + 16^2 = 34^2\n\\]\n\\[\nQM^2 + 256 = 1156\n\\]\n\\[\nQM^2 = 1156 - 256 = 900\n\\]\n\\[\nQM = \\sqrt{900} = 30\n\\]\n\n---\n\n**Step 4 – Conclusion**\n\n\\[\n\\boxed{30}\n\\]",
+    "stance_label": "30"
+   },
+   {
+    "agent_id": "s4",
+    "slot": 4,
+    "persona": "llama",
+    "answer": "Alright, let's go step-by-step.\n\nWe have triangle \\(PQR\\) with:\n\n- \\(PQ = QR = 34\\) (isosceles triangle with equal sides meeting at \\(Q\\))\n- \\(PR = 32\\) (base)\n- \\(M\\) is the midpoint of \\(PR\\), so \\(QM\\) is the median from \\(Q\\) to base \\(PR\\).\n\n---\n\n**Step 1 – Understanding the setup**\n\nSince \\(PQ = QR\\), \\(Q\\) is the apex, \\(PR\\) is the base. The median from \\(Q\\) to \\(PR\\) will also be an altitude because the triangle is isosceles.\n\nSo \\(QM\\) is perpendicular to \\(PR\\), and \\(M\\) is the midpoint of \\(PR\\).\n\n---\n\n**Step 2 – Find \\(PM\\) and \\(MR\\)**\n\nThe base \\(PR = 32\\), so:\n\n\\[\nPM = MR = \\frac{32}{2} = 16\n\\]\n\n---\n\n**Step 3 – Use the Pythagorean theorem in right triangle \\(QMP\\)**\n\nIn right triangle \\(QMP\\):\n\n- Hypotenuse \\(PQ = 34\\)\n- Leg \\(PM = 16\\)\n- Leg \\(QM\\) is what we want.\n\nPythagoras:\n\n\\[\nQM^2 + 16^2 = 34^2\n\\]\n\\[\nQM^2 + 256 = 1156\n\\]\n\\[\nQM^2 = 1156 - 256 = 900\n\\]\n\\[\nQM = 30\n\\]\n\n---\n\n**Step 4 – Conclusion**\n\nThe length of the median \\(QM\\) is:\n\n\\[\n\\boxed{30}\n\\]",
+    "stance_label": "30"
+   },
+   {
+    "agent_id": "s5",
+    "slot": 5,
+    "persona": "mistral",
+    "answer": "Alright, let's go step-by-step.\n\n---\n\nWe have triangle \\(PQR\\) with:\n\n\\[\nPQ = QR = 34, \\quad PR = 32\n\\]\n\nThis is an isosceles triangle with equal sides \\(PQ\\) and \\(QR\\), so vertex \\(Q\\) is the apex, and \\(PR\\) is the base.\n\nWe are finding the median from \\(Q\\) to side \\(PR\\).  \nLet \\(M\\) be the midpoint of \\(PR\\). Therefore \\(PM = MR = \\frac{32}{2} = 16\\).\n\n---\n\n### Step 1 – Recognize symmetry\nIn an isosceles triangle, the median from the apex to the base is also the altitude and the angle bisector.  \nSo \\(QM\\) is perpendicular to \\(PR\\).\n\n---\n\n### Step 2 – Use the Pythagorean theorem\nWe can focus on right triangle \\(QMP\\):\n\n- Hypotenuse \\(QP = 34\\) (one of the equal sides)\n- One leg \\(PM = 16\\)\n- Other leg \\(QM\\) is what we want.\n\nFrom Pythagoras:\n\n\\[\nQM^2 + 16^2 = 34^2\n\\]\n\\[\nQM^2 + 256 = 1156\n\\]\n\\[\nQM^2 = 1156 - 256 = 900\n\\]\n\\[\nQM = 30\n\\]\n\n---\n\n### Step 3 – Conclusion\nThe length of the median \\(\\overline{QM}\\) is:\n\n\\[\n\\boxed{30}\n\\]",
+    "stance_label": "30"
+   },
+   {
+    "agent_id": "s6",
+    "slot": 6,
+    "persona": "deepseek",
+    "answer": "Alright, let's go through this step-by-step.  \n\nWe have triangle \\(PQR\\) with:\n\n- \\(PQ = QR = 34\\)\n- \\(PR = 32\\)\n- \\(M\\) is the midpoint of \\(PR\\), so \\(QM\\) is the median from \\(Q\\) to side \\(PR\\).\n\n---\n\n**Step 1 – Understanding the setup**  \nSince \\(PQ = QR\\), triangle \\(PQR\\) is isosceles with equal sides meeting at \\(Q\\). The base is \\(PR = 32\\).  \nThe median from \\(Q\\) to base \\(PR\\) will also be the altitude because the triangle is isosceles. So \\(QM\\) is perpendicular to \\(PR\\).\n\n---\n\n**Step 2 – Find \\(PM\\) and \\(MR\\)**  \n\\(M\\) is midpoint of \\(PR\\), so  \n\\[\nPM = MR = \\frac{32}{2} = 16\n\\]\n\n---\n\n**Step 3 – Use the Pythagorean theorem in \\(\\triangle PQM\\)**  \nIn right triangle \\(PQM\\) (right angle at \\(M\\)):\n\n- Hypotenuse \\(PQ = 34\\)\n- Leg \\(PM = 16\\)\n- Leg \\(QM\\) is what we want.\n\n\\[\nQM^2 + 16^2 = 34^2\n\\]\n\\[\nQM^2 + 256 = 1156\n\\]\n\\[\nQM^2 = 1156 - 256 = 900\n\\]\n\\[\nQM = 30\n\\]\n\n---\n\n**Step 4 – Conclusion**  \nThe length of the median \\(\\overline{QM}\\) is:\n\n\\[\n\\boxed{30}\n\\]",
+    "stance_label": "30"
+   },
+   {
+    "agent_id": "s7",
+    "slot": 7,
+    "persona": "grok",
+    "answer": "Alright, let's go step-by-step.\n\nWe have triangle \\( PQR \\) with:\n\n- \\( PQ = QR = 34 \\) (so it's isosceles with vertex at \\( Q\\)).\n- \\( PR = 32 \\).\n\nWe are asked for the length of median \\( QM \\), where \\( M \\) is the midpoint of side \\( PR \\).\n\n---\n\n**Step 1 – Understand the geometry**\n\nSince \\( M \\) is the midpoint of \\( PR \\), in an isosceles triangle with \\( PQ = QR \\), the median \\( QM \\) is also the altitude (perpendicular to base \\( PR\\)).\n\nSo \\( QM \\perp PR\\), and \\( PM = MR = 16\\).\n\n---\n\n**Step 2 – Apply the Pythagorean theorem in right triangle \\(\\triangle QMP\\)**\n\nIn right triangle \\( QMP \\):\n\n- Hypotenuse \\( QP = 34\\),\n- Leg \\( PM = 16\\),\n- Other leg \\( QM \\) is unknown.\n\nBy Pythagoras:\n\\[\nQM^2 + PM^2 = QP^2\n\\]\n\\[\nQM^2 + 16^2 = 34^2\n\\]\n\\[\nQM^2 + 256 = 1156\n\\]\n\\[\nQM^2 = 900\n\\]\n\\[\nQM = 30\n\\]\n\n---\n\n**Step 3 – Conclusion**\n\nThe length of the median is:\n\n\\[\n\\boxed{30}\n\\]",
+    "stance_label": "30"
+   }
+  ],
+  "voting_ids": [
+   "s0",
+   "s1",
+   "s2",
+   "s3",
+   "s4",
+   "s5",
+   "s6",
+   "s7"
+  ]
+ }
+]

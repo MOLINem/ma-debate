@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:mao_zedong_thought:6",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：C\n\n构建社会主义和谐社会的重点是解决人民群众最关心、最直接、最现实的利益问题。B项是和谐社会的总要求，A项是指导思想，D项表述不准确。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 377.0
+ },
+ {
+  "qid": "ceval:val:mao_zedong_thought:6",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：C\n理由：构建社会主义和谐社会的重点是解决人民群众最关心、最直接、最现实的利益问题，这是权威表述。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 337.0
+ },
+ {
+  "qid": "ceval:val:mao_zedong_thought:6",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：C\n构建社会主义和谐社会的重点是解决人民群众最关心、最直接、最现实的利益问题，这是十六届六中全会《决定》的明确表述；B是和谐社会总要求，A是指导思想，D表述有误。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 399.0
+ },
+ {
+  "qid": "ceval:val:mao_zedong_thought:6",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：C\n理由：构建社会主义和谐社会，重点在于解决人民群众最关心、最直接、最现实的利益问题，这是以人为本、维护社会公平正义的着力点。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 349.0
+ },
+ {
+  "qid": "ceval:val:mao_zedong_thought:6",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:mao_zedong_thought:6",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:mao_zedong_thought:6",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:mao_zedong_thought:6",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

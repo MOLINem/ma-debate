@@ -1,0 +1,21 @@
+{
+ "qid": "mmlupro:control:5465",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "A taxpayer purchases and is the owner of an insurance contract on his own life and designates his two children as equal beneficiaries. The taxpayer makes all premium payments. How many gifts of property, if any, have been made for gift tax purposes?",
+ "choices": [
+  "Two.",
+  "Five.",
+  "Zero.",
+  "One.",
+  "A gift is made each time a premium payment is made.",
+  "Six.",
+  "Two for each premium payment.",
+  "Three.",
+  "One for each premium payment.",
+  "Four."
+ ],
+ "gold": "C",
+ "surface_domain": "other",
+ "rendered_prompt": "A taxpayer purchases and is the owner of an insurance contract on his own life and designates his two children as equal beneficiaries. The taxpayer makes all premium payments. How many gifts of property, if any, have been made for gift tax purposes?\n\n选项：\nA. Two.\nB. Five.\nC. Zero.\nD. One.\nE. A gift is made each time a premium payment is made.\nF. Six.\nG. Two for each premium payment.\nH. Three.\nI. One for each premium payment.\nJ. Four.\n\n只回答选项字母，不要输出选项内容。"
+}

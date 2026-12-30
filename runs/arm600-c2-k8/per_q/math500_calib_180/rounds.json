@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "math500:calib:180",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "Let's go step-by-step.\n\nWe are looking for **positive two-digit integers** that are factors of both 100 and 150.\n\n---\n\n### Step 1: Common factors of 100 and 150\nFirst, find the greatest common divisor (GCD) of 100 and 150.\n\n- Prime factorization:  \n\\( 100 = 2^2 \\times 5^2 \\)  \n\\( 150 = 2 \\times 3 \\times 5^2 \\)\n\nThe GCD is:  \n\\( 2^{\\min(2,1)} \\times 3^{\\min(0,1)} \\times 5^{\\min(2,2)} = 2^1 \\times 5^2 = 50 \\).\n\nSo, the common factors of 100 and 150 are exactly the factors of 50.\n\n---\n\n### Step 2: List factors of 50\n\\( 50 = 2 \\times 5^2 \\).\n\nFactors:  \n1, 2, 5, 10, 25, 50.\n\n---\n\n### Step 3: Pick two-digit factors\nFrom the list: only 10, 25, and 50 are two-digit numbers.\n\n---\n\n### Step 4: Count\nThere are \\(3\\) such numbers.\n\n\\[\n\\boxed{3}\n\\]",
+    "stance_label": "3"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "Alright, let’s go through the problem step-by-step.  \n\nWe want **positive two-digit integers** that are **factors of both 100 and 150**.\n\n---\n\n### Step 1: Find the common factors\nFactors common to both numbers are the factors of their **greatest common divisor (GCD)**.\n\nFirst, find GCD of 100 and 150:\n\n- Prime factorization:  \n\\( 100 = 2^2 \\times 5^2 \\)  \n\\( 150 = 2 \\times 3 \\times 5^2 \\)  \n\nThe GCD will take the lowest power of each prime present in both:\n\n- For 2: min(2, 1) = 1 → \\( 2^1 \\)\n- For 3: min(0, 1) = 0 → \\( 3^0 \\)\n- For 5: min(2, 2) = 2 → \\( 5^2 \\)\n\nSo GCD = \\( 2^1 \\times 5^2 = 2 \\times 25 = 50 \\).\n\n---\n\n### Step 2: List the factors of 50\nFactors of 50:  \n1, 2, 5, 10, 25, 50.\n\n---\n\n### Step 3: Choose two-digit integers\nFrom the list:  \n1 (not two-digit)  \n2 (not two-digit)  \n5 (not two-digit)  \n10 (yes)  \n25 (yes)  \n50 (yes)\n\nTwo-digit factors: 10, 25, 50.\n\n---\n\n### Step 4: Count them\nWe have 3 such integers.\n\n\\[\n\\boxed{3}\n\\]",
+    "stance_label": "3"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "Let's go step by step.\n\nWe are looking for **positive two-digit integers** that are **factors of both 100 and 150**.\n\n---\n\n### Step 1: Find common factors of 100 and 150\n\nFirst, find the greatest common divisor (GCD) of 100 and 150:\n\n- \\( 100 = 2^2 \\times 5^2 \\)\n- \\( 150 = 2 \\times 3 \\times 5^2 \\)\n\nThe GCD is:  \n\\( 2^1 \\times 5^2 = 2 \\times 25 = 50 \\)\n\n---\n\n### Step 2: Factors of 50\n\nIf a number is a factor of both 100 and 150, it must be a factor of their GCD, which is 50.\n\nFactors of 50 are:  \n\\( 1, 2, 5, 10, 25, 50 \\)\n\n---\n\n### Step 3: Filter two-digit factors\n\nTwo-digit means from 10 to 99.\n\nFrom the list: \\( 10, 25, 50 \\) are two-digit numbers.\n\n---\n\n### Step 4: Count them\n\nThat's **3** numbers.\n\n\\[\n\\boxed{3}\n\\]",
+    "stance_label": "3"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "Let's go step-by-step.\n\n---\n\n**Step 1: Find the common factors of 100 and 150.**\n\nFirst, find the greatest common divisor (GCD) of 100 and 150.  \n- \\(100 = 2^2 \\times 5^2\\)  \n- \\(150 = 2 \\times 3 \\times 5^2\\)  \n\nThe GCD is:  \nFor prime 2: min exponent is 1 → \\(2^1\\)  \nFor prime 3: min exponent is 0 → \\(3^0\\)  \nFor prime 5: min exponent is 2 → \\(5^2\\)\n\nSo, GCD = \\(2^1 \\times 5^2 = 2 \\times 25 = 50\\).\n\n---\n\n**Step 2: Identify all positive factors of 50.**\n\n50 = \\(2 \\times 5^2\\).  \nNumber of factors = \\((1+1)(2+1) = 2 \\times 3 = 6\\).\n\nThe factors are:  \n1, 2, 5, 10, 25, 50.\n\n---\n\n**Step 3: Select the two-digit positive integers from these factors.**\n\nTwo-digit means 10 to 99.  \nFrom the list: 1 (single-digit), 2 (single-digit), 5 (single-digit), 10 (two-digit), 25 (two-digit), 50 (two-digit).\n\nTwo-digit common factors: 10, 25, 50.\n\n---\n\n**Step 4: Count them.**\n\nThere are 3.\n\n---\n\n\\[\n\\boxed{3}\n\\]",
+    "stance_label": "3"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "math500:calib:180",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：3\n\n理由：100 和 150 的最大公因数是 50，其正因数为 1、2、5、10、25、50。其中两位数是 10、25、50，共 3 个。",
+    "stance_label": "3"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：3  \n100和150的最大公因数是50，其正因数中两位数为10、25、50，共3个。",
+    "stance_label": "3"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：3  \n100 和 150 的最大公因数是 50，其正因数为 1、2、5、10、25、50；其中两位数是 10、25、50，共 3 个。",
+    "stance_label": "3"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：3\n\n100 和 150 的最大公因数是 50，其正因数有 1、2、5、10、25、50。其中两位数是 10、25、50，共 3 个。",
+    "stance_label": "3"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

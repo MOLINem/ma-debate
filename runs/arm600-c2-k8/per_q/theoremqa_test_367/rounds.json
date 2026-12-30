@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "theoremqa:test:367",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "Let's go step-by-step.\n\nWe have \\( W(t) \\) a standard Brownian motion.\n\nWe define  \n\\[\nE[e^{i W(t)}] = e^{-\\frac{t}{2}}\n\\]  \nbecause for \\( W(t) \\sim N(0,t) \\),  \n\\[\nE[e^{i W(t)}] = e^{i\\cdot 0 - \\frac12 \\cdot t} = e^{-t/2}.\n\\]\n\nNow,  \n\\[\nM(t) = \\frac{e^{i W(t)}}{E[e^{i W(t)}]} = \\frac{e^{i W(t)}}{e^{-t/2}} = e^{i W(t) + t/2}.\n\\]\n\n---\n\n### Step 1: Check if \\( M(t) \\) is a martingale\n\nWe want \\( E[M(t) \\mid \\mathcal{F}_s] = M(s) \\) for \\( s < t \\).\n\nCompute:\n\\[\nE[M(t) \\mid \\mathcal{F}_s] = E\\left[e^{i W(t) + t/2} \\mid \\mathcal{F}_s\\right].\n\\]\nSince \\( W(t) = W(s) + (W(t)-W(s)) \\) and the increment is independent of \\( \\mathcal{F}_s \\),\n\\[\n= e^{i W(s) + t/2} \\cdot E\\left[e^{i (W(t)-W(s))}\\right].\n\\]\nThe increment \\( W(t)-W(s) \\sim N(0, t-s) \\), so\n\\[\nE[e^{i (W(t)-W(s))}] = e^{-\\frac12 (t-s)}.\n\\]\nThus:\n\\[\nE[M(t) \\mid \\mathcal{F}_s] = e^{i W(s) + t/2} \\cdot e^{-(t-s)/2} \n= e^{i W(s) + t/2 - t/2 + s/2} \n= e^{i W(s) + s/2}.\n\\]\nBut\n\\[\nM(s) = e^{i W(s) + s/2}.\n\\]\nSo indeed:\n\\[\nE[M(t) \\mid \\mathcal{F}_s] = M(s).\n\\]\n\n---\n\n### Step 2: Conclusion\n\nYes, it is a martingale.\n\n\\[\n\\boxed{1}\n\\]",
+    "stance_label": "1"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "Let's go step-by-step.\n\nWe have \\( W(t) \\) as standard Brownian motion.  \nWe define  \n\n\\[\nM(t) := \\frac{e^{i W(t)}}{E[e^{i W(t)}]}.\n\\]\n\n---\n\n### Step 1: Compute \\( E[e^{i W(t)}] \\)\nFor standard Brownian motion, \\( W(t) \\sim N(0, t) \\), so the characteristic function is:\n\n\\[\nE[e^{i W(t)}] = e^{-\\frac{t}{2}}.\n\\]\n\n---\n\n### Step 2: Rewrite \\( M(t) \\)\nThus  \n\n\\[\nM(t) = e^{i W(t)} \\cdot e^{t/2}.\n\\]\n\n---\n\n### Step 3: Check martingale property\nWe need \\( E[M(t) \\mid \\mathcal{F}_s] = M(s) \\) for \\( s < t \\).\n\nCompute:\n\n\\[\nE[M(t) \\mid \\mathcal{F}_s] = e^{t/2} E[e^{i W(t)} \\mid \\mathcal{F}_s].\n\\]\n\nWe know \\( W(t) = W(s) + (W(t) - W(s)) \\), and the increment is independent of \\( \\mathcal{F}_s \\) with distribution \\( N(0, t-s) \\).\n\nSo:\n\n\\[\nE[e^{i W(t)} \\mid \\mathcal{F}_s] = e^{i W(s)} E[e^{i (W(t) - W(s))}].\n\\]\n\nThe expectation of the increment term:\n\n\\[\nE[e^{i (W(t) - W(s))}] = e^{-\\frac{t-s}{2}}.\n\\]\n\nThus:\n\n\\[\nE[M(t) \\mid \\mathcal{F}_s] = e^{t/2} \\cdot e^{i W(s)} \\cdot e^{-(t-s)/2}.\n\\]\n\nSimplify exponent \\( t/2 - (t-s)/2 = s/2 \\).\n\nSo:\n\n\\[\nE[M(t) \\mid \\mathcal{F}_s] = e^{i W(s)} e^{s/2} = M(s).\n\\]\n\n---\n\n### Step 4: Conclusion\nIt satisfies the martingale property. The answer is **1**.\n\n\\[\n\\boxed{1}\n\\]",
+    "stance_label": "1"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "Alright, let's go step-by-step.\n\n---\n\n**Step 1: Understand the problem**\n\nWe have \\( W(t) \\) a standard Brownian motion.\n\nWe define  \n\\[\nE[e^{i W(t)}] = E[\\cos(W(t)) + i \\sin(W(t))]\n\\]\nfor \\( i = \\sqrt{-1} \\).\n\nWe want to check if  \n\\[\nM(t) := \\frac{e^{i W(t)}}{E[e^{i W(t)}]}\n\\]\nis a martingale.\n\n---\n\n**Step 2: Compute \\( E[e^{i W(t)}] \\)**\n\nFor a standard Brownian motion, \\( W(t) \\sim \\mathcal{N}(0, t) \\).\n\nThe characteristic function of a normal with mean 0 and variance \\( t \\) is:\n\n\\[\nE[e^{i u W(t)}] = e^{-\\frac12 u^2 t}\n\\]\nSetting \\( u = 1 \\):\n\n\\[\nE[e^{i W(t)}] = e^{-t/2}\n\\]\n\nSo  \n\\[\nM(t) = \\frac{e^{i W(t)}}{e^{-t/2}} = e^{i W(t) + t/2}.\n\\]\n\n---\n\n**Step 3: Check the martingale property**\n\nWe see this might look like a complex-valued exponential martingale: \\( e^{i W(t) + \\frac12 t} \\) is not quite the standard real exponential martingale \\( e^{\\theta W(t) - \\frac12 \\theta^2 t} \\) unless \\( \\theta = i \\), but note \\( \\theta^2 = -1 \\) here. Let's apply Itô's formula.\n\nLet \\( f(t, x) = e^{i x + t/2} \\).  \nPartial derivatives:\n\n- \\( f_t = \\frac12 f \\)\n- \\( f_x = i f \\)\n- \\( f_{xx} = - f \\)\n\nBy Itô's formula for \\( M(t) = f(t, W(t)) \\):\n\n\\[\ndM(t) = f_t dt + f_x dW(t) + \\frac12 f_{xx} dt\n\\]\n\\[\n= \\frac12 f \\, dt + i f \\, dW(t) - \\frac12 f \\, dt\n\\]\nThe \\( dt \\) terms cancel: \\( \\frac12 - \\frac12 = 0 \\).\n\nSo:\n\\[\ndM(t) = i M(t) \\, dW(t)\n\\]\n\n---\n\n**Step 4: Martingale condition**\n\nThis SDE has no drift term (\\( dt \\) term), only a \\( dW \\) term with coefficient \\( i M(t) \\).\n\nIf the integrand \\( i M(t) \\) is square-integrable on finite intervals (which it is, since \\( |M(t)| = e^{t/2} \\) is bounded on finite intervals, and they’re finite a.s.), then \\( M(t) \\) is a local martingale.\n\nIn fact, since  \n\\[\nE[|M(t)|^2] = E[e^{2 \\cdot t/2}] = E[e^t] = e^t\n\\]\nwhich is finite for each \\( t \\), the process is a true martingale (not just local) on finite time horizons.\n\n---\n\n**Step 5: Conclusion**\n\n\\( M(t) \\) is a martingale.\n\nThe correct answer is **1**.\n\n---\n\n\\[\n\\boxed{1}\n\\]",
+    "stance_label": "1"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "Alright, let's go through this step-by-step.\n\n---\n\nWe are given:\n\n- \\( W(t) \\) is Brownian motion starting at 0.\n- We define:\n\\[\nE[\\exp(i W(t))] = E[\\cos(W(t)) + i\\sin(W(t))]\n\\]\n- \\( M(t) = \\frac{\\exp(i W(t))}{E[\\exp(i W(t))]} \\)\n- We want to know if \\( M(t) \\) is a martingale.\n\n---\n\n### Step 1 – Compute \\(E[\\exp(i W(t))]\\)\n\nSince \\(W(t) \\sim N(0, t)\\), its characteristic function is:\n\n\\[\nE[\\exp(i W(t))] = \\exp\\left(-\\frac{t}{2}\\right)\n\\]\nbecause \\(E[e^{iuX}] = e^{-\\frac12 u^2 \\sigma^2}\\) with \\(\\sigma^2 = t\\) and \\(u=1\\).\n\nSo:\n\n\\[\nE[\\exp(i W(t))] = e^{-t/2}\n\\]\nwhich is real, positive, and deterministic.\n\n---\n\n### Step 2 – Rewrite \\(M(t)\\)\n\n\\[\nM(t) = \\frac{\\exp(i W(t))}{e^{-t/2}} = \\exp\\left(i W(t) + \\frac{t}{2}\\right)\n\\]\n\nThis is a complex-valued process.\n\n---\n\n### Step 3 – Check the martingale property\n\nFor a martingale, we need:\n\n\\[\nE[M(t) \\mid \\mathcal{F}_s] = M(s), \\quad s < t\n\\]\nwhere \\(\\mathcal{F}_s\\) is the natural filtration of \\(W\\).\n\n---\n\nGiven \\(W(t) = W(s) + (W(t) - W(s))\\), and \\(W(t) - W(s) \\sim N(0, t-s)\\) independent of \\(\\mathcal{F}_s\\).\n\nCompute:\n\n\\[\nE[M(t) \\mid \\mathcal{F}_s]\n= E\\left[ \\exp\\left(i W(t) + \\frac{t}{2}\\right) \\mid \\mathcal{F}_s \\right]\n\\]\n\\[\n= \\exp\\left(i W(s) + \\frac{t}{2}\\right) E\\left[ \\exp\\left(i (W(t) - W(s))\\right) \\mid \\mathcal{F}_s \\right]\n\\]\n\nSince the increment is independent of \\(\\mathcal{F}_s\\):\n\n\\[\nE\\left[ \\exp(i (W(t)-W(s))) \\right] = \\exp\\left(-\\frac12 (t-s)\\right)\n\\]\n\nTherefore:\n\n\\[\nE[M(t) \\mid \\mathcal{F}_s]\n= \\exp\\left(i W(s) + \\frac{t}{2}\\right) \\cdot \\exp\\left(-\\frac12 (t-s)\\right)\n\\]\n\\[\n= \\exp\\left(i W(s) + \\frac{t}{2} - \\frac{t}{2} + \\frac{s}{2}\\right)\n= \\exp\\left(i W(s) + \\frac{s}{2}\\right)\n\\]\n\n---\n\n### Step 4 – Compare with \\(M(s)\\)\n\nWe have \\(M(s) = \\exp\\left(i W(s) + \\frac{s}{2}\\right)\\).\n\nSo indeed:\n\n\\[\nE[M(t) \\mid \\mathcal{F}_s] = M(s)\n\\]\n\nThus \\(M(t)\\) **is** a martingale (in the complex sense).\n\n---\n\n**Final answer:**\n\\[\n\\boxed{1}\n\\]",
+    "stance_label": "1"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "theoremqa:test:367",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：1\n\n理由：布朗运动特征函数为 \\(E[e^{iW(t)}]=e^{-t/2}\\)，故 \\(M(t)=e^{iW(t)+t/2}\\)。它是复指数鞅（实部与虚部均为鞅），满足 \\(E[M(s)\\mid\\mathcal F_u]=M(u)\\)（\\(s\\ge u\\)），因此是鞅。",
+    "stance_label": "1"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：1  \n理由：布朗运动特征函数 \\(E[e^{iW(t)}]=e^{-t/2}\\)，故 \\(M(t)=e^{iW(t)+t/2}\\)。由伊藤公式，其微分只有鞅项 \\(iM(t)dW(t)\\)，无漂移项，因此是鞅（复值意义下）。",
+    "stance_label": "1"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：1\n\n理由：E[e^{iW(t)}]=e^{-t/2}，故 M(t)=e^{iW(t)+t/2}。由伊藤公式，dM(t)=iM(t)dW(t)，漂移项为0，且可积，因此 M(t) 是鞅。",
+    "stance_label": "1"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：1\n\n理由：\\(E[e^{iW(t)}]=e^{-t/2}\\)，故 \\(M(t)=e^{iW(t)+t/2}\\)。它是鞅，因为对 \\(s<t\\)，\\(E[M(t)\\mid\\mathcal F_s]=M(s)E[e^{i(W(t)-W(s))+(t-s)/2}]=M(s)\\)。",
+    "stance_label": "1"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

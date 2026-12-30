@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:clinical_medicine:18",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "X线片上最易与周同型肺癌相混淆的肺结核病是____",
+ "choices": [
+  "结核球",
+  "原发综合征",
+  "局灶型肺结核",
+  "结核性胸膜炎"
+ ],
+ "gold": "A",
+ "surface_domain": "clinical_medicine",
+ "rendered_prompt": "X线片上最易与周同型肺癌相混淆的肺结核病是____\n\n选项：\nA. 结核球\nB. 原发综合征\nC. 局灶型肺结核\nD. 结核性胸膜炎\n\n只回答选项字母，不要输出选项内容。"
+}

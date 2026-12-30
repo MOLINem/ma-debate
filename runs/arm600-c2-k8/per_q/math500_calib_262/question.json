@@ -1,0 +1,10 @@
+{
+ "qid": "math500:calib:262",
+ "source": "math500",
+ "answer_type": "numeric",
+ "question": "If $10^x - 10 = 9990,$ what is $x$ equal to?",
+ "choices": null,
+ "gold": "4",
+ "surface_domain": "prealgebra",
+ "rendered_prompt": "If $10^x - 10 = 9990,$ what is $x$ equal to?"
+}

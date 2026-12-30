@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:education_science:8",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：C\n\n道德情感是个体品德的核心部分，它伴随道德认知并推动道德行为，是品德形成的关键内在动力。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 167.0
+ },
+ {
+  "qid": "ceval:val:education_science:8",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：C\n道德情感是个体品德的核心部分，它伴随道德认知产生，并推动道德行为，在品德结构中起关键作用。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 171.0
+ },
+ {
+  "qid": "ceval:val:education_science:8",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：C\n道德情感是个体品德的核心部分，它伴随道德认知产生，并驱动道德行为，是品德形成的关键内在动力。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 171.0
+ },
+ {
+  "qid": "ceval:val:education_science:8",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：C\n道德情感是个体品德的核心部分，它把道德认知转化为内在动力并推动道德行为。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 159.0
+ },
+ {
+  "qid": "ceval:val:education_science:8",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:education_science:8",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:education_science:8",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:education_science:8",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

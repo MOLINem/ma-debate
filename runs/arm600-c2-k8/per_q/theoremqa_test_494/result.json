@@ -1,0 +1,23 @@
+{
+ "qid": "theoremqa:test:494",
+ "arm": "c2",
+ "answer_type": "numeric",
+ "final_answer": "\\dfrac{4}{\\pi^2}",
+ "correct": false,
+ "reason": "numeric|pred_symbolic_sympy",
+ "tie": true,
+ "tie_type": "T4",
+ "calls_n": 8,
+ "wtok": 11071.0,
+ "budget_k": 8,
+ "B": 3520.0,
+ "rel_gap": 2.1451704545454544,
+ "equal_cost_quality": "reference",
+ "first_round_agreement": false,
+ "rounds_n": 2,
+ "over_budget": true,
+ "ref_wtok": 3520.0,
+ "n_samples": 8,
+ "cost_usd_total": 0.00154994,
+ "ts": "2026-12-28T14:06:22Z"
+}

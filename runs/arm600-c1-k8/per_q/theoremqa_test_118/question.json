@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:118",
+ "source": "theoremqa",
+ "answer_type": "choice",
+ "question": "Define f: R \to R by f(x) = (x^3) / (1 + x^2). Is f uniformly continuous on R?",
+ "choices": null,
+ "gold": "True",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "Define f: R \to R by f(x) = (x^3) / (1 + x^2). Is f uniformly continuous on R?"
+}

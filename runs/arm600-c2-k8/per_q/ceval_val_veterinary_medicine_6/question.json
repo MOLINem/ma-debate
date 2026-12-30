@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:veterinary_medicine:6",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "生物素是____的辅酶。",
+ "choices": [
+  "丙酮酸脱氢酶",
+  "丙酮酸激酶",
+  "丙酮酸脱氢酶系",
+  "丙酮酸羧化酶"
+ ],
+ "gold": "D",
+ "surface_domain": "veterinary_medicine",
+ "rendered_prompt": "生物素是____的辅酶。\n\n选项：\nA. 丙酮酸脱氢酶\nB. 丙酮酸激酶\nC. 丙酮酸脱氢酶系\nD. 丙酮酸羧化酶\n\n只回答选项字母，不要输出选项内容。"
+}

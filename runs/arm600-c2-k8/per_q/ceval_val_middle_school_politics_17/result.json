@@ -1,0 +1,23 @@
+{
+ "qid": "ceval:val:middle_school_politics:17",
+ "arm": "c2",
+ "answer_type": "choice",
+ "final_answer": "A",
+ "correct": true,
+ "reason": "choice|exact",
+ "tie": false,
+ "tie_type": null,
+ "calls_n": 8,
+ "wtok": 1185.0,
+ "budget_k": 8,
+ "B": 3520.0,
+ "rel_gap": 0.6633522727272727,
+ "equal_cost_quality": "reference",
+ "first_round_agreement": true,
+ "rounds_n": 2,
+ "over_budget": false,
+ "ref_wtok": 3520.0,
+ "n_samples": 8,
+ "cost_usd_total": 0.00016590000000000002,
+ "ts": "2026-12-28T10:31:36Z"
+}

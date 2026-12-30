@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "mmlupro:control:11097",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "A",
+    "stance_label": "A"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "A",
+    "stance_label": "A"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "A",
+    "stance_label": "A"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "A",
+    "stance_label": "A"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "mmlupro:control:11097",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：A\n理由：阿育王（Ashoka）在羯陵伽战争后皈依佛教，以“正法”（dharma）治国，倡导非暴力、宽容与慈悲，并派遣使团传播佛法，最符合“传播非暴力之法”的描述。",
+    "stance_label": "A"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：A\n阿育王弘扬非暴力与佛法，以石刻诏书倡导宽容、戒杀，并派遣传教士传播佛教，最符合题意。",
+    "stance_label": "A"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：A\n阿育王在羯陵伽战争后皈依佛教，以“正法”治国，倡导非暴力、宽容与慈悲，并派遣传教士向外传播佛法，最符合“传播非暴力佛法”的领导者。",
+    "stance_label": "A"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：A\n理由：阿育王在羯陵伽战役后皈依佛教，倡导非暴力（不害）并以佛法治国，广泛传播佛教伦理，最符合“传播非暴力佛法”的领导者。",
+    "stance_label": "A"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

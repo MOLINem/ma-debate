@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:454",
+ "source": "theoremqa",
+ "answer_type": "numeric",
+ "question": "Suppose H is a Banach space. Let A be a linear functional on the space H that maps H to H. Suppose operator A satisfies: for all $x\\in H$, $||Ax||\\geq a ||x||$ for some a>0. If A is not a compact operator on H, Is the dimension of H finite or infinite? Return 1 for finite dimension and 0 for infinite dimension",
+ "choices": null,
+ "gold": "0.0",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "Suppose H is a Banach space. Let A be a linear functional on the space H that maps H to H. Suppose operator A satisfies: for all $x\\in H$, $||Ax||\\geq a ||x||$ for some a>0. If A is not a compact operator on H, Is the dimension of H finite or infinite? Return 1 for finite dimension and 0 for infinite dimension"
+}

@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:urban_and_rural_planner:2",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：D\n城市总体规划强制性内容中的防灾规划通常涵盖洪灾、震灾、涝灾等自然灾害的防治要求，而火灾属于消防专项规划范畴，不属于总体规划强制性内容中防灾方面所涉及的灾害类型。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 213.0
+ },
+ {
+  "qid": "ceval:val:urban_and_rural_planner:2",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：D\n城市总体规划强制性内容中防灾通常涵盖防洪、抗震、防涝等，火灾属专项消防规划范畴，一般不列入总体规划强制性防灾内容。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 187.0
+ },
+ {
+  "qid": "ceval:val:urban_and_rural_planner:2",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：D\n\n城市总体规划强制性内容中的防灾规划，通常涵盖防洪（洪灾）、抗震（震灾）、防涝（涝灾）等自然灾害防治要求，而火灾属消防专项规划范畴，一般不列入总体规划强制性内容中的防灾条目。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 223.0
+ },
+ {
+  "qid": "ceval:val:urban_and_rural_planner:2",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：D\n\n城市总体规划强制性内容中的防灾规划，通常包括防洪、防震、防涝等灾害防治要求；火灾一般不作为总体规划强制性内容中单独列出的灾种，故为D。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 205.0
+ },
+ {
+  "qid": "ceval:val:urban_and_rural_planner:2",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:urban_and_rural_planner:2",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:urban_and_rural_planner:2",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:urban_and_rural_planner:2",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

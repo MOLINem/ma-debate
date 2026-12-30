@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:194",
+ "source": "theoremqa",
+ "answer_type": "numeric",
+ "question": "A teacher wants to invest $30,000 into an account that compounds annually. The interest rate at this bank is 1.8%. How much money will be in the account after 6 years?",
+ "choices": null,
+ "gold": "33389.35",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "A teacher wants to invest $30,000 into an account that compounds annually. The interest rate at this bank is 1.8%. How much money will be in the account after 6 years?"
+}

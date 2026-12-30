@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:582",
+ "source": "theoremqa",
+ "answer_type": "choice",
+ "question": "Is the conditional entropy $H(X_0|X_n)$ non-decreasing with n for any Markov chain?",
+ "choices": null,
+ "gold": "True",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "Is the conditional entropy $H(X_0|X_n)$ non-decreasing with n for any Markov chain?"
+}

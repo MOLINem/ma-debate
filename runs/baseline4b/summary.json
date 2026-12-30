@@ -1,0 +1,36 @@
+{
+ "model": "qwen3-vl:4b-instruct-q4_K_M",
+ "n": 600,
+ "accuracy_overall": 0.3383333333333333,
+ "by_answer_type": {
+  "choice": {
+   "n": 327,
+   "ok": 171,
+   "acc": 0.5229357798165137
+  },
+  "numeric": {
+   "n": 183,
+   "ok": 27,
+   "acc": 0.14754098360655737
+  },
+  "symbolic": {
+   "n": 90,
+   "ok": 5,
+   "acc": 0.05555555555555555
+  }
+ },
+ "status": {
+  "ok": 588,
+  "parse_fail": 12
+ },
+ "judge_none": 136,
+ "attempt_2": 40,
+ "avg_prompt_eval": 178.80666666666667,
+ "avg_eval": 60.693333333333335,
+ "new_rows": 600,
+ "endpoint": "http://127.0.0.1:11434",
+ "num_ctx": 30720,
+ "max_tokens": 512,
+ "temperature": 0.0,
+ "ts": "2026-12-28T10:52:13Z"
+}

@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:4287",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：C\nAntilog₁₀(0.8762−2)=10^(−1.1238)≈0.0752，对应选项C。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 237.0
+ },
+ {
+  "qid": "mmlupro:control:4287",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：C\n理由：Antilog₁₀(0.8762 − 2) = 10^(−1.1238) ≈ 0.0752，对应选项 C。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 249.0
+ },
+ {
+  "qid": "mmlupro:control:4287",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：F\n\nAntilog₁₀(0.8762 - 2) = 10^(0.8762 - 2) = 10^0.8762 × 10^(-2)。10^0.8762 ≈ 7.52，故结果 ≈ 7.52 × 0.01 = 0.0752？需核对：10^0.8762 ≈ 7.52，乘以10^-2得0.0752，对应C。但选项F为0.00752。正确计算：10^0.8762≈7.52，×10^-2=0.0752，选C。",
+  "extracted": "F",
+  "extract": "answer_line",
+  "wtok": 445.0
+ },
+ {
+  "qid": "mmlupro:control:4287",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：F\n\n0.8762 - 2 = -1.1238，antilog₁₀(-1.1238) = 10^(-1.1238) ≈ 0.0752；但查表法通常将 0.8762-2 视为尾数 0.8762、首数 -2，得 10^0.8762 × 10^(-2) ≈ 7.52×10^(-2)=0.0752。C 为 0.0752，而 F 为 0.00752（首数 -3），故应选 C。",
+  "extracted": "F",
+  "extract": "answer_line",
+  "wtok": 429.0
+ },
+ {
+  "qid": "mmlupro:control:4287",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:4287",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "F",
+  "extracted": "F",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:4287",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:4287",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "F",
+  "extracted": "F",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

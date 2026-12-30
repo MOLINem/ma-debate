@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:college_chemistry:1",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "$Mg(OH)_2$饱和溶液中的$[OH^-]=10^{-4}mol/dm^3$,若往该溶液中加入NaOH溶液,使溶液中$[OH^-]$的浓度变为原来的10倍,则$Mg(OH)_2$的溶解度在理论上将____",
+ "choices": [
+  "变为原来的$10^{-3}$倍",
+  "变为原来的$10^{-2}$倍",
+  "变为原来的$10$倍",
+  "不发生变化"
+ ],
+ "gold": "B",
+ "surface_domain": "college_chemistry",
+ "rendered_prompt": "$Mg(OH)_2$饱和溶液中的$[OH^-]=10^{-4}mol/dm^3$,若往该溶液中加入NaOH溶液,使溶液中$[OH^-]$的浓度变为原来的10倍,则$Mg(OH)_2$的溶解度在理论上将____\n\n选项：\nA. 变为原来的$10^{-3}$倍\nB. 变为原来的$10^{-2}$倍\nC. 变为原来的$10$倍\nD. 不发生变化\n\n只回答选项字母，不要输出选项内容。"
+}

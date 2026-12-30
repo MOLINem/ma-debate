@@ -1,0 +1,10 @@
+{
+ "qid": "math500:calib:256",
+ "source": "math500",
+ "answer_type": "symbolic",
+ "question": "Simplify $\\frac{1}{5}\\cdot \\frac{8}{7}\\div \\frac{12}{20}$.",
+ "choices": null,
+ "gold": "\\frac{8}{21}",
+ "surface_domain": "prealgebra",
+ "rendered_prompt": "Simplify $\\frac{1}{5}\\cdot \\frac{8}{7}\\div \\frac{12}{20}$."
+}

@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "mmlupro:control:1324",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "B",
+    "stance_label": "B"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "B",
+    "stance_label": "B"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "B",
+    "stance_label": "B"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "B",
+    "stance_label": "B"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "mmlupro:control:1324",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：B\n\n理由：被告交付 oregano 骗取 200 美元，构成虚假陈述型诈骗（false pretenses）。因标的物并非毒品，属事实不能，不构成贩卖毒品未遂；要约出售本身也不是 solicitation（教唆犯罪）。",
+    "stance_label": "B"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：B\n\n理由：被告将 oregano 冒充大麻出售，取得 $200，构成虚假陈述骗取财物（false pretenses）；因实际无毒品，不构成贩卖毒品未遂或教唆；普通法下虚假陈述罪吸收盗窃类罪名，故仅 B。",
+    "stance_label": "B"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：B\n\n理由：被告明知是牛至仍收钱交付，构成欺诈型取得财物（false pretenses）；因标的物并非毒品，不成立贩卖毒品未遂；要约出售本身不构成教唆/招揽罪。",
+    "stance_label": "B"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：B\n\n理由：被告明知是牛至却谎称大麻收取200美元，构成虚假陈述型欺诈（false pretenses）；因无真实毒品且无销售毒品故意，不构成贩卖毒品未遂，也无教唆。",
+    "stance_label": "B"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

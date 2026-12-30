@@ -1,0 +1,10 @@
+{
+ "qid": "math500:holdout:456",
+ "source": "math500",
+ "answer_type": "symbolic",
+ "question": "Find all the integer roots of\n\\[x^4 + 5x^3 + 9x^2 - x - 14 = 0.\\]Enter all the integer roots, separated by commas.",
+ "choices": null,
+ "gold": "-2,1",
+ "surface_domain": "intermediate_algebra",
+ "rendered_prompt": "Find all the integer roots of\n\\[x^4 + 5x^3 + 9x^2 - x - 14 = 0.\\]Enter all the integer roots, separated by commas."
+}

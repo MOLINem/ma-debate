@@ -1,0 +1,383 @@
+seed_qid,cand_qid,sim,cand_source,cand_type,cand_gold,cand_q
+new:agieval:aqua-rat:26,new:mmlupro:test:8717,0.9223,mmlupro,choice,C,What is the least perfect square with 3 different prime factors?
+new:agieval:aqua-rat:26,new:mmlupro:test:7474,0.9116,mmlupro,choice,J,"If GNP = $600 billion and the money supply is $200 billion, whatis the velocity of money?"
+new:agieval:aqua-rat:26,new:mmlupro:test:7747,0.9099,mmlupro,choice,B,A 26-foot ladder leans against a building so that its foot moves away from the building at the rate of 3 feet per second
+new:agieval:aqua-rat:26,new:mmlupro:test:5736,0.9072,mmlupro,choice,E,Filibusters are less likely to occur in the House of Representatives than in the Senate because
+new:agieval:aqua-rat:26,new:mmlupro:test:7712,0.9064,mmlupro,choice,E,All of Bella’s photos are in 8 photo books. Each photo book has 25 photos. Which expression shows how to find the total 
+new:agieval:aqua-rat:26,new:mmlupro:test:147,0.9047,mmlupro,choice,E,Martha Michael spends $360 on her monthly telephone bills. This amounts to 6 (1 / 4) % of her earnings for the year. Fin
+new:agieval:aqua-rat:26,new:mmlupro:test:9363,0.9025,mmlupro,choice,J,Approximately how old is the surface of Venus?
+new:agieval:aqua-rat:26,new:mmlupro:test:2665,0.9024,mmlupro,choice,F,Which of the following best illustrates hostile aggression?
+new:agieval:aqua-rat:26,new:mmlupro:test:9507,0.9008,mmlupro,choice,B,"Two identical wires are stretched by the same tension of 100 N, and each emits a note of frequency 200 cycles\textbullet"
+new:agieval:aqua-rat:26,new:mmlupro:test:10956,0.8983,mmlupro,choice,H, In response to the argument that embryos are not persons because they lack certain rights that all persons have (such a
+new:agieval:aqua-rat:26,new:mmlupro:test:2516,0.8975,mmlupro,choice,D,"Children begin to deliberately and regularly use rehearsal, elaboration, and organization as memory strategies by _____ "
+new:agieval:aqua-rat:26,new:mmlupro:test:3179,0.8966,mmlupro,choice,G,An ancient Egyptian mummy is found. A count of the radiationemitted from the C^14 in the body is only one eighth thatfou
+new:agieval:aqua-rat:26,new:mmlupro:test:8725,0.8953,mmlupro,choice,D,"A theater group has eight members, of which four are females. How many ways are there to assign the roles of a play that"
+new:agieval:aqua-rat:26,new:mmlupro:test:545,0.8942,mmlupro,choice,I,"In order to help finance his new home, Mr. Hendricks borrowed$5,000 from a bank under a fixed mortgage, agreeingto pay 5"
+new:agieval:aqua-rat:26,new:mmlupro:test:6753,0.8941,mmlupro,choice,E,"A 15-year-old girl comes to the emergency department because, she says, ""something has been sticking out of my bottom si"
+new:agieval:aqua-rat:26,new:mmlupro:test:9000,0.8905,mmlupro,choice,H,Alice has 8 buckets. Each bucket has t tennis balls in it. There are a total of 56 tennis balls in the buckets. Which nu
+new:agieval:aqua-rat:26,new:mmlupro:test:387,0.8898,mmlupro,choice,F,"The salesman for the Fabulous Footwear Co., receive a 1.5% commission on all sales. What would a salesman's income be fo"
+new:agieval:aqua-rat:26,new:mmlupro:test:8477,0.8873,mmlupro,choice,F,"Let f(x) be a function whose graph passes through the origin. If f(2n) = n^2 + f[2(n - 1)] for every integer n, what is "
+new:agieval:aqua-rat:26,new:mmlupro:test:324,0.8873,mmlupro,choice,H,"On January 3, Mr.Totteninsured his store against fire loss for$350,000 at $.95 per $100, as well as the contents of the "
+new:agieval:aqua-rat:179,new:agieval:lsat-ar:41,0.8918,agieval,choice,C,"A bakery makes exactly three kinds of cookie—oatmeal, peanut butter, and sugar. Exactly three batches of each kind of co"
+new:agieval:aqua-rat:179,new:agieval:aqua-rat:85,0.8671,agieval,choice,C,"M = abc is a three digit number and N = cba, if M > N and M - N + 396c = 990. Then how many values of M are more than 30"
+new:agieval:aqua-rat:179,new:agieval:gaokao-english:268,0.8656,agieval,choice,A,"     Some people think that as more and more people have televisions in their homes, fewer and fewer people will buy boo"
+new:agieval:aqua-rat:179,new:mmlupro:test:10685,0.8649,mmlupro,choice,C,"Bob writes down a number between 1 and 1,000. Mary must identify that number by asking ""yes/no"" questions of Bob. Mary k"
+new:agieval:aqua-rat:179,new:agieval:lsat-lr:343,0.8599,agieval,choice,E,"Mayor: To keep our neighborhoods clean, every street in town will be swept at least once a month. If a neighborhood need"
+new:agieval:aqua-rat:179,new:agieval:aqua-rat:133,0.8593,agieval,choice,B,The bus fare of one adult is Rs. 140 from Ranchi to Patna and bus fare of a child is half the fare of one adult between 
+new:agieval:aqua-rat:179,new:agieval:lsat-lr:33,0.8566,agieval,choice,A,"High blood cholesterol levels are bad for the heart. Like meat, eggs, and poultry, shellfish contains cholesterol. But s"
+new:agieval:aqua-rat:179,new:bbh:causal_judgement:24,0.8534,bbh,text,Yes,"How would a typical person answer each of the following questions about causation?
+Janet is an employee in a factory. Si"
+new:agieval:aqua-rat:179,new:agieval:aqua-rat:171,0.8517,agieval,choice,E,Christopher and Jonathan were having bets. They decide that a coin will be flipped twenty times and each time it turns h
+new:agieval:aqua-rat:179,new:agieval:lsat-ar:92,0.8505,agieval,choice,A,"A realtor will show a prospective buyer seven houses—J, K, L, M, N, 0, and P—during a single day. The first and second h"
+new:agieval:aqua-rat:179,new:agieval:aqua-rat:60,0.8405,agieval,choice,E,"In a class, 8% of total students are interested in Football. 4/5 of total students are interested in Cricket. 10% of tot"
+new:agieval:aqua-rat:179,new:agieval:gaokao-english:69,0.8404,agieval,choice,B,Not so long ago，most people didn't know who Shelly Ann Francis Pryce was going to become．She was just an average high sc
+new:agieval:aqua-rat:179,new:agieval:lsat-lr:67,0.838,agieval,choice,B,"While it is true that bees' vision is well suited to the task of identifying flowers by their colors, it is probable tha"
+new:agieval:aqua-rat:179,new:agieval:gaokao-english:231,0.8362,agieval,choice,A,"You probably know who Marie Curie was,but you may not have heard of Rachel Carson. Of the outstanding ladies listed belo"
+new:agieval:aqua-rat:179,new:agieval:gaokao-english:49,0.8356,agieval,choice,D,"For those who can stomach it, working out before breakfast may be more beneficial for health than eating first, accordin"
+new:agieval:aqua-rat:179,new:mmlupro:test:5051,0.8344,mmlupro,choice,C,"This question refers to the following information.
+At last it seems to me that I have come to understand why man is the "
+new:agieval:aqua-rat:179,new:agieval:gaokao-english:115,0.8344,agieval,choice,D,"It had been some time since Jack had seen the old man. College, carrier, and life itself got in the way. In fact, Jack m"
+new:agieval:aqua-rat:179,new:agieval:lsat-ar:99,0.8338,agieval,choice,A,"Exactly five witnesses—Franco, Garcia, Hong, Iturbe, and Jackson—are to be scheduled to testify at a hearing that is to "
+new:agieval:aqua-rat:179,new:agieval:gaokao-english:243,0.8332,agieval,choice,C,__Need a Job This Summer?__The provincial government and its partners offer many programs to help students find summer j
+new:agieval:gaokao-physics:14,new:agieval:gaokao-physics:23,0.9652,agieval,choice,C,"将质量为 $1.00 \mathrm{~kg}$ 的模型火箭点火升空, $50 \mathrm{~g}$ 燃烧的燃气以大小为 $600 \mathrm{~m} / \mathrm{s}$ 的速度从火箭喷口在很短时间内喷出。在燃气喷出后的瞬间"
+new:agieval:gaokao-physics:14,new:agieval:gaokao-chemistry:169,0.9459,agieval,choice,C,"硫代碳酸钠能用于处理废水中的重金属离子, 可通过如下反应制备:
+
+$2 \mathrm{NaHS}(\mathrm{s})+\mathrm{CS}_{2}(\mathrm{l})=\mathrm{Na}_{2} \mathrm{CS}_{3"
+new:agieval:gaokao-physics:14,new:agieval:gaokao-physics:5,0.945,agieval,choice,B,"普朗克常量 $h=6.626 \times 10^{-34} \mathrm{~J} \cdot \mathrm{s}$, 光速为 $c$, 电子质量为 $\boldsymbol{m}_{e}$, 则 $\frac{h}{m_{e} c}$"
+new:agieval:gaokao-physics:14,new:agieval:gaokao-physics:87,0.9291,agieval,choice,C,"2021 年 2 月, 执行我国火星探测任务的 “天问一号” 探测器在成功实施三次近火制动后, 进入运行周 期约为 $1.8 \times 10^{5} \mathrm{~s}$ 的椭圆形停泊轨道, 轨道与火星表面的最近距离约为 $2.8 "
+new:agieval:gaokao-physics:14,new:agieval:gaokao-chemistry:97,0.9282,agieval,choice,A,"$\mathrm{W} 、 \mathrm{X} 、 \mathrm{Y} 、 \mathrm{Z}$ 为原子序数依次增大的短周期主族元素, $\mathrm{Y}$ 的原子序数等于 $\mathrm{W}$ 与 $\mathrm{X}$ "
+new:agieval:gaokao-physics:14,new:agieval:gaokao-physics:121,0.9276,agieval,choice,A,"“嫦娥一号”是我国首次发射的探月卫星, 它在距月球表面高度为 $200 \mathrm{~km}$ 的圆形轨道上运行, 运行周期为 127 分钟. 已知引力常量 $G=6.67 \times 10$ - $11 \mathrm{~N} \c"
+new:agieval:gaokao-physics:14,new:agieval:gaokao-chemistry:26,0.9259,agieval,choice,C,下列反应的离子方程式不正确的是
+new:agieval:gaokao-physics:14,new:agieval:gaokao-chemistry:34,0.9209,agieval,choice,B,下列物质属于弱电解质的是
+new:agieval:gaokao-physics:14,new:agieval:gaokao-chemistry:2,0.9138,agieval,choice,C,下列叙述正确的是
+new:agieval:gaokao-physics:14,new:agieval:gaokao-physics:138,0.9015,agieval,choice,C,"火星的质量和半径分别约为地球的 $\frac{1}{10}$ 和 $\frac{1}{2}$, 地球表面的重力加速度为 $\mathrm{g}$, 则火星 表面的重力加速度约为 "
+new:agieval:gaokao-physics:14,new:agieval:gaokao-mathqa:25,0.8988,agieval,choice,B,"$(1+\sqrt{3} i)^{3}=(\qquad)$\\
+"
+new:agieval:gaokao-physics:14,new:agieval:gaokao-physics:37,0.8859,agieval,choice,B,"为了探测引力波, “天琴计划”预计发射地球卫星 $P$, 其轨道半径约为 地球半径的 16 倍; 另一地球卫星 $\mathrm{Q}$ 的轨道半径约为地球半径的 4 倍。 $\mathrm{P}$ 与 $Q$ 的周期之比约为"
+new:agieval:gaokao-physics:14,new:agieval:gaokao-physics:35,0.883,agieval,choice,A,"一质点做速度逐渐增大的匀加速直线运动, 在时间间隔 $\mathrm{t}$ 内位移为 $\mathrm{s}$, 动能变为原来的 9 倍。该质点的加速度为"
+new:agieval:gaokao-physics:14,new:agieval:gaokao-biology:118,0.8628,agieval,choice,A,"若给人静脉注射一定量的 $0.9 \% \mathrm{NaCl}$ 溶液, 则一段时间内会发生的生 理现象是"
+new:agieval:gaokao-physics:14,new:agieval:gaokao-biology:85,0.8627,agieval,choice,C,"将一株质量为 $20 \mathrm{~g}$ 的黄瓜幼苗栽种在光照等适宜的环境中, 一段时间后植株达到 $40 \mathrm{~g}$, 其增加的质量来自于"
+new:agieval:gaokao-physics:14,new:agieval:gaokao-physics:53,0.8425,agieval,choice,D,"某原子电离后其核外只有一个电子, 若该电子在核的静电力作用下 绕核做匀速圆周运动, 那么电子运动"
+new:agieval:gaokao-physics:14,new:agieval:gaokao-mathqa:249,0.842,agieval,choice,B,"设 $z=-3+2 \mathrm{i}$, 则在复平面内 $\bar{z}$ 对应的点位于\\
+"
+new:agieval:gaokao-physics:14,new:agieval:gaokao-physics:112,0.8406,agieval,choice,A,"“嫦娥四号” 探测器于 2019 年 1 月在月球背面成功着陆, 着陆前曾绕月球飞行, 某段时间 可认为绕月做匀速圆周运动, 圆周半径为月球半径的 $K$ 倍。已知地球半径 $R$ 是月球半径的 $P$ 倍, 地球质量是月球质量的 $Q$ "
+new:agieval:gaokao-physics:14,new:agieval:gaokao-physics:128,0.8379,agieval,choice,B,"2017 年 4 月, 我国成功发射的天舟一号货运飞船与天宫二号空间实 验室完成了首次交会对接, 对接形成的组合体仍沿天宫二号原来的轨道（可 视为圆轨道) 运行. 与天宫二号单独运行相比, 组合体运行的"
+new:agieval:lsat-rc:212,new:mmlupro:test:4982,0.9645,mmlupro,choice,C,"This question refers to the following information.
+""With 78 percent of the Union electorate casting ballots, Lincoln was"
+new:agieval:lsat-rc:212,new:mmlupro:test:4790,0.9645,mmlupro,choice,F,"This question refers to the following information.
+""With 78 percent of the Union electorate casting ballots, Lincoln was"
+new:agieval:lsat-rc:212,new:mmlupro:test:4745,0.9636,mmlupro,choice,H,"This question refers to the following information.
+""The conscience of the people, in a time of grave national problems, "
+new:agieval:lsat-rc:212,new:mmlupro:test:1800,0.9634,mmlupro,choice,C,"According to usual practice, a long-time regular customer left her car at an auto mechanic's shop with written instructi"
+new:agieval:lsat-rc:212,new:mmlupro:test:1922,0.9615,mmlupro,choice,D,"A city ""flow control"" ordinance mandated that all solid waste that was within the limits of the town was to be transport"
+new:agieval:lsat-rc:212,new:mmlupro:test:2095,0.9558,mmlupro,choice,G,A female psychologist provides a 2-month course of brief behavior therapy for a driving phobia to a male client. Six mon
+new:agieval:lsat-rc:212,new:mmlupro:test:1366,0.955,mmlupro,choice,C,The Farstate Department of Wealth Equality is a state agency dedicated to taking from the rich to give to the poor. The 
+new:agieval:lsat-rc:212,new:mmlupro:test:5743,0.9537,mmlupro,choice,A,To what extent have biological agents been weaponized?
+new:agieval:lsat-rc:212,new:agieval:lsat-rc:198,0.9529,agieval,choice,D,Industries that use biotechnology are convinced that intellectual property protection should be allowable for discoverie
+new:agieval:lsat-rc:212,new:mmlupro:test:7278,0.9507,mmlupro,choice,I,"Explain the ""other things equal"", or ceteris paribus assumption of economic analysis."
+new:agieval:lsat-rc:212,new:mmlupro:test:10992,0.9506,mmlupro,choice,B," On West's account, women who engage in undesired sex because of actual or felt dependence on their partner may experien"
+new:agieval:lsat-rc:212,new:mmlupro:test:1709,0.9505,mmlupro,choice,B,"One day, while visiting a plastic surgery clinic for a routine Botox treatment, a patient received an excessive dose of "
+new:agieval:lsat-rc:212,new:mmlupro:test:4848,0.9502,mmlupro,choice,H,"This question refers to the following information.
+""We found that not only was it a civil war, an effort by a people who"
+new:agieval:lsat-rc:212,new:mmlupro:test:4898,0.9496,mmlupro,choice,I,"This question refers to the following information.
+""Our constitution does not copy the laws of neighboring states; we ar"
+new:agieval:lsat-rc:212,new:mmlupro:test:1882,0.9495,mmlupro,choice,D,"In a prosecution of a defendant for receiving stolen property, an informer testified that the defendant sold him a stole"
+new:agieval:lsat-rc:212,new:mmlupro:test:4770,0.9472,mmlupro,choice,D,"This question refers to the following information.
+The following excerpt is from a speech by Vladimir I. Lenin.
+The inde"
+new:agieval:lsat-rc:212,new:mmlupro:test:2337,0.9466,mmlupro,choice,D,"For deception in an experiment to be permissible, it is essential that the"
+new:agieval:lsat-rc:212,new:mmlupro:test:5990,0.9448,mmlupro,choice,I,"For an individual business owner, which of the following would typically be classified as a capital asset for federal in"
+new:agieval:lsat-rc:212,new:mmlupro:test:1143,0.9439,mmlupro,choice,C,"While undergoing a routine plastic surgery procedure, a patient died on the operating table. The patient's husband is su"
+new:agieval:gaokao-mathqa:112,new:agieval:gaokao-mathqa:318,0.9684,agieval,choice,C,"将字母 $a, a, b, b, c, c$ 排成三行两列, 要求每行的字母互不相 同, 每列的字母也互不相同, 则不同的排列方法共有 ($\qquad$)\\
+"
+new:agieval:gaokao-mathqa:112,new:agieval:gaokao-mathqa:145,0.9638,agieval,choice,D,"有甲乙丙丁戊 5 名同学站成一排参加文艺汇演, 若甲不站在两端, 丙和丁相邻的不同排 列方式有多少种 ($\quad$)\\
+"
+new:agieval:gaokao-mathqa:112,new:agieval:gaokao-physics:37,0.8678,agieval,choice,B,"为了探测引力波, “天琴计划”预计发射地球卫星 $P$, 其轨道半径约为 地球半径的 16 倍; 另一地球卫星 $\mathrm{Q}$ 的轨道半径约为地球半径的 4 倍。 $\mathrm{P}$ 与 $Q$ 的周期之比约为"
+new:agieval:gaokao-mathqa:112,new:agieval:aqua-rat:62,0.8657,agieval,choice,E,Calculate the maximum distance you can travel with $8.50 on a cab which charges $3.50 for the first quarter-mile and 10 
+new:agieval:gaokao-mathqa:112,new:agieval:gaokao-biology:148,0.8627,agieval,choice,C,关于 HIV 的叙述，正确的是
+new:agieval:gaokao-mathqa:112,new:agieval:gaokao-biology:157,0.8555,agieval,choice,A,"乙肝疫苗的有效成分是乙肝病毒的一种抗原。接种该疫苗后, 人体 会产生相应抗体。该抗体"
+new:agieval:gaokao-mathqa:112,new:agieval:logiqa-zh:50,0.8553,agieval,choice,C,"教育制度有两个方面，一是义务教育，一是高等教育。一种合理的教育制度，要求每个人都享有义务教育的权利并且有通过公平竞争获得高等教育的机会。
+以上断定能够得出以下哪项结论？"
+new:agieval:gaokao-mathqa:112,new:agieval:aqua-rat:222,0.8529,agieval,choice,A,Anna has 4 books. If she decide to arrange the 4 books in every possible combination and moved just one book every minut
+new:agieval:gaokao-mathqa:112,new:agieval:gaokao-biology:38,0.8507,agieval,choice,C,"为控制野兔种群, 从美洲引入一种主要由蚊子传播的兔病毒, 引入 初期强毒性病毒比例最高, 兔被强毒性病毒感染后很快死亡, 致兔种群数量 大幅下降。兔被中毒性病毒感染后可存活一段时间, 几年后中毒性病毒比例 最高, 兔种群数量维持在低水平, "
+new:agieval:gaokao-mathqa:112,new:agieval:gaokao-physics:145,0.8503,agieval,choice,C,"已知太阳到地球与地球到月球的距离的比值约为 390 , 月球绕地球旋 转的周期约为 27 天, 利用上述数据以及日常的天文知识, 可估算出太阳对 月球与地球对月球的万有引力的比值约为（ ）"
+new:agieval:gaokao-mathqa:112,new:agieval:gaokao-biology:46,0.8477,agieval,choice,D,"去甲肾上腺素 (NE) 是一种神经递质, 发挥作用后会被突触前膜重摄取或被酶降解。临床上可用特定药 物抑制 NE 的重摄取，以增加突触间隙的 NE 浓度来缓解抑郁症状。下列有关叙述正确的是"
+new:agieval:gaokao-mathqa:112,new:agieval:gaokao-physics:112,0.8457,agieval,choice,A,"“嫦娥四号” 探测器于 2019 年 1 月在月球背面成功着陆, 着陆前曾绕月球飞行, 某段时间 可认为绕月做匀速圆周运动, 圆周半径为月球半径的 $K$ 倍。已知地球半径 $R$ 是月球半径的 $P$ 倍, 地球质量是月球质量的 $Q$ "
+new:agieval:gaokao-mathqa:112,new:agieval:gaokao-mathqa:75,0.8439,agieval,choice,B,"等腰三角形两腰所在直线的方程分别为 $x+y-2=0$ 与 $x-7 y-4=0$, 原点在等腰三角形的底边上, 则底边所在直线的斜率为($\qquad$)\\
+"
+new:agieval:gaokao-mathqa:112,new:agieval:gaokao-biology:119,0.8439,agieval,choice,B,"某陆生植物种群的个体数量较少, 若用样方法调查其密度, 下列做 法合理的是 "
+new:agieval:gaokao-mathqa:112,new:agieval:gaokao-mathqa:25,0.8405,agieval,choice,B,"$(1+\sqrt{3} i)^{3}=(\qquad)$\\
+"
+new:agieval:gaokao-mathqa:112,new:agieval:gaokao-mathqa:100,0.8392,agieval,choice,A,"已知 $(1-i)^{2} z=3+2 i$, 则 $z=(\quad)$\\
+"
+new:agieval:gaokao-mathqa:112,new:agieval:gaokao-physics:130,0.8362,agieval,choice,D,"在光电效应实验中, 分别用频率为 $v_{a} 、 v_{b}$ 的单色光 $a 、 b$ 照射到同种 金属上, 测得相应的遏止电压分别为 $U_{a}$ 和 $U_{b}$ 、光电子的最大初动能分别为 $E_{k a}$ 和 $E_{k "
+new:agieval:gaokao-mathqa:112,new:agieval:gaokao-biology:96,0.8339,agieval,choice,D,"癌细胞即使在氧气供应充足的条件下也主要依赖无氧呼吸产生 ATP, 这种现象称为 “瓦 堡效应”。下列说法错误的是"
+new:agieval:gaokao-mathqa:112,new:agieval:lsat-ar:171,0.8328,agieval,choice,C,"In the Lifestyle, Metro, and Sports sections of tomorrow's newspaper, a total of six different photographs are to appear"
+new:agieval:gaokao-mathqa:37,new:agieval:gaokao-mathqa:25,0.8845,agieval,choice,B,"$(1+\sqrt{3} i)^{3}=(\qquad)$\\
+"
+new:agieval:gaokao-mathqa:37,new:agieval:gaokao-mathcloze:82,0.8784,agieval,text,-1,"若 $x, y$ 满足约束条件 $\left\{\begin{array}{l}x-y \geqslant 0 \\ x+y-2 \leqslant 0 \\ y \geqslant 0\end{array}\right.$, 则 $z=3"
+new:agieval:gaokao-mathqa:37,new:agieval:gaokao-biology:148,0.8765,agieval,choice,C,关于 HIV 的叙述，正确的是
+new:agieval:gaokao-mathqa:37,new:agieval:gaokao-mathcloze:35,0.8627,agieval,text,-6,"若变量 $x, y$ 满足约束条件 $\left\{\begin{array}{l}3 \leqslant 2 x+y \leqslant 9 \\ 6 \leqslant x-y \leqslant 9\end{array}\right."
+new:agieval:gaokao-mathqa:37,new:agieval:gaokao-physics:37,0.8531,agieval,choice,B,"为了探测引力波, “天琴计划”预计发射地球卫星 $P$, 其轨道半径约为 地球半径的 16 倍; 另一地球卫星 $\mathrm{Q}$ 的轨道半径约为地球半径的 4 倍。 $\mathrm{P}$ 与 $Q$ 的周期之比约为"
+new:agieval:gaokao-mathqa:37,new:agieval:gaokao-mathqa:100,0.8413,agieval,choice,A,"已知 $(1-i)^{2} z=3+2 i$, 则 $z=(\quad)$\\
+"
+new:agieval:gaokao-mathqa:37,new:agieval:gaokao-mathqa:249,0.837,agieval,choice,B,"设 $z=-3+2 \mathrm{i}$, 则在复平面内 $\bar{z}$ 对应的点位于\\
+"
+new:agieval:gaokao-mathqa:37,new:agieval:gaokao-biology:157,0.8338,agieval,choice,A,"乙肝疫苗的有效成分是乙肝病毒的一种抗原。接种该疫苗后, 人体 会产生相应抗体。该抗体"
+new:agieval:gaokao-mathqa:37,new:agieval:gaokao-mathqa:75,0.8326,agieval,choice,B,"等腰三角形两腰所在直线的方程分别为 $x+y-2=0$ 与 $x-7 y-4=0$, 原点在等腰三角形的底边上, 则底边所在直线的斜率为($\qquad$)\\
+"
+new:agieval:gaokao-mathqa:37,new:agieval:gaokao-biology:96,0.826,agieval,choice,D,"癌细胞即使在氧气供应充足的条件下也主要依赖无氧呼吸产生 ATP, 这种现象称为 “瓦 堡效应”。下列说法错误的是"
+new:agieval:gaokao-mathqa:37,new:agieval:gaokao-physics:112,0.8247,agieval,choice,A,"“嫦娥四号” 探测器于 2019 年 1 月在月球背面成功着陆, 着陆前曾绕月球飞行, 某段时间 可认为绕月做匀速圆周运动, 圆周半径为月球半径的 $K$ 倍。已知地球半径 $R$ 是月球半径的 $P$ 倍, 地球质量是月球质量的 $Q$ "
+new:agieval:gaokao-mathqa:37,new:agieval:gaokao-mathqa:112,0.8235,agieval,choice,D,"将标号为 $1,2,3,4,5,6$ 的 6 张卡片放入 3 个不同的信封中, 若 每个信封放 2 张, 其中标号为 1,2 的卡片放入同一信封, 则不同的方法共 有 ($\qquad$)\\
+"
+new:agieval:gaokao-mathqa:37,new:agieval:gaokao-physics:87,0.8228,agieval,choice,C,"2021 年 2 月, 执行我国火星探测任务的 “天问一号” 探测器在成功实施三次近火制动后, 进入运行周 期约为 $1.8 \times 10^{5} \mathrm{~s}$ 的椭圆形停泊轨道, 轨道与火星表面的最近距离约为 $2.8 "
+new:agieval:gaokao-mathqa:37,new:agieval:gaokao-mathqa:74,0.821,agieval,choice,D,"已知正四棱雉 $S-A B C D$ 的侧棱长与底面边长都相等, $E$ 是 $S B$ 的中 点, 则 $A E$、 $S D$ 所成的角的余弦值为($\qquad$)\\
+"
+new:agieval:gaokao-mathqa:37,new:agieval:gaokao-biology:59,0.8195,agieval,choice,A,下列关于植物细胞质壁分离实验的叙述，错误的是（
+new:agieval:gaokao-mathqa:37,new:agieval:gaokao-chemistry:97,0.817,agieval,choice,A,"$\mathrm{W} 、 \mathrm{X} 、 \mathrm{Y} 、 \mathrm{Z}$ 为原子序数依次增大的短周期主族元素, $\mathrm{Y}$ 的原子序数等于 $\mathrm{W}$ 与 $\mathrm{X}$ "
+new:agieval:gaokao-mathqa:37,new:agieval:gaokao-physics:128,0.816,agieval,choice,B,"2017 年 4 月, 我国成功发射的天舟一号货运飞船与天宫二号空间实 验室完成了首次交会对接, 对接形成的组合体仍沿天宫二号原来的轨道（可 视为圆轨道) 运行. 与天宫二号单独运行相比, 组合体运行的"
+new:agieval:gaokao-mathqa:37,new:agieval:gaokao-mathqa:269,0.813,agieval,choice,D,"在 $\triangle A B C$ 中, $\cos C=\frac{2}{3}, A C=4, B C=3$, 则 $\cos B=(\qquad)$\\
+"
+new:agieval:gaokao-mathqa:37,new:agieval:gaokao-mathqa:40,0.8117,agieval,choice,B,"已知 $a=2^{\frac{4}{3}}, b=3^{\frac{2}{3}}, c=25^{\frac{1}{3}}$, 则 ($\qquad$)\\
+"
+new:agieval:aqua-rat:202,new:agieval:aqua-rat:171,0.896,agieval,choice,E,Christopher and Jonathan were having bets. They decide that a coin will be flipped twenty times and each time it turns h
+new:agieval:aqua-rat:202,new:agieval:sat-math:126,0.8785,agieval,choice,D,"In State X, Mr. Camp's eighth-grade class consisting of 26 students was surveyed and 34.6 percent of the students report"
+new:agieval:aqua-rat:202,new:agieval:gaokao-english:188,0.8749,agieval,choice,D,"In Asia, there are special competitions where kites have complex designs and are fitted with instruments that make music"
+new:agieval:aqua-rat:202,new:agieval:aqua-rat:103,0.8701,agieval,choice,C,At what price should the Karan mark a sewing machine that costs him Rs. 1200/- so that even after offering a 20% discoun
+new:agieval:aqua-rat:202,new:agieval:gaokao-english:69,0.8679,agieval,choice,B,Not so long ago，most people didn't know who Shelly Ann Francis Pryce was going to become．She was just an average high sc
+new:agieval:aqua-rat:202,new:mmlupro:test:10685,0.8663,mmlupro,choice,C,"Bob writes down a number between 1 and 1,000. Mary must identify that number by asking ""yes/no"" questions of Bob. Mary k"
+new:agieval:aqua-rat:202,new:agieval:lsat-lr:275,0.8629,agieval,choice,C,"Consumer magazine: Because front-loading washers use less water than top-loading washers, ordinary powder detergent does"
+new:agieval:aqua-rat:202,new:agieval:sat-en:37,0.8623,agieval,choice,D,Lady Carlotta stepped out on to the platform of the small wayside station and took a turn or two up and down its uninter
+new:agieval:aqua-rat:202,new:agieval:gaokao-english:49,0.8581,agieval,choice,D,"For those who can stomach it, working out before breakfast may be more beneficial for health than eating first, accordin"
+new:agieval:aqua-rat:202,new:agieval:gaokao-english:115,0.8577,agieval,choice,D,"It had been some time since Jack had seen the old man. College, carrier, and life itself got in the way. In fact, Jack m"
+new:agieval:aqua-rat:202,new:agieval:gaokao-english:231,0.8566,agieval,choice,A,"You probably know who Marie Curie was,but you may not have heard of Rachel Carson. Of the outstanding ladies listed belo"
+new:agieval:aqua-rat:202,new:agieval:sat-en:88,0.8518,agieval,choice,D,"\section{Passage 1}Mr. Lincoln likens that bond of the Federal Constitution, joining Free and Slave States together, to "
+new:agieval:aqua-rat:202,new:agieval:gaokao-english:5,0.8488,agieval,choice,C,"Recordings of angry bees are enough to send big, tough African elephants running away, a new study says. Beehives (蜂窝)-e"
+new:agieval:aqua-rat:202,new:agieval:gaokao-english:6,0.8488,agieval,choice,D,"Recordings of angry bees are enough to send big, tough African elephants running away, a new study says. Beehives (蜂窝)-e"
+new:agieval:aqua-rat:202,new:agieval:gaokao-english:222,0.8474,agieval,choice,D,Ireland has had a very difficult history. The problems started in the 16th century when English rulers tried to conquer(
+new:agieval:aqua-rat:202,new:agieval:lsat-lr:131,0.845,agieval,choice,A,"Peter: Unlike in the past, most children's stories nowadays don't have clearly immoral characters in them. They should, "
+new:agieval:aqua-rat:202,new:agieval:gaokao-english:97,0.8442,agieval,choice,A,Imagine，one day，getting out of bed in Beijing and being at your office in Shanghai in only a couple of hours，and then，af
+new:agieval:aqua-rat:202,new:agieval:lsat-lr:447,0.8441,agieval,choice,B,A good manager must understand people and be able to defuse tense situations. But anyone who is able to defuse tense sit
+new:agieval:aqua-rat:202,new:agieval:aqua-rat:38,0.8425,agieval,choice,C,The monthly salary S of a shop assistant is the sum of a fixed salary of $500 plus 5% of all monthly sales. What should 
+new:agieval:gaokao-mathcloze:8,new:agieval:gaokao-mathcloze:31,0.9777,agieval,text,$-\frac{1}{2}$,"已知 $\mathrm{a}$ 是第二象限的角, $\tan (\pi+2 \alpha)=-\frac{4}{3}$, 则 $\tan \alpha=(\quad)$."
+new:agieval:gaokao-mathcloze:8,new:agieval:gaokao-mathcloze:103,0.9664,agieval,text,$\frac{3\sqrt{10}}{10}$;$\frac{4}{5}$,"若 $3 \sin \alpha-\sin \beta=\sqrt{10}, \alpha+\beta=\frac{\pi}{2}$, 则 $\sin \alpha=(\quad)$, $\cos 2 \beta=(\quad)$"
+new:agieval:gaokao-mathcloze:8,new:agieval:gaokao-mathcloze:27,0.9551,agieval,text,$-\frac{1}{2}$,"已知 $\sin \alpha+\cos \beta=1, \cos \alpha+\sin \beta=0$, 则 $\sin (\alpha+\beta)=(\quad)$."
+new:agieval:gaokao-mathcloze:8,new:agieval:gaokao-mathcloze:96,0.9115,agieval,text,"$(-\infty,2]$","若函数 $f(x)=\cos 2 x+a \sin x$ 在区间 $\left(\frac{\pi}{6}, \frac{\pi}{2}\right.$ ) 是减函数, 则 $a$ 的取值范围是 $(\quad)$."
+new:agieval:gaokao-mathcloze:8,new:agieval:gaokao-mathcloze:76,0.909,agieval,text,1;$-\sqrt{2}$,"若函数 $f(x)=A \sin x-\sqrt{3} \cos x$ 的一个零点为 $\frac{\pi}{3}$, 则 $A=(\quad)$; $f\left(\frac{\pi}{12}\right)=(\quad)$"
+new:agieval:gaokao-mathcloze:8,new:agieval:gaokao-mathcloze:112,0.9032,agieval,text,3,"函数 $f(x)=\cos \left(3 x+\frac{\pi}{6}\right)$ 在 $[0, \pi]$ 的零点个数为 $(\quad)$."
+new:agieval:gaokao-mathcloze:8,new:agieval:gaokao-mathcloze:81,0.9016,agieval,text,$6\sqrt{3}$,"$\triangle A B C$ 的内角 $A, B, C$ 的对边分别为 $a, b, c$. 若 $b=6, a=2 c, B=\frac{\pi}{3}$, 则 $\triangle A B C$ 的面积为 $(\quad)$"
+new:agieval:gaokao-mathcloze:8,new:agieval:gaokao-mathcloze:109,0.8963,agieval,text,$\frac{\pi}{2}$,"若函数 $f(x)=\sin (x+\varphi)+\cos x$ 的最大值为 2 , 则常数 $\varphi$ 的一个取值为 $(\quad)$"
+new:agieval:gaokao-mathcloze:8,new:agieval:gaokao-mathcloze:37,0.8956,agieval,text,$2\sqrt{7}$,"在 $\triangle A B C$ 中, $B=60^{\circ}, A C=\sqrt{3}$, 则 $A B+2 B C$ 的最大值为 $(\quad)$."
+new:agieval:gaokao-mathcloze:8,new:agieval:gaokao-mathcloze:6,0.8952,agieval,text,$-\frac{3\sqrt{3}}{2}$,"（5 分）已知函数 $f(x)=2 \sin x+\sin 2 x$, 则 $f(x)$ 的最小值是 $(\quad)$."
+new:agieval:gaokao-mathcloze:8,new:agieval:gaokao-mathcloze:100,0.8939,agieval,text,$\frac{5\pi}{6}$,"当函数 $y=\sin x-\sqrt{3} \cos x(0 \leqslant x<2 \pi)$ 取得最大值时, $x=(\quad)$."
+new:agieval:gaokao-mathcloze:8,new:agieval:gaokao-mathcloze:113,0.8933,agieval,text,2,"已知点 $M(-1,1)$ 和抛物线 $C: y^{2}=4 x$, 过 $C$ 的焦点且斜率为 $k$ 的 直线与 $C$ 交于 $A, B$ 两点. 若 $\angle A M B=90^{\circ}$, 则 $k=(\quad)$."
+new:agieval:gaokao-mathcloze:8,new:agieval:gaokao-mathcloze:111,0.8931,agieval,text,-3,"曲线 $y=(a x+1) e^{x}$ 在点 $(0,1)$ 处的切线的斜率为 -2 , 则 $a=(\quad)$."
+new:agieval:gaokao-mathcloze:8,new:agieval:gaokao-mathcloze:54,0.8922,agieval,text,1,"函数 $f(x)=\sin ^{2} x+\sqrt{3} \cos x-\frac{3}{4}\left(x \in\left[0, \frac{\pi}{2}\right]\right)$ 的最大值是 $(\quad)$."
+new:agieval:gaokao-mathcloze:8,new:agieval:gaokao-mathcloze:63,0.891,agieval,text,8,"从 $\mathrm{n}$ 个正整数 $1,2, \ldots, n$ 中任意取出两个不同的数, 若取出的两 数之和等于 5 的概率为 $\frac{1}{14}$, 则 $n=(\quad)$."
+new:agieval:gaokao-mathcloze:8,new:agieval:gaokao-mathcloze:79,0.8893,agieval,text,"$(-\infty,-4)\cup(0,+\infty)$","若曲线 $y=(x+a) \mathrm{e}^{x}$ 有两条过坐标原点的切线, 则 $a$ 的取值范围是 $(\quad)$."
+new:agieval:gaokao-mathcloze:8,new:agieval:gaokao-mathcloze:19,0.8889,agieval,text,2,"设曲线 $y=e^{a x}$ 在点 $(0,1)$ 处的切线与直线 $x+2 y+1=0$ 垂直, 则 $ a=(\quad)$."
+new:agieval:gaokao-mathcloze:8,new:agieval:gaokao-mathcloze:46,0.888,agieval,text,$\sqrt{3}-1$,"已知 $\triangle A B C$ 中, 点 $D$ 在边 $B C$ 上, $\angle A D B=120^{\circ}, A D=2, C D=2 B D$. 当 $\frac{A C}{A B}$ 取得 最小值时, $B "
+new:agieval:gaokao-mathcloze:8,new:agieval:gaokao-mathcloze:90,0.8872,agieval,text,1,"已知函数 $f(x)=x^{3}\left(a \cdot 2^{x}-2^{-x}\right)$ 是偶函数, 则 $a=(\quad)$"
+new:bbh:word_sorting:3,new:bbh:word_sorting:41,0.9887,bbh,text,arraign blutwurst convenient faber glaci,Sort the following words alphabetically: List: blutwurst horizon uranyl arraign portentous faber rancho peste glacier co
+new:bbh:word_sorting:3,new:bbh:word_sorting:20,0.9865,bbh,text,gloucester raytheon slurp,Sort the following words alphabetically: List: slurp raytheon gloucester
+new:bbh:word_sorting:3,new:bbh:word_sorting:77,0.986,bbh,text,bucolic oblong whoosh,Sort the following words alphabetically: List: oblong bucolic whoosh
+new:bbh:word_sorting:3,new:bbh:word_sorting:82,0.9853,bbh,text,cloudy ecosystem ferret knotty,Sort the following words alphabetically: List: ecosystem cloudy ferret knotty
+new:bbh:word_sorting:3,new:bbh:word_sorting:98,0.9852,bbh,text,budd deform,Sort the following words alphabetically: List: deform budd
+new:bbh:word_sorting:3,new:bbh:word_sorting:175,0.9851,bbh,text,laudatory shakespearian,Sort the following words alphabetically: List: shakespearian laudatory
+new:bbh:word_sorting:3,new:bbh:word_sorting:42,0.9819,bbh,text,bengal fettle yeager,Sort the following words alphabetically: List: yeager bengal fettle
+new:bbh:word_sorting:3,new:bbh:word_sorting:12,0.9604,bbh,text,archery arlen barbudo bride coquette loc,Sort the following words alphabetically: List: lucrative you've tunnel archery bride coquette polytypy barbudo radix arl
+new:bbh:word_sorting:3,new:bbh:word_sorting:197,0.9573,bbh,text,bate callous climb cortez dnieper doggin,Sort the following words alphabetically: List: reverie giantess muddy mast callous bate dnieper prank cortez staunch sat
+new:bbh:word_sorting:3,new:bbh:word_sorting:107,0.9559,bbh,text,bivalve mainstream malformed mortify o'c,Sort the following words alphabetically: List: twelvefold o'connell mainstream malformed umbilical bivalve vinegar morti
+new:bbh:word_sorting:3,new:bbh:word_sorting:66,0.9522,bbh,text,benefice improvise nevins protein pullma,Sort the following words alphabetically: List: whale nevins puree pusey protein pullman benefice squeamish river improvi
+new:bbh:word_sorting:3,new:bbh:word_sorting:143,0.9514,bbh,text,battery bushland capacitive contingent c,Sort the following words alphabetically: List: crossbill bushland capacitive meager ricochet battery enigma wysiwyg wall
+new:bbh:word_sorting:3,new:bbh:word_sorting:205,0.9481,bbh,text,atmospheric chess credit geopolitic inte,Sort the following words alphabetically: List: intercept tamp geopolitic loci newsmen umber credit atmospheric lunge sir
+new:bbh:word_sorting:3,new:bbh:word_sorting:97,0.9419,bbh,text,bindle chiang crystallography dent mambo,Sort the following words alphabetically: List: crystallography survey bindle rundown shipshape roadside strange chiang d
+new:bbh:word_sorting:3,new:bbh:word_sorting:78,0.9404,bbh,text,betelgeuse blue caudal char cyanide dew ,Sort the following words alphabetically: List: dew betelgeuse inexplainable snazzy tao stain meaty blue trail wash gross
+new:bbh:word_sorting:3,new:bbh:word_sorting:28,0.9241,bbh,text,abo armful bonaventure cremate dictatori,Sort the following words alphabetically: List: tip abo frond indistinguishable stockholder gasify passenger bonaventure 
+new:bbh:word_sorting:3,new:bbh:ruin_names:118,0.8937,bbh,text,(C),"Which of the following is a humorous edit of this artist or movie name: 'calamity jane'?
+Options:
+(A) calamity jyane
+(B)"
+new:bbh:word_sorting:3,new:bbh:ruin_names:73,0.8866,bbh,text,(D),"Which of the following is a humorous edit of this artist or movie name: 'the full monty'?
+Options:
+(A) the fucll monty
+("
+new:bbh:word_sorting:3,new:bbh:ruin_names:34,0.8853,bbh,text,(D),"Which of the following is a humorous edit of this artist or movie name: 'the moody blues'?
+Options:
+(A) the mfody blues
+"
+new:cmmlu:test:elementary_mathematics:167,new:cmmlu:test:machine_learning:12,0.9335,cmmlu,choice,C,你正在使用带有 L1 正则化的 logistic 回归做二分类，其中 C 是正则化参数，w1 和 w2 是 x1 和 x2 的系数。当你把 C 值从 0 增加至非常大的值时，下面哪个选项是正确的
+new:cmmlu:test:elementary_mathematics:167,new:cmmlu:test:high_school_biology:156,0.9312,cmmlu,choice,C,如果食物链上各营养级均以生物个体的数量来表示，并以食物链起点的生物个体数作底层来绘制数量金字塔，则只有两个营养级的夏季草原生态系统（假设第一营养级是牧草，第二营养级是羊）和森林生态系统（假设第一营养级是乔木，第二营养级是昆虫）数量金字塔的形
+new:cmmlu:test:elementary_mathematics:167,new:cmmlu:test:public_relations:13,0.9296,cmmlu,choice,C,公关谈判的第三个阶段是
+new:cmmlu:test:elementary_mathematics:167,new:cmmlu:test:elementary_mathematics:185,0.9231,cmmlu,choice,D,一个数的3/14是5，那这个数的3/7是
+new:cmmlu:test:elementary_mathematics:167,new:cmmlu:test:elementary_commonsense:30,0.9221,cmmlu,choice,B,我国军队中一个连辖3到4个排，大约有多少人
+new:cmmlu:test:elementary_mathematics:167,new:cmmlu:test:chinese_food_culture:135,0.9187,cmmlu,choice,D,奶酪食品在我国哪一区域的少数民族饮食中最为常见
+new:cmmlu:test:elementary_mathematics:167,new:cmmlu:test:elementary_chinese:11,0.9181,cmmlu,choice,B,哪个成语典故和棋文化有关
+new:cmmlu:test:elementary_mathematics:167,new:cmmlu:test:education:122,0.9178,cmmlu,choice,A,我国正式颁布的第一个现代学制是
+new:cmmlu:test:elementary_mathematics:167,new:cmmlu:test:conceptual_physics:12,0.9163,cmmlu,choice,B,下面关于熵的说法错误的是
+new:cmmlu:test:elementary_mathematics:167,new:cmmlu:test:elementary_mathematics:101,0.9152,cmmlu,choice,C,已知⼀个⻆的补⻆是这个⻆余⻆的8.5倍，这个⻆的⼤⼩为
+new:cmmlu:test:elementary_mathematics:167,new:cmmlu:test:global_facts:112,0.9137,cmmlu,choice,D,20世纪90年代，俄罗斯先后进行了几次较大规模的军事改革
+new:cmmlu:test:elementary_mathematics:167,new:cmmlu:test:computer_science:50,0.913,cmmlu,choice,A,第⼀次保存Word⽂档时，系统将打开（ ）对话框
+new:cmmlu:test:elementary_mathematics:167,new:cmmlu:test:elementary_information_and_technology:4,0.9124,cmmlu,choice,A,在WORD的编辑状态，进行字体设置操作后，按新设置的字体显示的文字是
+new:cmmlu:test:elementary_mathematics:167,new:cmmlu:test:chinese_civil_service_exam:155,0.9113,cmmlu,choice,D,某小学组织6个年级的学生外出参观包括A科技馆在内的6个科技馆，每个年级任选一个科技馆参观，则有且只有两个年级选择A科技馆的方案共有
+new:cmmlu:test:elementary_mathematics:167,new:cmmlu:test:elementary_mathematics:117,0.9112,cmmlu,choice,B,在60后⾯添上百分号，这个数就
+new:cmmlu:test:elementary_mathematics:167,new:cmmlu:test:chinese_driving_rule:21,0.9104,cmmlu,choice,A,机动车驾驶人初次申领驾驶证后的实习期是多长时间
+new:cmmlu:test:elementary_mathematics:167,new:agieval:gaokao-physics:99,0.9091,agieval,choice,D,"某空间存在匀强磁场和匀强电场。一个带电粒子（不计重力）以一 定初速度射入该空间后, 做匀速直线运动; 若仅撤除电场, 则该粒子做匀速 圆周运动。下列因素与完成上述两类运动无关的是（ ）"
+new:cmmlu:test:elementary_mathematics:167,new:cmmlu:test:food_science:27,0.9088,cmmlu,choice,D,蒸煮袋的包装材料最常用的是
+new:cmmlu:test:elementary_mathematics:167,new:cmmlu:test:global_facts:142,0.9087,cmmlu,choice,D,2003年印度首次公开宣示核政策，计划在2010年前后拥有多少件核武器
+new:math:test/algebra/559.json,new:math:test/algebra/1135.json,0.9026,math,numeric,78,"The solutions of $x(x-3)=1$ may be expressed in the form $\frac{a+\sqrt{b}}{c}$ and $\frac{a-\sqrt{b}}{c}$, where $a$, $"
+new:math:test/algebra/559.json,new:math:test/intermediate_algebra/872.json,0.8995,math,numeric,3,"If
+$$\frac{5x-7}{(x-1)^3} = \frac{A}{x-1}+\frac{B}{(x-1)^2}+\frac{C}{(x-1)^3},$$find $A+B+C$."
+new:math:test/algebra/559.json,new:math:test/precalculus/585.json,0.8926,math,numeric,8,"Let $P$ be the convex polygon in the complex plane whose vertices are the roots of
+\[z^7 + z^6 + z^5 + z^4 + z^3 + z^2 +"
+new:math:test/algebra/559.json,new:math:test/algebra/1634.json,0.8906,math,numeric,9,"Suppose $\frac ab = \frac35$,$\frac bc=\frac{15}6$, and $\frac cd = 6$. What is the value of $\frac ad$? Express your an"
+new:math:test/algebra/559.json,new:math:test/algebra/1778.json,0.886,math,numeric,-4,Find the coefficient of $x$ when $(1+2x)-2(1+2x+3x^2)+3(1+2x+3x^2+4x^3)-4(1+2x+3x^2+4x^3+5x^4)$ is simplified.
+new:math:test/algebra/559.json,new:math:test/prealgebra/1465.json,0.8732,math,numeric,14,"Answer each of the following questions yes or no, and add up the numbers corresponding to the questions for which the an"
+new:math:test/algebra/559.json,new:math:test/algebra/1584.json,0.8719,math,numeric,2,"Given $x\neq0$, find the positive value of $b$ such that the equation $\frac 3x+\frac x3=b$ will have exactly one soluti"
+new:math:test/algebra/559.json,new:math:test/algebra/240.json,0.8713,math,numeric,16,Rationalize the denominator of: $\frac{1}{\sqrt{2}+\sqrt{8}+\sqrt{32}}$. The answer can be written as $\frac{\sqrt{A}}{B
+new:math:test/algebra/559.json,new:math:test/algebra/1760.json,0.8701,math,numeric,3,Find the smallest possible value of $$\frac{(y-x)^2}{(y-z)(z-x)} + \frac{(z-y)^2}{(z-x)(x-y)} + \frac{(x-z)^2}{(x-y)(y-z
+new:math:test/algebra/559.json,new:math:test/algebra/2815.json,0.8684,math,numeric,0.015,Express the infinite series $$\frac{3}{206}+\frac{9}{2\cdot103^2}+\frac{27}{2\cdot103^3}+\cdots$$as a terminating decima
+new:math:test/algebra/559.json,new:math:test/prealgebra/960.json,0.8659,math,symbolic,\frac{130}{231},"Suppose that the values of $x$, $y$, and $z$ are given by  \[x=-\frac{2}{3} \qquad y=\frac{5}{7} \qquad z=-\frac{11}{13}"
+new:math:test/algebra/559.json,new:math:test/counting_and_probability/904.json,0.864,math,numeric,560,Find the coefficient of $x^3y^3z^2$ in the expansion of $(x+y+z)^8$.
+new:math:test/algebra/559.json,new:math:test/intermediate_algebra/340.json,0.8622,math,numeric,1,"Let $\tau = \frac{1 + \sqrt{5}}{2},$ the golden ratio.  Then
+\[\frac{1}{\tau} + \frac{1}{\tau^2} + \frac{1}{\tau^3} + \d"
+new:math:test/algebra/559.json,new:math:test/intermediate_algebra/1008.json,0.8599,math,numeric,36,"Determine $w^2+x^2+y^2+z^2$ if
+\[\begin{aligned} \frac{x^2}{2^2-1}+\frac{y^2}{2^2-3^2}+\frac{z^2}{2^2-5^2}+\frac{w^2}{2^"
+new:math:test/algebra/559.json,new:math:test/prealgebra/1411.json,0.8569,math,numeric,105,What is the sum of the positive integers $k$ such that $\frac{k}{27}$ is greater than $\frac{2}{3}$ and less than $\frac
+new:math:test/algebra/559.json,new:math:test/algebra/1467.json,0.8561,math,numeric,2,"If $\frac{9^n\cdot3^{2n+1}}{81}=243$, find $n$."
+new:math:test/algebra/559.json,new:math:test/intermediate_algebra/812.json,0.855,math,numeric,157,"Let $a,$ $b,$ $c$ be nonzero real numbers such that
+\[\frac{a}{b} + \frac{b}{c} + \frac{c}{a} = 7 \quad \text{and} \quad"
+new:math:test/algebra/559.json,new:math:test/precalculus/1191.json,0.8539,math,numeric,16,"For a given constant $b > 10,$ there are two possible triangles $ABC$ satisfying $AB = 10,$ $AC = b,$ and $\sin B = \fra"
+new:math:test/algebra/559.json,new:math:test/algebra/1789.json,0.8525,math,numeric,3,Compute: $\frac{3^4-3^3}{3^3-3^2}$
+new:math:test/algebra/2195.json,new:math:test/algebra/1317.json,0.9523,math,numeric,-8192,"If the second term of a geometric sequence of real numbers is $-2$ and the fifth term is $16,$ then what is the fourteen"
+new:math:test/algebra/2195.json,new:math:test/algebra/1971.json,0.9247,math,numeric,2,"If the first term of an arithmetic sequence equals the third minus the second, and the fourth term is $8$, what is the f"
+new:math:test/algebra/2195.json,new:olympiadbench:1435,0.9063,olympiadbench,symbolic,$100$,b. Find the minimum temperature $T_{L}$ to which the first object can be lowered.
+new:math:test/algebra/2195.json,new:math:test/intermediate_algebra/392.json,0.9037,math,numeric,450,"If two positive numbers have arithmetic mean $2700$ and harmonic mean $75$, what is their geometric mean?"
+new:math:test/algebra/2195.json,new:math:test/geometry/109.json,0.9005,math,numeric,3,A water tank in the shape of a right circular cylinder has a base radius of $30$ meters and a volume of $2700\pi$ cubic 
+new:math:test/algebra/2195.json,new:math:test/algebra/2520.json,0.8899,math,numeric,107,Find the largest prime factor of $9951$.
+new:math:test/algebra/2195.json,new:math:test/counting_and_probability/972.json,0.889,math,numeric,360,Determine the number of ways to arrange the letters of the word CIRCLE.
+new:math:test/algebra/2195.json,new:math:test/algebra/713.json,0.8887,math,numeric,600,A set of four consecutive integers has a sum of 22. If each integer of the set is increased by 2 and then multiplied by 
+new:math:test/algebra/2195.json,new:math:test/geometry/374.json,0.8882,math,numeric,6,"Find the diameter of the incircle for a triangle whose side lengths are 8, 15, and 17."
+new:math:test/algebra/2195.json,new:math:test/geometry/974.json,0.8878,math,numeric,34,"Two sides of a triangle have lengths of 18 and 29 units. If the third side has an integer length, what is the positive d"
+new:math:test/algebra/2195.json,new:math:test/precalculus/773.json,0.8876,math,symbolic,\frac{11}{20},"The perimeter of parallelogram $ABCD$ is 40, and its altitudes are 4 and 7.  Compute $\sin A.$"
+new:math:test/algebra/2195.json,new:math:test/intermediate_algebra/1897.json,0.8824,math,numeric,4,"If $\log_2 x + \log _2 x^2 = 6,$ find the value of $x.$"
+new:math:test/algebra/2195.json,new:math:test/number_theory/1103.json,0.8818,math,numeric,5,"Lizzy, Megan, Oscar, and Patrick each have $x$ pieces of candy, where $x$ is a positive integer. Unfortunately, Patrick "
+new:math:test/algebra/2195.json,new:math:test/algebra/998.json,0.8815,math,numeric,13,The sum of the $x$-coordinates of the vertices of a triangle in the Cartesian plane equals $\sqrt{13}$.  Let $S$ equal t
+new:math:test/algebra/2195.json,new:math:test/counting_and_probability/962.json,0.8814,math,numeric,120,We call a number a descending number if each digit is strictly smaller than the digit that comes before it.  For example
+new:math:test/algebra/2195.json,new:math:test/precalculus/433.json,0.8812,math,numeric,3,"If $|z| = 5$, and $|w| = 2$, what is the minimum value of $|z-w|$?"
+new:math:test/algebra/2195.json,new:math:test/intermediate_algebra/915.json,0.8788,math,numeric,28,"If $a$ and $b$ are complex numbers such that $|a| = 7$ and $|b| = 4,$ then find $|ab|.$"
+new:math:test/algebra/2195.json,new:math:test/algebra/1291.json,0.877,math,numeric,18,$a$ and $b$ are real numbers and satisfy $ab^2=\frac{27}{5}$ and $a^2b=135$. Compute $a+5b$.
+new:math:test/algebra/2195.json,new:math:test/number_theory/613.json,0.8766,math,numeric,7,Find the greatest common divisor of $2863$ and $1344$.
+new:mmlupro:test:4008,new:mmlupro:test:10150,0.9756,mmlupro,choice,F,What is the total binding energy and the binding energy per nucleon of the nucleus of _24Cr^52 which has a mass of 51.95
+new:mmlupro:test:4008,new:mmlupro:test:9901,0.9741,mmlupro,choice,D,The energy of an electron in a certain atom is approxi-mately 1 × 10^-18 J. How long would it take to measure the energy
+new:mmlupro:test:4008,new:mmlupro:test:9090,0.971,mmlupro,choice,H,What is the energy of a photon of blue light whose frequency is7 × 101 4Hz and the energy of a photon for FM electromagn
+new:mmlupro:test:4008,new:mmlupro:test:12238,0.9705,mmlupro,choice,J,Approximate the rate at which water diffuses into dry air at 1atmand 25°C from the bottom of a test tube 12 mm in diamet
+new:mmlupro:test:4008,new:mmlupro:test:9276,0.9702,mmlupro,choice,I,What is the fractional increase of mass for a 600-mi/hr jetliner?
+new:mmlupro:test:4008,new:mmlupro:test:3611,0.9685,mmlupro,choice,F,A sample of beryllium powder was placed in a box having an effusion hole of 3.18 mm in diameter. After 15.2 min and a te
+new:mmlupro:test:4008,new:mmlupro:test:9972,0.9681,mmlupro,choice,H,"Ultraviolet light of wavelength 2750 A^°, has been used in photomicrography, using quartz lenses. Assuming a numerical a"
+new:mmlupro:test:4008,new:mmlupro:test:3781,0.9662,mmlupro,choice,D,Calculate the sedimentation coefficient of tobacco mosaic virus from the fact that the boundary moves with a velocity of
+new:mmlupro:test:4008,new:mmlupro:test:11768,0.9658,mmlupro,choice,I,"A 1-Mc/sec (300 meters wavelength) plane wave traveling in a normally dispersive, lossless medium has a phase velocity a"
+new:mmlupro:test:4008,new:mmlupro:test:4109,0.9639,mmlupro,choice,F,Find the degree of ionization of 0.05 M NH_3 in a solution of pH 11.0. K_b = 1.76 × 10^-5.
+new:mmlupro:test:4008,new:mmlupro:test:4602,0.9594,mmlupro,choice,I,"What is the mass of one molecule of cholesterol (C27H46O, molecular mass = 386)?"
+new:mmlupro:test:4008,new:mmlupro:test:4660,0.9591,mmlupro,choice,H,The first step in the radioactive decay of (^238 _92)U is (^238 _92)U = (^234 _90)Th+ (^4 _2)He. Calculate the energy re
+new:mmlupro:test:4008,new:mmlupro:test:4060,0.9588,mmlupro,choice,F,1mole of solid copper expands isothermally from200.0atm mole of solid copper expands isothermally from atm to 1.0 atm. C
+new:mmlupro:test:4008,new:mmlupro:test:4651,0.9587,mmlupro,choice,H,A sheet of gold 0.3mm thick and 5cm^2 in area with a density of 19.3g cm^-3 is exposed to a thermal neutron flux of 10^7
+new:mmlupro:test:4008,new:mmlupro:test:10275,0.956,mmlupro,choice,J,"From the specific rotation of quartz for \lambda = 508.582 nm, \beta = 29.728 Deg/mm , compute the difference in refract"
+new:mmlupro:test:4008,new:mmlupro:test:4539,0.9523,mmlupro,choice,H,"What is the de Broglie wavelength of a radium alpha particle (a helium nucleus,He^2+) having an energy of 4.8MeV(million"
+new:mmlupro:test:4008,new:mmlupro:test:11801,0.9506,mmlupro,choice,I,At the bottom of a cylindrical container is n-butanol. Pure air ispassed over the open top of the container. The pressur
+new:mmlupro:test:4008,new:mmlupro:test:3748,0.9506,mmlupro,choice,D,The mass of an electron is 9.109 × 10^-28 g. What is the atomic weight of electrons?
+new:mmlupro:test:4008,new:mmlupro:test:9153,0.948,mmlupro,choice,C,Calculate the inversion densityn_j-n_i(g_j/g_i) for a helium-neon laser operating at a wavelength of 6328 A°. The gain c
+new:mmlupro:test:6555,new:mmlupro:test:8539,0.8924,mmlupro,choice,G,"Statement 1 | For finite groups G and H, |G + H| = |G||H|. (G + H is the internal direct product.) Statement 2 | If r di"
+new:mmlupro:test:6555,new:mmlupro:test:8043,0.8878,mmlupro,choice,A,"If a real number x is chosen at random in the interval [0, 3] and a real number y is chosen at random in the interval [0"
+new:mmlupro:test:6555,new:mmlupro:test:5175,0.8789,mmlupro,choice,A,Which of the following is not a TV cartoon duo?
+new:mmlupro:test:6555,new:mmlupro:test:11118,0.8745,mmlupro,choice,B,"Use indirect truth tables to determine whether the following argument is valid. If the argument is invalid, choose an op"
+new:mmlupro:test:6555,new:mmlupro:test:11252,0.8744,mmlupro,choice,D,"When it comes to defining good, Moore claims that many past philosophers are guilty of:"
+new:mmlupro:test:6555,new:mmlupro:test:5271,0.8742,mmlupro,choice,A,"What is the value of the tax shield if the value of the firm is $5 million, its value if unlevered would be $4.78 millio"
+new:mmlupro:test:6555,new:mmlupro:test:6296,0.8732,mmlupro,choice,B,With which of the following relatives is an individual most likely to share a common HLA haplotype?
+new:mmlupro:test:6555,new:mmlupro:test:11033,0.8717,mmlupro,choice,D,"Use indirect truth tables to determine whether the following argument is valid. If the argument is invalid, choose an op"
+new:mmlupro:test:6555,new:mmlupro:test:10079,0.8706,mmlupro,choice,D,An object 4 cm in diameter is placed 167 mm from a converging lens of 5diopters. Calculate the position of the image fro
+new:mmlupro:test:6555,new:mmlupro:test:1184,0.8682,mmlupro,choice,H,"One evening, a husband received a telephone call from an unidentified source who informed him that his wife was having a"
+new:mmlupro:test:6555,new:mmlupro:test:8817,0.868,mmlupro,choice,B,"The first term of a given sequence is 1, and each successive term is the sum of all the previous terms of the sequence. "
+new:mmlupro:test:6555,new:mmlupro:validation:64,0.8638,mmlupro,choice,J,"In terms of Hofstede’s (1980) five cultural dimensions, the United States scores at the top of the scale on:"
+new:mmlupro:test:6555,new:mmlupro:test:8110,0.8628,mmlupro,choice,H,"A company has 400 employees. Their mean income is $20,500, and the standard deviation of their incomes is $3,750. The di"
+new:mmlupro:test:6555,new:mmlupro:test:8872,0.8626,mmlupro,choice,B,Statement 1 | If a group has an element of order 15 it must have at least 8 elements of order 15. Statement 2 | If a gro
+new:mmlupro:test:6555,new:mmlupro:test:8472,0.8615,mmlupro,choice,D,Simon used 3 pears and 9 apples to make a fruit salad. What was the ratio of the number of pears to the number of apples
+new:mmlupro:test:6555,new:mmlupro:test:623,0.8614,mmlupro,choice,D," ____________ describes the extrinsic properties of the product (the colour, the packaging, the product consistency, ass"
+new:mmlupro:test:6555,new:mmlupro:test:10664,0.8598,mmlupro,choice,G,Statement 1| The ID3 algorithm is guaranteed to find the optimal decision tree. Statement 2| Consider a continuous proba
+new:mmlupro:test:6555,new:mmlupro:test:6895,0.8589,mmlupro,choice,F,If nominal GDP equals $6000 and the GDP deflator equals 200 then real GDP equals
+new:mmlupro:test:6555,new:mmlupro:test:10510,0.8584,mmlupro,choice,H,Which of the following is the hexadecimal representation of the decimal number 231_{10} ?
+new:mmlupro:test:8558,new:mmlupro:test:2241,0.9459,mmlupro,choice,J,"Find the variance of the sample of observations 2, 5, 7, 9, 12."
+new:mmlupro:test:8558,new:mmlupro:test:8493,0.9341,mmlupro,choice,J,"What is the magnitude of the vector v = (5, 0, 7)?"
+new:mmlupro:test:8558,new:mmlupro:test:8560,0.9341,mmlupro,choice,F,Find 4 over 7 + 2 over 7.
+new:mmlupro:test:8558,new:mmlupro:test:9799,0.9337,mmlupro,choice,I,"A converging lens of 5.0 cm focal length is used as a simple magnifier, producing a virtual image 25 cm from the eye. Ho"
+new:mmlupro:test:8558,new:mmlupro:test:7723,0.9337,mmlupro,choice,B,Find 1 over 6 + 1 over 8.
+new:mmlupro:test:8558,new:mmlupro:test:165,0.9311,mmlupro,choice,F,Florsheimand Co. accepted a 90-day sight draft for $425.00 on October 10. It was discounted on November 1 at 5%. If thei
+new:mmlupro:test:8558,new:mmlupro:test:4491,0.9299,mmlupro,choice,B,How many pounds of air (which is 23.19% O_2 and 75.46 % N_2 by weight) would be needed to burn a pound of gasoline by a 
+new:mmlupro:test:8558,new:mmlupro:test:3953,0.9279,mmlupro,choice,G,0.001 mol ofNaOHis added to 100 ml. of a solution that is 0.5 M HC_2H_3O_2 and 0.5 M NaC_2H_3O_2. Determine the pH of th
+new:mmlupro:test:8558,new:mmlupro:test:11361,0.9264,mmlupro,choice,I,The number of output pins in 8085 microprocessors are
+new:mmlupro:test:8558,new:mmlupro:test:8139,0.9246,mmlupro,choice,B,Which ratio can form a proportion with 3 over 8?
+new:mmlupro:test:8558,new:mmlupro:test:4474,0.9214,mmlupro,choice,B,Find the pH of a 0.2 M solution of formic acid. K_a = 1.76 × 10^-4.
+new:mmlupro:test:8558,new:mmlupro:test:4566,0.9203,mmlupro,choice,I,There exists the equilibrium CO_2 + 2H_2O \rightleftarrows H_3O^+ + HCO_3^-. The K_a = 4.3 × 10^-7 and pH = 7.40. Find t
+new:mmlupro:test:8558,new:mmlupro:test:8568,0.9202,mmlupro,choice,D,Write 27 over 36 in simplest form.
+new:mmlupro:test:8558,new:mmlupro:test:4488,0.9185,mmlupro,choice,J,"Two substances A and B have the same 0.132-atm vapor press-ure at 15°C, but A has a heat of vaporization of 25,000 (J / "
+new:mmlupro:test:8558,new:mmlupro:test:9397,0.9184,mmlupro,choice,H,A certain weight of alcohol has a volume of 100 cm^3 at 0°C. What is its volume at 50°C?
+new:mmlupro:test:8558,new:mmlupro:test:5121,0.9177,mmlupro,choice,B,The expected selling price for a new product is $19.00. Management's goal is to obtain a 20% contribution margin on all 
+new:mmlupro:test:8558,new:mmlupro:test:3846,0.9168,mmlupro,choice,E,How many liters ofphosphine(PH_3) gas at STP could be made from 30 g of calcium by use of the following sequence of reac
+new:mmlupro:test:8558,new:mmlupro:test:6057,0.9152,mmlupro,choice,E,"The critical pH below which demineralisation of tooth enamel occurs is usually around:
+"
+new:mmlupro:test:8558,new:mmlupro:test:597,0.9148,mmlupro,choice,F,"Parker Bros, accepted a draft for $3500 bearing interest at 6%, dated April 5 and due in 6 months after date. It was dis"
+new:olympiadbench:8006,new:olympiadbench:7594,0.9059,olympiadbench,numeric,-2,"$带电荷量为6\times10^{-6} C的负电荷从电场中的A点运动到B点，克服静电力做了3\times10^{-5} J的功，再从B运动到C，静电力做了1.2\times10^{-5} J的功，则：$
+B、C两点的电势差为多少？"
+new:olympiadbench:8006,new:olympiadbench:7603,0.8844,olympiadbench,numeric,5.2,$新冠疫情传播非常迅速，负压隔离病房在抗击疫情中起了关键作用。所谓负压病房是指在特殊的装置作用下，使病房内的气压低于病房外的气压。已知某负压隔离病房正常工作时，病房内温度为22 ^\circ C，负压值(病房外与病房内气压差)为100 Pa
+new:olympiadbench:8006,new:olympiadbench:8296,0.8759,olympiadbench,numeric,78,$我国自主研制了运-20重型运输机。飞机获得的升力大小F可用F=kv^2 描写，k为系数；v是飞机在平直跑道上的滑行速度，F与飞机所受重力相等时的v称为飞机的起飞离地速度。已知飞机质量为1.21\times 10^5 kg时，起飞离地速度为
+new:olympiadbench:8006,new:olympiadbench:8085,0.8493,olympiadbench,numeric,100,"$家用轿车轮胎气压的安全范围为2.3～2.5 bar (bar是胎压单位，计算时可以近似认为1 bar=1 atm )。已知当某汽车正常胎压为2.4 bar时，此时轮胎内气体体积为V_0。长时间行驶后,发现左前轮胎胎压显示为2.0 bar,"
+new:olympiadbench:8006,new:olympiadbench:2739,0.847,olympiadbench,numeric,508,"The solutions to the equation $x^{2}-180 x+8=0$ are $r_{1}$ and $r_{2}$. Compute
+
+$$
+\frac{r_{1}}{\sqrt[3]{r_{2}}}+\frac"
+new:olympiadbench:8006,new:olympiadbench:1013,0.8461,olympiadbench,numeric,1.0001,"2.2 Find the numerical value of $\frac{\rho_{i} T_{i}}{\rho_{a} T_{a}}-1$ using $\gamma=0.0250 \mathrm{Nm}^{-1}, R_{0}=1"
+new:olympiadbench:8006,new:olympiadbench:2988,0.8359,olympiadbench,numeric,67,"Given that $p=6.6 \times 10^{-27}$, then $\sqrt{p}=a \times 10^{b}$, where $1 \leq a<10$ and $b$ is an integer. Compute "
+new:olympiadbench:8006,new:olympiadbench:1724,0.8337,olympiadbench,numeric,2,"2500 chess kings have to be placed on a $100 \times 100$ chessboard so that
+
+(i) no king can capture any other one (i.e."
+new:olympiadbench:8006,new:olympiadbench:3218,0.8328,olympiadbench,numeric,"-1,1","$已知命题p: \exists x \in R, x^2-2x+a^2=0，命题p为真命题时实数a的取值集合为A.$
+求集合A；"
+new:olympiadbench:8006,new:olympiadbench:8203,0.8309,olympiadbench,numeric,4.5,$一篮球质量为m=0.60 kg，一运动员使其从距地面高度为h_1=1.8 m处由静止自由落下，反弹高度为h_2=1.2 m。若使篮球从距地面h_3=1.5 m的高度由静止下落，并在开始下落的同时向下拍球，球落地后反弹的高度也为1.5 m。
+new:olympiadbench:8006,new:olympiadbench:4329,0.8246,olympiadbench,numeric,20,"在核酸检测中,""k合1""混采核酸检测是指:先将k个人的样本混合在一起进行1次检测，如果这k个人都没有感染新冠病毒，则检测结果为阴性，得到每人的检测结果都为阴性，检测结束；如果这k个人中有人感染新冠病毒，则检测结果为阳性，此时需对每人再进行1"
+new:olympiadbench:8006,new:olympiadbench:2924,0.8237,olympiadbench,numeric,5,"Let $T=49$. Compute the last digit, in base 10, of the sum
+
+$$
+T^{2}+(2 T)^{2}+(3 T)^{2}+\ldots+\left(T^{2}\right)^{2}
+$"
+new:olympiadbench:8006,new:olympiadbench:2482,0.8219,olympiadbench,numeric,3,"Determine all real values of $x$ for which
+
+$$
+3^{x+2}+2^{x+2}+2^{x}=2^{x+5}+3^{x}
+$$"
+new:olympiadbench:8006,new:olympiadbench:2082,0.82,olympiadbench,numeric,1,"Find the largest possible integer $k$, such that the following statement is true:
+
+Let 2009 arbitrary non-degenerated tr"
+new:olympiadbench:8006,new:olympiadbench:3817,0.8193,olympiadbench,numeric,1,$一种微生物群体可以经过自身繁殖不断生存下来，设一个这种微生物为第0代，经过一次繁殖后为第1代，再经过一次繁殖后为第2代\ldots \ldots 该微生物每代繁殖的个数是相互独立的且有相同的分布列，设X表示1个微生物个体繁殖下一代的个数，
+new:olympiadbench:8006,new:olympiadbench:936,0.8183,olympiadbench,numeric,15,(a) Where should a pin be placed on the optical axis such that its image is formed at the same place?
+new:olympiadbench:8006,new:olympiadbench:2785,0.8182,olympiadbench,numeric,5,Let $T=$ 7. Compute the units digit of $T^{2023}+(T-2)^{20}-(T+10)^{23}$.
+new:olympiadbench:8006,new:olympiadbench:2970,0.8176,olympiadbench,numeric,10,"Let $T=98721$, and let $K$ be the sum of the digits of $T$. Let $A_{n}$ be the number of ways to tile a $1 \times n$ rec"
+new:olympiadbench:8006,new:olympiadbench:3083,0.8169,olympiadbench,numeric,96,"The taxicab distance between points $A=\left(x_{A}, y_{A}\right)$ and $B=\left(x_{B}, y_{B}\right)$ is defined as $d(A, "
+new:olympiadbench:3031,new:olympiadbench:2776,0.9454,olympiadbench,numeric,43,Let $T=$ 21. The number $20^{T} \cdot 23^{T}$ has $K$ positive divisors. Compute the greatest prime factor of $K$.
+new:olympiadbench:3031,new:olympiadbench:2778,0.9436,olympiadbench,numeric,1,Let $T=23$ . Compute the units digit of $T^{2023}+T^{20}-T^{23}$.
+new:olympiadbench:3031,new:olympiadbench:2729,0.9387,olympiadbench,numeric,19,Let $T=17$. A regular $n$-gon has exactly $T$ more diagonals than a regular $(n-1)$-gon. Compute the value of $n$.
+new:olympiadbench:3031,new:olympiadbench:2723,0.9354,olympiadbench,numeric,36,Let $T=7$. Compute the number of positive perfect cubes that are divisors of $(T+10) !$.
+new:olympiadbench:3031,new:olympiadbench:2785,0.934,olympiadbench,numeric,5,Let $T=$ 7. Compute the units digit of $T^{2023}+(T-2)^{20}-(T+10)^{23}$.
+new:olympiadbench:3031,new:olympiadbench:2651,0.9297,olympiadbench,numeric,8,"$\quad$ Let $T=40$. If $x+9 y=17$ and $T x+(T+1) y=T+2$, compute $20 x+14 y$."
+new:olympiadbench:3031,new:olympiadbench:2901,0.9292,olympiadbench,numeric,19,"Let $T=3$. In triangle $A B C, A B=A C-2=T$, and $\mathrm{m} \angle A=60^{\circ}$. Compute $B C^{2}$."
+new:olympiadbench:3031,new:olympiadbench:2859,0.9261,olympiadbench,numeric,12,Let $T=4$ and let $k=21+2 T$. Compute the largest integer $n$ such that $2 n^{2}-k n+77$ is a positive prime number.
+new:olympiadbench:3031,new:olympiadbench:2784,0.9212,olympiadbench,numeric,7,"Let $T=$ 4. Pyramid $L E O J S$ is a right square pyramid with base $E O J S$, whose area is $T$. Given that $L E=5 \sqr"
+new:olympiadbench:3031,new:olympiadbench:2989,0.9206,olympiadbench,numeric,67,"Let $T=67$. A group of children and adults go to a rodeo. A child's admission ticket costs $\$ 5$, and an adult's admiss"
+new:olympiadbench:3031,new:olympiadbench:3045,0.9158,olympiadbench,numeric,35,Let $T=41$. Compute the number of positive integers $b$ such that the number $T$ has exactly two digits when written in 
+new:olympiadbench:3031,new:olympiadbench:2796,0.9158,olympiadbench,numeric,146,"In triangle $A B C, A B=B C$. A trisector of $\angle B$ intersects $\overline{A C}$ at $D$. If $A B, A C$, and $B D$ are"
+new:olympiadbench:3031,new:olympiadbench:2732,0.9154,olympiadbench,numeric,114,"The zeros of $x^{2}+b x+93$ are $r$ and $s$. If the zeros of $x^{2}-22 x+c$ are $r+1$ and $s+1$, compute $c$."
+new:olympiadbench:3031,new:olympiadbench:2782,0.9152,olympiadbench,numeric,16,"Let $T=$ -8, and let $i=\sqrt{-1}$. Compute the positive integer $k$ for which $(-1+i)^{k}=\frac{1}{2^{T}}$."
+new:olympiadbench:3031,new:olympiadbench:2926,0.9145,olympiadbench,numeric,35,Let $T=5$. Compute the smallest positive integer $n$ such that there are at least $T$ positive integers in the domain of
+new:olympiadbench:3031,new:olympiadbench:2835,0.9103,olympiadbench,numeric,32,"Let $T=\sqrt{26}$. Compute the number of ordered pairs of positive integers $(a, b)$ with the property that $a b=T^{20} "
+new:olympiadbench:3031,new:olympiadbench:2673,0.9097,olympiadbench,numeric,11,A set $S$ contains thirteen distinct positive integers whose sum is 120 . Compute the largest possible value for the med
+new:olympiadbench:3031,new:olympiadbench:2798,0.9084,olympiadbench,numeric,75,Let $T=95$. Triangle $A B C$ has $A B=A C$. Points $M$ and $N$ lie on $\overline{B C}$ such that $\overline{A M}$ and $\
+new:olympiadbench:3031,new:olympiadbench:2949,0.9066,olympiadbench,numeric,168,Compute the sum of all positive two-digit factors of $2^{32}-1$.

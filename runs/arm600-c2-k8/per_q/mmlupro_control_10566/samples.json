@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:10566",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：D\n\n缓冲区溢出本质是向已分配内存写入超出其边界的数据，导致越界访问未分配给该缓冲区的内存；D 最接近这一“指针访问未分配内存”的概括。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 302.0
+ },
+ {
+  "qid": "mmlupro:control:10566",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：D\n缓冲区溢出本质是写入超出缓冲区边界，即通过指针访问了未分配给它的内存。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 260.0
+ },
+ {
+  "qid": "mmlupro:control:10566",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：D\n理由：缓冲区溢出本质是写入超出已分配内存边界，导致指针访问到不属于该缓冲区的内存；D最接近这一越界访问概念。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 286.0
+ },
+ {
+  "qid": "mmlupro:control:10566",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：D\n\n缓冲区溢出本质是向缓冲区写入超出其容量的数据，导致越界访问了不属于该缓冲区的内存，与D描述一致；B、F属释放后使用，E是未初始化使用。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 308.0
+ },
+ {
+  "qid": "mmlupro:control:10566",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:10566",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:10566",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:10566",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

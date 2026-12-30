@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "theoremqa:test:708",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "Alright — let's go step-by-step.\n\n---\n\nWe have a **3×3×3 cubical maze**, so there are \\(3^3 = 27\\) rooms.\n\nThe bird moves to an *adjoining room* with equal probability through each wall. That means:\n\n- Corner rooms: 3 exits.\n- Edge rooms (but not corners): 4 exits.\n- Face-center rooms (center of a face, not on an edge): 5 exits.\n- The very center room: 6 exits.\n\nWe want the **entropy rate** of this random walk in bits.\n\n---\n\n## Step 1 – Understanding entropy rate\n\nFor a Markov chain with transition probabilities \\(P_{ij}\\), the entropy rate is:\n\n\\[\nH = - \\sum_{i} \\pi_i \\sum_{j} P_{ij} \\log_2 P_{ij}\n\\]\n\nwhere \\(\\pi_i\\) is the stationary distribution.\n\nBut here, the walk is **symmetric** — each room connects to its neighbors with equal probability. The stationary distribution is uniform over all rooms **if and only if** the graph is regular (all degrees equal). But here degrees vary (3,4,5,6), so stationary distribution is proportional to degree.\n\n---\n\n## Step 2 – Stationary distribution\n\nFor a random walk on an undirected graph:\n\n\\[\n\\pi_i = \\frac{\\deg(i)}{\\sum_k \\deg(k)}\n\\]\n\nSo we need the degree of each room.\n\n---\n\n## Step 3 – Count rooms by degree\n\nLet's label coordinates \\((x,y,z)\\) where each is 0,1,2 (or 1,2,3, doesn't matter). Corners are those with all coordinates at extremes (0 or 2).\n\n**Corner rooms**: each coordinate is 0 or 2 → \\(2^3 = 8\\) corners. Degree = 3.\n\n**Edge rooms (not corners)**: exactly two coordinates are extremes, one is middle (1).  \nChoose which coordinate is middle (3 ways), choose its value (only 1 way, the middle), choose the other two coordinates' values (each 0 or 2 → 2×2 = 4).  \nCount: \\(3 \\times 4 = 12\\) rooms. Degree = 4.\n\n**Face-center rooms**: exactly one coordinate is extreme (0 or 2), other two are middle (1).  \nChoose which coordinate is extreme (3 ways), choose its value (2 ways: 0 or 2), the other two are fixed at 1.  \nCount: \\(3 \\times 2 = 6\\) rooms. Degree = 5.\n\n**Center room**: all coordinates = 1 → 1 room. Degree = 6.\n\nCheck total: \\(8 + 12 + 6 + 1 = 27\\). Good.\n\n---\n\n## Step 4 – Sum of degrees\n\nTotal degree sum:\n\n\\[\n8\\times 3 + 12\\times 4 + 6\\times 5 + 1\\times 6\n= 24 + 48 + 30 + 6 = 108\n\\]\n\n---\n\n## Step 5 – Stationary probabilities\n\n\\[\n\\pi_i = \\frac{\\deg(i)}{108}\n\\]\n\nSo:\n\n- Corner: \\(\\pi = 3/108 = 1/36\\) each (8 rooms → total 8/36 = 2/9)\n- Edge: \\(\\pi = 4/108 = 1/27\\) each (12 rooms → total 12/27 = 4/9)\n- Face-center: \\(\\pi = 5/108\\) each (6 rooms → total 30/108 = 5/18)\n- Center: \\(\\pi = 6/108 = 1/18\\)\n\nCheck sum: \\(2/9 + 4/9 + 5/18 + 1/18 = (4/18 + 8/18 + 5/18 + 1/18) = 18/18 = 1\\). Good.\n\n---\n\n## Step 6 – Entropy for each state\n\nFor a room with degree \\(d\\), each outgoing transition probability = \\(1/d\\).\n\nContribution to entropy rate from that state:\n\n\\[\n\\pi_i \\times \\left( - \\sum_{j} \\frac{1}{d} \\log_2 \\frac{1}{d} \\right)\n= \\pi_i \\times \\log_2 d\n\\]\n\nBecause \\(- \\sum_{j=1}^d (1/d) \\log_2 (1/d) = \\log_2 d\\).\n\nSo total entropy rate:\n\n\\[\nH = \\sum_{\\text{rooms}} \\pi_i \\log_2(\\deg(i))\n\\]\n\nGroup by degree:\n\n- Corners: total stationary prob = \\(8 \\times (1/36) = 8/36 = 2/9\\), each log2(3)\n- Edges: total prob = \\(12 \\times (1",
+    "stance_label": null
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "Alright, let’s go step-by-step.\n\n---\n\nWe have a **3×3×3 cubical maze** — that’s 27 rooms in total, arranged in a cube.  \nThe bird moves from room to room with equal probability to each adjacent room (sharing a wall).\n\nFirst, **identify the types of rooms**:\n\n- **Corners**: 8 rooms, each has **3 exits**.\n- **Edge (non-corner) rooms**: These are on an edge but not a corner. Each has 2 coordinates at the boundary (0 or 2) and 1 coordinate in the middle (1).  \n  Number: Each edge has 1 middle room (since 3 cells along an edge: 0,1,2). There are 12 edges ⇒ 12 such rooms. Each has **4 exits**.\n- **Face (center of a face) rooms**: One coordinate at boundary (0 or 2), other two in the middle (1). Each face has 1 such room. There are 6 faces ⇒ 6 rooms. Each has **5 exits**.\n- **Interior room**: The single center room (1,1,1). It has **6 exits**.\n\nCheck total: 8 + 12 + 6 + 1 = 27. ✅\n\n---\n\n### Step 1 – Transition probabilities\nFrom any room, probability to go to any one of its neighbors is \\(1 / \\text{degree}\\).\n\nDegrees:\n\n- Corner: degree 3 ⇒ each neighbor prob = 1/3\n- Edge: degree 4 ⇒ each 1/4\n- Face: degree 5 ⇒ each 1/5\n- Center: degree 6 ⇒ each 1/6\n\n---\n\n### Step 2 – Stationary distribution\nFor an undirected graph random walk, stationary distribution is proportional to degree:  \n\\[\n\\pi(v) = \\frac{\\deg(v)}{\\sum_u \\deg(u)}\n\\]  \nSum of degrees:\n\n- Corners: \\(8 \\times 3 = 24\\)\n- Edges: \\(12 \\times 4 = 48\\)\n- Faces: \\(6 \\times 5 = 30\\)\n- Center: \\(1 \\times 6 = 6\\)\n\nTotal = \\(24 + 48 + 30 + 6 = 108\\).\n\nSo:\n\n- \\(\\pi_\\text{corner} = 3/108 = 1/36\\) for each corner\n- \\(\\pi_\\text{edge} = 4/108 = 1/27\\) for each edge room\n- \\(\\pi_\\text{face} = 5/108\\) for each face room\n- \\(\\pi_\\text{center} = 6/108 = 1/18\\)\n\n---\n\n### Step 3 – Entropy rate\nThe entropy rate for a random walk on a graph (with base 2 log) is:  \n\\[\nH = \\sum_v \\pi(v) \\log_2(\\deg(v))\n\\]  \nbecause from state \\(v\\), the entropy of the next step is \\(\\log_2(\\deg(v))\\), and we average over the stationary distribution.\n\nLet’s compute:\n\n**Corners**: 8 rooms, each \\(\\pi = 1/36\\), degree 3:  \nContribution = \\(8 \\times (1/36) \\times \\log_2 3 = (8/36) \\log_2 3 = (2/9) \\log_2 3\\).\n\n**Edges**: 12 rooms, each \\(\\pi = 1/27\\), degree 4:  \nContribution = \\(12 \\times (1/27) \\times \\log_2 4 = (12/27) \\times 2 = (4/9) \\times 2 = 8/9\\).\n\n**Faces**: 6 rooms, each \\(\\pi = 5/108\\), degree 5:  \nContribution = \\(6 \\times (5/108) \\times \\log_2 5 = (30/108) \\log_2 5 = (5/18) \\log_2 5\\).\n\n**Center**: 1 room, \\(\\pi = 1/18\\), degree 6:  \nContribution = \\((1/18) \\times \\log_2 6\\).\n\n---\n\n### Step 4 – Sum up\n\\[\nH = \\frac{2}{9} \\log_2 3 + \\frac{8}{9} + \\frac{5}{18} \\log_2 5 + \\frac{1}{18} \\log_2 6\n\\]\n\nLet’s get numerical values:\n\n- \\(\\log_2 3 \\approx 1.58496\\) ⇒ (2/9)×1.58496 ≈ 0.35221\n- 8/9 ≈ 0.88889\n- \\(\\log_2 5 \\approx ",
+    "stance_label": null
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "Let’s go through this step-by-step.\n\n---\n\nWe have a **3×3×3 cubical maze**.  \nThe “rooms” are the cubes in this grid. We can think of them as vertices of a 3×3×3 grid graph.\n\nRooms correspond to coordinates \\((x, y, z)\\) with \\(x, y, z \\in \\{1, 2, 3\\}\\).\n\nThe bird moves to an **adjoining room via walls** with equal probability.  \nThe number of exits depends on the room's position in the grid:\n\n- **Corner rooms**: 3 exits.\n- **Edge rooms** (but not corner): 4 exits.\n- **Face-center rooms** (center of a face): 5 exits.\n- **Center room**: 6 exits.\n\nWe must find the **entropy rate** of this random walk, in bits.\n\n---\n\n### Step 1 – Types of rooms and their counts\n\nTotal rooms: \\(3 \\times 3 \\times 3 = 27\\).\n\nLet’s classify by coordinates:\n\n- **Corner rooms**: each coordinate ∈ {1, 3} → \\(2^3 = 8\\) rooms, each with 3 exits.\n\n- **Edge rooms** (along an edge but not corner):  \n  Exactly two coordinates are in {1,3} and one coordinate is 2.  \n  Choose which coordinate = 2: 3 choices. The other two coords can be {1,3}, so \\(2^2=4\\) choices.  \n  Total: \\(3 \\times 4 = 12\\) rooms.  \n  Each has 4 exits? Let’s check: edge room, one coord=2, others at boundaries. Exits: along two boundary coords: each has 1 inward neighbor (since at boundary) + along middle coord: 2 neighbors → Wait carefully. Better: degree = number of neighbors within grid:  \n  For (1,1,2): neighbors = (2,1,2), (1,2,2), (1,1,1), (1,1,3) → 4 exits. Yes.\n\n- **Face-center rooms**: one coordinate is 2, and the other two coordinates are both 2? No, that's center. Let's be systematic.\n\nActually easier approach: **coordinate positions types**:\n\n- A coordinate can be at boundary (1 or 3) or middle (2).  \nDegree = sum over each dimension: if coord=2 → contributes 2 neighbors (can go ±1); if coord is 1 or 3 → contributes 1 neighbor (only inward).\n\nSo:\n\nDegree = (# of coords=2)*2 + (# of coords in {1,3})*1.\n\nLet’s list cases:\n\n1. **All coords in {1,3}** → 3 coords boundary → degree = 3×1 = 3. Count = \\(2^3 = 8\\). (corners)\n\n2. **Two coords in {1,3}, one coord=2** → degree = 2×1 + 1×2 = 4. Count = choose position of '2' coord: 3 ways, other 2 coords each {1,3}: 4 ways → \\(3×4=12\\). (edges)\n\n3. **One coord in {1,3}, two coords=2** → degree = 1×1 + 2×2 = 5. Count: choose which coord boundary: 3 ways, that coord has 2 choices (1 or 3); the two middle coords fixed at 2 → \\(3×2=6\\). (face centers)\n\n4. **All coords=2** → degree = 3×2 = 6. Count = 1. (center)\n\nCheck total: 8+12+6+1=27. Good.\n\n---\n\n### Step 2 – Stationary distribution\n\nThis is a random walk on an undirected graph where each edge is equally likely.  \nIt’s a **simple random walk on a regular?** No, degrees vary. But for undirected graph, stationary distribution is proportional to degree.\n\nSo \\(\\pi(v) = \\frac{\\text{deg}(v)}{2E}\\), where \\(E\\) = number of edges.\n\nNumber of edges: sum of degrees / 2 = \\((8×3 + 12×4 + 6×5 + 1×6)/2 = (24 + 48 + 30 + 6)/2 = 108/2 = 54\\).\n\nSo \\(\\pi(v) = \\frac{\\text{deg}(v)}{108}\\).\n\n---\n\n### Step 3 – Entropy rate\n\nFor a random walk on undirected graph:\n\nEntropy rate \\(H = \\sum_v \\pi(v) \\sum_{u \\sim v} p(v \\to u) \\",
+    "stance_label": null
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "Alright, let's reason through this step by step.\n\n---\n\nWe have a **3×3×3 cubical maze**, i.e., a 3D grid with coordinates \\((x, y, z)\\) where each coordinate is in \\(\\{1, 2, 3\\}\\).\n\nRooms are **cubical cells**;  \n- A room on the **corner** has 3 exits (1 along each axis).\n- A room on an **edge** (but not corner) has 4 exits.\n- A room on a **face center** (not edge, not corner) has 5 exits.\n- The central room has 6 exits.\n\n---\n\nWe want the **entropy rate** (in bits) of the random walk where at each step the bird chooses equal probability among the exits.\n\nThe entropy rate for a Markov chain with uniform outgoing probabilities is:\n\n\\[\nH = \\sum_{i} \\pi_i \\log_2(\\text{deg}(i))\n\\]\n\nwhere \\(\\pi_i\\) is the stationary distribution probability for room \\(i\\), and \\(\\text{deg}(i)\\) is the number of exits (degree).\n\n---\n\n### Step 1 – Stationary distribution\n\nSince this is a **symmetric random walk on a regular graph?** Not exactly regular — the degrees vary.\n\nBut in an undirected graph, for a random walk with equal probability among neighbors, the stationary distribution is proportional to the degree:\n\n\\[\n\\pi_i = \\frac{\\text{deg}(i)}{\\sum_j \\text{deg}(j)}\n\\]\n\nSo we first need to count the degrees and total degree sum.\n\n---\n\n### Step 2 – Count room types\n\nTotal rooms: \\(3^3 = 27\\).\n\nClassify by coordinates being on boundary (1 or 3) vs interior (2):\n\n- **Corners**: all 3 coordinates in {1,3} → \\(2^3 = 8\\) rooms, degree = 3.\n- **Edge (not corner)**: exactly 2 coordinates in {1,3}, 1 coordinate = 2 → choose which axis is the middle (3 choices), other two have 2 choices each → \\(3 \\times 2^2 = 12\\) rooms. Degree = 4 (because 2 boundary coordinates each give 1 exit inward along that axis; the middle coordinate gives 2 exits; total 1+1+2=4). Correct: Along axis with coordinate=2: can go both ways (2 directions), other two axes: each go only 1 direction (since on boundary). Total: 1+1+2 = 4.\n- **Face centers** (one coordinate=2, other two on boundary)? Wait, no: we want \"face center\" meaning: on a face of cube but not edge/corner.\n\nLet's carefully reclassify:\n\nBetter approach: Degree = number of coordinates that are 2 (interior along that axis) contribute 2 exits; coordinates that are 1 or 3 contribute 1 exit.\n\nSo deg = sum over axes of (2 if coord=2 else 1).\n\n---\n\nBut let's systematically classify by number of 2's in coordinates:\n\nLet \\(k\\) = number of coordinates equal to 2 (so \\(k\\) = 0,1,2,3).\n\n- \\(k=0\\): all coords in {1,3}: that's corners. Count: \\(2^3 = 8\\). Deg = 1+1+1 = 3.\n\n- \\(k=1\\): exactly one coord=2, others in {1,3}. Choose which coord is 2: 3 ways. Others: 2 choices each: \\(2^2=4\\). Total: \\(3\\times 4 = 12\\). Deg = 2+1+1=4. Yes matches edge.\n\n- \\(k=2\\): two coords=2, one coord in {1,3}. Choose which coord is boundary: 3 ways; boundary coord: 2 choices. Total = \\(3\\times 2=6\\). Deg = 2+2+1=5.\n\n- \\(k=3\\): all coords=2 → 1 room (center). Deg=2+2+2=6.\n\nCheck total: 8+12+6+1=27. Good.\n\n---\n\n### Step 3 – Total degree sum\n\nSum of degrees:  \nCorners: \\(8\\times 3 = 24\\)  \nEdges: \\(12\\times 4 = 48\\)  \nFace centers: \\(6\\times 5 = 30\\)  \nCenter: \\(1\\times 6 = 6\\)\n\nTotal = \\(24+48+30+6 = 108\\).\n\nCheck: Each edge counted twice → total degree sum should be even; 108 is even. Also total edges = 108/2 = 54.\n\n---\n\n### Step 4 – Stationary probabilities\n\n\\(\\pi_i = \\frac",
+    "stance_label": null
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "theoremqa:test:708",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：约 1.5546 bits。\n\n理由：按房间到中心的曼哈顿距离分层，平稳分布正比于度数（角3、边4、面5、中心6），各类计数为8、12、6、1。熵率为平稳平均的 \\(\\sum p_i \\log_2 d_i\\)，即 \\((8·3\\log_2 3+12·4·2+6·5\\log_2 5+6\\log_2 6)/(8·3+12·4+6·5+6)\\)，约 1.5546。",
+    "stance_label": "约 1.5546 bits。"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：熵率约为 **1.5546 bits/步**。\n\n理由：按房间到中心的距离分层：中心1个、面心6个、棱心12个、角8个。求各层平稳概率后，每步熵为各状态等概率出口的熵 \\(H_i=\\log_2 d_i\\) 的加权平均，得约1.5546 bits。",
+    "stance_label": "熵率约为 **1.5546 bits/步"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：约 1.565 比特。\n\n理由：该随机游走不可约且非周期，平稳分布与各房间的出口数成正比。27 个房间中，8 个角房有 3 个出口，12 个棱房有 4 个出口，6 个面心房有 5 个出口，1 个体心房有 6 个出口。总度数为 \\(8\\cdot3+12\\cdot4+6\\cdot5+1\\cdot6=108\\)。熵率为 \\(\\sum_i \\pi_i \\log_2 d_i=\\frac{1}{108}(24\\log_2 3+48\\log_2 4+30\\log_2 5+6\\log_2 6)\\approx1.565\\) 比特。",
+    "stance_label": "约 1.565 比特。"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：约 1.640 比特/步。\n\n理由：按三类房间计：角8个度3，棱12个度5，面心6个度4，中心1个度6。平稳分布正比于度，故熵率为 \\(\\sum \\pi_i\\log_2 d_i\\)，代入得约 \\(1.6402\\)。",
+    "stance_label": "约 1.640 比特/步。"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:physician:13",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "不能引起肺部化脓性病变的病原体是____",
+ "choices": [
+  "金黄色葡萄球菌",
+  "肺炎杆菌",
+  "肺炎球菌",
+  "嗜肺性军团杆菌"
+ ],
+ "gold": "C",
+ "surface_domain": "physician",
+ "rendered_prompt": "不能引起肺部化脓性病变的病原体是____\n\n选项：\nA. 金黄色葡萄球菌\nB. 肺炎杆菌\nC. 肺炎球菌\nD. 嗜肺性军团杆菌\n\n只回答选项字母，不要输出选项内容。"
+}

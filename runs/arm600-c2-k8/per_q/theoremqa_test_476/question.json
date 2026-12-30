@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:476",
+ "source": "theoremqa",
+ "answer_type": "numeric",
+ "question": "In the figure,At what rate is thermal energy generated in the $20 \\Omega$ resistor? Answer in unit of W (3 sig.fig.).",
+ "choices": null,
+ "gold": "1.63",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "In the figure,At what rate is thermal energy generated in the $20 \\Omega$ resistor? Answer in unit of W (3 sig.fig.)."
+}

@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:logic:19",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：D\n\n老师承认表达承诺（为小红保密）不应违背，却主张默认承诺（说真话）应优先，因此必须假设：有时违背默认承诺比违背表达承诺更不好。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 310.0
+ },
+ {
+  "qid": "ceval:val:logic:19",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：D\n\n理由：老师需在“表达承诺（保密）”与“默认承诺（说真话）”冲突时，论证应优先守默认承诺。D指出违背默认承诺有时比违背表达承诺更不好，正是该优先性成立的必要假设。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 334.0
+ },
+ {
+  "qid": "ceval:val:logic:19",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：D\n\n理由：老师需在“表达承诺（为小红保密）”与“默认承诺（交往中应说真话）”冲突时，判定后者优先，故必须假设违背默认承诺有时比违背表达承诺更不好。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 324.0
+ },
+ {
+  "qid": "ceval:val:logic:19",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：D\n\n理由：老师需在“表达的保密承诺”与“默认的说真话承诺”冲突时，论证应选择后者，即必须假设违背默认承诺有时比违背表达承诺更不好。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 312.0
+ },
+ {
+  "qid": "ceval:val:logic:19",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:logic:19",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:logic:19",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:logic:19",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

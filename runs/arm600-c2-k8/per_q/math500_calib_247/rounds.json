@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "math500:calib:247",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "We are told that \\( p(x) \\) is a quadratic polynomial with integer coefficients, and one root is \\( 4 - \\sqrt{11} \\).\n\n---\n\n### Step 1: Determine the other root\nSince \\( p(x) \\) has integer coefficients and \\( 4 - \\sqrt{11} \\) is irrational, its conjugate \\( 4 + \\sqrt{11} \\) must also be a root (the minimal polynomial over \\(\\mathbb{Q}\\) would have both).\n\nThus the roots are:\n\\[\n4 - \\sqrt{11}, \\quad 4 + \\sqrt{11}.\n\\]\n\n---\n\n### Step 2: Form the polynomial\nThe sum of the roots:\n\\[\n(4 - \\sqrt{11}) + (4 + \\sqrt{11}) = 8.\n\\]\nThe product of the roots:\n\\[\n(4 - \\sqrt{11})(4 + \\sqrt{11}) = 16 - 11 = 5.\n\\]\n\nA quadratic with these roots is:\n\\[\np(x) = a(x^2 - 8x + 5),\n\\]\nwhere \\( a \\) is an integer (nonzero). We can take \\( a = 1 \\) since the ratio \\( \\frac{p(3)}{p(4)} \\) will be the same for any nonzero \\( a \\).\n\nThus:\n\\[\np(x) = x^2 - 8x + 5.\n\\]\n\n---\n\n### Step 3: Compute \\( p(3) \\) and \\( p(4) \\)\n\\[\np(3) = 9 - 24 + 5 = -10.\n\\]\n\\[\np(4) = 16 - 32 + 5 = -11.\n\\]\n\n---\n\n### Step 4: Ratio\n\\[\n\\frac{p(3)}{p(4)} = \\frac{-10}{-11} = \\frac{10}{11}.\n\\]\n\n---\n\n\\[\n\\boxed{\\frac{10}{11}}\n\\]",
+    "stance_label": "\\frac{10}{11}"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "We’re told:\n\n- \\( p(x) \\) is a quadratic with integer coefficients.\n- \\( 4 - \\sqrt{11} \\) is a root.\n\n---\n\n### Step 1 – Find the other root\nSince \\( p(x) \\) has integer coefficients, irrational roots of the form \\( a - \\sqrt{b} \\) come in conjugate pairs \\( a + \\sqrt{b} \\).  \n\nSo the other root must be \\( 4 + \\sqrt{11} \\).\n\n---\n\n### Step 2 – Write \\( p(x) \\) in factored form\nWe have:\n\n\\[\np(x) = k (x - (4 - \\sqrt{11}))(x - (4 + \\sqrt{11}))\n\\]\nFirst compute the product:\n\n\\[\n(x - 4 + \\sqrt{11})(x - 4 - \\sqrt{11}) = (x - 4)^2 - (\\sqrt{11})^2\n\\]\n\\[\n= (x - 4)^2 - 11\n\\]\n\\[\n= x^2 - 8x + 16 - 11\n\\]\n\\[\n= x^2 - 8x + 5\n\\]\n\nSo \\( p(x) = k(x^2 - 8x + 5) \\) for some integer \\( k \\).\n\nSince the coefficients must be integers, \\( k \\) must be an integer. The simplest choice is \\( k = 1 \\), but any integer works. The ratio \\( p(3)/p(4) \\) will be independent of \\( k \\), since \\( k \\) cancels.\n\n---\n\n### Step 3 – Compute \\( p(3) \\) and \\( p(4) \\) (with \\( k=1\\))\nFor \\( x=3 \\):\n\\[\n3^2 - 8\\cdot 3 + 5 = 9 - 24 + 5 = -10\n\\]\n\nFor \\( x=4 \\):\n\\[\n4^2 - 8\\cdot 4 + 5 = 16 - 32 + 5 = -11\n\\]\n\n---\n\n### Step 4 – Ratio\n\\[\n\\frac{p(3)}{p(4)} = \\frac{-10}{-11} = \\frac{10}{11}\n\\]\n\n---\n\n\\[\n\\boxed{\\frac{10}{11}}\n\\]",
+    "stance_label": "\\frac{10}{11}"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "Alright — let's go step-by-step.\n\n---\n\n**Step 1: Understanding the root and polynomial**\n\nWe are told \\(p(x)\\) is a quadratic with integer coefficients, and \\(4 - \\sqrt{11}\\) is a root.\n\nSince the coefficients are integers, the other root must be the conjugate \\(4 + \\sqrt{11}\\).\n\nThus the minimal polynomial is:\n\n\\[\n(x - (4 - \\sqrt{11}))(x - (4 + \\sqrt{11})).\n\\]\n\n---\n\n**Step 2: Expand the polynomial**\n\nSum of roots:  \n\\((4 - \\sqrt{11}) + (4 + \\sqrt{11}) = 8\\).\n\nProduct of roots:  \n\\((4 - \\sqrt{11})(4 + \\sqrt{11}) = 16 - 11 = 5\\).\n\nTherefore, the quadratic is:\n\n\\[\nx^2 - 8x + 5.\n\\]\n\n---\n\n**Step 3: Check if it's the only possible quadratic**\n\nYes — any quadratic with integer coefficients having \\(4 - \\sqrt{11}\\) as a root must have its conjugate as the other root. That determines the polynomial up to a constant factor \\(k\\).\n\nSo \\(p(x) = k(x^2 - 8x + 5)\\) with \\(k\\) a nonzero integer.\n\nHowever, \\(\\frac{p(3)}{p(4)}\\) will be independent of \\(k\\), because the \\(k\\) will cancel:\n\n\\[\n\\frac{k(3^2 - 8\\cdot3 + 5)}{k(4^2 - 8\\cdot4 + 5)}.\n\\]\n\n---\n\n**Step 4: Compute p(3) and p(4) without k**\n\nFor \\(x=3\\):  \n\\(3^2 - 8\\cdot 3 + 5 = 9 - 24 + 5 = -10\\).\n\nFor \\(x=4\\):  \n\\(4^2 - 8\\cdot4 + 5 = 16 - 32 + 5 = -11\\).\n\n---\n\n**Step 5: Compute the ratio**\n\n\\[\n\\frac{-10}{-11} = \\frac{10}{11}.\n\\]\n\n---\n\n**Step 6: Final answer**\n\n\\[\n\\boxed{\\frac{10}{11}}\n\\]",
+    "stance_label": "\\frac{10}{11}"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "Alright, let's work through the problem step-by-step.\n\n---\n\nWe’re told:\n\n- \\( p(x) \\) is a quadratic polynomial **with integer coefficients**.\n- \\(4 - \\sqrt{11} \\) is a root.\n\n---\n\n### Step 1: Determine the other root\n\nSince \\( p(x) \\) has integer coefficients, any irrational root of a quadratic must come with its conjugate as the other root.\n\nThe conjugate of \\(4 - \\sqrt{11}\\) is \\(4 + \\sqrt{11}\\).\n\nSo the roots are:\n\\[\n4 - \\sqrt{11}, \\quad 4 + \\sqrt{11}.\n\\]\n\n---\n\n### Step 2: Construct the polynomial\n\nIf the roots are \\(r_1\\) and \\(r_2\\), we can write\n\\[\np(x) = a(x - r_1)(x - r_2)\n\\]\nwith \\(a\\) an integer (nonzero). \n\nSum of roots:\n\\[\n(4 - \\sqrt{11}) + (4 + \\sqrt{11}) = 8.\n\\]\n\nProduct of roots:\n\\[\n(4 - \\sqrt{11})(4 + \\sqrt{11}) = 16 - 11 = 5.\n\\]\n\nSo:\n\\[\np(x) = a(x^2 - 8x + 5).\n\\]\n\nTo have integer coefficients, \\(a\\) must be an integer. Usually in such problems \\(a\\) is irrelevant when we take ratios \\(\\frac{p(3)}{p(4)}\\), since \\(a\\) cancels out. Let’s check that.\n\n---\n\n### Step 3: Compute \\(p(3)\\) and \\(p(4)\\)\n\nLet’s set \\(a = 1\\) for convenience (the ratio will hold for any \\(a \\neq 0\\)).  \n\nThen:\n\\[\np(3) = 3^2 - 8(3) + 5 = 9 - 24 + 5 = -10.\n\\]\n\\[\np(4) = 4^2 - 8(4) + 5 = 16 - 32 + 5 = -11.\n\\]\n\n---\n\n### Step 4: Ratio\n\n\\[\n\\frac{p(3)}{p(4)} = \\frac{-10}{-11} = \\frac{10}{11}.\n\\]\n\n---\n\n### Step 5: Check if \\(a\\) matters\n\nIf \\(p(x) = a(x^2 - 8x + 5)\\), then:\n\\[\np(3) = -10a, \\quad p(4) = -11a.\n\\]\nThe ratio is \\(\\frac{-10a}{-11a} = \\frac{10}{11}\\). So yes, it is independent of \\(a\\).\n\n---\n\n\\[\n\\boxed{\\frac{10}{11}}\n\\]",
+    "stance_label": "\\frac{10}{11}"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "math500:calib:247",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：\\(\\frac{10}{11}\\)\n\n理由：因整数系数二次多项式有根 \\(4-\\sqrt{11}\\)，其共轭 \\(4+\\sqrt{11}\\) 也是根，故 \\(p(x)=k[(x-4)^2-11]\\)。于是 \\(p(3)=k(1-11)=-10k\\)，\\(p(4)=k(0-11)=-11k\\)，比值为 \\(\\frac{10}{11}\\)。",
+    "stance_label": "\\(\\frac{10}{11}\\)"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：\\(\\frac{10}{11}\\)\n\n理由：由整数系数及根 \\(4-\\sqrt{11}\\)，另一根为 \\(4+\\sqrt{11}\\)，故 \\(p(x)=k[(x-4)^2-11]\\)。于是 \\(p(3)=k(1-11)=-10k\\)，\\(p(4)=k(0-11)=-11k\\)，比值为 \\(\\frac{10}{11}\\)。",
+    "stance_label": "\\(\\frac{10}{11}\\)"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：\\(\\frac{10}{11}\\)\n\n理由：整数系数二次多项式若有根 \\(4-\\sqrt{11}\\)，则另一根为 \\(4+\\sqrt{11}\\)，故 \\(p(x)=a[(x-4)^2-11]\\)。于是 \\(p(3)=a(1-11)=-10a\\)，\\(p(4)=-11a\\)，比值为 \\(\\frac{10}{11}\\)。",
+    "stance_label": "\\(\\frac{10}{11}\\)"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：\\(\\frac{10}{11}\\)\n\n理由：整数系数二次多项式的另一根为其共轭 \\(4+\\sqrt{11}\\)，故 \\(p(x)=k\\bigl((x-4)^2-11\\bigr)=k(x^2-8x+5)\\)。于是 \\(p(3)=k(9-24+5)=-10k\\)，\\(p(4)=k(16-32+5)=-11k\\)，比值为 \\(\\frac{10}{11}\\)。",
+    "stance_label": "\\(\\frac{10}{11}\\)"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

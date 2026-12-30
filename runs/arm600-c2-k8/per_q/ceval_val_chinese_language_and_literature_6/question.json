@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:chinese_language_and_literature:6",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "《论语·述而》：“若圣与仁，则吾岂敢?抑为之不厌，诲人不倦，则可谓云尔已矣。”句中“抑”的用法是____。",
+ "choices": [
+  "表示假设",
+  "表示转折",
+  "表示原因",
+  "表示目的"
+ ],
+ "gold": "B",
+ "surface_domain": "chinese_language_and_literature",
+ "rendered_prompt": "《论语·述而》：“若圣与仁，则吾岂敢?抑为之不厌，诲人不倦，则可谓云尔已矣。”句中“抑”的用法是____。\n\n选项：\nA. 表示假设\nB. 表示转折\nC. 表示原因\nD. 表示目的\n\n只回答选项字母，不要输出选项内容。"
+}

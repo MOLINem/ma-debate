@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:middle_school_history:7",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：D\n理由：题干将法国大革命的政治风暴与英国同时期“平静而有力”的变革对比，指的是18世纪后期起英国以技术革新和工厂制度为核心的工业革命，而非17世纪的光荣革命或资产阶级革命。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 244.0
+ },
+ {
+  "qid": "ceval:val:middle_school_history:7",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：D\n\n理由：题干将法国大革命的风暴与英国的“平静而有力的变革”对比，指的是18世纪后半期英国进行的工业革命，它以技术和生产方式的深刻变化推动社会进步。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 226.0
+ },
+ {
+  "qid": "ceval:val:middle_school_history:7",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：D  \n理由：题干说法国正经历革命风暴（法国大革命），而英国同时进行“平静但有力量”的变革，指的是18世纪后期开始的工业革命，它深刻改变英国经济与社会，却非暴力政治革命。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 242.0
+ },
+ {
+  "qid": "ceval:val:middle_school_history:7",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：D\n理由：题干说“风暴横扫整个法国”指法国大革命；同期英国“比较平静但缺乏力量”的变革是工业革命，它没有革命式的暴力冲突，却深刻改变英国社会。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 234.0
+ },
+ {
+  "qid": "ceval:val:middle_school_history:7",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:middle_school_history:7",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:middle_school_history:7",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:middle_school_history:7",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

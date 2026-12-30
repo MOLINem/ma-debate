@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "theoremqa:test:194",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：$33,389.31\n\n理由：按年复利公式 \\(A=30000(1+0.018)^6\\)。计算得 \\(1.018^6\\approx1.112977\\)，乘以 30000 得约 33389.31 美元。",
+  "extracted": "$33,389.31",
+  "extract": "answer_line",
+  "wtok": 243.0
+ },
+ {
+  "qid": "theoremqa:test:194",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：$33,390.18\n\n理由：用复利公式 A = 30000×(1+0.018)^6。1.018^6 ≈ 1.113006，乘以 30000 得约 33,390.18 美元。",
+  "extracted": "$33,390.18",
+  "extract": "answer_line",
+  "wtok": 245.0
+ },
+ {
+  "qid": "theoremqa:test:194",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：$33,389.35\n\n理由：用复利公式 A = P(1+r)^t，P=30000，r=0.018，t=6。30000×(1.018)^6 ≈ 30000×1.112978 ≈ 33389.35。",
+  "extracted": "$33,389.35",
+  "extract": "answer_line",
+  "wtok": 257.0
+ },
+ {
+  "qid": "theoremqa:test:194",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：$33,389.31\n\n理由：按复利公式 A = 30000×(1+0.018)^6 计算，(1.018)^6 ≈ 1.112977，乘以 30000 得约 33,389.31 美元。",
+  "extracted": "$33,389.31",
+  "extract": "answer_line",
+  "wtok": 249.0
+ },
+ {
+  "qid": "theoremqa:test:194",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "# Compound Interest Calculation\n\n**Formula:** A = P(1 + r)^t\n\nWhere:\n- P = $30,000 (principal)\n- r = 0.018 (1.8% as a decimal)\n- t = 6 years\n\n**Step 1:** A = 30,000(1 + 0.018)^6\n\n**Step 2:** A = 30,000(1.018)^6\n\n**Step 3:** (1.018)^6 ≈ 1.11296\n\n**Step 4:** A = 30,000 × 1.11296 ≈ **$33,388.80**\n\nAfter 6 years, the account will have approximately **$33,388.80**.",
+  "extracted": null,
+  "extract": "no_answer_line",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:194",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "Alright, let's work through this step by step.  \n\nWe have:\n\n- Principal (\\(P\\)) = $30,000  \n- Annual interest rate (\\(r\\)) = 1.8% = 0.018 (as a decimal)  \n- Time (\\(t\\)) = 6 years  \n- Compounded annually, so \\(n = 1\\)  \n\nThe compound interest formula is:\n\n\\[\nA = P \\left(1 + \\frac{r}{n}\\right)^{nt}\n\\]\n\nSince it’s compounded annually:\n\n\\[\nA = 30000 \\left(1 + 0.018\\right)^6\n\\]\n\nFirst, calculate \\(1 + 0.018 = 1.018\\).\n\nNow raise to the 6th power:\n\n\\[\n1.018^6 \\approx 1.112977\n\\]\n\nNow multiply by the principal:\n\n\\[\nA \\approx 30000 \\times 1.112977 \\approx 33389.31\n\\]\n\nSo the amount after 6 years will be approximately:\n\n\\[\n\\boxed{33389.31}\n\\]",
+  "extracted": "33389.31",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:194",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "Alright, let's go step-by-step.\n\nWe are given:\n\n- Principal (\\( P \\)) = $30,000  \n- Annual interest rate (\\( r \\)) = 1.8% = 0.018 (as a decimal)  \n- Time (\\( t \\)) = 6 years  \n- Compounded annually, so \\( n = 1 \\).\n\nThe compound interest formula is:\n\n\\[\nA = P \\left(1 + \\frac{r}{n}\\right)^{nt}\n\\]\n\nSince it’s compounded annually, \\( n = 1 \\), so:\n\n\\[\nA = 30000 \\left(1 + 0.018\\right)^6\n\\]\n\nFirst, compute \\( 1 + 0.018 = 1.018 \\).\n\nNow raise to the 6th power:\n\n\\[\n1.018^6\n\\]\n\nLet's calculate step-by-step:\n\n- \\( 1.018^2 = 1.036324 \\)  \n- \\( 1.018^3 \\approx 1.054977 \\)  \n- \\( 1.018^6 = (1.018^3)^2 \\approx (1.054977)^2 \\approx 1.113006 \\)\n\nSo:\n\n\\[\nA \\approx 30000 \\times 1.113006 \\approx 33390.18\n\\]\n\nTherefore, the amount after 6 years will be approximately:\n\n\\[\n\\boxed{33390.18}\n\\]",
+  "extracted": "33390.18",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:194",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "Alright, let's go step-by-step.\n\nWe have:\n\n- Principal (\\( P \\)): $30,000  \n- Annual interest rate (\\( r \\)): 1.8% = 0.018 (in decimal)  \n- Time (\\( t \\)): 6 years  \n- Compounding: annually, so \\( n = 1 \\) per year.\n\nThe compound interest formula is:\n\n\\[\nA = P \\left(1 + \\frac{r}{n}\\right)^{nt}\n\\]\n\nSince \\( n = 1 \\) (compounded annually):\n\n\\[\nA = 30000 \\times (1 + 0.018)^6\n\\]\n\nFirst, calculate \\( 1 + 0.018 = 1.018 \\).\n\nNow raise to the 6th power:\n\n\\[\n1.018^6\n\\]\n\nLet’s calculate step by step:\n\n- \\( 1.018^2 \\approx 1.036324 \\)  \n- \\( 1.018^3 \\approx 1.054977832 \\)  \n- \\( 1.018^4 \\approx 1.073967392 \\)  \n- \\( 1.018^5 \\approx 1.093298805 \\)  \n- \\( 1.018^6 \\approx 1.112978184 \\)\n\nNow multiply:\n\n\\[\nA \\approx 30000 \\times 1.112978184 = 33389.34552\n\\]\n\nSo the amount after 6 years is approximately **$33,389.35**.\n\n\\[\n\\boxed{33389.35}\n\\]",
+  "extracted": "33389.35",
+  "extract": "boxed",
+  "wtok": 0.0
+ }
+]

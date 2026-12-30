@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:168",
+ "source": "theoremqa",
+ "answer_type": "numeric",
+ "question": "Consider a 26-key typewriter. Suppose that pushing a key results in printing that letter or the next (with equal probability). Thus A results in A or B, ..., Z results in Z or A. What is the capacity of this channel in bits?",
+ "choices": null,
+ "gold": "3.7",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "Consider a 26-key typewriter. Suppose that pushing a key results in printing that letter or the next (with equal probability). Thus A results in A or B, ..., Z results in Z or A. What is the capacity of this channel in bits?"
+}

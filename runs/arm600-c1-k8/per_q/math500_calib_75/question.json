@@ -1,0 +1,10 @@
+{
+ "qid": "math500:calib:75",
+ "source": "math500",
+ "answer_type": "symbolic",
+ "question": "Two fair, 6-sided dice are thrown.  What is the probability that the product of the two numbers is a multiple of 5?  Express your answer as a common fraction.",
+ "choices": null,
+ "gold": "\\frac{11}{36}",
+ "surface_domain": "counting_&_probability",
+ "rendered_prompt": "Two fair, 6-sided dice are thrown.  What is the probability that the product of the two numbers is a multiple of 5?  Express your answer as a common fraction."
+}

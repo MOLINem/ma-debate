@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:738",
+ "source": "theoremqa",
+ "answer_type": "numeric",
+ "question": "H(z) = $\\int_0^1 e^{-z^2 t^2} dt$, what is H'(1)?",
+ "choices": null,
+ "gold": "-0.3789",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "H(z) = $\\int_0^1 e^{-z^2 t^2} dt$, what is H'(1)?"
+}

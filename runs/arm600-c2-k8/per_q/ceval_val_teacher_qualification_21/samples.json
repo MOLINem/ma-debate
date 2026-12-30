@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:teacher_qualification:21",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：B\n中小学教科书是学生学习的直接范本，其内容、表述和编排具有示范作用，这是区别于其他书籍的基本特点；准确性、新颖性、基础性虽也重要，但非其根本特征。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 209.0
+ },
+ {
+  "qid": "ceval:val:teacher_qualification:21",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：B\n中小学教科书是学生学习的范本，其内容、表述、例题等都具有示范作用，供学生模仿和遵循，这是其区别于其他书籍的基本特点。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 189.0
+ },
+ {
+  "qid": "ceval:val:teacher_qualification:21",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：D\n教科书是学生学习的基础材料，内容须体现基础性，这是其区别于其他书籍的基本特点；准确性、示范性、新颖性虽也重要，但非最基本特点。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 195.0
+ },
+ {
+  "qid": "ceval:val:teacher_qualification:21",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：D\n\n中小学教科书是学生系统学习的基础材料，内容须涵盖该阶段最核心、最基本的知识与技能，体现基础性；准确性、示范性虽也重要，但并非其区别于其他书籍的最基本特点。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 211.0
+ },
+ {
+  "qid": "ceval:val:teacher_qualification:21",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:teacher_qualification:21",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:teacher_qualification:21",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:teacher_qualification:21",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

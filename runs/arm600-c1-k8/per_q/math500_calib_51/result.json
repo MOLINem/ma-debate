@@ -1,0 +1,23 @@
+{
+ "qid": "math500:calib:51",
+ "arm": "c1",
+ "answer_type": "symbolic",
+ "final_answer": "x^5 - x^4 + x^3 - x^2 + x - 1",
+ "correct": true,
+ "reason": "symbolic|normalized_equal",
+ "tie": false,
+ "tie_type": null,
+ "calls_n": 8,
+ "wtok": 8604.0,
+ "budget_k": 8,
+ "B": 3520.0,
+ "rel_gap": 1.4443181818181818,
+ "equal_cost_quality": "out_of_tolerance",
+ "first_round_agreement": true,
+ "rounds_n": 1,
+ "over_budget": true,
+ "ref_wtok": 3520.0,
+ "n_samples": 8,
+ "cost_usd_total": 0.0012045600000000001,
+ "ts": "2026-12-28T08:37:40Z"
+}

@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:11181",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：D\n\n托尔斯泰出身贵族，皈依前长期身处贵族社会的社交、地位与期望之中，这与他后来对简朴、信仰和农民生活的追求形成对照。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 256.0
+ },
+ {
+  "qid": "mmlupro:control:11181",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：D\n\n托尔斯泰皈依前身处贵族社会的种种压力与矛盾之中，这促使他后来转向精神与道德反思。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 236.0
+ },
+ {
+  "qid": "mmlupro:control:11181",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：D\n\n托尔斯泰皈依前身为贵族，长期浸淫于上流社会的社交、宴乐与名利场，受的是贵族圈子的压力与虚荣，而非单纯财富或贫困。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 264.0
+ },
+ {
+  "qid": "mmlupro:control:11181",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：D\n托尔斯泰出身贵族，皈依前长期身处贵族社会的期望与压力之中；D 最贴合“surrounded by”所指的社会环境。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 248.0
+ },
+ {
+  "qid": "mmlupro:control:11181",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:11181",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "F",
+  "extracted": "F",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:11181",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:11181",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

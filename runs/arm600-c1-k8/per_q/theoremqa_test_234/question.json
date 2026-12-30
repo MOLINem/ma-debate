@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:234",
+ "source": "theoremqa",
+ "answer_type": "numeric",
+ "question": "Let I=[0,1]\\times[0,1]. Suppose $E={(x, y) \\in I: sin(x)<\\frac{1}{2}, cos(x+y) is irrational}$, what is the Lebesgue measure of E?",
+ "choices": null,
+ "gold": "0.5235987667",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "Let I=[0,1]\\times[0,1]. Suppose $E={(x, y) \\in I: sin(x)<\\frac{1}{2}, cos(x+y) is irrational}$, what is the Lebesgue measure of E?"
+}

@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "theoremqa:test:204",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "For a simple triangle-free planar graph with \\(n\\) vertices, the maximum number of edges is:\n\n\\[\n2n - 4\n\\]\n\nThis comes from the fact that in a triangle-free planar graph, every face has length at least \\(4\\). By Euler’s formula \\(n - m + f = 2\\) and \\(2m \\ge 4f\\), we get:\n\n\\[\nm \\le 2n - 4\n\\]\n\nFor \\(n = 30\\):\n\n\\[\nm \\le 2(30) - 4 = 56\n\\]\n\nThis bound is achievable (for example, by a bipartite planar graph such as a quadrangulation), so the maximum number of edges is:\n\n\\[\n\\boxed{56}\n\\]",
+    "stance_label": "56"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "Alright, let's go step-by-step.\n\n---\n\nWe have:\n\n- **Simple** graph: no loops, no multiple edges\n- **Triangle-free**: no cycles of length 3\n- **Planar**: can be drawn without crossings\n- **n = 30** vertices\n\nWe want the **maximum number of edges**.\n\n---\n\n### Step 1 – General planarity bound\nFor a simple planar graph with \\(n \\ge 3\\) vertices,  \n**Euler’s formula** gives \\( m \\le 3n - 6 \\).\n\nSo for \\(n=30\\), the absolute upper bound for *any* simple planar graph is:\n\n\\[\nm \\le 3(30) - 6 = 84\n\\]\n\nBut we have a *triangle-free* condition that will tighten this.\n\n---\n\n### Step 2 – Bounds for triangle-free planar graphs\nFor triangle-free planar graphs, each face (including the outer face) must have length at least 4, because a face of length 3 would be a triangle.\n\nFrom Euler’s formula:\n\\[\nn - m + f = 2\n\\]\nwhere \\(f\\) is the number of faces.\n\nIf each face has length \\(\\ge 4\\), then \\( 2m \\ge 4f \\) (each edge borders two faces, count edge-face incidences).  \nSo \\( f \\le m/2 \\).\n\nSubstitute into Euler:\n\\[\nn - m + f = 2\n\\]\n\\[\nn - m + \\frac{m}{2} \\ge 2\n\\]\nActually, since \\(f \\le m/2\\), we get \\(n - m + m/2 \\ge 2\\) → \\(n - m/2 \\ge 2\\). Wait, careful — let's do the standard derivation:\n\nFrom \\(4f \\le 2m\\), we get \\(f \\le m/2\\).\n\nEuler: \\(n - m + f = 2\\)  \nSo \\(n - m + m/2 \\ge 2\\)? Actually, that's not right — we substitute \\(f \\le m/2\\) into \\(n - m + f = 2\\) gives \\(n - m + m/2 \\ge 2\\)? This would be \\(n - m/2 \\ge 2\\) → \\(m \\le 2n - 4\\).\n\nLet’s check: For triangle-free planar graphs, indeed the bound is \\(m \\le 2n - 4\\).\n\n---\n\n### Step 3 – Apply to our case\n\\(n = 30\\):\n\n\\[\nm \\le 2(30) - 4 = 60 - 4 = 56\n\\]\n\nSo the maximum possible edges is at most 56.\n\n---\n\n### Step 4 – Is 56 attainable?\nWe need to check if there exists a triangle-free planar graph on 30 vertices with 56 edges.\n\nThe bound \\(m = 2n - 4\\) is tight for **quadrangulations** (all faces are quadrilaterals). For \\(n=30\\), \\(m=56\\) would require that *every* face is a quadrilateral (including the outer face), which is possible for certain planar graphs — e.g., the cube graph is an example for \\(n=8, m=12\\) (check: \\(2n-4=12\\)).\n\nFor larger \\(n\\), we can build quadrangulations (bipartite planar graphs where all faces are 4-cycles) for any \\(n \\ge 4\\)? Actually, bipartite planar graphs have all cycles even. Quadrangulations are bipartite and planar; there exist such graphs for many \\(n\\). However, the exact existence for \\(n=30\\) with exactly \\(m=56\\):\n\nWe can construct: take a quadrangulation on fewer vertices and add vertices of degree 2 in faces? Wait — adding a vertex of degree 2 inside a quadrilateral face by connecting to two opposite vertices might create a triangle? Let’s check: If we have a quadrilateral face ABCD, and we add a new vertex X inside connected to A and C, then we create triangles? A-X-C plus edge AC? But AC is not an edge in the quadrangulation (diagonal not present). We get two new faces: A-B-C-X? That's not necessarily a triangle. Actually, connecting X to A and C: path A-X-C plus edges AB, BC gives face A-B-C-X-A of length 4, and face A-X-C-D-A of length 4. So still quadrangulation. Good, so we can increase n by 1, m by 2, keeping \\(m=2n-4\\).\n\nStarting from cube graph n=8,m=12, we can repeatedly add a vertex of degree 2 in a quadrilateral face connecting to two opposite vertices. Each step: n → n+1, m → m+2. To go from n",
+    "stance_label": null
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "For a simple triangle-free planar graph, the maximum number of edges is given by **Mantel’s theorem for planar graphs** (or more precisely, the bound for triangle-free planar graphs):\n\n\\[\ne \\leq 2n - 4\n\\]\n\nThis comes from the fact that in a triangle-free planar graph, every face must have length at least 4 (since a face of length 3 would be a triangle). Using Euler’s formula \\(n - e + f = 2\\) and \\(2e \\geq 4f\\), we derive:\n\n\\[\ne \\leq 2n - 4\n\\]\n\nFor \\(n = 30\\):\n\n\\[\ne \\leq 2(30) - 4 = 60 - 4 = 56\n\\]\n\nThis bound is achievable — for example, by a **bipartite planar graph** such as a quadrangulation of the sphere with 30 vertices (like a grid graph embedded appropriately). So the maximum is:\n\n\\[\n\\boxed{56}\n\\]",
+    "stance_label": "56"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "Alright, let's go step-by-step.\n\n---\n\nWe have:\n\n- **Simple** graph (no loops, no multiple edges)\n- **Triangle-free** (no cycles of length 3)\n- **Planar** (can be drawn on a plane without edges crossing)\n- **n = 30** vertices\n\nWe want the **maximum possible number of edges** under these conditions.\n\n---\n\n### Step 1: Recall general planar graph bound\nFor a simple planar graph on \\(n \\geq 3\\) vertices:\n\n\\[\ne \\leq 3n - 6\n\\]\n\nBut this is for general planar graphs (triangles allowed).\n\n---\n\n### Step 2: Triangle-free planar graphs have a tighter bound\nIf the graph is triangle-free, every face must have length at least 4.  \nFor a planar graph where every face has length at least \\(k\\):\n\n\\[\ne \\leq \\frac{k}{k-2}(n - 2)\n\\]\n\nHere \\(k = 4\\), so:\n\n\\[\ne \\leq \\frac{4}{4-2}(n - 2) = 2(n - 2)\n\\]\n\nSo:\n\n\\[\ne \\leq 2n - 4\n\\]\n\nFor \\(n=30\\):\n\n\\[\ne \\leq 2(30) - 4 = 60 - 4 = 56\n\\]\n\n---\n\n### Step 3: Check attainability\nThe bound \\(2n - 4\\) is sharp for triangle-free planar graphs — for example, quadrangulations (every face a 4-cycle).  \nA simple example: the complete bipartite graph \\(K_{2, n-2}\\) is planar and triangle-free, and has \\(2(n-2)\\) edges. But for \\(n=30\\), \\(K_{2,28}\\) has \\(56\\) edges and is planar and triangle-free.\n\nWait — is \\(K_{2,28}\\) planar? Yes: \\(K_{2,m}\\) is planar for all \\(m\\). So it's possible.\n\n---\n\n### Step 4: Verify \\(K_{2,28}\\) fits conditions\n- Simple: yes\n- Triangle-free: bipartite graphs have no odd cycles, so no triangles\n- Planar: yes, \\(K_{2,m}\\) can be drawn as two vertices connected to all others around them\n- Edges: \\(2 \\times 28 = 56\\)\n\nMatches our bound exactly.\n\n---\n\n**Final answer:**\n\\[\n\\boxed{56}\n\\]",
+    "stance_label": "56"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "theoremqa:test:204",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：56\n\n理由：三角形自由平面图满足边数上界 \\(m \\le 2n-4\\)（因每个面至少长4）。取 \\(n=30\\)，得 \\(m \\le 2\\times30-4=56\\)。该上界可由三角自由平面图达到，故最大边数为56。",
+    "stance_label": "56"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：56\n\n理由：简单平面图边数至多 \\(3n-6=84\\)；无三角形时，每个面至少4条边，故 \\(2m\\ge 4f\\)，结合欧拉公式 \\(n-m+f=2\\) 得 \\(m\\le 2n-4=56\\)。该界可由四边形的平面三角剖分（四角化）达到。",
+    "stance_label": "56"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：56。\n\n理由：简单无三角形平面图满足边数 \\(m\\le 2n-4\\)（对 \\(n\\ge 3\\)）。取 \\(n=30\\)，得 \\(m\\le 60-4=56\\)；该上界可由三角剖分的对偶——四边形面平面图达到，故最大值为 56。",
+    "stance_label": "56。"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：56\n\n理由：简单无三角形平面图满足欧拉公式推论 \\(m \\le 2n-4\\)。取 \\(n=30\\)，得 \\(m \\le 2\\times30-4=56\\)。该界可由四边形面构造达到，因此最大边数为 56。",
+    "stance_label": "56"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

@@ -1,0 +1,21 @@
+{
+ "qid": "mmlupro:control:7460",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "Suppose the government has decided to combat inflation by raising taxes on disposable income. What specific type of inflation would this be used against?",
+ "choices": [
+  "built-in inflation",
+  "asset inflation",
+  "monetary inflation",
+  "wage inflation",
+  "cost-push inflation",
+  "stagflation",
+  "demand-pull inflation",
+  "hyperinflation",
+  "imported inflation",
+  "deflation"
+ ],
+ "gold": "G",
+ "surface_domain": "economics",
+ "rendered_prompt": "Suppose the government has decided to combat inflation by raising taxes on disposable income. What specific type of inflation would this be used against?\n\n选项：\nA. built-in inflation\nB. asset inflation\nC. monetary inflation\nD. wage inflation\nE. cost-push inflation\nF. stagflation\nG. demand-pull inflation\nH. hyperinflation\nI. imported inflation\nJ. deflation\n\n只回答选项字母，不要输出选项内容。"
+}

@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:teacher_qualification:0",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "编写中小学教科书的直接依据是____。",
+ "choices": [
+  "《中华人民共和国教育法》",
+  "课程计划",
+  "课程标准",
+  "课程表"
+ ],
+ "gold": "C",
+ "surface_domain": "teacher_qualification",
+ "rendered_prompt": "编写中小学教科书的直接依据是____。\n\n选项：\nA. 《中华人民共和国教育法》\nB. 课程计划\nC. 课程标准\nD. 课程表\n\n只回答选项字母，不要输出选项内容。"
+}

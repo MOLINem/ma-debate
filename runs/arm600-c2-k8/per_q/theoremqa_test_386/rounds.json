@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "theoremqa:test:386",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "We can use Euler’s formula for a convex polyhedron:\n\n\\[\nV - E + F = 2\n\\]\n\nwhere:\n- \\(V = 15\\) (vertices)\n- \\(E = 39\\) (edges)\n- \\(F\\) = number of faces (unknown)\n\nSubstitute the values:\n\n\\[\n15 - 39 + F = 2\n\\]\n\\[\n-24 + F = 2\n\\]\n\\[\nF = 26\n\\]\n\nSo the object has **26 faces**.\n\n\\[\n\\boxed{26}\n\\]",
+    "stance_label": "26"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "I’ll work through it step-by-step.\n\nWe’re told it’s a convex 3D object — that means it’s a convex polyhedron, so we can use Euler’s formula for polyhedra:\n\n\\[\nV - E + F = 2\n\\]\n\nWhere:\n- \\( V \\) = number of vertices\n- \\( E \\) = number of edges\n- \\( F \\) = number of faces\n\nWe are given:\n\\[\nV = 15, \\quad E = 39\n\\]\n\nPlug into Euler’s formula:\n\n\\[\n15 - 39 + F = 2\n\\]\n\\[\n-24 + F = 2\n\\]\n\\[\nF = 26\n\\]\n\nSo the polyhedron has:\n\n\\[\n\\boxed{26}\n\\]",
+    "stance_label": "26"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "We can use **Euler’s formula** for convex polyhedra:\n\n\\[\nV - E + F = 2\n\\]\n\nGiven:\n\n- \\( V = 15 \\)\n- \\( E = 39 \\)\n- \\( F = ? \\)\n\nSubstitute into Euler’s formula:\n\n\\[\n15 - 39 + F = 2\n\\]\n\n\\[\n-24 + F = 2\n\\]\n\n\\[\nF = 26\n\\]\n\nSo the object has:\n\n\\[\n\\boxed{26}\n\\]",
+    "stance_label": "26"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "We can use **Euler's formula** for a convex polyhedron:\n\n\\[\nV - E + F = 2\n\\]\n\nGiven:\n\n- \\( V = 15 \\)\n- \\( E = 39 \\)\n\nSubstitute into the formula:\n\n\\[\n15 - 39 + F = 2\n\\]\n\n\\[\n-24 + F = 2\n\\]\n\n\\[\nF = 26\n\\]\n\nSo the object has **26 faces**.\n\n\\[\n\\boxed{26}\n\\]",
+    "stance_label": "26"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "theoremqa:test:386",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：26  \n理由：凸多面体满足欧拉公式 \\(V-E+F=2\\)。代入 \\(V=15,\\ E=39\\)，得 \\(F=2-15+39=26\\)。",
+    "stance_label": "26"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：26  \n理由：对凸多面体，欧拉公式为 \\(V-E+F=2\\)。代入 \\(V=15,\\ E=39\\)，得 \\(F=2-V+E=2-15+39=26\\)。",
+    "stance_label": "26"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：26\n\n理由：由欧拉公式 \\(V-E+F=2\\)，代入 \\(V=15\\)、\\(E=39\\)，得 \\(F=2-15+39=26\\)。",
+    "stance_label": "26"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：26  \n理由：凸多面体满足欧拉公式 \\(V-E+F=2\\)。代入 \\(V=15,E=39\\)，得 \\(F=2-15+39=26\\)。",
+    "stance_label": "26"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

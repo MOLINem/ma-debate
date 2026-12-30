@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "math500:holdout:467",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：15\n\n阴影三角形底为 10 cm，高为 3 cm，面积 = ½ × 10 × 3 = 15 cm²。",
+  "extracted": "15",
+  "extract": "answer_line",
+  "wtok": 321.0
+ },
+ {
+  "qid": "math500:holdout:467",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：15\n\n理由：矩形面积 \\(10\\times3=30\\)，阴影三角形底为10 cm、高为3 cm，面积 \\(=\\frac12\\times10\\times3=15\\) 平方厘米。",
+  "extracted": "15",
+  "extract": "answer_line",
+  "wtok": 341.0
+ },
+ {
+  "qid": "math500:holdout:467",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：15\n\n理由：矩形宽 10 cm、高 3 cm，面积 30 cm²。阴影三角形以底边 10 cm 为底，顶点在矩形上边，高为 3 cm，故面积为 ½×10×3＝15 cm²。",
+  "extracted": "15",
+  "extract": "answer_line",
+  "wtok": 373.0
+ },
+ {
+  "qid": "math500:holdout:467",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：15\n\n理由：矩形底为 10 cm、高为 3 cm，面积 30 cm²。阴影三角形底边为 10 cm，顶点在矩形上边，高为 3 cm，所以面积为 ½×10×3＝15 cm²。",
+  "extracted": "15",
+  "extract": "answer_line",
+  "wtok": 371.0
+ },
+ {
+  "qid": "math500:holdout:467",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "Let's go step-by-step.\n\n---\n\nWe have a rectangle with:\n\n- Width = \\(10\\) cm (top and bottom sides labeled 10 cm)\n- Height = \\(3\\) cm (left and right sides labeled 3 cm)\n\nThe shaded triangle is formed by connecting:\n\n- Bottom-left corner \\((0,0)\\)\n- A point on the top side at \\((2,3)\\)\n- Bottom-right corner \\((10,0)\\)\n\nSo the triangle’s vertices are:\n\n\\[\n(0,0),\\ (2,3),\\ (10,0)\n\\]\n\n---\n\n### Step 1 – Area formula\nWe can use the shoelace formula or recognize the base and height.\n\nThe base along the bottom is from \\((0,0)\\) to \\((10,0)\\), which is length \\(10\\).\n\nThe height of the triangle is the vertical distance from the top point \\((2,3)\\) to the bottom base line \\(y=0\\), which is \\(3\\) cm.\n\n---\n\n### Step 2 – Area calculation\nArea = \\( \\frac12 \\times \\text{base} \\times \\text{height} \\)\n\n\\[\n\\text{Area} = \\frac12 \\times 10 \\times 3 = 15\n\\]\n\nSo the area is \\(15\\ \\text{cm}^2\\).\n\n---\n\n\\[\n\\boxed{15}\n\\]",
+  "extracted": "15",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:holdout:467",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "The diagram shows a rectangle that is 10 cm wide and 3 cm tall.  \nThe shaded triangle has its base along the bottom side of the rectangle, from (0,0) to (10,0), so the base length is **10 cm**.  \nIts third vertex is at (2,3), which is on the top side of the rectangle, so the height of the triangle (perpendicular to the base) is **3 cm**.\n\nThe area of a triangle is:\n\n\\[\n\\text{Area} = \\frac{1}{2} \\times \\text{base} \\times \\text{height}\n= \\frac{1}{2} \\times 10 \\times 3\n= 15\n\\]\n\nSo the area of the shaded triangle is:\n\n\\[\n\\boxed{15}\n\\]",
+  "extracted": "15",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:holdout:467",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "The diagram shows a rectangle that is \\(10 \\text{ cm}\\) wide and \\(3 \\text{ cm}\\) tall, with a triangle shaded inside.  \nThe base of the shaded triangle is the bottom side of the rectangle, which is \\(10 \\text{ cm}\\) long.  \nThe top vertex of the triangle is at the top edge of the rectangle, so the height of the triangle is the full height of the rectangle, \\(3 \\text{ cm}\\).\n\nThe area of a triangle is:\n\n\\[\n\\text{Area} = \\frac12 \\times \\text{base} \\times \\text{height}\n= \\frac12 \\times 10 \\times 3\n= 15\n\\]\n\nSo the area is:\n\n\\[\n\\boxed{15}\n\\]",
+  "extracted": "15",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:holdout:467",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "Let’s go step-by-step.\n\nWe have a rectangle:\n\n- Width along top and bottom is \\( 10 \\, \\text{cm} \\)\n- Height along sides is \\( 3 \\, \\text{cm} \\)\n\nThe shaded triangle is formed by connecting:\n\n- bottom-left corner \\((0,0)\\),\n- top edge point \\((2,3)\\) (which is 2 cm from left along the top),\n- bottom-right corner \\((10,0)\\).\n\nThe rectangle’s coordinates:\n\n- bottom: \\((0,0)\\) to \\((10,0)\\),\n- top: \\((0,3)\\) to \\((10,3)\\).\n\nThe top point \\((2,3)\\) is located 2 cm from the top-left.\n\n---\n\n### Step 1: Find the area of the whole rectangle\n\n\\[\n\\text{Area}_\\text{rectangle} = 10 \\times 3 = 30 \\text{ cm}^2\n\\]\n\n---\n\n### Step 2: Determine area of the shaded triangle\n\nThe shaded triangle’s vertices are \\((0,0)\\), \\((2,3)\\), and \\((10,0)\\).\n\nWe can use the **shoelace formula** for coordinates:\n\n\\[\n\\text{Area} = \\frac12 | x_1y_2 + x_2y_3 + x_3y_1 - (y_1x_2 + y_2x_3 + y_3x_1) |\n\\]\n\nLet:\n- \\(A = (0,0)\\)\n- \\(B = (2,3)\\)\n- \\(C = (10,0)\\)\n\nCompute:\n\n\\[\nx_1y_2 = 0 \\cdot 3 = 0\n\\]\n\\[\nx_2y_3 = 2 \\cdot 0 = 0\n\\]\n\\[\nx_3y_1 = 10 \\cdot 0 = 0\n\\]\nSum1 = \\(0\\).\n\n\\[\ny_1x_2 = 0 \\cdot 2 = 0\n\\]\n\\[\ny_2x_3 = 3 \\cdot 10 = 30\n\\]\n\\[\ny_3x_1 = 0 \\cdot 0 = 0\n\\]\nSum2 = \\(30\\).\n\nDifference = \\(|0 - 30| = 30\\). Half of it = \\(15\\).\n\nSo area = \\(15 \\text{ cm}^2\\).\n\n---\n\n### Step 3: Quick check with base × height\n\nTake base along bottom from \\((0,0)\\) to \\((10,0)\\): length 10. Height of the triangle from that base = vertical distance from \\((2,3)\\) to the bottom: 3 cm.\n\nArea = \\(\\frac12 \\times 10 \\times 3 = 15\\).\n\nMatches.\n\n---\n\n\\[\n\\boxed{15}\n\\]",
+  "extracted": "15",
+  "extract": "boxed",
+  "wtok": 0.0
+ }
+]

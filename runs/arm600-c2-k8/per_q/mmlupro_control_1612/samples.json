@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:1612",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：E\n\n理由：该承诺无对价，属赠与性质；所涉为未来收益权，交付书面承诺构成未来权利的赠与性转让，可撤销，故为无偿的未来权利转让。",
+  "extracted": "E",
+  "extract": "answer_line",
+  "wtok": 434.0
+ },
+ {
+  "qid": "mmlupro:control:1612",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：E\n\n理由：该书面表示系无偿将未来收款权利转让给朋友，属赠与性未来权利让与；因未交付权利凭证且为无偿，通常可撤销，故为gratuitous assignment of future rights。",
+  "extracted": "E",
+  "extract": "answer_line",
+  "wtok": 450.0
+ },
+ {
+  "qid": "mmlupro:control:1612",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：E\n\n该承诺是赠与性质，且涉及其未来将收取的款项（未来权利），属于无偿转让未来权利；缺乏对价，不能构成合同义务，且未来权利转让通常可撤销。",
+  "extracted": "E",
+  "extract": "answer_line",
+  "wtok": 438.0
+ },
+ {
+  "qid": "mmlupro:control:1612",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：B\n理由：赠与允诺无对价，且交付的只是写明未来收益份额的纸条，未满足赠与转让的交付要求，属无约束力的允诺（non-binding agreement），非可执行合同或有效转让。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 450.0
+ },
+ {
+  "qid": "mmlupro:control:1612",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "E",
+  "extracted": "E",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:1612",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "E",
+  "extracted": "E",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:1612",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "E",
+  "extracted": "E",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:1612",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "E",
+  "extracted": "E",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

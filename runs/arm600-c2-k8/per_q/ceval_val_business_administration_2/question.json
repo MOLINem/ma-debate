@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:business_administration:2",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "当所在行业处于寿命周期的成熟期时，大企业应采取的竞争战略是____。",
+ "choices": [
+  "集中化战略",
+  "成本集聚战略",
+  "稳定型战略",
+  "差异化战略"
+ ],
+ "gold": "D",
+ "surface_domain": "business_administration",
+ "rendered_prompt": "当所在行业处于寿命周期的成熟期时，大企业应采取的竞争战略是____。\n\n选项：\nA. 集中化战略\nB. 成本集聚战略\nC. 稳定型战略\nD. 差异化战略\n\n只回答选项字母，不要输出选项内容。"
+}

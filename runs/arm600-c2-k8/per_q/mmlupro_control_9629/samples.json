@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:9629",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：H\n\n理由：连接前后电路与外界没有电荷交换，电荷守恒；灯泡发光只是电荷在闭合回路中定向移动，净电荷总量不变。",
+  "extracted": "H",
+  "extract": "answer_line",
+  "wtok": 320.0
+ },
+ {
+  "qid": "mmlupro:control:9629",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：H\n\n理由：连接前后电路整体与外界无电荷交换，电流只是使电荷在电路元件间重新分布；电池和灯泡等组成的整个电路净电荷守恒，因此净电荷不变。",
+  "extracted": "H",
+  "extract": "answer_line",
+  "wtok": 338.0
+ },
+ {
+  "qid": "mmlupro:control:9629",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：H\n\n理由：电路连接后形成闭合回路，电荷守恒使电路元件总净电荷不变；电流只是把电荷重新分布，灯泡发光并不消耗或产生净电荷。",
+  "extracted": "H",
+  "extract": "answer_line",
+  "wtok": 330.0
+ },
+ {
+  "qid": "mmlupro:control:9629",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：H\n\n电路整体与外界绝缘，连接前后总电荷守恒；电池只驱动内部电荷重新分布，灯泡发光不改变电路元件的净电荷。",
+  "extracted": "H",
+  "extract": "answer_line",
+  "wtok": 320.0
+ },
+ {
+  "qid": "mmlupro:control:9629",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "H",
+  "extracted": "H",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:9629",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "H",
+  "extracted": "H",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:9629",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "H",
+  "extracted": "H",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:9629",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "H",
+  "extracted": "H",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

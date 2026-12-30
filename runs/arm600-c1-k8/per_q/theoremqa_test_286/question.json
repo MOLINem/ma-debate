@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:286",
+ "source": "theoremqa",
+ "answer_type": "numeric",
+ "question": "Assume a temperature of 300 K and find the wavelength of the photon necessary to cause an electron to jump from the valence to the conduction band in silicon in nm.",
+ "choices": null,
+ "gold": "1130.0",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "Assume a temperature of 300 K and find the wavelength of the photon necessary to cause an electron to jump from the valence to the conduction band in silicon in nm."
+}

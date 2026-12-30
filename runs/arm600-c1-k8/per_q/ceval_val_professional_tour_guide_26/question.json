@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:professional_tour_guide:26",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "被称为“土族梁祝”的叙事长诗是____。",
+ "choices": [
+  "《牛达的传说》",
+  "《汗庆格尔》",
+  "《祁家延西》",
+  "《拉仁布与吉门索》"
+ ],
+ "gold": "D",
+ "surface_domain": "professional_tour_guide",
+ "rendered_prompt": "被称为“土族梁祝”的叙事长诗是____。\n\n选项：\nA. 《牛达的传说》\nB. 《汗庆格尔》\nC. 《祁家延西》\nD. 《拉仁布与吉门索》\n\n只回答选项字母，不要输出选项内容。"
+}

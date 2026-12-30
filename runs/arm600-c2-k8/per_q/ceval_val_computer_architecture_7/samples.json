@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:computer_architecture:7",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：D\n指令系统是软件与硬件之间的接口，向上为软件提供指令支持，向下由硬件实现。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 169.0
+ },
+ {
+  "qid": "ceval:val:computer_architecture:7",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：D\n指令系统是软件与硬件之间的接口，硬件实现指令，软件调用指令。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 161.0
+ },
+ {
+  "qid": "ceval:val:computer_architecture:7",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：D\n指令系统是软件与硬件之间的界面，软件通过指令控制硬件执行操作。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 161.0
+ },
+ {
+  "qid": "ceval:val:computer_architecture:7",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：D\n指令系统是软件与硬件之间的界面，软件通过指令控制硬件执行操作。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 161.0
+ },
+ {
+  "qid": "ceval:val:computer_architecture:7",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:computer_architecture:7",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:computer_architecture:7",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:computer_architecture:7",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

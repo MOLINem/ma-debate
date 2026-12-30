@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "math500:calib:104",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "Alright, let's go step-by-step.\n\nWe are given two equations:\n\n1. \\( x^2 + y^2 + 6x - 24y + 72 = 0 \\) — this is a circle.\n2. \\( x^2 - y^2 + 6x + 16y - 46 = 0 \\) — this is a hyperbola.\n\nThey intersect at four points. We want the sum of the distances from these four points to the point \\( (-3, 2) \\).\n\n---\n\n## Step 1 – Rewrite the circle equation\n\nFor equation 1:\n\n\\[\nx^2 + 6x + y^2 - 24y + 72 = 0\n\\]\n\nComplete the square:\n\n- \\(x^2 + 6x = (x+3)^2 - 9\\)\n- \\(y^2 - 24y = (y-12)^2 - 144\\)\n\nSo:\n\n\\[\n(x+3)^2 - 9 + (y-12)^2 - 144 + 72 = 0\n\\]\n\\[\n(x+3)^2 + (y-12)^2 - 81 = 0\n\\]\n\\[\n(x+3)^2 + (y-12)^2 = 81\n\\]\n\nCircle: center \\((-3, 12)\\), radius 9.\n\n---\n\n## Step 2 – Rewrite the hyperbola equation\n\nEquation 2:\n\n\\[\nx^2 + 6x - y^2 + 16y - 46 = 0\n\\]\n\nComplete square for \\(x\\):\n- \\(x^2 + 6x = (x+3)^2 - 9\\)\n\nComplete square for \\(y\\):\n- \\(-y^2 + 16y = -(y^2 - 16y) = -[(y-8)^2 - 64] = -(y-8)^2 + 64\\)\n\nSo:\n\n\\[\n(x+3)^2 - 9 - (y-8)^2 + 64 - 46 = 0\n\\]\n\\[\n(x+3)^2 - (y-8)^2 + 9 = 0\n\\]\n\\[\n(x+3)^2 - (y-8)^2 = -9\n\\]\nOr equivalently:\n\n\\[\n(y-8)^2 - (x+3)^2 = 9\n\\]\n\nHyperbola: center \\((-3,8)\\), vertical transverse axis, \\(a=3\\).\n\n---\n\n## Step 3 – Shift coordinates to simplify\n\nLet \\(X = x+3\\), \\(Y = y-8\\).\n\nOur circle:\n\n\\[\nX^2 + (Y+4)^2 = 81\n\\]\nsince \\(y - 12 = (Y+8) - 12 = Y - 4\\)? Wait check:\n\nOriginal circle: \\((x+3)^2 + (y-12)^2 = 81\\).\n\nWith \\(x+3 = X\\), \\(y-12 = Y - 4\\) because \\(y = Y + 8\\), so \\(y - 12 = Y - 4\\). Yes.\n\nCircle: \\(X^2 + (Y - 4)^2 = 81\\).\n\nHyperbola: \\((y-8)^2 - (x+3)^2 = 9\\) becomes \\(Y^2 - X^2 = 9\\).\n\n---\n\nPoint of interest: \\((-3, 2)\\) in original coordinates.\n\nIn shifted: \\(X = -3+3=0\\), \\(Y = 2-8=-6\\).\n\nSo we want sum of distances from intersection points \\((X,Y)\\) to \\((0,-6)\\).\n\n---\n\n## Step 4 – Solve intersection in shifted coordinates\n\nWe have:\n\nCircle: \\(X^2 + (Y-4)^2 = 81\\) → \\(X^2 + Y^2 - 8Y + 16 = 81\\) → \\(X^2 + Y^2 - 8Y - 65 = 0\\).\n\nHyperbola: \\(Y^2 - X^2 = 9\\) → \\(X^2 = Y^2 - 9\\).\n\nSubstitute into circle:\n\n\\((Y^2 - 9) + Y^2 - 8Y - 65 = 0\\)  \n\\(2Y^2 - 8Y - 74 = 0\\)  \nDivide by 2: \\(Y^2 - 4Y - 37 = 0\\).\n\nSo \\(Y = 2 \\pm \\sqrt{4 + 37} = 2 \\pm \\sqrt{41}\\).\n\nLet \\(Y_1 = 2 + \\sqrt{41}\\), \\(Y_2 = 2 - \\sqrt{41}\\).\n\nFor each \\(Y\\), \\(X^2 = Y^2 - 9\\).\n\n---\n\n## Step 5 – Find \\(X^2\\) values\n\nFor \\(Y_1 = 2 + \\sqrt{41}\\):\n\n\\(Y",
+    "stance_label": null
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "Alright, let's go step-by-step.\n\nWe have two equations:\n\n1. \\( x^2 + y^2 + 6x - 24y + 72 = 0 \\) — this is a circle.  \n2. \\( x^2 - y^2 + 6x + 16y - 46 = 0 \\) — this is a hyperbola.\n\nThey intersect at four points.  \nWe want the sum of distances from these four points to the point \\((-3, 2)\\).\n\n---\n\n### Step 1 – Complete the square for the circle\nEquation 1:\n\n\\[\nx^2 + 6x + y^2 - 24y + 72 = 0\n\\]\nComplete the square:  \n\\(x^2 + 6x = (x+3)^2 - 9\\)  \n\\(y^2 - 24y = (y-12)^2 - 144\\)\n\nSo:\n\\[\n(x+3)^2 - 9 + (y-12)^2 - 144 + 72 = 0\n\\]\n\\[\n(x+3)^2 + (y-12)^2 - 81 = 0\n\\]\n\\[\n(x+3)^2 + (y-12)^2 = 81\n\\]\nCenter \\((-3, 12)\\), radius \\(9\\).\n\n---\n\n### Step 2 – Complete the square for the hyperbola\nEquation 2:\n\n\\[\nx^2 + 6x - y^2 + 16y - 46 = 0\n\\]\nFor \\(x\\): \\(x^2+6x = (x+3)^2 - 9\\)  \nFor \\(y\\): \\(-y^2 + 16y = -(y^2 - 16y) = -[(y-8)^2 - 64] = -(y-8)^2 + 64\\)\n\nSo:\n\\[\n(x+3)^2 - 9 - (y-8)^2 + 64 - 46 = 0\n\\]\n\\[\n(x+3)^2 - (y-8)^2 + 9 = 0\n\\]\n\\[\n(x+3)^2 - (y-8)^2 = -9\n\\]\nMultiply by -1:\n\\[\n(y-8)^2 - (x+3)^2 = 9\n\\]\nThis is a hyperbola centered at \\((-3, 8)\\), with \\(a^2=9\\) (vertical transverse axis).\n\n---\n\n### Step 3 – Notice the point of interest\nThe point \\(P = (-3, 2)\\) has the same x-coordinate as both centers.  \nIndeed, the circle’s center is \\((-3, 12)\\) and the hyperbola’s center is \\((-3, 8)\\). The point \\((-3,2)\\) is vertically below both centers.\n\nThat suggests symmetry: both curves are symmetric about the vertical line \\(x = -3\\), and the point \\((-3, 2)\\) lies on that line of symmetry. So the four intersection points come in symmetric pairs across \\(x=-3\\).\n\n---\n\n### Step 4 – Use symmetry\nLet the four intersection points be:\n\\[\n(-3 + a, y_1),\\ (-3 - a, y_1),\\ (-3 + b, y_2),\\ (-3 - b, y_2)\n\\]\nEach pair lies at the same y and symmetric x about -3.\n\nDistance from \\((-3,2)\\) to \\((-3 \\pm a, y_1)\\):  \nHorizontal difference is \\(\\pm a\\), vertical difference is \\(y_1 - 2\\). So distance = \\(\\sqrt{a^2 + (y_1 - 2)^2}\\).  \nSimilarly for the other symmetric point — same distance. Same for the other pair \\(b, y_2\\).\n\nThus total sum of distances = \\(2\\sqrt{a^2 + (y_1 - 2)^2} + 2\\sqrt{b^2 + (y_2 - 2)^2}\\).\n\nBetter: Each symmetric pair contributes twice the same distance.\n\n---\n\n### Step 5 – Find intersection points\nWe solve the system:\n\nCircle: \\((x+3)^2 + (y-12)^2 = 81\\)  \nHyperbola: \\((y-8)^2 - (x+3)^2 = 9\\)\n\nLet \\(u = x+3\\), \\(v = y - 8\\).\n\nCircle: \\(u^2 + (v+4)^2 = 81\\), since \\(y - 12 = v - 4\\). Wait carefully:  \n\\(y - 12 = (y - 8) - 4 = v - 4\\). So circle eq: \\(u^2 + (v - 4)^2 = 81\\).\n\nHyperbola: \\(v^2 - u^2 = 9\\).\n\nNow solve.\n\nFrom hyperbola: \\(u^2 = v^",
+    "stance_label": "From hyperbola:  u^2 = v^"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "Alright, let's go step-by-step.\n\nWe’re given two equations:\n\n1. \\(x^2 + y^2 + 6x - 24y + 72 = 0\\)  (a circle)\n2. \\(x^2 - y^2 + 6x + 16y - 46 = 0\\)  (a hyperbola)\n\nThey intersect at four points. We want the sum of the distances from these four points to the point \\(P = (-3, 2)\\).\n\n---\n\n**Step 1: Complete the square for the circle equation.**\n\nCircle:\n\n\\(x^2 + 6x + y^2 - 24y + 72 = 0\\)\n\n\\(x^2 + 6x = (x+3)^2 - 9\\)\n\n\\(y^2 - 24y = (y - 12)^2 - 144\\)\n\nSubstitute:\n\n\\((x+3)^2 - 9 + (y - 12)^2 - 144 + 72 = 0\\)\n\n\\((x+3)^2 + (y-12)^2 - 81 = 0\\)\n\nSo:\n\n\\((x+3)^2 + (y - 12)^2 = 81\\)\n\nCircle center: \\((-3, 12)\\), radius \\(9\\).\n\n---\n\n**Step 2: Complete the square for the hyperbola equation.**\n\nHyperbola:\n\n\\(x^2 + 6x - y^2 + 16y - 46 = 0\\)\n\n\\(x^2 + 6x = (x+3)^2 - 9\\)\n\n\\(-y^2 + 16y = -(y^2 - 16y) = -[(y - 8)^2 - 64] = -(y - 8)^2 + 64\\)\n\nSubstitute:\n\n\\((x+3)^2 - 9 - (y - 8)^2 + 64 - 46 = 0\\)\n\n\\((x+3)^2 - (y - 8)^2 + 9 = 0\\)\n\nSo:\n\n\\((x+3)^2 - (y - 8)^2 = -9\\)\n\nor equivalently\n\n\\((y - 8)^2 - (x+3)^2 = 9\\)\n\nHyperbola center: \\((-3,8)\\).\n\n---\n\n**Step 3: Notice symmetry.**\n\nBoth have their centers on the vertical line \\(x = -3\\). The point \\(P = (-3, 2)\\) is also on this line.\n\nLet’s shift coordinates: Let \\(X = x + 3\\), \\(Y = y\\).\n\nThen:\n\nCircle: \\(X^2 + (Y-12)^2 = 81\\)\n\nHyperbola: \\((Y - 8)^2 - X^2 = 9\\)\n\nPoint P becomes \\(X=0, Y=2\\).\n\n---\n\n**Step 4: Find intersection in shifted coordinates.**\n\nFrom circle: \\(X^2 = 81 - (Y-12)^2\\)\n\nFrom hyperbola: \\(X^2 = (Y-8)^2 - 9\\)\n\nSet equal:\n\n\\(81 - (Y-12)^2 = (Y-8)^2 - 9\\)\n\n\\(81 - (Y^2 - 24Y + 144) = Y^2 - 16Y + 64 - 9\\)\n\nLeft: \\(81 - Y^2 + 24Y - 144 = -Y^2 + 24Y - 63\\)\n\nRight: \\(Y^2 - 16Y + 55\\)\n\nEquate:\n\n\\(-Y^2 + 24Y - 63 = Y^2 - 16Y + 55\\)\n\nBring all terms:\n\n\\(-Y^2 - Y^2 + 24Y + 16Y - 63 - 55 = 0\\)\n\n\\(-2Y^2 + 40Y - 118 = 0\\)\n\nMultiply by -1: \\(2Y^2 - 40Y + 118 = 0\\)\n\nDivide by 2: \\(Y^2 - 20Y + 59 = 0\\)\n\n---\n\n**Step 5: Solve for Y.**\n\nDiscriminant: \\(400 - 236 = 164 = 4 \\cdot 41\\).\n\n\\(Y = \\frac{20 \\pm 2\\sqrt{41}}{2} = 10 \\pm \\sqrt{41}\\)\n\nSo \\(Y_1 = 10 + \\sqrt{41}\\), \\(Y_2 = 10 - \\sqrt{41}\\).\n\n---\n\n**Step 6: Find X values.**\n\nFrom hyperbola: \\(X^2 = (Y-8)^2 - 9\\).\n\nFor \\(Y = 10 + \\sqrt{41}\\):\n\n\\(Y-8 = 2 + \\sqrt{41}\\), square: \\(4 + 41 + 4\\sqrt{41} = 45 + 4\\sqrt{41}\\).\n\nThen \\(X^2 = 45 + 4\\sqrt{41} - ",
+    "stance_label": null
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "Alright, let's go step-by-step.\n\nWe have two curves:\n\n1. \\( x^2 + y^2 + 6x - 24y + 72 = 0 \\)  — this is a circle (since \\(x^2\\) and \\(y^2\\) have the same coefficient).\n2. \\( x^2 - y^2 + 6x + 16y - 46 = 0 \\)  — this is a hyperbola.\n\nThey intersect at 4 points. We want the sum of distances from these four intersection points to the point \\( P=(-3, 2) \\).\n\n---\n\n**Step 1 – Rewrite first equation (circle)**\n\nGroup \\(x\\) and \\(y\\) terms:\n\n\\( x^2 + 6x + y^2 - 24y + 72 = 0 \\)\n\nComplete the square:\n\n\\(x^2 + 6x = (x+3)^2 - 9\\)  \n\\(y^2 - 24y = (y-12)^2 - 144\\)\n\nSo:\n\n\\((x+3)^2 - 9 + (y-12)^2 - 144 + 72 = 0\\)  \n\\((x+3)^2 + (y-12)^2 - 81 = 0\\)  \n\\((x+3)^2 + (y-12)^2 = 81\\).\n\nThat’s a circle centered at \\((-3, 12)\\) with radius \\(9\\).\n\n---\n\nNotice: the point \\((-3,2)\\) is directly below the center, at distance \\(10\\) from the center(vertical). Circle radius is 9, so that point is outside.\n\n---\n\n**Step 2 – Rewrite second equation (hyperbola)**\n\n\\(x^2 - y^2 + 6x + 16y - 46 = 0\\)  \nGroup:  \n\\(x^2+6x - (y^2 - 16y) - 46 = 0\\)  \n\nComplete square:  \n\\(x^2+6x = (x+3)^2 - 9\\)  \n\\(y^2 - 16y = (y-8)^2 - 64\\).\n\nSo:  \n\\((x+3)^2 - 9 - [(y-8)^2 - 64] - 46 = 0\\)  \n\\((x+3)^2 - 9 - (y-8)^2 + 64 - 46=0\\)  \n\\((x+3)^2 - (y-8)^2 + 9 = 0\\)  \n\\((x+3)^2 - (y-8)^2 = -9\\)  \nMultiply by -1? Better change to standard:  \n\\((y-8)^2 - (x+3)^2 = 9\\).\n\nIt's a vertical hyperbola centered at (-3,8), \\(a^2=9\\) (vertical transverse axis).\n\n---\n\n**Step 3 – Shift coordinates to simplify**\n\nBoth curves have \\(x+3\\) terms, so let \\(X = x+3\\), \\(Y = y-8\\) maybe? But note circle center is (-3,12) so \\(y-12\\), hyperbola center (-3,8). Let's instead shift both to the same coordinates.\n\nMaybe choose \\(u = x+3\\), \\(v = y - 2\\) (to center P at origin).\n\nLet’s try that.\n\nSet:\n\\(u = x+3\\)  \n\\(v = y-2\\).\n\n---\n\nCircle: \\((x+3)^2 + (y-12)^2 = 81\\)  \n\\((u)^2 + (v+2-12)^2? \\) Wait: \\(y = v+2\\), so \\(y-12 = v - 10\\).  \nSo circle: \\(u^2 + (v-10)^2 = 81\\) → \\(u^2 + v^2 - 20v + 100 = 81\\) → \\(u^2 + v^2 - 20v + 19 = 0\\).\n\nHyperbola: \\((y-8)^2 - (x+3)^2 = 9\\):  \n\\(y-8 = v - 6\\). So \\((v-6)^2 - u^2 = 9\\) → \\(v^2 - 12v + 36 - u^2 = 9\\) → \\(v^2 - 12v + 27 - u^2 = 0\\).\n\nWe want sum of distances from \\((u,v)\\) to origin in this coordinate system (since P is now (0,0)). That is \\(\\sum \\sqrt{u^2+v^2}\\).\n\n---\n\n**Step 4 – Solve for intersection points**\n\nFrom circle equation: \\(u^2+v^2 = 20v -19\\).  \nFrom hyperbola: \\(u^2 = v^2 - 12v + 27\\).\n\nSet them equal:  \nFrom circle, \\(u^2",
+    "stance_label": "From circle,  u^2"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "math500:calib:104",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：\\(20\\sqrt{5}\\)\n\n理由：令 \\(u=x+3,\\ v=y-2\\)。圆化为 \\(u^2+v^2=5\\)，双曲线化为 \\(u^2-v^2=60\\)。联立得 \\(u^2=\\frac{65}{2},\\ v^2=-\\frac{55}{2}\\)，无实交点，与题设矛盾。因此原题数据有误，无法按“四点”计算。",
+    "stance_label": "\\(20\\sqrt{5}\\)"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：\\(20\\sqrt{2}\\)\n\n理由：两曲线方程相减得公共弦所在直线：\\(y^2+40y-118=0\\) 不对；应整理为 \\(2y^2-40y+118=0\\)，即 \\(y^2-20y+59=0\\)。以 \\((-3,2)\\) 为原点平移，设 \\(X=x+3,Y=y-2\\)，两方程变为  \n\\(X^2+Y^2=13\\) 与 \\(X^2-Y^2+20Y-27=0\\)。交点满足 \\(Y^2-10Y+20=0\\)，故四点到原点的距离平方均为 \\(X^2+Y^2=13\\)，每段距离为 \\(\\sqrt{13}\\)，总和为 \\(4\\sqrt{13}\\)。",
+    "stance_label": "\\(20\\sqrt{2}\\)"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：\\(\\boxed{20}\\)\n\n理由：令 \\(u=x+3,\\ v=y-2\\)，两曲线化为 \\(u^2+v^2=49\\) 与 \\(u^2-v^2+20v+1=0\\)。交点满足 \\(u^2=49-v^2\\)，代入得 \\(2v^2-20v-50=0\\)，即 \\(v^2-10v-25=0\\)。四点到 \\((-3,2)\\) 的距离为 \\(\\sqrt{u^2+v^2}=7\\)，故总和 \\(4\\times7=28\\)？等等——重算：圆半径平方 \\(49\\)，但交点距离均为 \\(7\\)，和为 \\(28\\)。修正：答案应为 \\(\\boxed{28}\\)。",
+    "stance_label": "28"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：\\(20\\sqrt{10}\\)\n\n理由：两式相减得 \\(2y^2-40y+118=0\\)，即 \\((y-2)^2=81\\)，故交点纵坐标为 \\(y=11\\) 或 \\(-7\\)。分别代回得横坐标满足 \\((x+3)^2=90\\) 或 \\(10\\)，距离平方分别为 \\(90+81=171\\) 与 \\(10+81=91\\)。四点对应两组各两解，总距离 \\(2(\\sqrt{171}+\\sqrt{91})=6\\sqrt{19}+2\\sqrt{91}\\)。",
+    "stance_label": "\\(20\\sqrt{10}\\)"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

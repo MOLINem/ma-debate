@@ -1,0 +1,70 @@
+{
+ "qid": "theoremqa:test:159",
+ "arm": "c1",
+ "k": 8,
+ "tie": true,
+ "tie_type": "T2",
+ "counts": [
+  {
+   "rep": "4, 5, 7, 11, 19",
+   "n": 1,
+   "idxs": [
+    0
+   ]
+  },
+  {
+   "rep": "** The target keys for N3 are **4, 5, 7, 11, 19",
+   "n": 1,
+   "idxs": [
+    1
+   ]
+  },
+  {
+   "rep": null,
+   "n": 1,
+   "idxs": [
+    2
+   ]
+  },
+  {
+   "rep": null,
+   "n": 1,
+   "idxs": [
+    3
+   ]
+  },
+  {
+   "rep": "0, 1, 2, 20, 21, 22, 23, 24",
+   "n": 1,
+   "idxs": [
+    4
+   ]
+  },
+  {
+   "rep": null,
+   "n": 1,
+   "idxs": [
+    5
+   ]
+  },
+  {
+   "rep": "Actually, re-reading: \"25 address space",
+   "n": 1,
+   "idxs": [
+    6
+   ]
+  },
+  {
+   "rep": null,
+   "n": 1,
+   "idxs": [
+    7
+   ]
+  }
+ ],
+ "equiv_merges": [],
+ "chosen": "4, 5, 7, 11, 19",
+ "earliest_idx": 0,
+ "gold": "[4, 5, 7, 11, 19]",
+ "tie_contains_correct": false
+}

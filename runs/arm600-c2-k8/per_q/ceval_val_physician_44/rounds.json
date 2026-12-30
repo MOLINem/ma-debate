@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "ceval:val:physician:44",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "B",
+    "stance_label": "B"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "B",
+    "stance_label": "B"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "B",
+    "stance_label": "B"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "B",
+    "stance_label": "B"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "ceval:val:physician:44",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：B\n\n1981年第一次全国医学伦理道德学术讨论会确立的医德基本原则包括“救死扶伤”“实行社会主义人道主义”“全心全意为人民服务”，故应选“以上都是”。",
+    "stance_label": "B"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：B\n1981年第一次全国医学伦理道德学术讨论会确立的医德基本原则包括“救死扶伤、防病治病，实行社会主义人道主义，全心全意为人民服务”，故应选“以上都是”。",
+    "stance_label": "B"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：B\n1981年第一次全国医学伦理道德学术讨论会确立的医德基本原则包括“救死扶伤”“实行社会主义人道主义”“全心全意为人民服务”，故应选“以上都是”。",
+    "stance_label": "B"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：B\n1981年第一次全国医学伦理道德学术讨论会确立的医德基本原则包括“救死扶伤、实行社会主义人道主义、全心全意为人民服务”，故应选“以上都是”。",
+    "stance_label": "B"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

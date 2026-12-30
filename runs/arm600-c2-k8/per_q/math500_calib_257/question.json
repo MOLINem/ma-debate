@@ -1,0 +1,10 @@
+{
+ "qid": "math500:calib:257",
+ "source": "math500",
+ "answer_type": "symbolic",
+ "question": "What is the total surface area, in square inches, of a cube with a volume of $1$ cubic foot?",
+ "choices": null,
+ "gold": "864 \\mbox{ inches}^2",
+ "surface_domain": "geometry",
+ "rendered_prompt": "What is the total surface area, in square inches, of a cube with a volume of $1$ cubic foot?"
+}

@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:530",
+ "source": "theoremqa",
+ "answer_type": "numeric",
+ "question": "Find the solutions y of the differential equation y'=(t^2+3y^2)/2ty with y(1) = 1. What is y(2)?",
+ "choices": null,
+ "gold": "3.464",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "Find the solutions y of the differential equation y'=(t^2+3y^2)/2ty with y(1) = 1. What is y(2)?"
+}

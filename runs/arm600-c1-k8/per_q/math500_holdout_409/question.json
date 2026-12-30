@@ -1,0 +1,10 @@
+{
+ "qid": "math500:holdout:409",
+ "source": "math500",
+ "answer_type": "symbolic",
+ "question": "The asymptotes of a hyperbola are $y = 2x - 3$ and $y = 17 - 2x.$  Also, the hyperbola passes through the point $(4,7).$  Find the distance between the foci of the hyperbola.",
+ "choices": null,
+ "gold": "2 \\sqrt{5}",
+ "surface_domain": "intermediate_algebra",
+ "rendered_prompt": "The asymptotes of a hyperbola are $y = 2x - 3$ and $y = 17 - 2x.$  Also, the hyperbola passes through the point $(4,7).$  Find the distance between the foci of the hyperbola."
+}

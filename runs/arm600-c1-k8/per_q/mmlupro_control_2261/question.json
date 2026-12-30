@@ -1,0 +1,21 @@
+{
+ "qid": "mmlupro:control:2261",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "__________ is the most frequent cause of many of the ethical complaints brought against psychotherapy supervisors.",
+ "choices": [
+  "Negligence in supervision",
+  "Incompetence",
+  "Misuse of authority",
+  "Sexual harassment",
+  "Lack of timely feedback",
+  "Inappropriate relationships with clients",
+  "Inadequate training",
+  "Bias or discrimination",
+  "Breach of confidentiality",
+  "Favouritism"
+ ],
+ "gold": "E",
+ "surface_domain": "psychology",
+ "rendered_prompt": "__________ is the most frequent cause of many of the ethical complaints brought against psychotherapy supervisors.\n\n选项：\nA. Negligence in supervision\nB. Incompetence\nC. Misuse of authority\nD. Sexual harassment\nE. Lack of timely feedback\nF. Inappropriate relationships with clients\nG. Inadequate training\nH. Bias or discrimination\nI. Breach of confidentiality\nJ. Favouritism\n\n只回答选项字母，不要输出选项内容。"
+}

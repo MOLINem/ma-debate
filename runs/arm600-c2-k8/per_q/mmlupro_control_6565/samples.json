@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:6565",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：D\n\n患病率取决于病程长短和发病率。生存时间延长使病例在人群中存留更久，即使发病率不变，患病率也会上升。其余选项或降低发病率，或缩短病程，均不会使患病率增加。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 313.0
+ },
+ {
+  "qid": "mmlupro:control:6565",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：D\n\n患病率取决于发病率与病程。生存时间延长使病例在人群中停留更久，患病率上升；其余选项均使发病率或病程下降。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 283.0
+ },
+ {
+  "qid": "mmlupro:control:6565",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：D  \n患病率取决于病程长短；生存时间延长使病例在人群中停留更久，故患病率上升。其余选项多使发病或病程减少。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 283.0
+ },
+ {
+  "qid": "mmlupro:control:6565",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：D\n\n患病率取决于发病率与病程。生存时间延长使病程变长，即使发病率不变，患病率也会上升。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 269.0
+ },
+ {
+  "qid": "mmlupro:control:6565",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:6565",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:6565",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:6565",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

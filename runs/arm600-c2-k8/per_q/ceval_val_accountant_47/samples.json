@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:accountant:47",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：D\n\n理由：本期销售商品收到的现金应为本期销售收入＋期初应收账款－期末应收账款，D项把期初期末写反，故不正确。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 254.0
+ },
+ {
+  "qid": "ceval:val:accountant:47",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：D\n\n理由：本期销售商品收到的现金=本期销售收入+期初应收账款-期末应收账款，D项符号颠倒，故不正确。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 244.0
+ },
+ {
+  "qid": "ceval:val:accountant:47",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：D\n\n理由：本期销售收现=本期销售收入+期初应收账款-期末应收账款，D项把期初、期末写反了，故不正确。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 254.0
+ },
+ {
+  "qid": "ceval:val:accountant:47",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：D\n\n理由：销售收现=本期销售收入+期初应收账款-期末应收账款，D项将期初、期末写反，故不正确。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 250.0
+ },
+ {
+  "qid": "ceval:val:accountant:47",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:accountant:47",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:accountant:47",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:accountant:47",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

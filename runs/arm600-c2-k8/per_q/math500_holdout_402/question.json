@@ -1,0 +1,10 @@
+{
+ "qid": "math500:holdout:402",
+ "source": "math500",
+ "answer_type": "symbolic",
+ "question": "A $90^\\circ$ rotation around $-4 - 5i$ in the clockwise direction is applied to $3$ (as a complex number).  What is the resulting complex number?",
+ "choices": null,
+ "gold": "1 - 12i",
+ "surface_domain": "precalculus",
+ "rendered_prompt": "A $90^\\circ$ rotation around $-4 - 5i$ in the clockwise direction is applied to $3$ (as a complex number).  What is the resulting complex number?"
+}

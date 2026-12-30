@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:middle_school_mathematics:14",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：D\n\n甲班每天植 x 棵，则乙班每天植 x−5 棵；甲班 80 棵用 80/x 天，乙班 70 棵用 70/(x−5) 天，两者相等，得 80/x = 70/(x−5)。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 341.0
+ },
+ {
+  "qid": "ceval:val:middle_school_mathematics:14",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：D\n\n甲班每天植x棵，乙班每天植x-5棵；甲班80棵用80/x天，乙班70棵用70/(x-5)天，两者相等，故为D。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 303.0
+ },
+ {
+  "qid": "ceval:val:middle_school_mathematics:14",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：D\n\n甲班每天植 x 棵，则乙班每天植 x−5 棵。甲班 80 棵用 80/x 天，乙班 70 棵用 70/(x−5) 天，两天数相等，故 80/x = 70/(x−5)。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 343.0
+ },
+ {
+  "qid": "ceval:val:middle_school_mathematics:14",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：D\n\n甲班每天植树x棵，则乙班每天植树x-5棵。甲班80棵所用天数为80/x，乙班70棵所用天数为70/(x-5)，两者相等，得方程80/x=70/(x-5)。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 321.0
+ },
+ {
+  "qid": "ceval:val:middle_school_mathematics:14",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:middle_school_mathematics:14",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:middle_school_mathematics:14",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:middle_school_mathematics:14",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

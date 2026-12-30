@@ -1,0 +1,117 @@
+{
+ "n": 100,
+ "acc_C1_8vote": 0.69,
+ "acc_C2": 0.69,
+ "acc_cloud_single(slot mean)": 0.67,
+ "need_debate_rate": 0.79,
+ "policies": {
+  "all_C1": {
+   "acc": 0.69,
+   "delta_pt_vs_C1": 0.0,
+   "b": 0,
+   "c": 0,
+   "mcnemar_p": 1.0
+  },
+  "all_C2": {
+   "acc": 0.69,
+   "delta_pt_vs_C1": 0.0,
+   "b": 6,
+   "c": 6,
+   "mcnemar_p": 1.0
+  },
+  "self_select_only(need->C2 else C1)": {
+   "acc": 0.68,
+   "delta_pt_vs_C1": -1.0,
+   "b": 6,
+   "c": 5,
+   "mcnemar_p": 1.0
+  },
+  "self_select_else_single": {
+   "acc": 0.677,
+   "delta_pt_vs_C1": -1.25,
+   "b": 6,
+   "c": 5,
+   "mcnemar_p": 1.0
+  },
+  "cascade[oracle_4b_correct|single=C1_8vote]": {
+   "acc": 0.68,
+   "delta_pt_vs_C1": -1.0,
+   "b": 3,
+   "c": 2,
+   "mcnemar_p": 1.0,
+   "stage1_rate": 0.4
+  },
+  "cascade[oracle_4b_correct|single=slot]": {
+   "acc": 0.665,
+   "delta_pt_vs_C1": -2.5,
+   "b": 5,
+   "c": 2,
+   "mcnemar_p": 0.4531,
+   "stage1_rate": 0.4
+  },
+  "cascade[b_ms>=1|single=C1_8vote]": {
+   "acc": 0.66,
+   "delta_pt_vs_C1": -3.0,
+   "b": 3,
+   "c": 0,
+   "mcnemar_p": 0.25,
+   "stage1_rate": 0.68
+  },
+  "cascade[b_ms>=1|single=slot]": {
+   "acc": 0.654,
+   "delta_pt_vs_C1": -3.62,
+   "b": 5,
+   "c": 0,
+   "mcnemar_p": 0.0625,
+   "stage1_rate": 0.68
+  },
+  "cascade[b_ms>=1&conf>=90|single=C1_8vote]": {
+   "acc": 0.67,
+   "delta_pt_vs_C1": -2.0,
+   "b": 4,
+   "c": 2,
+   "mcnemar_p": 0.6875,
+   "stage1_rate": 0.44
+  },
+  "cascade[b_ms>=1&conf>=90|single=slot]": {
+   "acc": 0.665,
+   "delta_pt_vs_C1": -2.5,
+   "b": 5,
+   "c": 2,
+   "mcnemar_p": 0.4531,
+   "stage1_rate": 0.44
+  },
+  "cascade[conf>=90|single=C1_8vote]": {
+   "acc": 0.68,
+   "delta_pt_vs_C1": -1.0,
+   "b": 3,
+   "c": 2,
+   "mcnemar_p": 1.0,
+   "stage1_rate": 0.59
+  },
+  "cascade[conf>=90|single=slot]": {
+   "acc": 0.672,
+   "delta_pt_vs_C1": -1.75,
+   "b": 4,
+   "c": 2,
+   "mcnemar_p": 0.6875,
+   "stage1_rate": 0.59
+  },
+  "cascade[b_ms>=0.8|single=C1_8vote]": {
+   "acc": 0.67,
+   "delta_pt_vs_C1": -2.0,
+   "b": 2,
+   "c": 0,
+   "mcnemar_p": 0.5,
+   "stage1_rate": 0.8
+  },
+  "cascade[b_ms>=0.8|single=slot]": {
+   "acc": 0.664,
+   "delta_pt_vs_C1": -2.62,
+   "b": 4,
+   "c": 0,
+   "mcnemar_p": 0.125,
+   "stage1_rate": 0.8
+  }
+ }
+}

@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "theoremqa:test:446",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：17\n\n理由：设平行四边形高为 h，EF 将面积平分。梯形 AEFD 与 EBCF 面积相等，即 (AE+DF)·h/2 = (EB+FC)·h/2。代入 AE=3，EB=17，FC=20−DF，得 3+DF=17+20−DF，解得 DF=17。",
+  "extracted": "17",
+  "extract": "answer_line",
+  "wtok": 325.0
+ },
+ {
+  "qid": "theoremqa:test:446",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：17\n\n理由：设DF=x。EF把平行四边形分成两个等面积区域，等价于梯形AEFD与EBCF面积相等。两梯形高相同，故上底加下底相等：AE+DF=EB+FC。AE=3，EB=17，FC=20−x，得3+x=17+20−x，解得x=17。",
+  "extracted": "17",
+  "extract": "answer_line",
+  "wtok": 325.0
+ },
+ {
+  "qid": "theoremqa:test:446",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：17\n\n理由：设平行四边形高为 h，AB=DC=20，AE=3。EF 左侧区域为梯形 AEFD，面积 = (AE+DF)h/2；要等于总面积 20h 的一半即 10h，得 (3+DF)/2=10，故 DF=17 cm。",
+  "extracted": "17",
+  "extract": "answer_line",
+  "wtok": 305.0
+ },
+ {
+  "qid": "theoremqa:test:446",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：17\n\n理由：设平行四边形高为 h。E 到 DC 的距离为 h，EF 将面积平分，故 EF 两侧面积各为 10h。梯形 AEFD 面积为 (AE+DF)·h/2 = (3+DF)h/2 = 10h，得 DF=17 cm。",
+  "extracted": "17",
+  "extract": "answer_line",
+  "wtok": 291.0
+ },
+ {
+  "qid": "theoremqa:test:446",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "Alright, let’s go step-by-step.\n\n---\n\nWe have parallelogram \\(ABCD\\) with \\(AB \\parallel DC\\) and \\(AD \\parallel BC\\).\n\n**Given:**\n- \\(AB = 20\\) cm\n- \\(E\\) is on segment \\(AB\\), with \\(AE = 3\\) cm (so \\(EB = 17\\) cm)\n- \\(F\\) is on segment \\(DC\\)\n- We want \\(DF\\) such that line segment \\(EF\\) divides the parallelogram into two equal areas.\n\n---\n\n### Step 1 – Understanding the geometry\nIn a parallelogram, opposite sides are equal, so \\(DC = AB = 20\\) cm.\n\nLet’s set coordinates to make it easier:\n\nPut \\(A = (0,0)\\), \\(B = (20,0)\\).  \nLet the height be \\(h\\), and \\(D = (d,h)\\), \\(C = (d+20,h)\\) for some horizontal shift \\(d\\).\n\nSince \\(E\\) is on \\(AB\\) with \\(AE = 3\\), \\(E = (3,0)\\).\n\n\\(F\\) is on \\(DC\\), so \\(F\\) has coordinates \\((d + x, h)\\), where \\(x = DF\\) (since \\(D\\) is at \\(x=0\\) relative to \\(D\\)).\n\n---\n\n### Step 2 – Area condition\nThe line \\(EF\\) divides the parallelogram into two regions of equal area.\n\nThe total area of \\(ABCD\\) is \\(20 \\times h\\).\n\nHalf the area is \\(10h\\).\n\n---\n\nWe can think about which shape is above or below \\(EF\\).\n\nActually, \\(EF\\) is a straight segment connecting a point on the bottom side \\(AB\\) to a point on the top side \\(DC\\).\n\nThis splits the parallelogram into two polygons: one will be a trapezoid on the left (A-E-F-D region) and the other a trapezoid on the right (E-B-C-F region).\n\n---\n\n### Step 3 – Area of left region\nLeft region \\(AEFD\\) has:\n- Bottom side \\(AE = 3\\)\n- Top side \\(DF = x\\) (our unknown)\n- Height = \\(h\\)\n\nArea of trapezoid \\(AEFD\\) = \\(\\frac{(AE + DF)}{2} \\times h = \\frac{(3 + x)}{2} \\times h\\).\n\nWe want this to equal \\(10h\\) (half the parallelogram’s area):\n\n\\[\n\\frac{(3 + x)}{2} \\times h = 10h\n\\]\n\nCancel \\(h\\):\n\n\\[\n\\frac{3 + x}{2} = 10\n\\]\n\n\\[\n3 + x = 20\n\\]\n\n\\[\nx = 17\n\\]\n\n---\n\n### Step 4 – Conclusion\nSo \\(DF = 17\\) cm.\n\n\\[\n\\boxed{17}\n\\]",
+  "extracted": "17",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:446",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "Alright, let's go through the problem step by step.  \n\n---\n\n**Step 1 – Understand the geometry**\n\nWe have a parallelogram \\(ABCD\\), with \\(AB \\parallel DC\\) and \\(DA \\parallel CB\\).  \nLength \\(AB = 20\\) cm.\n\n- Let’s place coordinates to make it easy. Put:\n  - \\(A = (0,0)\\)\n  - \\(B = (20,0)\\)\n  - Since it’s a parallelogram, \\(D = (d_x, h)\\), \\(C = (20 + d_x, h)\\), where \\(h\\) is the height, and \\(d_x\\) is horizontal shift.\n\n---\n\n**Step 2 – Place point E**\n\nE is between A and B, with \\(AE = 3\\) cm.  \nSo \\(E = (3,0)\\).\n\n---\n\n**Step 3 – Place F**\n\nF is between D and C. Let \\(DF = x\\) cm.  \nSo \\(F\\) starts at D and moves along DC, length DC = AB = 20.\n\n- \\(D = (d_x, h)\\)\n- Direction from D to C is horizontal, so \\(F = (d_x + x, h)\\).\n\n---\n\n**Step 4 – Segment EF divides parallelogram into two equal areas**\n\nWe have to find \\(x\\) so that the line EF splits the area in half.\n\nArea of parallelogram = base × height = \\(20h\\).  \nHalf of that area is \\(10h\\).\n\n---\n\n**Step 5 – Visualize the division**\n\nLine EF cuts across the parallelogram. Depending on where E and F are, the shape is divided into two polygons: one containing side AD (left part), and one containing side BC (right part). We need to compute the area of one part and set it equal to \\(10h\\).\n\nE is near A (3 cm from A), F is near D (x cm from D).\n\nThe left region will have vertices: A, E, F, D (a quadrilateral). Actually, check: E is on AB, F is on DC. Connecting E to F, the left region includes A, E, F, D. Yes.\n\n---\n\n**Step 6 – Area of quadrilateral AEFD**\n\nIt's a trapezoid? Let's check: AE is along AB (horizontal), DF is along DC (horizontal), but they are not parallel? Wait—AB is parallel to DC, so AE (part of AB) is parallel to DF (part of DC). Yes! So AEFD is a trapezoid with parallel sides AE and DF.\n\nHeight of trapezoid = vertical distance between AB and DC = \\(h\\).\n\nLength AE = 3.  \nLength DF = \\(x\\).\n\nArea of trapezoid = \\(\\frac{(AE + DF)}{2} \\times h = \\frac{(3 + x)}{2} \\times h\\).\n\n---\n\n**Step 7 – Set equal to half the parallelogram’s area**\n\nHalf area = \\(10h\\).\n\nSo:  \n\\[\n\\frac{(3 + x)}{2} \\times h = 10h\n\\]  \nCancel \\(h\\) (assuming \\(h \\neq 0\\)):\n\n\\[\n\\frac{3 + x}{2} = 10\n\\]  \n\\[\n3 + x = 20\n\\]  \n\\[\nx = 17\n\\]\n\n---\n\n**Step 8 – Conclusion**\n\nThe length \\(DF\\) must be \\(17\\) cm.\n\n\\[\n\\boxed{17}\n\\]",
+  "extracted": "17",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:446",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "Alright, let’s go step-by-step.\n\n---\n\n**Step 1 – Understanding the setup**\n\nWe have parallelogram \\(ABCD\\):\n\n- \\(AB \\parallel DC\\)\n- \\(DA \\parallel CB\\)\n- \\(AB = 20\\) cm\n- \\(E\\) is on segment \\(AB\\) with \\(AE = 3\\) cm → so \\(EB = 17\\) cm.\n- \\(F\\) is on segment \\(DC\\) somewhere between \\(D\\) and \\(C\\).\n\nWe want \\(DF\\) such that the segment \\(EF\\) splits the parallelogram into two equal areas.\n\n---\n\n**Step 2 – Coordinates for clarity**\n\nLet’s place coordinates:\n\n- Let \\(A = (0,0)\\)\n- Let \\(B = (20,0)\\)\n- Let \\(D = (d, h)\\)\n- Then \\(C = (d+20, h)\\) for some \\(d\\) and height \\(h\\).\n\nSince it's a parallelogram, \\(AB\\) is horizontal, \\(DC\\) also horizontal at height \\(h\\).\n\nPoint \\(E\\) is at \\((3,0)\\).\n\nPoint \\(F\\) is on segment \\(DC\\), between \\(D(d,h)\\) and \\(C(d+20,h)\\).  \nLet \\(DF = x\\), then \\(F = (d + x, h)\\).\n\n---\n\n**Step 3 – Understanding the split**\n\nSegment \\(EF\\) connects \\(E\\) on bottom to \\(F\\) on top.\n\nIt divides the parallelogram into two regions: one containing side \\(AD\\) and \\(BC\\)? Wait — let's visualize:\n\nQuadrilateral \\(AEFD\\) is on the left, and \\(EBCF\\) is on the right (but careful: E is on AB, F is on DC).\n\nOrder along bottom: A–E–B.  \nOrder along top: D–F–C.\n\nSegment EF is a transversal. The two regions are:\n\n- Left region: A–E–F–D (quadrilateral)\n- Right region: E–B–C–F (quadrilateral)\n\nThey share EF.\n\n---\n\n**Step 4 – Area condition**\n\nArea of parallelogram \\(ABCD\\) = base × height = \\(20h\\).\n\nHalf the area = \\(10h\\).\n\nWe require area(AEFD) = \\(10h\\).\n\n---\n\n**Step 5 – Compute area of AEFD**\n\nAEFD has vertices A(0,0), E(3,0), F(d+x, h), D(d,h).\n\nWe can compute its area as the sum of two triangles, or using trapezoid-like logic. However, since AD and EF aren’t parallel in general, maybe easier: The left region is like a trapezoid? Actually AD is not necessarily parallel to EF, but AE and DF are parallel (both horizontal) — AE is horizontal length 3, DF is horizontal length \\(x\\). But AE and DF are on different lines (bottom and top), and sides AD and EF connect them.\n\nIt’s a trapezoid only if AD ∥ EF — not necessarily true.\n\nBetter approach: Use the fact that the area of quadrilateral with vertices in order can be computed by shoelace formula.\n\n---\n\n**Step 6 – Shoelace for AEFD**\n\nVertices in order: A(0,0), E(3,0), F(d+x, h), D(d, h).\n\nShoelace sum:\n\nSum1 = \\(0\\cdot0 + 3\\cdot h + (d+x)\\cdot h + d\\cdot 0\\)  \n= \\(3h + (d+x)h = h(3 + d + x)\\).\n\nSum2 = \\(0\\cdot3 + 0\\cdot(d+x) + h\\cdot d + h\\cdot0\\)  \n= \\(0 + 0 + hd + 0 = hd\\).\n\nArea = \\(\\frac12 | \\text{Sum1} - \\text{Sum2} |\\) = \\(\\frac12 | h(3+d+x) - hd |\\)  \n= \\(\\frac12 | h(3 + x) |\\).\n\nSince \\(h>0\\), \\(3+x>0\\), area = \\(\\frac12 h (3+x)\\).\n\n---\n\n**Step 7 – Set equal to half total area**\n\nHalf total area = \\(10h\\).\n\nSo:  \n\\(\\frac12 h (3+x) = 10h\\).\n\nDivide both sides by \\(h\\):  \n\\(\\frac12 (3+x) = 10\\).\n\nMultiply by 2: \\(3+x=20\\).\n\nSo \\(x=17\\).\n\n---\n\n**Step 8 – Conclusion**\n\n\\(DF = x = 17\\) cm.\n\n\\[\n\\boxed{17}\n\\]",
+  "extracted": "17",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:446",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "Alright, let's go through it step-by-step.\n\n---\n\nWe have parallelogram \\( ABCD \\), with \\( AB \\parallel DC \\) and \\( AD \\parallel BC \\).  \n\\( AB = 20 \\, \\text{cm} \\).\n\nPoint \\( E \\) is on segment \\( AB \\) so that \\( AE = 3 \\, \\text{cm} \\).\n\nPoint \\( F \\) is on segment \\( DC \\) (between D and C).\n\nWe want \\( DF \\) such that segment \\( EF \\) divides the parallelogram into two equal areas.\n\n---\n\n### Step 1 – Setup and coordinates\n\nLet’s place coordinates for easier calculation.\n\nLet:\n- \\( A = (0, 0) \\)\n- \\( B = (20, 0) \\) since AB = 20.\n\nLet the height of the parallelogram be \\( h \\), so:\n- \\( D = (d, h) \\)\n- \\( C = (d + 20, h) \\)\n\nHere, \\( AD \\) is parallel to \\( BC \\), and \\( DC \\) is parallel to \\( AB \\). \\(d\\) is the horizontal shift from A to D.\n\n---\n\n### Step 2 – Locate E and F\n\nPoint \\( E \\) is on AB with \\( AE = 3 \\), so:\n\\[\nE = (3, 0)\n\\]\n\nPoint \\( F \\) is on DC: segment DC goes from \\( D = (d, h) \\) to \\( C = (d + 20, h) \\).\n\nLet \\( DF = x \\). Then \\( F \\) is at distance \\( x \\) from D along DC:\n\\[\nF = (d + x, h)\n\\]\nWe have \\( 0 \\le x \\le 20 \\).\n\n---\n\n### Step 3 – Shape and area split\n\nLine EF will split the parallelogram into two regions: one containing vertex A and one containing vertex B (assuming F is between D and C, and E between A and B).\n\nWe need equal areas, so each region must have area = \\(\\frac{1}{2} \\times \\text{total parallelogram area}\\).\n\nTotal area = base × height = \\( 20 \\times h \\).\n\nHalf the area = \\( 10h \\).\n\n---\n\n### Step 4 – Find area of one region\n\nConsider the quadrilateral AEFD — wait, careful: Which vertices are in the region?\n\nE is on AB, F is on DC. The segment EF cuts across the parallelogram. The two regions are:\n\n- Region 1: Polygon A-E-F-D (goes A → E → F → D → back to A) — actually need to check order around the perimeter: Starting at A, go along AB to E, then up to F on DC, then along DC to D, then along DA back to A? But note that A-D is a side, E-F is the cut line, so yes the region on one side is quadrilateral A-E-F-D (with vertices in order: A, E, F, D).\n\nSimilarly, the other is E-B-C-F.\n\n---\n\n### Step 5 – Area of quadrilateral AEFD\n\nWe can use the shoelace formula or think in simpler geometry.\n\nCoordinates:  \nA = (0, 0)  \nE = (3, 0)  \nF = (d + x, h)  \nD = (d, h)\n\nShoelace sum:\n\nList points in order: A(0,0), E(3,0), F(d+x, h), D(d, h).\n\nSum1 = \\(0\\cdot0 + 3\\cdot h + (d+x)\\cdot h + d\\cdot 0\\) = \\(3h + (d+x)h\\).\n\nWait carefully: Shoelace:\n\nSum1 = \\(x_1y_2 + x_2y_3 + x_3y_4 + x_4y_1\\)  \n= \\(0\\cdot0 + 3\\cdot h + (d+x)\\cdot h + d\\cdot 0\\)  \n= \\(3h + (d+x)h\\).\n\nSum2 = \\(y_1x_2 + y_2x_3 + y_3x_4 + y_4x_1\\)  \n= \\(0\\cdot3 + 0\\cdot(d+x) + h\\cdot d + h\\cdot0\\)  \n= \\(hd\\).\n\nArea = \\(\\frac12 | \\text{Sum1} - \\text{Sum2} | = \\frac12 | 3h + (d+x)h - hd |\\).\n\nSimplify:  \n\\(3h + dh + xh - hd = 3h + xh\\). The \\(dh\\) and \\(-hd\\) cancel.\n\nSo area = \\(\\frac12 (3h + xh) = \\frac{h}{2}(3 + x)\\).\n\n---\n\n### Step 6 – Set equal to half the area\n\nWe want this area = \\(10h\\) (half of 20h).\n\nSo:\n\\[\n\\frac{h",
+  "extracted": null,
+  "extract": "no_answer_line",
+  "wtok": 0.0
+ }
+]

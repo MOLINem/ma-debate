@@ -1,0 +1,23 @@
+{
+ "qid": "theoremqa:test:18",
+ "arm": "c2",
+ "answer_type": "choice",
+ "final_answer": "。取序列 \\(x=(0,1,2,3,\\dots)\\)，则 \\(T(x)=(1,2,3,\\dots)\\)，所以它在 \\(T\\) 的像中。注意这并不要求 \\(T\\) 有逆；前移映射是满射但非单射。",
+ "correct": null,
+ "reason": "choice|gold_parse_fail",
+ "tie": true,
+ "tie_type": "T4",
+ "calls_n": 8,
+ "wtok": 3227.0,
+ "budget_k": 8,
+ "B": 3520.0,
+ "rel_gap": 0.08323863636363636,
+ "equal_cost_quality": "reference",
+ "first_round_agreement": false,
+ "rounds_n": 2,
+ "over_budget": false,
+ "ref_wtok": 3520.0,
+ "n_samples": 8,
+ "cost_usd_total": 0.00045178000000000004,
+ "ts": "2026-12-28T13:50:38Z"
+}

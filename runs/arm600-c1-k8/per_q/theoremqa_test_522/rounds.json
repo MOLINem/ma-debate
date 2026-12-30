@@ -1,0 +1,75 @@
+[
+ {
+  "qid": "theoremqa:test:522",
+  "round": 1,
+  "arm": "c1",
+  "positions": [
+   {
+    "agent_id": "s0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "For \\(n=1\\), \\(U^1\\) and \\(B_1\\) are both the unit disk, so they are conformally equivalent.\n\nFor \\(n\\ge 2\\), \\(U^n\\) is the unit polydisc and \\(B_n\\) is the unit ball. They are **not** biholomorphically/conformally equivalent. One quick invariant: the ball has a transitive automorphism group on its boundary, while the polydisc does not; equivalently, their boundary geometry/automorphism groups differ.\n\nSo the answer depends on \\(n\\). Since the question asks in \\(\\mathbb C^n\\) generally, the answer is:\n\n\\[\n\\boxed{0}\n\\]\n\nfor \\(n\\ge 2\\) (and \\(1\\) only in the special case \\(n=1\\)).",
+    "stance_label": "0"
+   },
+   {
+    "agent_id": "s1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "0",
+    "stance_label": "0"
+   },
+   {
+    "agent_id": "s2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "0",
+    "stance_label": "0"
+   },
+   {
+    "agent_id": "s3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "0",
+    "stance_label": "0"
+   },
+   {
+    "agent_id": "s4",
+    "slot": 4,
+    "persona": "llama",
+    "answer": "0",
+    "stance_label": "0"
+   },
+   {
+    "agent_id": "s5",
+    "slot": 5,
+    "persona": "mistral",
+    "answer": "0",
+    "stance_label": "0"
+   },
+   {
+    "agent_id": "s6",
+    "slot": 6,
+    "persona": "deepseek",
+    "answer": "0",
+    "stance_label": "0"
+   },
+   {
+    "agent_id": "s7",
+    "slot": 7,
+    "persona": "grok",
+    "answer": "0",
+    "stance_label": "0"
+   }
+  ],
+  "voting_ids": [
+   "s0",
+   "s1",
+   "s2",
+   "s3",
+   "s4",
+   "s5",
+   "s6",
+   "s7"
+  ]
+ }
+]

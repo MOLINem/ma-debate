@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:144",
+ "source": "theoremqa",
+ "answer_type": "numeric",
+ "question": "The diagonals of kite WXYZ intersect at P. If XP = 8, PZ = 8, WP = 6, and PY = 24, find ZY.",
+ "choices": null,
+ "gold": "25.3",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "The diagonals of kite WXYZ intersect at P. If XP = 8, PZ = 8, WP = 6, and PY = 24, find ZY."
+}

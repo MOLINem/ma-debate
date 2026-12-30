@@ -1,0 +1,16 @@
+{
+ "qid": "mmlupro:control:7130",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "If every country in the world has the exact same opportunity costs, so that no nation has a comparative advantage in any line of production, could there still be a basis for trade?",
+ "choices": [
+  "Trade would cease without a comparative advantage",
+  "Trade is solely based on comparative advantage",
+  "Differences in technology and production methods could create opportunities for trade, even if the opportunity costs are the same.",
+  "Without comparative advantage, it is impossible for trade to occur",
+  "Differences in taste, leading to exchange between nations, would stimulate trade regardless of the absence of comparative advantages."
+ ],
+ "gold": "E",
+ "surface_domain": "economics",
+ "rendered_prompt": "If every country in the world has the exact same opportunity costs, so that no nation has a comparative advantage in any line of production, could there still be a basis for trade?\n\n选项：\nA. Trade would cease without a comparative advantage\nB. Trade is solely based on comparative advantage\nC. Differences in technology and production methods could create opportunities for trade, even if the opportunity costs are the same.\nD. Without comparative advantage, it is impossible for trade to occur\nE. Differences in taste, leading to exchange between nations, would stimulate trade regardless of the absence of comparative advantages.\n\n只回答选项字母，不要输出选项内容。"
+}

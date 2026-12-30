@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:574",
+ "source": "theoremqa",
+ "answer_type": "choice",
+ "question": "For any triangle ABC, we have sin(A) + sin(B) + sin(C) $\\le$ 3\\sqrt(3)/2, is this true or false?",
+ "choices": null,
+ "gold": "True",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "For any triangle ABC, we have sin(A) + sin(B) + sin(C) $\\le$ 3\\sqrt(3)/2, is this true or false?"
+}

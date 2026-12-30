@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:environmental_impact_assessment_engineer:11",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：B\n理由：水温观测通常每4小时一次，每日6次，便于统计日平均水温，符合常规水文观测规范。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 181.0
+ },
+ {
+  "qid": "ceval:val:environmental_impact_assessment_engineer:11",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：B\n依据水文观测规范，水温观测频次通常每间隔4h观测一次，再统计计算日平均水温。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 177.0
+ },
+ {
+  "qid": "ceval:val:environmental_impact_assessment_engineer:11",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：B\n理由：水温观测规范要求每4小时观测一次，据此统计日平均水温。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 165.0
+ },
+ {
+  "qid": "ceval:val:environmental_impact_assessment_engineer:11",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：B\n理由：水温观测通常每间隔4h观测一次，全天共6次，据此统计计算日平均水温。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 177.0
+ },
+ {
+  "qid": "ceval:val:environmental_impact_assessment_engineer:11",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:environmental_impact_assessment_engineer:11",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:environmental_impact_assessment_engineer:11",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:environmental_impact_assessment_engineer:11",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

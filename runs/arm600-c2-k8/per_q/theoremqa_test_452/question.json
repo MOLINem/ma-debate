@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:452",
+ "source": "theoremqa",
+ "answer_type": "numeric",
+ "question": "Find the minimum of $f(x,y)=2x - 5y$, subject to the constraint $x^2+y^2=144$.",
+ "choices": null,
+ "gold": "-64.62",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "Find the minimum of $f(x,y)=2x - 5y$, subject to the constraint $x^2+y^2=144$."
+}

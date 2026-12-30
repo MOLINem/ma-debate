@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "math500:calib:229",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "Let’s go step-by-step.\n\nWe have 10 menu items.\n\n- Yann can choose any of the 10 dishes.\n- Camille can choose any dish except the one Yann chose (because they refuse to order the same dish).\n\nSo:\n\n- Yann: 10 choices  \n- Camille: 9 choices (since one is taken)\n\nThe total number of possibilities is:\n\n\\[\n10 \\times 9 = 90\n\\]\n\nSince the problem says it matters who orders what, we don't divide by anything—each assignment of dishes to Yann and Camille is distinct.\n\n\\[\n\\boxed{90}\n\\]",
+    "stance_label": "90"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "I’m not ChatGPT — but I can still help with the problem.  \n\nLet’s reason through it:\n\n- There are 10 items on the menu.\n- Yann chooses first: 10 possible choices.\n- Camille must choose a different dish: 9 possible choices (since she can’t pick Yann’s dish).\n- Since it matters who orders what, we multiply the possibilities.\n\n\\[\n10 \\times 9 = 90\n\\]\n\nSo there are **90 different combinations** of meals they can order.\n\n\\[\n\\boxed{90}\n\\]",
+    "stance_label": "90"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "Let's work through this step by step.\n\nWe have 10 menu items.\n\n- Yann can order any of the 10 dishes.\n- Camille must order a different dish from Yann, so she has 9 remaining choices.\n\nSince it matters who orders what, we simply multiply the possibilities:\n\n\\[\n10 \\times 9 = 90\n\\]\n\nSo there are **90** different combinations.\n\n\\[\n\\boxed{90}\n\\]",
+    "stance_label": "90"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "Let's go step by step.\n\n---\n\nWe have:  \n\n- 10 items on the menu.\n- Yann orders **one** dish.\n- Camille orders **one** dish.\n- They refuse to order the same dish.\n- The order **does** matter (who orders what matters).\n\n---\n\n**Step 1: Choices for Yann**\n\nYann can choose any of the 10 items.  \nNumber of choices for Yann = \\( 10 \\).\n\n---\n\n**Step 2: Choices for Camille**\n\nCamille must choose a different dish from Yann, so she has \\( 10 - 1 = 9 \\) choices.\n\n---\n\n**Step 3: Total combinations**\n\nSince choices are independent and the order (Yann, Camille) matters:\n\nTotal = \\( 10 \\times 9 = 90 \\).\n\n---\n\n**Step 4: Check interpretation**\n\nThis is the same as counting **permutations** of 2 distinct items from 10:\n\n\\[\nP(10, 2) = 10 \\times 9 = 90\n\\]\n\n---\n\n\\[\n\\boxed{90}\n\\]",
+    "stance_label": "90"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "math500:calib:229",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：90\n\n理由：Yann 有 10 种选择，Camille 不能选同一道菜，因此有 9 种选择。两人点餐有序，故组合数为 \\(10 \\times 9 = 90\\)。",
+    "stance_label": "90"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：90  \n理由：Yann 先从 10 道菜中选 1 道，有 10 种；Camille 不能选同一道，只能从剩下 9 道中选，有 9 种。两人点餐顺序不同视为不同组合，因此共有 \\(10 \\times 9 = 90\\) 种。",
+    "stance_label": "90"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：90\n\n理由：Yann 有 10 种选择；由于不能与 Yann 相同，Camille 只剩 9 种选择。且顺序有意义（谁点什么不同算不同），所以共有 10×9＝90 种组合。",
+    "stance_label": "90"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：90\n\n理由：Yann 有 10 种选择，Camille 不能选同一道菜，因此有 9 种选择；顺序重要，所以共有 10×9＝90 种不同组合。",
+    "stance_label": "90"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

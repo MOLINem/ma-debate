@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:13",
+ "source": "theoremqa",
+ "answer_type": "symbolic",
+ "question": "compute the line integral of \\int_K xy dx, \\int_L xy dx, where K is a straight line from (0,0) to (1,1) and L is the Parabola y=x^2 from (0,0) to (1,1). return the answer as a list",
+ "choices": null,
+ "gold": "[0.333, 0.25]",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "compute the line integral of \\int_K xy dx, \\int_L xy dx, where K is a straight line from (0,0) to (1,1) and L is the Parabola y=x^2 from (0,0) to (1,1). return the answer as a list"
+}

@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:162",
+ "source": "theoremqa",
+ "answer_type": "choice",
+ "question": "Is the Fourier transform of the signal $x_1(t)=\\left\\{\\begin{array}{cc}\\sin \\omega_0 t, & -\\frac{2 \\pi}{\\omega_0} \\leq t \\leq \\frac{2 \\pi}{\\omega_0} \\\\ 0, & \\text { otherwise }\\end{array}\\right.$ imaginary?",
+ "choices": null,
+ "gold": "True",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "Is the Fourier transform of the signal $x_1(t)=\\left\\{\\begin{array}{cc}\\sin \\omega_0 t, & -\\frac{2 \\pi}{\\omega_0} \\leq t \\leq \\frac{2 \\pi}{\\omega_0} \\\\ 0, & \\text { otherwise }\\end{array}\\right.$ imaginary?"
+}

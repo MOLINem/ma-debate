@@ -1,0 +1,10 @@
+{
+ "qid": "math500:holdout:480",
+ "source": "math500",
+ "answer_type": "numeric",
+ "question": "Let $\\omega$ be a complex number such that $\\omega^3 = 1.$  Find all possible values of\n\\[\\frac{1}{1 + \\omega} + \\frac{1}{1 + \\omega^2}.\\]Enter all the possible values, separated by commas.",
+ "choices": null,
+ "gold": "1",
+ "surface_domain": "precalculus",
+ "rendered_prompt": "Let $\\omega$ be a complex number such that $\\omega^3 = 1.$  Find all possible values of\n\\[\\frac{1}{1 + \\omega} + \\frac{1}{1 + \\omega^2}.\\]Enter all the possible values, separated by commas."
+}

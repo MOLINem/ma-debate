@@ -1,0 +1,75 @@
+[
+ {
+  "qid": "math500:holdout:336",
+  "round": 1,
+  "arm": "c1",
+  "positions": [
+   {
+    "agent_id": "s0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "We can use the difference of squares formula:\n\n\\[\na^2 - b^2 = (a - b)(a + b)\n\\]\n\nHere, \\(a = 513\\) and \\(b = 487\\):\n\n\\[\n513^2 - 487^2 = (513 - 487)(513 + 487)\n\\]\n\nFirst, compute each part:\n\n\\[\n513 - 487 = 26\n\\]\n\\[\n513 + 487 = 1000\n\\]\n\nNow multiply:\n\n\\[\n26 \\times 1000 = 26000\n\\]\n\nSo the value is:\n\n\\[\n\\boxed{26000}\n\\]",
+    "stance_label": "26000"
+   },
+   {
+    "agent_id": "s1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "Alright, let's go step-by-step.\n\nWe want to find:\n\n\\[\n513^2 - 487^2\n\\]\n\n---\n\n### Step 1: Recognize a difference of squares\nThe expression is in the form \\(a^2 - b^2\\), which factors as:\n\n\\[\na^2 - b^2 = (a - b)(a + b)\n\\]\n\nHere:\n- \\(a = 513\\)\n- \\(b = 487\\)\n\n---\n\n### Step 2: Compute \\(a - b\\) and \\(a + b\\)\n\\[\na - b = 513 - 487 = 26\n\\]\n\\[\na + b = 513 + 487 = 1000\n\\]\n\n---\n\n### Step 3: Multiply them\n\\[\n(26)(1000) = 26000\n\\]\n\n---\n\n### Step 4: Conclusion\n\\[\n\\boxed{26000}\n\\]",
+    "stance_label": "26000"
+   },
+   {
+    "agent_id": "s2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "Alright, let's go step-by-step.\n\nWe are asked to compute:\n\n\\[\n513^2 - 487^2\n\\]\n\n---\n\n### Step 1 – Recognize a difference of squares\nThe expression is of the form \\(a^2 - b^2\\), which factors as:\n\n\\[\na^2 - b^2 = (a - b)(a + b)\n\\]\n\nHere:\n\\[\na = 513, \\quad b = 487\n\\]\n\n---\n\n### Step 2 – Compute \\(a - b\\) and \\(a + b\\)\n\\[\na - b = 513 - 487 = 26\n\\]\n\\[\na + b = 513 + 487 = 1000\n\\]\n\n---\n\n### Step 3 – Multiply them\n\\[\n(513^2 - 487^2) = 26 \\times 1000 = 26000\n\\]\n\n---\n\n\\[\n\\boxed{26000}\n\\]",
+    "stance_label": "26000"
+   },
+   {
+    "agent_id": "s3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "We can use the difference of squares formula:\n\n\\[\na^2 - b^2 = (a - b)(a + b)\n\\]\n\nHere, \\( a = 513 \\) and \\( b = 487 \\).\n\n\\[\n513^2 - 487^2 = (513 - 487)(513 + 487)\n\\]\n\nFirst, \\(513 - 487 = 26\\).  \nThen, \\(513 + 487 = 1000\\).\n\nSo:\n\n\\[\n513^2 - 487^2 = 26 \\times 1000 = 26000\n\\]\n\n\\[\n\\boxed{26000}\n\\]",
+    "stance_label": "26000"
+   },
+   {
+    "agent_id": "s4",
+    "slot": 4,
+    "persona": "llama",
+    "answer": "We can use the difference of squares formula:\n\n\\[\na^2 - b^2 = (a - b)(a + b)\n\\]\n\nHere, \\(a = 513\\) and \\(b = 487\\):\n\n\\[\n513^2 - 487^2 = (513 - 487)(513 + 487)\n\\]\n\\[\n= (26)(1000)\n\\]\n\\[\n= 26000\n\\]\n\nSo the value is:\n\n\\[\n\\boxed{26000}\n\\]",
+    "stance_label": "26000"
+   },
+   {
+    "agent_id": "s5",
+    "slot": 5,
+    "persona": "mistral",
+    "answer": "We can use the difference of squares formula:\n\n\\[\na^2 - b^2 = (a - b)(a + b)\n\\]\n\nHere \\( a = 513 \\) and \\( b = 487 \\).\n\n\\[\n513^2 - 487^2 = (513 - 487)(513 + 487)\n\\]\n\\[\n= (26)(1000)\n\\]\n\\[\n= 26000\n\\]\n\nSo the value is:\n\n\\[\n\\boxed{26000}\n\\]",
+    "stance_label": "26000"
+   },
+   {
+    "agent_id": "s6",
+    "slot": 6,
+    "persona": "deepseek",
+    "answer": "We can use the difference of squares formula:\n\n\\[\na^2 - b^2 = (a - b)(a + b)\n\\]\n\nHere \\( a = 513 \\) and \\( b = 487 \\).\n\nFirst, compute \\( a - b \\):\n\n\\[\n513 - 487 = 26\n\\]\n\nNext, compute \\( a + b \\):\n\n\\[\n513 + 487 = 1000\n\\]\n\nNow multiply:\n\n\\[\n26 \\times 1000 = 26000\n\\]\n\nSo the value is:\n\n\\[\n\\boxed{26000}\n\\]",
+    "stance_label": "26000"
+   },
+   {
+    "agent_id": "s7",
+    "slot": 7,
+    "persona": "grok",
+    "answer": "We can use the difference of squares formula:\n\n\\[\na^2 - b^2 = (a - b)(a + b)\n\\]\n\nHere, \\(a = 513\\) and \\(b = 487\\).\n\nFirst, compute:\n\n\\[\na - b = 513 - 487 = 26\n\\]\n\\[\na + b = 513 + 487 = 1000\n\\]\n\nNow multiply:\n\n\\[\n513^2 - 487^2 = 26 \\times 1000 = 26000\n\\]\n\n\\[\n\\boxed{26000}\n\\]",
+    "stance_label": "26000"
+   }
+  ],
+  "voting_ids": [
+   "s0",
+   "s1",
+   "s2",
+   "s3",
+   "s4",
+   "s5",
+   "s6",
+   "s7"
+  ]
+ }
+]

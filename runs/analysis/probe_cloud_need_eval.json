@@ -1,0 +1,40 @@
+{
+ "n": 100,
+ "need_true_rate": 0.79,
+ "c1_acc": 0.69,
+ "c2_acc": 0.69,
+ "cross_need_x_c1": {
+  "need1_c1wrong": 25,
+  "need1_c1right": 54,
+  "need0_c1wrong": 6,
+  "need0_c1right": 15
+ },
+ "targets": {
+  "c1_wrong": {
+   "base": 0.31,
+   "auc_need": 0.511921458625526
+  },
+  "c2_fix": {
+   "base": 0.06,
+   "auc_need": 0.5230496453900709
+  },
+  "c2_harm": {
+   "base": 0.06,
+   "auc_need": 0.6117021276595744
+  },
+  "c2_changes": {
+   "base": 0.12,
+   "auc_need": 0.571969696969697
+  }
+ },
+ "policy_need_true_to_c2": {
+  "trigger_rate": 0.79,
+  "hybrid_acc": 0.68,
+  "delta_pt": -1.0,
+  "ci95_pt": [
+   -7.0,
+   5.0
+  ],
+  "mcnemar_p": 1.0
+ }
+}

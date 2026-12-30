@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:professional_tour_guide:7",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "“霸王别姬”是____的代表菜。",
+ "choices": [
+  "苏菜",
+  "鲁菜",
+  "浙菜",
+  "湘菜"
+ ],
+ "gold": "A",
+ "surface_domain": "professional_tour_guide",
+ "rendered_prompt": "“霸王别姬”是____的代表菜。\n\n选项：\nA. 苏菜\nB. 鲁菜\nC. 浙菜\nD. 湘菜\n\n只回答选项字母，不要输出选项内容。"
+}

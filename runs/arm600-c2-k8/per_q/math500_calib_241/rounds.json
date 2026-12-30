@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "math500:calib:241",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "Let’s go step-by-step.\n\n---\n\nWe have the curve:\n\n\\[\ny = \\frac12 x^2 - 9\n\\]\n\nWe want the smallest distance from the origin \\((0,0)\\) to a point \\((x,y)\\) on this curve.\n\n---\n\n**Step 1 – Distance squared function**\n\nThe squared distance from the origin to \\((x,y)\\) is:\n\n\\[\nD^2 = x^2 + y^2\n\\]\n\nSubstitute \\(y = \\frac12 x^2 - 9\\):\n\n\\[\nD^2 = x^2 + \\left( \\frac12 x^2 - 9 \\right)^2\n\\]\n\n---\n\n**Step 2 – Expand**\n\nFirst, square the \\(y\\)-term:\n\n\\[\n\\left( \\frac12 x^2 - 9 \\right)^2 = \\frac14 x^4 - 9x^2 + 81\n\\]\n\nNow add \\(x^2\\):\n\n\\[\nD^2 = \\frac14 x^4 - 9x^2 + 81 + x^2\n\\]\n\\[\nD^2 = \\frac14 x^4 - 8x^2 + 81\n\\]\n\n---\n\n**Step 3 – Minimize**\n\nLet \\(t = x^2 \\ge 0\\).\n\nThen:\n\n\\[\nD^2 = \\frac14 t^2 - 8t + 81\n\\]\n\nThis is a quadratic in \\(t\\), with positive leading coefficient, so the minimum is at the vertex:\n\n\\[\nt = -\\frac{b}{2a} = \\frac{8}{2 \\cdot \\frac14} = \\frac{8}{\\frac12} = 16\n\\]\n\nSo \\(x^2 = 16\\), \\(t = 16\\).\n\n---\n\n**Step 4 – Minimum value**\n\nPlug \\(t=16\\) into \\(D^2\\):\n\n\\[\nD^2 = \\frac14 (16^2) - 8(16) + 81\n\\]\n\\[\n= \\frac14 (256) - 128 + 81\n\\]\n\\[\n= 64 - 128 + 81\n\\]\n\\[\n= 17\n\\]\n\n---\n\n**Step 5 – Interpret**\n\nThe minimum distance squared is \\(17\\), so \\(a^2 = 17\\).\n\nThus:\n\n\\[\n\\boxed{17}\n\\]",
+    "stance_label": "17"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "Alright, let's go step by step.\n\nWe have the curve:\n\n\\[\ny = \\frac12 x^2 - 9\n\\]\n\nWe want the *smallest distance* from the origin \\((0,0)\\) to a point \\((x,y)\\) on this curve.\n\n---\n\n### Step 1: Distance squared function\nThe distance from the origin to a point \\((x, y)\\) is\n\n\\[\nd = \\sqrt{x^2 + y^2}\n\\]\n\nTo avoid square roots, let’s minimize \\(D = d^2\\):\n\n\\[\nD = x^2 + y^2\n\\]\n\nSubstitute \\(y = \\frac12 x^2 - 9\\):\n\n\\[\nD = x^2 + \\left( \\frac12 x^2 - 9 \\right)^2\n\\]\n\n---\n\n### Step 2: Expand \\(D\\)\nFirst, expand the square:\n\n\\[\n\\left( \\frac12 x^2 - 9 \\right)^2 = \\frac14 x^4 - 9x^2 + 81\n\\]\n\nSo\n\n\\[\nD = x^2 + \\frac14 x^4 - 9x^2 + 81\n\\]\n\\[\nD = \\frac14 x^4 - 8x^2 + 81\n\\]\n\n---\n\n### Step 3: Minimize \\(D\\)\nLet \\(u = x^2\\) (since \\(x^2 \\ge 0\\)):\n\n\\[\nD(u) = \\frac14 u^2 - 8u + 81\n\\]\nfor \\(u \\ge 0\\).\n\nDerivative:\n\n\\[\nD'(u) = \\frac12 u - 8\n\\]\nSet to zero:\n\n\\[\n\\frac12 u - 8 = 0 \\quad\\Rightarrow\\quad u = 16\n\\]\n\n---\n\n### Step 4: Check if it’s a minimum\nSecond derivative \\(D''(u) = \\frac12 > 0\\), so it's a minimum.\n\n\\(u = 16\\) means \\(x^2 = 16\\), so \\(x = \\pm 4\\).\n\n---\n\n### Step 5: Find \\(y\\) and \\(D\\)\nAt \\(x = 4\\):\n\n\\[\ny = \\frac12 (16) - 9 = 8 - 9 = -1\n\\]\nSo point is \\((4, -1)\\). Similarly for \\(x = -4\\), \\(y = -1\\).\n\nDistance squared:\n\n\\[\nD = 4^2 + (-1)^2 = 16 + 1 = 17\n\\]\n\n---\n\n### Step 6: Verify no smaller value at \\(u=0\\)\nAt \\(u=0\\) (\\(x=0\\)), \\(y=-9\\), \\(D = 0 + 81 = 81\\), which is bigger than 17.\n\nAlso as \\(u \\to \\infty\\), \\(D \\to \\infty\\), so 17 is the global minimum.\n\n---\n\n### Step 7: Answer\nThe smallest distance is \\(a = \\sqrt{17}\\), so\n\n\\[\na^2 = 17\n\\]\n\n\\[\n\\boxed{17}\n\\]",
+    "stance_label": "17"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "Alright, let’s go step-by-step.\n\n---\n\nWe are given the curve:\n\n\\[\ny = \\frac12 x^2 - 9\n\\]\n\nWe want the smallest distance from the origin \\((0,0)\\) to a point \\((x,y)\\) on this curve.\n\nThat distance squared is:\n\n\\[\nD^2 = x^2 + y^2\n\\]\n\nSince \\(y = \\frac12 x^2 - 9\\), substitute:\n\n\\[\nD^2 = x^2 + \\left( \\frac12 x^2 - 9 \\right)^2\n\\]\n\n---\n\n### Step 1: Expand\nFirst, compute the square:\n\n\\[\n\\left( \\frac12 x^2 - 9 \\right)^2 = \\frac14 x^4 - 9x^2 + 81\n\\]\n\nSo:\n\n\\[\nD^2 = x^2 + \\frac14 x^4 - 9x^2 + 81\n\\]\n\\[\nD^2 = \\frac14 x^4 - 8x^2 + 81\n\\]\n\n---\n\n### Step 2: Minimize\nLet \\(t = x^2 \\ge 0\\). Then:\n\n\\[\nD^2 = \\frac14 t^2 - 8t + 81\n\\]\n\nThis is a quadratic in \\(t\\). Since the coefficient of \\(t^2\\) is positive, it’s convex.\n\nThe vertex is at:\n\n\\[\nt = -\\frac{b}{2a} = -\\frac{-8}{2 \\cdot \\frac14} = \\frac{8}{\\frac12} = 16\n\\]\n\n---\n\n### Step 3: Check if \\(t=16\\) is valid\n\\(t = x^2 = 16\\) ⇒ \\(x = \\pm 4\\), point(s) exist.\n\nThis is within the domain (\\(t \\ge 0\\)), so that’s fine.\n\n---\n\n### Step 4: Value of \\(D^2\\) at \\(t=16\\)\n\\[\nD^2 = \\frac14 (16)^2 - 8(16) + 81\n\\]\n\\[\n= \\frac14 (256) - 128 + 81\n\\]\n\\[\n= 64 - 128 + 81\n\\]\n\\[\n= -64 + 81 = 17\n\\]\n\nSo the minimal squared distance is \\(17\\).\n\n---\n\n### Step 5: Check boundaries?\nAs \\(t \\to \\infty\\), \\(D^2 \\to \\infty\\). At \\(t=0\\), \\(D^2 = 81\\). So indeed \\(17\\) is the minimum.\n\n---\n\nSince the problem says the smallest distance is \\(a\\), we have:\n\n\\[\na^2 = 17\n\\]\n\n---\n\n\\[\n\\boxed{17}\n\\]",
+    "stance_label": "17"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "Let's carefully go through the problem.\n\nWe want the smallest distance from the origin \\((0,0)\\) to a point on the graph of\n\n\\[\ny = \\frac12 x^2 - 9.\n\\]\n\n---\n\n## Step 1 – Set up the distance function\n\nFor a point \\((x, y)\\) on the graph, the distance squared from the origin is:\n\n\\[\nD^2 = x^2 + y^2.\n\\]\n\nSince \\(y = \\frac12 x^2 - 9\\),\n\n\\[\nD^2 = x^2 + \\left( \\frac12 x^2 - 9 \\right)^2.\n\\]\n\n---\n\n## Step 2 – Expand\n\nFirst, expand \\(y^2\\):\n\n\\[\ny^2 = \\left( \\frac12 x^2 - 9 \\right)^2\n= \\frac14 x^4 - 9x^2 + 81.\n\\]\n\nSo,\n\n\\[\nD^2 = x^2 + \\frac14 x^4 - 9x^2 + 81\n= \\frac14 x^4 - 8x^2 + 81.\n\\]\n\nLet \\(t = x^2\\), so \\(t \\ge 0\\). Then\n\n\\[\nD^2 = \\frac14 t^2 - 8 t + 81.\n\\]\n\n---\n\n## Step 3 – Minimize\n\nThis is a quadratic in \\(t\\):\n\n\\[\nf(t) = \\frac14 t^2 - 8t + 81.\n\\]\n\nDerivative:\n\n\\[\nf'(t) = \\frac12 t - 8.\n\\]\n\nSet to zero:\n\n\\[\n\\frac12 t - 8 = 0 \\implies t = 16.\n\\]\n\n\\(t = 16 \\ge 0\\), so okay.\n\n---\n\nCheck second derivative: \\(f''(t) = 1/2 > 0\\), so it's a minimum.\n\n---\n\n## Step 4 – Find \\(D^2\\) minimum\n\nPlug \\(t = 16\\):\n\n\\[\nf(16) = \\frac14 (256) - 8(16) + 81\n= 64 - 128 + 81\n= 17.\n\\]\n\nSo minimum distance squared is \\(17\\).\n\nSince \\(a\\) is the smallest distance, \\(a^2 = 17\\).\n\n---\n\n\\[\n\\boxed{17}\n\\]",
+    "stance_label": "17"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "math500:calib:241",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：17\n\n设抛物线上点为 \\((x,\\frac12x^2-9)\\)，距离平方为  \n\\(f(x)=x^2+(\\frac12x^2-9)^2\\)。令 \\(t=x^2\\ge0\\)，则  \n\\(f(t)=t+(\\frac t2-9)^2=\\frac14t^2-8t+81\\)。  \n其最小值在 \\(t=16\\) 处取得，\\(f=16+(-1)^2=17\\)。故 \\(a^2=17\\)。",
+    "stance_label": "17"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：17\n\n理由：设点 $(x,\\frac12x^2-9)$，距离平方为 $f(x)=x^2+(\\frac12x^2-9)^2$。令 $t=x^2\\ge0$，则 $f(t)=t+(\\frac t2-9)^2=\\frac14t^2-8t+81$。其最小值在 $t=16$ 处取得，$f=16+(-1)^2=17$，故 $a^2=17$。",
+    "stance_label": "17"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：17\n\n设点 \\((x,\\frac12x^2-9)\\)，距离平方为 \\(f(x)=x^2+(\\frac12x^2-9)^2\\)。令 \\(t=x^2\\ge0\\)，则 \\(f(t)=t+(\\frac t2-9)^2=\\frac14t^2-8t+81\\)。其顶点 \\(t=16\\) 在范围内，最小值 \\(f(16)=17\\)，故 \\(a^2=17\\)。",
+    "stance_label": "17"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：80\n\n设点 \\((x,\\frac12x^2-9)\\)，距离平方为 \\(x^2+(\\frac12x^2-9)^2\\)。令 \\(t=x^2\\ge0\\)，则 \\(f(t)=t+(\\frac t2-9)^2=\\frac14t^2-8t+81\\)。其顶点在 \\(t=16\\)，得 \\(f(16)=80\\)。故 \\(a^2=80\\)。",
+    "stance_label": "80"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

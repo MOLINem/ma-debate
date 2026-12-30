@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "ceval:val:urban_and_rural_planner:30",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "D",
+    "stance_label": "D"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "D",
+    "stance_label": "D"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "D",
+    "stance_label": "D"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "D",
+    "stance_label": "D"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "ceval:val:urban_and_rural_planner:30",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：D\n\n城市交通调查的直接目的是摸清道路交通状况及交通产生、分布、运行规律，并找出存在的问题；A、B、C 属于调查的应用或后续分析工作。",
+    "stance_label": "D"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：D\n交通调查直接面向道路上的实际交通流，摸清交通状况、产生与分布运行规律及现存问题，是后续规划与设计的基础；A是其用途而非目的本身。",
+    "stance_label": "D"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：D\n城市交通调查的核心目的是摸清道路交通状况及交通产生、分布、运行规律，并识别现状主要问题，为规划决策提供依据；A、B、C属于其具体用途或衍生分析。",
+    "stance_label": "D"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：D\n理由：城市交通调查的核心目的是摸清道路交通状况及交通产生、分布与运行规律，找出主要问题，为规划和管理提供依据；A、B、C 是调查内容或后续应用，非目的本身。",
+    "stance_label": "D"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

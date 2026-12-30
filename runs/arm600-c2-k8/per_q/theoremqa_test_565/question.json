@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:565",
+ "source": "theoremqa",
+ "answer_type": "numeric",
+ "question": "The root of the equation x = (1 / 2) + sin x by using the iteration method: x_{k+1} = 1/2 + sin(x_k), x_0 = 1 correct to o six decimals is x = 1.497300. Determine the number of iteration steps required to reach the root by linear iteration. If the Aitken ∆2-process is used after three approximations are available, how many iterations are required?",
+ "choices": null,
+ "gold": "3",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "The root of the equation x = (1 / 2) + sin x by using the iteration method: x_{k+1} = 1/2 + sin(x_k), x_0 = 1 correct to o six decimals is x = 1.497300. Determine the number of iteration steps required to reach the root by linear iteration. If the Aitken ∆2-process is used after three approximations are available, how many iterations are required?"
+}

@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:187",
+ "source": "theoremqa",
+ "answer_type": "numeric",
+ "question": "In triangle ACD, B is located on the side AC, and E is located on the side AD. If AB = 3, AC = 5, CD = 3.5, ED = 3, and EB ∥ DC, what is the length of AD?",
+ "choices": null,
+ "gold": "7.5",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "In triangle ACD, B is located on the side AC, and E is located on the side AD. If AB = 3, AC = 5, CD = 3.5, ED = 3, and EB ∥ DC, what is the length of AD?"
+}

@@ -1,0 +1,147 @@
+{
+ "oof": "runs\\gate_text_attn\\oof.csv",
+ "n": 600,
+ "acc_c1": 0.6967,
+ "acc_c2": 0.695,
+ "thresholds": [
+  {
+   "tau": 0.1,
+   "trigger_rate": 1.0,
+   "prec_wrong": 0.303,
+   "hybrid_acc": 0.695,
+   "delta_pt": -0.17,
+   "ci95_pt": [
+    -2.67,
+    2.33
+   ],
+   "mcnemar_p": 1.0,
+   "b": 29,
+   "c": 28,
+   "token_overhead_pct": 76.4
+  },
+  {
+   "tau": 0.2,
+   "trigger_rate": 0.978,
+   "prec_wrong": 0.307,
+   "hybrid_acc": 0.6967,
+   "delta_pt": 0.0,
+   "ci95_pt": [
+    -2.5,
+    2.5
+   ],
+   "mcnemar_p": 1.0,
+   "b": 28,
+   "c": 28,
+   "token_overhead_pct": 75.8
+  },
+  {
+   "tau": 0.3,
+   "trigger_rate": 0.867,
+   "prec_wrong": 0.331,
+   "hybrid_acc": 0.695,
+   "delta_pt": -0.17,
+   "ci95_pt": [
+    -2.5,
+    2.33
+   ],
+   "mcnemar_p": 1.0,
+   "b": 28,
+   "c": 27,
+   "token_overhead_pct": 72.9
+  },
+  {
+   "tau": 0.4,
+   "trigger_rate": 0.79,
+   "prec_wrong": 0.342,
+   "hybrid_acc": 0.6933,
+   "delta_pt": -0.33,
+   "ci95_pt": [
+    -2.67,
+    2.17
+   ],
+   "mcnemar_p": 0.8919,
+   "b": 28,
+   "c": 26,
+   "token_overhead_pct": 70.9
+  },
+  {
+   "tau": 0.5,
+   "trigger_rate": 0.75,
+   "prec_wrong": 0.349,
+   "hybrid_acc": 0.695,
+   "delta_pt": -0.17,
+   "ci95_pt": [
+    -2.5,
+    2.17
+   ],
+   "mcnemar_p": 1.0,
+   "b": 27,
+   "c": 26,
+   "token_overhead_pct": 69.9
+  },
+  {
+   "tau": 0.6,
+   "trigger_rate": 0.7,
+   "prec_wrong": 0.352,
+   "hybrid_acc": 0.695,
+   "delta_pt": -0.17,
+   "ci95_pt": [
+    -2.5,
+    2.17
+   ],
+   "mcnemar_p": 1.0,
+   "b": 26,
+   "c": 25,
+   "token_overhead_pct": 67.8
+  },
+  {
+   "tau": 0.7,
+   "trigger_rate": 0.59,
+   "prec_wrong": 0.384,
+   "hybrid_acc": 0.6933,
+   "delta_pt": -0.33,
+   "ci95_pt": [
+    -2.67,
+    2.0
+   ],
+   "mcnemar_p": 0.8877,
+   "b": 26,
+   "c": 24,
+   "token_overhead_pct": 61.9
+  },
+  {
+   "tau": 0.8,
+   "trigger_rate": 0.422,
+   "prec_wrong": 0.368,
+   "hybrid_acc": 0.69,
+   "delta_pt": -0.67,
+   "ci95_pt": [
+    -2.5,
+    1.17
+   ],
+   "mcnemar_p": 0.5966,
+   "b": 18,
+   "c": 14,
+   "token_overhead_pct": 47.7
+  },
+  {
+   "tau": 0.9,
+   "trigger_rate": 0.053,
+   "prec_wrong": 0.375,
+   "hybrid_acc": 0.6983,
+   "delta_pt": 0.17,
+   "ci95_pt": [
+    -0.33,
+    0.83
+   ],
+   "mcnemar_p": 1.0,
+   "b": 1,
+   "c": 2,
+   "token_overhead_pct": 6.6
+  }
+ ],
+ "oracle_c1wrong": {
+  "acc": 0.7433,
+  "delta_pt": 4.67
+ }
+}

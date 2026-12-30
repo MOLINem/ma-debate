@@ -1,0 +1,90 @@
+{
+ "n_wrong": 1874,
+ "groups": [
+  {
+   "source": "agieval",
+   "type": "choice",
+   "n_wrong": 55,
+   "sampled": 20
+  },
+  {
+   "source": "agieval",
+   "type": "text",
+   "n_wrong": 66,
+   "sampled": 20
+  },
+  {
+   "source": "aime",
+   "type": "numeric",
+   "n_wrong": 15,
+   "sampled": 15
+  },
+  {
+   "source": "bbh",
+   "type": "text",
+   "n_wrong": 118,
+   "sampled": 20
+  },
+  {
+   "source": "cmmlu",
+   "type": "choice",
+   "n_wrong": 237,
+   "sampled": 20
+  },
+  {
+   "source": "gpqa",
+   "type": "choice",
+   "n_wrong": 131,
+   "sampled": 20
+  },
+  {
+   "source": "gsm8k",
+   "type": "numeric",
+   "n_wrong": 46,
+   "sampled": 20
+  },
+  {
+   "source": "logiqa-en",
+   "type": "choice",
+   "n_wrong": 17,
+   "sampled": 17
+  },
+  {
+   "source": "logiqa-zh",
+   "type": "choice",
+   "n_wrong": 16,
+   "sampled": 16
+  },
+  {
+   "source": "math",
+   "type": "numeric",
+   "n_wrong": 179,
+   "sampled": 20
+  },
+  {
+   "source": "math",
+   "type": "symbolic",
+   "n_wrong": 213,
+   "sampled": 20
+  },
+  {
+   "source": "mmlupro",
+   "type": "choice",
+   "n_wrong": 506,
+   "sampled": 20
+  },
+  {
+   "source": "olympiadbench",
+   "type": "numeric",
+   "n_wrong": 138,
+   "sampled": 20
+  },
+  {
+   "source": "olympiadbench",
+   "type": "symbolic",
+   "n_wrong": 137,
+   "sampled": 20
+  }
+ ],
+ "n_review": 268
+}

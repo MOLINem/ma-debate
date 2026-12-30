@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:electrical_engineer:24",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "当采用____类灯具时，灯具的外露可导电部分应可靠接地。",
+ "choices": [
+  "Ⅰ",
+  "Ⅱ",
+  "Ⅲ",
+  "Ⅳ"
+ ],
+ "gold": "A",
+ "surface_domain": "electrical_engineer",
+ "rendered_prompt": "当采用____类灯具时，灯具的外露可导电部分应可靠接地。\n\n选项：\nA. Ⅰ\nB. Ⅱ\nC. Ⅲ\nD. Ⅳ\n\n只回答选项字母，不要输出选项内容。"
+}

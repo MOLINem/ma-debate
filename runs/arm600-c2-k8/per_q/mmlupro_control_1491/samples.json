@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:1491",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：H\n英国宪法是不成文宪法，散见于议会法案、判例、宪制惯例和权威著作等多种渊源，并非单一文件。",
+  "extracted": "H",
+  "extract": "answer_line",
+  "wtok": 303.0
+ },
+ {
+  "qid": "mmlupro:control:1491",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：H\n\n理由：英国宪法是不成文宪法，散见于议会法案、判例、宪法惯例和权威著作等多种来源，并非单一成文法典。",
+  "extracted": "H",
+  "extract": "answer_line",
+  "wtok": 309.0
+ },
+ {
+  "qid": "mmlupro:control:1491",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：H\n\n理由：英国宪法是不成文宪法，散见于议会法案、判例、宪制惯例与权威著作等多个来源，并非单一成文法典。",
+  "extracted": "H",
+  "extract": "answer_line",
+  "wtok": 311.0
+ },
+ {
+  "qid": "mmlupro:control:1491",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：H\n\n理由：英国宪法是不成文宪法，散见于议会法案、普通法、宪法惯例和权威著作等多种来源，无单一法典化文件。",
+  "extracted": "H",
+  "extract": "answer_line",
+  "wtok": 309.0
+ },
+ {
+  "qid": "mmlupro:control:1491",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "H",
+  "extracted": "H",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:1491",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "H",
+  "extracted": "H",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:1491",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "H",
+  "extracted": "H",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:1491",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "H",
+  "extracted": "H",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

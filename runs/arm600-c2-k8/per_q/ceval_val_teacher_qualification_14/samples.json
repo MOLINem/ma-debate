@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:teacher_qualification:14",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：D\n“教学有法而教无定法”强调教师需根据具体情境灵活选择、创造教学方法，体现教师劳动的创造性。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 184.0
+ },
+ {
+  "qid": "ceval:val:teacher_qualification:14",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：D\n“教学有法而教无定法”强调教师需根据具体情境灵活选择方法，体现劳动的创造性。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 178.0
+ },
+ {
+  "qid": "ceval:val:teacher_qualification:14",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：D\n“教学有法而教无定法”强调教师需根据具体情境灵活选择与创新教学方法，体现教师劳动的创造性。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 184.0
+ },
+ {
+  "qid": "ceval:val:teacher_qualification:14",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：D\n“教学有法而教无定法”强调教师需根据具体情况灵活施教，体现教师劳动的创造性。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 178.0
+ },
+ {
+  "qid": "ceval:val:teacher_qualification:14",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:teacher_qualification:14",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:teacher_qualification:14",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:teacher_qualification:14",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:512",
+ "source": "theoremqa",
+ "answer_type": "numeric",
+ "question": "Compute $\\int_C dz / (z * (z-2)^2)dz$, where C: |z - 2| = 1. The answer is Ai with i denoting the imaginary unit, what is A?",
+ "choices": null,
+ "gold": "-0.3926",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "Compute $\\int_C dz / (z * (z-2)^2)dz$, where C: |z - 2| = 1. The answer is Ai with i denoting the imaginary unit, what is A?"
+}

@@ -1,0 +1,10 @@
+{
+ "qid": "math500:calib:11",
+ "source": "math500",
+ "answer_type": "symbolic",
+ "question": "Let $p(x)$ be a polynomial of degree 5 such that\n\\[p(n) = \\frac{n}{n^2 - 1}\\]for $n = 2,$ 3, 4, $\\dots,$ 7.  Find $p(8).$",
+ "choices": null,
+ "gold": "\\frac{3}{56}",
+ "surface_domain": "intermediate_algebra",
+ "rendered_prompt": "Let $p(x)$ be a polynomial of degree 5 such that\n\\[p(n) = \\frac{n}{n^2 - 1}\\]for $n = 2,$ 3, 4, $\\dots,$ 7.  Find $p(8).$"
+}

@@ -1,0 +1,21 @@
+{
+ "qid": "mmlupro:control:11824",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "Air behaving as an ideal gas at 25 Bar and 50°C enters a converging nozzle having the exit cross-sectional area 6×10^-4 m^2 with negligible initial velocity. The flow is isentropic. Calculate the mass flow rate (Kg/sec) and the linear velocity (m/sec) at the exit if a) the exit pressure is 15 Bar, and b) the exit pressure is 12 Bar. Properties of air: Cp = 32 KJ/kg. mol. °K C_V = 20.84 KJ/kg. mol. °K and M = 29 Kg/Kg.mol.",
+ "choices": [
+  "a) 3.42 kg/sec, 295 m/sec, b) 3.48 kg/sec, 335 m/sec",
+  "a) 3.6 kg/sec, 275 m/sec, b) 3.4 kg/sec, 345 m/sec",
+  "a) 3.3 kg/sec, 290 m/sec, b) 3.45 kg/sec, 338 m/sec",
+  "a) 3.55 kg/sec, 270 m/sec, b) 3.65 kg/sec, 328 m/sec",
+  "a) 3.2 kg/sec, 310 m/sec, b) 3.7 kg/sec, 320 m/sec",
+  "a) 3.45 kg/sec, 285 m/sec, b) 3.55 kg/sec, 315 m/sec",
+  "a) 3.0 kg/sec, 300 m/sec, b) 3.6 kg/sec, 340 m/sec",
+  "a) 3.1 kg/sec, 305 m/sec, b) 3.2 kg/sec, 350 m/sec",
+  "a) 3.4 kg/sec, 280 m/sec, b) 3.5 kg/sec, 325 m/sec",
+  "a) 3.5 kg/sec, 290 m/sec, b) 3.3 kg/sec, 330 m/sec"
+ ],
+ "gold": "A",
+ "surface_domain": "engineering",
+ "rendered_prompt": "Air behaving as an ideal gas at 25 Bar and 50°C enters a converging nozzle having the exit cross-sectional area 6×10^-4 m^2 with negligible initial velocity. The flow is isentropic. Calculate the mass flow rate (Kg/sec) and the linear velocity (m/sec) at the exit if a) the exit pressure is 15 Bar, and b) the exit pressure is 12 Bar. Properties of air: Cp = 32 KJ/kg. mol. °K C_V = 20.84 KJ/kg. mol. °K and M = 29 Kg/Kg.mol.\n\n选项：\nA. a) 3.42 kg/sec, 295 m/sec, b) 3.48 kg/sec, 335 m/sec\nB. a) 3.6 kg/sec, 275 m/sec, b) 3.4 kg/sec, 345 m/sec\nC. a) 3.3 kg/sec, 290 m/sec, b) 3.45 kg/sec, 338 m/sec\nD. a) 3.55 kg/sec, 270 m/sec, b) 3.65 kg/sec, 328 m/sec\nE. a) 3.2 kg/sec, 310 m/sec, b) 3.7 kg/sec, 320 m/sec\nF. a) 3.45 kg/sec, 285 m/sec, b) 3.55 kg/sec, 315 m/sec\nG. a) 3.0 kg/sec, 300 m/sec, b) 3.6 kg/sec, 340 m/sec\nH. a) 3.1 kg/sec, 305 m/sec, b) 3.2 kg/sec, 350 m/sec\nI. a) 3.4 kg/sec, 280 m/sec, b) 3.5 kg/sec, 325 m/sec\nJ. a) 3.5 kg/sec, 290 m/sec, b) 3.3 kg/sec, 330 m/sec\n\n只回答选项字母，不要输出选项内容。"
+}

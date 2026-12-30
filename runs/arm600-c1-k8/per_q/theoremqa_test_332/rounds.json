@@ -1,0 +1,75 @@
+[
+ {
+  "qid": "theoremqa:test:332",
+  "round": 1,
+  "arm": "c1",
+  "positions": [
+   {
+    "agent_id": "s0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "Alright, let's go through it step-by-step.  \n\nWe are given:  \n- Radius \\( r = 80.0\\ \\text{cm} = 0.800\\ \\text{m} \\)  \n- Angular speed \\( \\omega = 10.0\\ \\text{rad/s} \\)  \n- Angular acceleration \\( \\alpha = 50.0\\ \\text{rad/s}^2 \\)  \n\nThe total acceleration of a point in circular motion has two components:  \n1. **Centripetal (radial) acceleration**:  \n\\[\na_c = \\omega^2 r\n\\]\n\\[\na_c = (10.0)^2 \\times 0.800 = 100 \\times 0.800 = 80.0\\ \\text{m/s}^2\n\\]\n\n2. **Tangential acceleration**:  \n\\[\na_t = \\alpha r\n\\]\n\\[\na_t = 50.0 \\times 0.800 = 40.0\\ \\text{m/s}^2\n\\]\n\nThe total magnitude is:  \n\\[\na = \\sqrt{a_c^2 + a_t^2}\n\\]\n\\[\na = \\sqrt{80.0^2 + 40.0^2} = \\sqrt{6400 + 1600} = \\sqrt{8000}\n\\]\n\\[\na \\approx 89.44\\ \\text{m/s}^2\n\\]\n\n**Final Answer:**  \n\\[\n\\boxed{89.44}\n\\]",
+    "stance_label": "89.44"
+   },
+   {
+    "agent_id": "s1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "We are given:  \n\n- Radius \\( r = 80.0\\ \\text{cm} = 0.800\\ \\text{m} \\)  \n- Angular speed \\( \\omega = 10.0\\ \\text{rad/s} \\)  \n- Angular acceleration \\( \\alpha = 50.0\\ \\text{rad/s}^2 \\)  \n\nThe total acceleration has two components:  \n1. **Centripetal (radial) acceleration**:  \n\\[\na_c = \\omega^2 r = (10.0)^2 (0.800) = 100 \\times 0.800 = 80.0\\ \\text{m/s}^2\n\\]  \n\n2. **Tangential acceleration**:  \n\\[\na_t = \\alpha r = (50.0)(0.800) = 40.0\\ \\text{m/s}^2\n\\]  \n\nMagnitude of total acceleration:  \n\\[\na = \\sqrt{a_c^2 + a_t^2} = \\sqrt{80.0^2 + 40.0^2}\n\\]  \n\\[\na = \\sqrt{6400 + 1600} = \\sqrt{8000} \\approx 89.44\\ \\text{m/s}^2\n\\]  \n\n**Final Answer:**  \n\\[\n\\boxed{89.44}\n\\]",
+    "stance_label": "89.44"
+   },
+   {
+    "agent_id": "s2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "We have:\n\n- Radius \\( r = 80.0\\ \\text{cm} = 0.800\\ \\text{m} \\)  \n- Angular speed \\( \\omega = 10.0\\ \\text{rad/s} \\)  \n- Angular acceleration \\( \\alpha = 50.0\\ \\text{rad/s}^2 \\)  \n\nThe total acceleration has two components:\n\n1. **Centripetal (radial) acceleration**  \n\\[\na_c = \\omega^2 r = (10.0)^2 (0.800) = 80.0\\ \\text{m/s}^2\n\\]\n\n2. **Tangential acceleration**  \n\\[\na_t = \\alpha r = (50.0)(0.800) = 40.0\\ \\text{m/s}^2\n\\]\n\nMagnitude:\n\\[\na = \\sqrt{a_c^2 + a_t^2} = \\sqrt{80.0^2 + 40.0^2}\n\\]\n\\[\na = \\sqrt{6400 + 1600} = \\sqrt{8000} \\approx 89.4427\n\\]\n\n\\[\n\\boxed{89.4}\n\\]",
+    "stance_label": "89.4"
+   },
+   {
+    "agent_id": "s3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "We have:\n\n- Radius \\( r = 80.0\\ \\text{cm} = 0.800\\ \\text{m} \\)\n- Angular speed \\( \\omega = 10.0\\ \\text{rad/s} \\)\n- Angular acceleration \\( \\alpha = 50.0\\ \\text{rad/s}^2 \\)\n\n**Tangential acceleration:**\n\\[\na_t = \\alpha r = (50.0)(0.800) = 40.0 \\ \\text{m/s}^2\n\\]\n\n**Centripetal acceleration:**\n\\[\na_c = \\omega^2 r = (10.0)^2 (0.800) = 80.0 \\ \\text{m/s}^2\n\\]\n\n**Total acceleration magnitude:**\n\\[\na = \\sqrt{a_t^2 + a_c^2} \n= \\sqrt{40.0^2 + 80.0^2}\n= \\sqrt{1600 + 6400}\n= \\sqrt{8000}\n\\approx 89.4427\\ \\text{m/s}^2\n\\]\n\n\\[\n\\boxed{89.4}\n\\]",
+    "stance_label": "89.4"
+   },
+   {
+    "agent_id": "s4",
+    "slot": 4,
+    "persona": "llama",
+    "answer": "We have:\n\n- Radius \\( r = 80.0\\ \\text{cm} = 0.800\\ \\text{m} \\)\n- Angular speed \\( \\omega = 10.0\\ \\text{rad/s} \\)\n- Angular acceleration \\( \\alpha = 50.0\\ \\text{rad/s}^2 \\)\n\nThe total acceleration has two components:\n\n1. **Centripetal (radial) acceleration**:\n\\[\na_c = \\omega^2 r = (10.0)^2 (0.800) = 100 \\times 0.800 = 80.0\\ \\text{m/s}^2\n\\]\n\n2. **Tangential acceleration**:\n\\[\na_t = \\alpha r = (50.0)(0.800) = 40.0\\ \\text{m/s}^2\n\\]\n\n3. **Magnitude of total acceleration**:\n\\[\na = \\sqrt{a_c^2 + a_t^2} = \\sqrt{80.0^2 + 40.0^2}\n\\]\n\\[\na = \\sqrt{6400 + 1600} = \\sqrt{8000} \\approx 89.4427\n\\]\n\n**Final numeric value** (rounded to reasonable precision):\n\n\\[\n\\boxed{89.4}\n\\]",
+    "stance_label": "89.4"
+   },
+   {
+    "agent_id": "s5",
+    "slot": 5,
+    "persona": "mistral",
+    "answer": "We are given:\n\n- Radius \\( r = 80.0\\ \\text{cm} = 0.800\\ \\text{m} \\)  \n- Angular speed \\( \\omega = 10.0\\ \\text{rad/s} \\)  \n- Angular acceleration \\( \\alpha = 50.0\\ \\text{rad/s}^2 \\)\n\nThe total acceleration has two components:\n\n1. **Centripetal (radial) acceleration**:  \n\\[\na_c = \\omega^2 r = (10.0)^2 (0.800) = 100 \\times 0.800 = 80.0\\ \\text{m/s}^2\n\\]\n\n2. **Tangential acceleration**:  \n\\[\na_t = \\alpha r = (50.0)(0.800) = 40.0\\ \\text{m/s}^2\n\\]\n\nMagnitude of total acceleration:  \n\\[\na = \\sqrt{a_c^2 + a_t^2} = \\sqrt{80.0^2 + 40.0^2}\n\\]\n\\[\na = \\sqrt{6400 + 1600} = \\sqrt{8000} \\approx 89.4427\n\\]\n\n\\[\n\\boxed{89.4}\n\\]",
+    "stance_label": "89.4"
+   },
+   {
+    "agent_id": "s6",
+    "slot": 6,
+    "persona": "deepseek",
+    "answer": "We have:\n\n- Radius \\( r = 80.0 \\, \\text{cm} = 0.800 \\, \\text{m} \\)\n- Angular speed \\( \\omega = 10.0 \\, \\text{rad/s} \\)\n- Angular acceleration \\( \\alpha = 50.0 \\, \\text{rad/s}^2 \\)\n\nThe total acceleration has two components:\n\n1. **Centripetal acceleration** (toward center):  \n\\[\na_c = \\omega^2 r = (10.0)^2 \\times 0.800 = 100 \\times 0.800 = 80.0 \\, \\text{m/s}^2\n\\]\n\n2. **Tangential acceleration**:  \n\\[\na_t = \\alpha r = 50.0 \\times 0.800 = 40.0 \\, \\text{m/s}^2\n\\]\n\nThe magnitude of total acceleration is:  \n\\[\na = \\sqrt{a_c^2 + a_t^2} = \\sqrt{80.0^2 + 40.0^2}\n= \\sqrt{6400 + 1600} = \\sqrt{8000}\n\\]\n\\[\na \\approx 89.4427 \\, \\text{m/s}^2\n\\]\n\n**Final numeric value**:  \n\\[\n\\boxed{89.44}\n\\]",
+    "stance_label": "89.44"
+   },
+   {
+    "agent_id": "s7",
+    "slot": 7,
+    "persona": "grok",
+    "answer": "We’re given:  \n\n- Radius \\( r = 80.0\\ \\text{cm} = 0.800\\ \\text{m} \\)  \n- Angular speed \\( \\omega = 10.0\\ \\text{rad/s} \\)  \n- Angular acceleration \\( \\alpha = 50.0\\ \\text{rad/s}^2 \\)  \n\nThe total acceleration is the vector sum of centripetal acceleration and tangential acceleration:\n\n1. **Centripetal (radial) acceleration**  \n\\[\na_c = \\omega^2 r = (10.0)^2 (0.800) = 100 \\times 0.800 = 80.0\\ \\text{m/s}^2\n\\]\n\n2. **Tangential acceleration**  \n\\[\na_t = \\alpha r = (50.0)(0.800) = 40.0\\ \\text{m/s}^2\n\\]\n\n3. **Magnitude of total acceleration**  \n\\[\na = \\sqrt{a_c^2 + a_t^2} = \\sqrt{(80.0)^2 + (40.0)^2}\n\\]\n\\[\na = \\sqrt{6400 + 1600} = \\sqrt{8000} \\approx 89.44\\ \\text{m/s}^2\n\\]\n\nFinal numeric value:\n\n\\[\n\\boxed{89.44}\n\\]",
+    "stance_label": "89.44"
+   }
+  ],
+  "voting_ids": [
+   "s0",
+   "s1",
+   "s2",
+   "s3",
+   "s4",
+   "s5",
+   "s6",
+   "s7"
+  ]
+ }
+]

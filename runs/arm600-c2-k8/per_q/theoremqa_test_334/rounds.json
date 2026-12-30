@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "theoremqa:test:334",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "Alright, let's go through this step-by-step.  \n\nWe know:\n\n- Frame resolution: 1920 × 1080 pixels  \n- Total pixels = \\( 1920 \\times 1080 = 2,073,600 \\) pixels  \n- Sampling: R'G'B' 4:4:4 — no chroma subsampling, so each pixel has full R, G, and B.  \n- Each pixel has 3 components (R, G, B).  \n- Each component = 1 byte.  \n\n**Step 1: Bytes per pixel**  \nEach pixel = 3 bytes (R, G, B).\n\n**Step 2: Total bytes for frame**  \nTotal bytes = \\( 2,073,600 \\times 3 = 6,220,800 \\) bytes.\n\n**Step 3: Convert to MiB**  \n1 MiB = \\( 1024^2 = 1,048,576 \\) bytes.\n\n\\[\n\\text{MiB} = \\frac{6,220,800}{1,048,576} \\approx 5.9326\n\\]\n\n**Step 4: Three significant figures**  \n5.93 MiB.\n\n\\[\n\\boxed{5.93}\n\\]",
+    "stance_label": "5.93"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "Let's go step-by-step.\n\n---\n\n**Step 1: Understand the frame format**  \n1080p resolution = \\( 1920 \\times 1080 \\) pixels.\n\nR'G'B' 4:4:4 means each pixel has three primary colour components (R, G, B), each stored separately without subsampling.\n\n---\n\n**Step 2: Bytes per pixel**  \nEach colour component = 1 byte.  \nSo per pixel: \\( 3\\ \\text{bytes} \\) (since 3 components).\n\n---\n\n**Step 3: Total bytes per frame**  \nTotal pixels = \\( 1920 \\times 1080 = 2,073,600 \\) pixels.  \n\nTotal bytes = \\( 2,073,600 \\times 3 = 6,220,800 \\) bytes.\n\n---\n\n**Step 4: Convert to MiB**  \n1 MiB = \\( 1024^2 = 1,048,576 \\) bytes.\n\n\\[\n\\text{Size in MiB} = \\frac{6,220,800}{1,048,576} \\approx 5.9326\\ \\text{MiB}\n\\]\n\n---\n\n**Step 5: Round to 3 significant figures**  \n\\( 5.9326 \\rightarrow 5.93\\ \\text{MiB} \\)\n\n---\n\n\\[\n\\boxed{5.93}\n\\]",
+    "stance_label": "5.93"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "Let's go step-by-step.\n\n---\n\n**Step 1: Understand the problem**\n\n- Frame resolution: 1920 × 1080 pixels\n- Sampling: R'G'B' 4:4:4 → no chroma subsampling → each pixel has three full components (R', G', B')\n- Each component: 1 byte\n- So each pixel = 3 bytes\n\n---\n\n**Step 2: Calculate total bytes**\n\nTotal pixels = 1920 × 1080 = 2,073,600 pixels\n\nTotal bytes = 2,073,600 × 3 = 6,220,800 bytes\n\n---\n\n**Step 3: Convert to MiB**\n\n1 MiB = 1024² = 1,048,576 bytes\n\nMemory in MiB = 6,220,800 ÷ 1,048,576 ≈ 5.9326 MiB\n\n---\n\n**Step 4: Round to 3 significant figures**\n\n5.9326 → **5.93 MiB**\n\n---\n\n**Final answer:**\n\\[\n\\boxed{5.93\\ \\text{MiB}}\n\\]",
+    "stance_label": "5.93\\ \\text{MiB}"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "Let’s go through it step-by-step.\n\n---\n\n**Step 1: Determine total components per frame**  \nThe frame has:  \n- Resolution: \\( 1920 \\times 1080 \\) pixels  \n- Each pixel has **3 components** (R, G, B)  \n- Each component uses 1 byte.\n\nSo for **4:4:4** sampling, there is no chroma subsampling — each pixel has full R, G, B data.\n\nTotal components:  \n\\[\n1920 \\times 1080 \\times 3\n\\]\n\n---\n\n**Step 2: Calculate total bytes**  \n\\[\n1920 \\times 1080 = 2{,}073{,}600 \\ \\text{pixels}\n\\]  \n\\[\n2{,}073{,}600 \\times 3 = 6{,}220{,}800 \\ \\text{bytes}\n\\]\n\n---\n\n**Step 3: Convert to MiB**  \n1 MiB = \\( 1024^2 = 1{,}048{,}576 \\) bytes.  \n\n\\[\n\\frac{6{,}220{,}800}{1{,}048{,}576} \\approx 5.9326 \\ \\text{MiB}\n\\]\n\n---\n\n**Step 4: Round to 3 significant figures**  \n5.93 MiB\n\n---\n\n\\[\n\\boxed{5.93}\n\\]",
+    "stance_label": "5.93"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "theoremqa:test:334",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：5.93 MiB\n\n理由：4:4:4 无子采样，每像素存 R、G、B 各 1 字节，共 3 字节；总字节数 = 1920×1080×3 = 6,220,800 字节；除以 1024² = 1,048,576，得 5.9326… MiB，取 3 位有效数字为 5.93 MiB。",
+    "stance_label": "5.93 MiB"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：5.93 MiB\n\n理由：4:4:4 无子采样，每像素三色各 1 字节，共 3 字节。1920×1080×3 = 6,220,800 字节；除以 1024² 得 5.9326 MiB，取 3 位有效数字为 5.93 MiB。",
+    "stance_label": "5.93 MiB"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：5.93\n\n理由：4:4:4 无子采样，每像素3字节，总字节数＝1920×1080×3＝6,220,800 B；除以1024²＝5.9326 MiB，取3位有效数字为5.93 MiB。",
+    "stance_label": "5.93"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：5.93 MiB\n\n理由：4:4:4 无色度抽样，每像素存 R、G、B 各 1 字节，共 3 字节。总字节数 = 1920×1080×3 = 6,220,800 字节，除以 1024² = 5.93 MiB。",
+    "stance_label": "5.93 MiB"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

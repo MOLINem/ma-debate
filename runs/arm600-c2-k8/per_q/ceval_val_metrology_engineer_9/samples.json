@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:metrology_engineer:9",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：C\n理由：偏离较远的值不能直接剔除，应先按统计准则判别是否为异常值，确属异常才剔除，否则应保留。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 227.0
+ },
+ {
+  "qid": "ceval:val:metrology_engineer:9",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：C\n理由：偏离较远的值需先按统计准则判别是否为异常值，确属异常才剔除，不能一律删除或废弃整组数据。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 231.0
+ },
+ {
+  "qid": "ceval:val:metrology_engineer:9",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：C\n异常值不能随意剔除，应先按统计准则（如格拉布斯、3σ等）判别其是否为异常值，确属异常才剔除，否则保留。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 237.0
+ },
+ {
+  "qid": "ceval:val:metrology_engineer:9",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：C\n理由：偏离较远的值可能是异常值，也可能反映真实变化，应先按统计准则判别，确认异常后再剔除，不能一律剔除或保留。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 233.0
+ },
+ {
+  "qid": "ceval:val:metrology_engineer:9",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:metrology_engineer:9",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:metrology_engineer:9",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:metrology_engineer:9",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:middle_school_mathematics:7",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "下列命题正确的是____",
+ "choices": [
+  "三角形的重心是三条高线的交点",
+  "等腰三角形底边上的中线不一定垂直于底边",
+  "线段垂直平分线上的点到线段两端的距离相等",
+  "含根号的数都是无理数"
+ ],
+ "gold": "C",
+ "surface_domain": "middle_school_mathematics",
+ "rendered_prompt": "下列命题正确的是____\n\n选项：\nA. 三角形的重心是三条高线的交点\nB. 等腰三角形底边上的中线不一定垂直于底边\nC. 线段垂直平分线上的点到线段两端的距离相等\nD. 含根号的数都是无理数\n\n只回答选项字母，不要输出选项内容。"
+}

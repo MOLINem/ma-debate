@@ -1,0 +1,23 @@
+{
+ "qid": "mmlupro:control:1244",
+ "arm": "c2",
+ "answer_type": "choice",
+ "final_answer": "I",
+ "correct": false,
+ "reason": "choice|choice_mismatch",
+ "tie": false,
+ "tie_type": null,
+ "calls_n": 8,
+ "wtok": 4629.0,
+ "budget_k": 8,
+ "B": 3520.0,
+ "rel_gap": 0.3150568181818182,
+ "equal_cost_quality": "reference",
+ "first_round_agreement": true,
+ "rounds_n": 2,
+ "over_budget": true,
+ "ref_wtok": 3520.0,
+ "n_samples": 8,
+ "cost_usd_total": 0.00032550000000000005,
+ "ts": "2026-12-28T13:35:33Z"
+}

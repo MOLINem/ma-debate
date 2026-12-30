@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:10118",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：F\n\n由玻尔兹曼分布，\\(N_0/N_1=e^{\\Delta E/kT}=8\\)，故 \\(kT=\\Delta E/\\ln 8\\)。\\(\\Delta E=6000\\,\\mathrm{cm^{-1}}\\times1.4388\\,\\mathrm{cm^{-1}K}\\approx8633\\,\\mathrm K\\)，除以 \\(\\ln 8\\approx2.079\\)，得 \\(T\\approx4152\\,\\mathrm K\\)。",
+  "extracted": "F",
+  "extract": "answer_line",
+  "wtok": 442.0
+ },
+ {
+  "qid": "mmlupro:control:10118",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：F\n理由：由玻尔兹曼分布，N基/N上 = exp(ΔE/kT) = 8，故 kT = ΔE/ln8。ΔE = 6000 cm⁻¹ ≈ 1.193×10⁻¹⁹ J，ln8≈2.079，得 T ≈ 4152 K。",
+  "extracted": "F",
+  "extract": "answer_line",
+  "wtok": 396.0
+ },
+ {
+  "qid": "mmlupro:control:10118",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：F\n\n理由：玻尔兹曼分布给出 \\(N_0/N_1=8=e^{\\Delta E/(kT)}\\)。\\(\\Delta E=6000\\,\\mathrm{cm^{-1}}\\times hc\\)，即约 \\(1.192\\times10^{-19}\\,\\mathrm{J}\\)。由 \\(T=\\Delta E/(k\\ln 8)\\approx 4152\\,\\mathrm{K}\\)。",
+  "extracted": "F",
+  "extract": "answer_line",
+  "wtok": 412.0
+ },
+ {
+  "qid": "mmlupro:control:10118",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：F\n\n理由：玻尔兹曼分布给出 \\(N_上/N_下=e^{-\\Delta E/kT}=1/8\\)，故 \\(\\Delta E/kT=\\ln 8\\)。以 \\(hc/k=1.4388\\ \\mathrm{cm\\cdot K}\\)，得 \\(T=1.4388\\times6000/\\ln8\\approx4152\\ \\mathrm{K}\\)。",
+  "extracted": "F",
+  "extract": "answer_line",
+  "wtok": 414.0
+ },
+ {
+  "qid": "mmlupro:control:10118",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "F",
+  "extracted": "F",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:10118",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "F",
+  "extracted": "F",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:10118",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "F",
+  "extracted": "F",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:10118",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "F",
+  "extracted": "F",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

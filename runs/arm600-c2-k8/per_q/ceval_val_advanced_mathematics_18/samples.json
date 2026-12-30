@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:advanced_mathematics:18",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：B\n理由：令 $t=x^2\\to0$，$\\tan 2t\\sim 2t$，故分子 $\\sim 2t-t=t$；分母 $\\sin t+3t\\sim t+3t=4t$，极限为 $\\frac14$。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 275.0
+ },
+ {
+  "qid": "ceval:val:advanced_mathematics:18",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：B\n\n理由：令 \\(t=x^2\\to0\\)，原式 \\(=\\lim_{t\\to0}\\frac{\\tan2t-t}{\\sin t+3t}\\)。分子分母均约去 \\(t\\)：分子 \\(\\frac{\\tan2t}{t}-1\\to2-1=1\\)，分母 \\(\\frac{\\sin t}{t}+3\\to1+3=4\\)，故极限为 \\(\\frac14\\)。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 339.0
+ },
+ {
+  "qid": "ceval:val:advanced_mathematics:18",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：B\n\n理由：令 $t=x^2\\to0$，则 $\\tan2t\\sim2t$，分子 $\\sim2t-t=t$；分母 $\\sin t+3t\\sim t+3t=4t$，极限为 $\\frac14$。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 269.0
+ },
+ {
+  "qid": "ceval:val:advanced_mathematics:18",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：B\n\n理由：当 \\(x\\to0\\) 时，\\(\\tan(2x^2)\\sim 2x^2\\)，\\(\\sin(x^2)\\sim x^2\\)，故分子 \\(\\sim 2x^2-x^2=x^2\\)，分母 \\(\\sim x^2+3x^2=4x^2\\)，极限为 \\(\\frac14\\)。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 321.0
+ },
+ {
+  "qid": "ceval:val:advanced_mathematics:18",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:advanced_mathematics:18",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:advanced_mathematics:18",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:advanced_mathematics:18",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

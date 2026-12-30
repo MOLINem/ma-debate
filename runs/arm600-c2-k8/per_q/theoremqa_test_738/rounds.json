@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "theoremqa:test:738",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "We need to find \\(H'(1)\\) where  \n\\[\nH(z) = \\int_0^1 e^{-z^2 t^2} \\, dt.\n\\]\n\n---\n\n### Step 1 – Differentiate under the integral sign\nSince the limits are constants and the integrand is smooth in \\(z\\) and \\(t\\), we can differentiate with respect to \\(z\\):\n\n\\[\nH'(z) = \\int_0^1 \\frac{\\partial}{\\partial z} e^{-z^2 t^2} \\, dt.\n\\]\n\nThe derivative of the integrand:\n\n\\[\n\\frac{\\partial}{\\partial z} e^{-z^2 t^2} = e^{-z^2 t^2} \\cdot (-2 z t^2).\n\\]\n\nSo:\n\n\\[\nH'(z) = -2z \\int_0^1 t^2 e^{-z^2 t^2} \\, dt.\n\\]\n\n---\n\n### Step 2 – Evaluate at \\(z = 1\\)\nAt \\(z=1\\):\n\n\\[\nH'(1) = -2 \\int_0^1 t^2 e^{-t^2} \\, dt.\n\\]\n\n---\n\n### Step 3 – Compute the integral\nWe know:\n\n\\[\n\\int_0^1 t^2 e^{-t^2} \\, dt\n\\]\ncan be done by integration by parts or using the relation to the error function.\n\nLet’s use the known formula:\n\n\\[\n\\int_0^1 t^2 e^{-t^2} \\, dt = \\frac{\\sqrt{\\pi}}{4} \\, \\text{erf}(1) - \\frac{1}{2} e^{-1}.\n\\]\n\n**Check**: Let \\(u = t\\), \\(dv = t e^{-t^2} dt\\). Then \\(du = dt\\), \\(v = -\\frac12 e^{-t^2}\\).  \nIntegration by parts:\n\n\\[\n\\int_0^1 t^2 e^{-t^2} dt = \\left[ -\\frac{t}{2} e^{-t^2} \\right]_0^1 + \\frac12 \\int_0^1 e^{-t^2} dt.\n\\]\n\nFirst term: at \\(t=1\\), \\(-\\frac12 e^{-1}\\); at \\(t=0\\), \\(0\\). So \\(-\\frac12 e^{-1}\\).\n\nSecond term: \\(\\frac12 \\cdot \\frac{\\sqrt{\\pi}}{2} \\text{erf}(1) = \\frac{\\sqrt{\\pi}}{4} \\text{erf}(1)\\).\n\nThus:\n\n\\[\n\\int_0^1 t^2 e^{-t^2} dt = \\frac{\\sqrt{\\pi}}{4} \\text{erf}(1) - \\frac12 e^{-1}.\n\\]\n\nMatches.\n\n---\n\n### Step 4 – Final answer\n\\[\nH'(1) = -2\\left[ \\frac{\\sqrt{\\pi}}{4} \\text{erf}(1) - \\frac12 e^{-1} \\right]\n= -\\frac{\\sqrt{\\pi}}{2} \\text{erf}(1) + e^{-1}.\n\\]\n\nSo:\n\n\\[\n\\boxed{e^{-1} - \\frac{\\sqrt{\\pi}}{2} \\text{erf}(1)}\n\\]",
+    "stance_label": "e^{-1} - \\frac{\\sqrt{\\pi}}{2} \\text{erf}(1)"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "Alright, let's go step-by-step.\n\nWe have:\n\n\\[\nH(z) = \\int_0^1 e^{-z^2 t^2} \\, dt\n\\]\n\nWe want \\(H'(1)\\).\n\n---\n\n### Step 1 – Differentiate under the integral sign\nDifferentiate with respect to \\(z\\):\n\n\\[\nH'(z) = \\frac{d}{dz} \\int_0^1 e^{-z^2 t^2} \\, dt\n\\]\n\nSince the limits are constants:\n\n\\[\nH'(z) = \\int_0^1 \\frac{\\partial}{\\partial z} e^{-z^2 t^2} \\, dt\n\\]\n\nThe derivative:\n\n\\[\n\\frac{\\partial}{\\partial z} e^{-z^2 t^2} = e^{-z^2 t^2} \\cdot (-2 z t^2)\n\\]\n\nSo:\n\n\\[\nH'(z) = -2z \\int_0^1 t^2 e^{-z^2 t^2} \\, dt\n\\]\n\n---\n\n### Step 2 – Evaluate at \\(z = 1\\)\nAt \\(z = 1\\):\n\n\\[\nH'(1) = -2 \\int_0^1 t^2 e^{-t^2} \\, dt\n\\]\n\n---\n\n### Step 3 – Compute the integral\nWe can integrate \\(t^2 e^{-t^2}\\) using integration by parts or recognize a standard form.\n\nLet’s use:\n\n\\[\n\\int t^2 e^{-t^2} \\, dt\n\\]\n\nSet \\(u = t\\), \\(dv = t e^{-t^2} dt\\), but easier: use the known formula:\n\n\\[\n\\int_0^1 t^2 e^{-t^2} \\, dt = \\frac{\\sqrt{\\pi}}{4} \\text{erf}(1) - \\frac{1}{2} e^{-1}\n\\]\n\nLet’s check: Differentiate \\(-\\frac{t}{2} e^{-t^2}\\) gives \\(-\\frac12 e^{-t^2} + t^2 e^{-t^2}\\). Also, \\(\\frac{\\sqrt{\\pi}}{4} \\text{erf}(t)\\) derivative is \\(\\frac12 e^{-t^2}\\). Adding these: derivative of \\(\\frac{\\sqrt{\\pi}}{4} \\text{erf}(t) - \\frac{t}{2} e^{-t^2}\\) is \\(\\frac12 e^{-t^2} - \\frac12 e^{-t^2} + t^2 e^{-t^2} = t^2 e^{-t^2}\\). Yes.\n\nSo:\n\n\\[\n\\int_0^1 t^2 e^{-t^2} dt = \\left[ \\frac{\\sqrt{\\pi}}{4} \\text{erf}(t) - \\frac{t}{2} e^{-t^2} \\right]_0^1\n\\]\n\nAt \\(t=1\\): \\(\\frac{\\sqrt{\\pi}}{4} \\text{erf}(1) - \\frac12 e^{-1}\\).\n\nAt \\(t=0\\): \\(\\frac{\\sqrt{\\pi}}{4} \\text{erf}(0) - 0 = 0\\).\n\nSo result: \\(\\frac{\\sqrt{\\pi}}{4} \\text{erf}(1) - \\frac{1}{2e}\\).\n\n---\n\n### Step 4 – Plug back into \\(H'(1)\\)\n\\[\nH'(1) = -2\\left( \\frac{\\sqrt{\\pi}}{4} \\text{erf}(1) - \\frac{1}{2e} \\right) \n= -\\frac{\\sqrt{\\pi}}{2} \\text{erf}(1) + \\frac{1}{e}\n\\]\n\n---\n\n### Step 5 – Final answer\n\\[\n\\boxed{\\frac{1}{e} - \\frac{\\sqrt{\\pi}}{2} \\text{erf}(1)}\n\\]",
+    "stance_label": "\\frac{1}{e} - \\frac{\\sqrt{\\pi}}{2} \\text{erf}(1)"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "Alright, let's go step by step.  \n\nWe have:  \n\n\\[\nH(z) = \\int_0^1 e^{-z^2 t^2} \\, dt\n\\]\n\nWe want \\( H'(1) \\).\n\n---\n\n### Step 1 – Differentiate under the integral sign\nSince the integrand is smooth in both \\( z \\) and \\( t \\), we can differentiate with respect to \\( z \\) inside the integral:\n\n\\[\nH'(z) = \\int_0^1 \\frac{\\partial}{\\partial z} e^{-z^2 t^2} \\, dt\n\\]\n\nThe derivative of \\( e^{-z^2 t^2} \\) with respect to \\( z \\) is:\n\n\\[\n\\frac{\\partial}{\\partial z} e^{-z^2 t^2} = e^{-z^2 t^2} \\cdot (-2 z t^2)\n\\]\n\nThus:\n\n\\[\nH'(z) = \\int_0^1 -2 z t^2 e^{-z^2 t^2} \\, dt\n\\]\n\n---\n\n### Step 2 – Evaluate at \\( z = 1 \\)\nAt \\( z = 1 \\):\n\n\\[\nH'(1) = -2 \\int_0^1 t^2 e^{-t^2} \\, dt\n\\]\n\n---\n\n### Step 3 – Compute the integral\nWe need:\n\n\\[\nI = \\int_0^1 t^2 e^{-t^2} \\, dt\n\\]\n\nWe can use integration by parts or relate to the error function.\n\nLet’s use the known derivative:\n\n\\[\n\\frac{d}{dt} \\left( t e^{-t^2} \\right) = e^{-t^2} - 2 t^2 e^{-t^2}\n\\]\n\nSo:\n\n\\[\n2 t^2 e^{-t^2} = e^{-t^2} - \\frac{d}{dt} \\left( t e^{-t^2} \\right)\n\\]\n\nTherefore:\n\n\\[\nt^2 e^{-t^2} = \\frac12 e^{-t^2} - \\frac12 \\frac{d}{dt} \\left( t e^{-t^2} \\right)\n\\]\n\nIntegrate from 0 to 1:\n\n\\[\nI = \\frac12 \\int_0^1 e^{-t^2} \\, dt - \\frac12 \\left[ t e^{-t^2} \\right]_{0}^{1}\n\\]\n\n---\n\n### Step 4 – Evaluate pieces\nWe know:\n\n\\[\n\\int_0^1 e^{-t^2} \\, dt = \\frac{\\sqrt{\\pi}}{2} \\mathrm{erf}(1)\n\\]\n\nAnd:\n\n\\[\n\\left[ t e^{-t^2} \\right]_0^1 = 1 \\cdot e^{-1} - 0 = e^{-1}\n\\]\n\nSo:\n\n\\[\nI = \\frac12 \\cdot \\frac{\\sqrt{\\pi}}{2} \\mathrm{erf}(1) - \\frac12 e^{-1}\n\\]\n\\[\nI = \\frac{\\sqrt{\\pi}}{4} \\mathrm{erf}(1) - \\frac{1}{2e}\n\\]\n\n---\n\n### Step 5 – Put it back\nRecall:\n\n\\[\nH'(1) = -2 I = -2 \\left( \\frac{\\sqrt{\\pi}}{4} \\mathrm{erf}(1) - \\frac{1}{2e} \\right)\n\\]\n\\[\n= -\\frac{\\sqrt{\\pi}}{2} \\mathrm{erf}(1) + \\frac{1}{e}\n\\]\n\n---\n\n### Step 6 – Final answer\nSo:\n\n\\[\n\\boxed{\\frac{1}{e} - \\frac{\\sqrt{\\pi}}{2} \\mathrm{erf}(1)}\n\\]",
+    "stance_label": "\\frac{1}{e} - \\frac{\\sqrt{\\pi}}{2} \\mathrm{erf}(1)"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "Alright, let’s go step-by-step.\n\nWe are given:\n\n\\[\nH(z) = \\int_0^1 e^{-z^2 t^2} \\, dt\n\\]\n\nWe want \\( H'(1) \\).\n\n---\n\n### Step 1 – Differentiate under the integral sign\n\nSince the limits of integration (0 and 1) don’t depend on \\(z\\), we can differentiate with respect to \\(z\\) directly inside the integral.\n\n\\[\nH'(z) = \\frac{d}{dz} \\int_0^1 e^{-z^2 t^2} \\, dt\n= \\int_0^1 \\frac{\\partial}{\\partial z} e^{-z^2 t^2} \\, dt\n\\]\n\n---\n\n### Step 2 – Compute the derivative of the integrand\n\nWe have:\n\n\\[\n\\frac{\\partial}{\\partial z} e^{-z^2 t^2} = e^{-z^2 t^2} \\cdot (-2 z t^2)\n\\]\n\nSo:\n\n\\[\nH'(z) = -2z \\int_0^1 t^2 e^{-z^2 t^2} \\, dt\n\\]\n\n---\n\n### Step 3 – Evaluate at \\(z = 1\\)\n\nAt \\(z=1\\):\n\n\\[\nH'(1) = -2 \\int_0^1 t^2 e^{-t^2} \\, dt\n\\]\n\n---\n\n### Step 4 – Compute the integral \\(\\int_0^1 t^2 e^{-t^2} \\, dt\\)\n\nUse integration by parts or relate to the error function.\n\nLet’s try a known trick: consider\n\n\\[\nI = \\int_0^1 t^2 e^{-t^2} \\, dt\n\\]\n\nWe can use:\n\n\\[\n\\frac{d}{dt} \\left( t e^{-t^2} \\right) = e^{-t^2} - 2 t^2 e^{-t^2}\n\\]\n\nSo:\n\n\\[\nt^2 e^{-t^2} = \\frac{1}{2} \\left( e^{-t^2} - \\frac{d}{dt} (t e^{-t^2}) \\right)\n\\]\n\n---\n\n### Step 5 – Integrate both sides from 0 to 1\n\n\\[\nI = \\frac12 \\int_0^1 e^{-t^2} \\, dt - \\frac12 \\left[ t e^{-t^2} \\right]_{0}^{1}\n\\]\n\nThe first term: \\(\\int_0^1 e^{-t^2} dt = \\frac{\\sqrt{\\pi}}{2} \\mathrm{erf}(1)\\).\n\nThe second term: at \\(t=1\\), \\(t e^{-t^2} = e^{-1}\\); at \\(t=0\\), it is 0. So:\n\n\\[\nI = \\frac12 \\cdot \\frac{\\sqrt{\\pi}}{2} \\mathrm{erf}(1) - \\frac12 e^{-1}\n= \\frac{\\sqrt{\\pi}}{4} \\mathrm{erf}(1) - \\frac{1}{2e}\n\\]\n\n---\n\n### Step 6 – Plug back into \\(H'(1)\\)\n\n\\[\nH'(1) = -2I = -2\\left( \\frac{\\sqrt{\\pi}}{4} \\mathrm{erf}(1) - \\frac{1}{2e} \\right)\n\\]\n\\[\n= -\\frac{\\sqrt{\\pi}}{2} \\mathrm{erf}(1) + \\frac{1}{e}\n\\]\n\n---\n\n### Step 7 – Final answer\n\n\\[\n\\boxed{\\frac{1}{e} - \\frac{\\sqrt{\\pi}}{2} \\mathrm{erf}(1)}\n\\]",
+    "stance_label": "\\frac{1}{e} - \\frac{\\sqrt{\\pi}}{2} \\mathrm{erf}(1)"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "theoremqa:test:738",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：\\(\\displaystyle H'(1)=\\frac1e-\\frac{\\sqrt{\\pi}}{2}\\operatorname{erf}(1)\\)。\n\n理由：\\(H(z)=\\int_0^1 e^{-z^2t^2}dt\\)，故 \\(H'(z)=\\int_0^1(-2zt^2)e^{-z^2t^2}dt\\)。令 \\(u=zt\\)，得 \\(H'(z)=-\\frac{2}{z^2}\\int_0^z u^2e^{-u^2}du\\)。取 \\(z=1\\)，分部积分得 \\(\\int_0^1 u^2e^{-u^2}du=\\frac{\\sqrt\\pi}{4}\\operatorname{erf}(1)-\\frac1{2e}\\)，代回即得。",
+    "stance_label": "\\(\\displaystyle H'(1)=\\frac1e-\\frac{\\sqrt{\\pi}}{2}\\operatorname{erf}(1)\\)。"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：\\(\\displaystyle H'(1)=\\frac1e-\\frac{\\sqrt{\\pi}}2\\operatorname{erf}(1)\\)。\n\n理由：对参数积分求导，\\(H'(z)=-2z\\int_0^1 t^2e^{-z^2t^2}dt\\)。令 \\(z=1\\)，分部积分得 \\(\\int_0^1 t^2e^{-t^2}dt=\\frac12(e^{-1}-\\frac{\\sqrt\\pi}{2}\\operatorname{erf}(1))\\)，故 \\(H'(1)=e^{-1}-\\frac{\\sqrt\\pi}{2}\\operatorname{erf}(1)\\)。",
+    "stance_label": "\\(\\displaystyle H'(1)=\\frac1e-\\frac{\\sqrt{\\pi}}2\\operatorname{erf}(1)\\)。"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：\\(\\displaystyle H'(1)=e^{-1}-\\frac{\\sqrt{\\pi}}{2}\\operatorname{erf}(1)\\)\n\n理由：由积分号下求导，\\(H'(z)=\\int_0^1 -2z t^2 e^{-z^2t^2}dt\\)。令 \\(z=1\\)，分部积分得 \\(H'(1)=e^{-1}-\\int_0^1 e^{-t^2}dt=e^{-1}-\\frac{\\sqrt\\pi}{2}\\operatorname{erf}(1)\\)。",
+    "stance_label": "\\(\\displaystyle H'(1)=e^{-1}-\\frac{\\sqrt{\\pi}}{2}\\operatorname{erf}(1)\\)"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：\\(\\displaystyle H'(1)=\\frac1e-\\frac{\\sqrt{\\pi}}{2}\\operatorname{erf}(1)\\)。\n\n理由：\\(H'(z)=-2z\\int_0^1 t^2e^{-z^2t^2}dt\\)。令 \\(z=1\\)，分部积分得\n\\(\\int_0^1t^2e^{-t^2}dt=\\frac12e^{-1}-\\frac{\\sqrt\\pi}{4}\\operatorname{erf}(1)\\)，再乘 \\(-2\\) 即得。",
+    "stance_label": "\\(\\displaystyle H'(1)=\\frac1e-\\frac{\\sqrt{\\pi}}{2}\\operatorname{erf}(1)\\)。"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

@@ -1,0 +1,6 @@
+{
+ "n": 50,
+ "same_rate": 0.74,
+ "auc_same_vs_c1wrong": 0.537,
+ "note": "C2 correctness not loaded here (仅给 AUC 与一致率)"
+}

@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:urban_and_rural_planner:43",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：A\n理由：该系统用于定量分析措施对减少污染的效果，为管理决策提供方案比较与支持，属于决策支持系统，而非事务处理或一般信息管理。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 200.0
+ },
+ {
+  "qid": "ceval:val:urban_and_rural_planner:43",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：A\n\n理由：定量分析某项措施对减少城市污染的效果，需要模型计算与方案比较，为决策提供支持，属于决策支持系统，而非仅处理事务或一般信息管理。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 208.0
+ },
+ {
+  "qid": "ceval:val:urban_and_rural_planner:43",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：A\n定量分析措施对减少污染的效果，需模型、数据与分析工具辅助决策，属决策支持系统。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 176.0
+ },
+ {
+  "qid": "ceval:val:urban_and_rural_planner:43",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：A\n决策支持系统面向半结构化决策，通过模型与定量分析评估措施效果，符合题意。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 172.0
+ },
+ {
+  "qid": "ceval:val:urban_and_rural_planner:43",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:urban_and_rural_planner:43",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:urban_and_rural_planner:43",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:urban_and_rural_planner:43",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

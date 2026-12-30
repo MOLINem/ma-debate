@@ -1,0 +1,59 @@
+{
+ "qid": "ceval:val:teacher_qualification:21",
+ "arm": "c1",
+ "k": 2,
+ "tie": true,
+ "tie_type": "T3",
+ "counts": [
+  {
+   "rep": "B",
+   "n": 4,
+   "idxs": [
+    0,
+    1,
+    2,
+    7
+   ]
+  },
+  {
+   "rep": "D",
+   "n": 4,
+   "idxs": [
+    3,
+    4,
+    5,
+    6
+   ]
+  }
+ ],
+ "equiv_merges": [
+  [
+   "B",
+   "B"
+  ],
+  [
+   "B",
+   "B"
+  ],
+  [
+   "D",
+   "D"
+  ],
+  [
+   "D",
+   "D"
+  ],
+  [
+   "D",
+   "D"
+  ],
+  [
+   "B",
+   "B"
+  ]
+ ],
+ "chosen": "B",
+ "earliest_idx": 0,
+ "gold": "D",
+ "tie_contains_correct": true
+}

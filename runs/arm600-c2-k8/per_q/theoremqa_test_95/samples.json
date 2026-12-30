@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "theoremqa:test:95",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：False\n\n理由：各列都是同一组失真值的排列，只说明失真矩阵具有“行和/列置换”结构，并不能保证率失真函数 $\\phi(D)$ 为凹。率失真函数一般是对称化后下凸包意义下的凸函数；仅凭该置换性质不足以保证凹性，故命题为假。",
+  "extracted": "F",
+  "extract": "generic",
+  "wtok": 302.0
+ },
+ {
+  "qid": "theoremqa:test:95",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：True\n\n理由：列置换性质使失真矩阵各列仅重排同一组失真值，率失真函数 $R(D)=\\min I(X;\\hat X)$ 在该约束下由对称化可得与 $\\phi(D)$ 对应；而 $\\phi(D)=\\max H(p)$ 是线性约束下熵的最大值，熵为凹函数，故 $\\phi(D)$ 为凹。",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 324.0
+ },
+ {
+  "qid": "theoremqa:test:95",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：False\n\n理由：题目描述的是“所有列均为同一组失真值的排列”的对称/置换型失真矩阵。此时率失真函数 $R(D)$ 通常为凸函数，而 $\\phi(D)$ 是给定平均失真约束下最大熵，一般并不保证为凹；该结论并非由该性质推出。",
+  "extracted": "F",
+  "extract": "generic",
+  "wtok": 296.0
+ },
+ {
+  "qid": "theoremqa:test:95",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：True。  \n理由：列置换结构使失真约束可写成各列失真值的加权平均不超过 \\(D\\)，允许概率集合对混合封闭；而条件熵对概率混合呈凹性。因此 \\(\\phi(D)=\\max H(p)\\) 是凹函数。",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 270.0
+ },
+ {
+  "qid": "theoremqa:test:95",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "**True.**\n\nHere's why: The condition that all columns of the distortion matrix are permutations of the same set $\\{d_1,\\dots,d_m\\}$ means that the distortion depends only on the *type* (empirical distribution) of the reproduction, not on which particular symbol is chosen. Under this symmetry, the rate-distortion function $R(D)$ can be computed by optimizing over distributions $p$ on the distortion values with $\\sum_i p_i d_i \\le D$, and the resulting function $\\phi(D) = \\max\\{H(p) : \\sum p_i d_i \\le D\\}$ is concave in $D$.\n\nMore concretely, $\\phi(D)$ is the upper envelope of a family of concave (in fact, linear-constrained entropy) functions, and the constraint set $\\{p : \\sum p_i d_i \\le D\\}$ varies linearly with $D$; the value function of a maximization of a concave function (entropy) over a convex set that expands linearly in $D$ is concave. Equivalently, $R(D)$ for such a symmetric source is concave (and nonincreasing) in $D$, which is the standard property of rate-distortion functions.\n\nSo the statement is **True**.",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:95",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "True.\n\nThe property means the distortion matrix is \"permutation-symmetric\" across columns: every column contains the same multiset of distortion values. In particular, for any output symbol \\(\\hat{x}\\), the mapping \\(x \\mapsto d(x,\\hat{x})\\) is just a permutation of the same list \\(\\{d_1,\\dots,d_m\\}\\).\n\nBecause the constraint on \\(p\\) is of the form\n\\[\n\\sum_i p_i d_i \\le D\n\\]\nwith \\(d_i\\) fixed up to permutation, the feasible set of distributions \\(p\\) is the same regardless of which column is considered. The maximum entropy over this set,\n\\[\n\\phi(D)=\\max_{p:\\,\\sum_i p_i d_i\\le D} H(p),\n\\]\nis therefore a maximum of a concave function over a convex set parametrized by \\(D\\). Standard results (e.g., the rate-distortion function as the convex conjugate / variational form) imply that this value function is concave in \\(D\\). Hence the statement is **True**.",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:95",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "**True.**\n\nThis is a standard result in rate–distortion theory (specifically, the \"permutation\" or \"symmetric\" distortion condition). When all columns of the distortion matrix are permutations of the same multiset $\\{d_1,\\dots,d_m\\}$, the function\n\\[\n\\phi(D)=\\max_{p:\\,\\sum_i p_i d_i \\le D} H(p)\n\\]\nis concave in $D$.\n\nThe intuition: the feasible set $\\{p: \\sum_i p_i d_i \\le D\\}$ is a polytope whose constraint is linear in $D$, and $H(p)$ is concave in $p$. Maximizing a concave function over a convex set that varies linearly with $D$ yields a concave value function in $D$ (this is a standard property of the optimal value function of a concave maximization problem with a right-hand side that enters affinely). The permutation condition ensures the problem is well-behaved (the distortion \"levels\" can be treated symmetrically), so the resulting $\\phi(D)$ is concave.\n\nSo the statement is **True**.",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:95",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "Alright, let's go step by step.\n\n---\n\nWe’re told:\n\n- Source \\( X \\) has distortion measure \\( d(x, \\hat{x}) \\).\n- **All columns of the distortion matrix are permutations of the set \\( \\{d_1, d_2, \\ldots, d_m\\} \\)**.\n\nThat means for each possible reconstruction \\(\\hat{x}\\), the multiset of distortion values \\(\\{ d(x, \\hat{x}) : x \\}\\) is the same up to permutation.\n\n---\n\nWe have a function:\n\n\\[\n\\phi(D) = \\max_{p: \\sum_{i=1}^m p_i d_i \\leq D} H(p)\n\\]\n\nHere \\(p\\) is a probability vector over \\(m\\) source symbols, and we’re maximizing entropy subject to an average distortion constraint using the set \\(\\{d_i\\}\\).\n\nThe **key part** is: is \\(\\phi(D)\\) concave in \\(D\\)?\n\n---\n\n### Step 1 – Understanding the constraint set\n\nThe feasible set is\n\n\\[\n\\{ p \\in \\Delta_{m-1} : \\sum_{i=1}^m p_i d_i \\leq D \\}.\n\\]\n\nSince \\(H(p)\\) is concave in \\(p\\), but we're maximizing a concave function over a convex set parameterized by \\(D\\), the value function \\(\\phi(D)\\) is not necessarily concave in general — maximization of concave functions over convex sets *can* yield concave value functions in \\(D\\) if the right conditions hold (e.g., convexity of the constraint set in \\(D\\), and the objective being concave).\n\nHowever, the set \\(\\{(p, D) : \\sum p_i d_i \\leq D\\}\\) is convex, and \\(H(p)\\) is concave in \\(p\\), so the supremum over \\(p\\) of \\(H(p)\\) for each \\(D\\) is concave in \\(D\\) *if* the feasible set changes linearly with \\(D\\) — which it does here.\n\n---\n\n### Step 2 – Checking the permutation property’s role\n\nWhy mention the column permutation property?  \nIt ensures all reconstructions have the same set of distortion values, so the distortion values assigned to source symbols are the same multiset across codewords. This is relevant in rate-distortion theory — it suggests the distortion measure is “symmetric” in some sense.\n\nBut for \\(\\phi(D)\\) being concave:  \nThe feasible set is \\(\\{p: \\sum p_i d_i \\leq D\\}\\). This is a half-space intersected with the simplex. As \\(D\\) increases, the set expands. The maximum entropy over this set as a function of \\(D\\) is indeed a concave function because:\n\n- For \\(D_1, D_2\\) and \\(\\lambda \\in [0,1]\\), take optimal \\(p_1, p_2\\).\n- \\(p = \\lambda p_1 + (1-\\lambda) p_2\\) is feasible for \\(D = \\lambda D_1 + (1-\\lambda) D_2\\) (check: \\(\\sum p_i d_i \\leq \\lambda D_1 + (1-\\lambda) D_2\\)).\n- Concavity of \\(H\\) gives \\(H(p) \\geq \\lambda H(p_1) + (1-\\lambda) H(p_2) = \\lambda \\phi(D_1) + (1-\\lambda) \\phi(D_2)\\).\n- So \\(\\phi(D) \\geq \\lambda \\phi(D_1) + (1-\\lambda) \\phi(D_2)\\).\n\nThus \\(\\phi\\) is concave.\n\n---\n\n### Step 3 – Does permutation property affect this?\n\nActually, the permutation property is irrelevant to the concavity proof above; concavity holds for any distortion values \\(\\{d_i\\}\\). The permutation property might matter for other properties (like the rate-distortion function being independent of the reproduction symbol in some symmetric cases), but not here.\n\nSince the statement says “The function \\(\\phi(D)\\) is concave. True or False?” — the answer is **True** under these conditions (and in fact even without the permutation condition).\n\n---\n\n\\[\n\\boxed{\\text{True}}\n\\]",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

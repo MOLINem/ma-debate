@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "theoremqa:test:332",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "We are given:  \n\n- Radius \\( r = 80.0\\ \\text{cm} = 0.800\\ \\text{m} \\)  \n- Angular speed \\( \\omega = 10.0\\ \\text{rad/s} \\)  \n- Angular acceleration \\( \\alpha = 50.0\\ \\text{rad/s}^2 \\)  \n\nThe total acceleration of a point in circular motion has two components:  \n\n1. **Centripetal (radial) acceleration**:  \n\\[\na_c = \\omega^2 r = (10.0)^2 (0.800) = 100 \\times 0.800 = 80.0\\ \\text{m/s}^2\n\\]\n\n2. **Tangential acceleration**:  \n\\[\na_t = \\alpha r = (50.0)(0.800) = 40.0\\ \\text{m/s}^2\n\\]\n\nThe magnitude of total acceleration:  \n\\[\na = \\sqrt{a_c^2 + a_t^2} = \\sqrt{80.0^2 + 40.0^2}\n\\]\n\\[\na = \\sqrt{6400 + 1600} = \\sqrt{8000} \\approx 89.4427\n\\]\n\n\\[\n\\boxed{89.4}\n\\]",
+    "stance_label": "89.4"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "Let's go step-by-step.\n\nWe have:\n\n- Radius \\( r = 80.0 \\, \\text{cm} = 0.800 \\, \\text{m} \\)\n- Angular speed \\( \\omega = 10.0 \\, \\text{rad/s} \\)\n- Angular acceleration \\( \\alpha = 50.0 \\, \\text{rad/s}^2 \\)\n\nThe total acceleration has two components:\n\n1. **Centripetal (radial) acceleration**:\n\\[\na_c = \\omega^2 r = (10.0)^2 \\times 0.800 = 100 \\times 0.800 = 80.0 \\, \\text{m/s}^2\n\\]\n\n2. **Tangential acceleration**:\n\\[\na_t = \\alpha r = 50.0 \\times 0.800 = 40.0 \\, \\text{m/s}^2\n\\]\n\nThe magnitude of total acceleration:\n\\[\na = \\sqrt{a_c^2 + a_t^2} = \\sqrt{80.0^2 + 40.0^2} \n= \\sqrt{6400 + 1600} = \\sqrt{8000}\n\\]\n\\[\n\\sqrt{8000} \\approx 89.44 \\, \\text{m/s}^2\n\\]\n\n\\[\n\\boxed{89.4}\n\\]",
+    "stance_label": "89.4"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "We are given:  \n- Radius \\( r = 80.0\\ \\text{cm} = 0.800\\ \\text{m} \\)  \n- Angular speed \\( \\omega = 10.0\\ \\text{rad/s} \\)  \n- Angular acceleration \\( \\alpha = 50.0\\ \\text{rad/s}^2 \\)  \n\nThe total acceleration has two perpendicular components:\n\n1. **Centripetal (radial) acceleration**:  \n\\[\na_c = \\omega^2 r = (10.0)^2 (0.800) = 100 \\times 0.800 = 80.0\\ \\text{m/s}^2\n\\]\n\n2. **Tangential acceleration**:  \n\\[\na_t = \\alpha r = (50.0)(0.800) = 40.0\\ \\text{m/s}^2\n\\]\n\nMagnitude of total acceleration:  \n\\[\na = \\sqrt{a_c^2 + a_t^2} = \\sqrt{80.0^2 + 40.0^2}\n\\]\n\\[\na = \\sqrt{6400 + 1600} = \\sqrt{8000} \\approx 89.4427\n\\]\n\nRounded to appropriate decimal places (likely 3 significant figures based on inputs):  \n\\[\na \\approx 89.4\n\\]\n\n**Final numeric value**:  \n\\[\n\\boxed{89.4}\n\\]",
+    "stance_label": "89.4"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "We have:\n\n- Radius \\( r = 80.0 \\text{ cm} = 0.800 \\ \\text{m} \\)\n- Angular speed \\( \\omega = 10.0 \\ \\text{rad/s} \\)\n- Angular acceleration \\( \\alpha = 50.0 \\ \\text{rad/s}^2 \\)\n\nThe total acceleration has two components:\n\n1. **Centripetal (radial) acceleration**:\n\\[\na_r = \\omega^2 r = (10.0)^2 (0.800) = 100 \\times 0.800 = 80.0 \\ \\text{m/s}^2\n\\]\n\n2. **Tangential acceleration**:\n\\[\na_t = \\alpha r = (50.0)(0.800) = 40.0 \\ \\text{m/s}^2\n\\]\n\nMagnitude of total acceleration:\n\\[\na = \\sqrt{a_r^2 + a_t^2} = \\sqrt{80.0^2 + 40.0^2}\n= \\sqrt{6400 + 1600} = \\sqrt{8000}\n\\]\n\\[\na \\approx 89.44 \\ \\text{m/s}^2\n\\]\n\n\\[\n\\boxed{89.4}\n\\]",
+    "stance_label": "89.4"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "theoremqa:test:332",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：89.4\n\n理由：切向加速度 \\(a_t=\\alpha r=50.0\\times0.800=40.0\\ \\mathrm{m/s^2}\\)；向心加速度 \\(a_c=\\omega^2 r=10.0^2\\times0.800=80.0\\ \\mathrm{m/s^2}\\)。合加速度 \\(a=\\sqrt{40.0^2+80.0^2}\\approx89.4\\ \\mathrm{m/s^2}\\)。",
+    "stance_label": "89.4"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：89.4\n\n切向加速度 \\(a_t=\\alpha r=50.0\\times0.800=40.0\\ \\mathrm{m/s^2}\\)；向心加速度 \\(a_c=\\omega^2 r=10.0^2\\times0.800=80.0\\ \\mathrm{m/s^2}\\)。合加速度 \\(a=\\sqrt{40.0^2+80.0^2}\\approx89.4\\ \\mathrm{m/s^2}\\)。",
+    "stance_label": "89.4"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：89.4\n\n理由：切向加速度 \\(a_t=\\alpha r=50.0\\times0.800=40.0\\ \\mathrm{m/s^2}\\)；向心加速度 \\(a_c=\\omega^2 r=10.0^2\\times0.800=80.0\\ \\mathrm{m/s^2}\\)。总加速度大小 \\(a=\\sqrt{40.0^2+80.0^2}\\approx89.4\\ \\mathrm{m/s^2}\\)。",
+    "stance_label": "89.4"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：89.4\n\n切向加速度 \\(a_t=\\alpha r=50.0\\times0.800=40.0\\ \\mathrm{m/s^2}\\)，向心加速度 \\(a_c=\\omega^2r=10.0^2\\times0.800=80.0\\ \\mathrm{m/s^2}\\)，合加速度 \\(a=\\sqrt{40^2+80^2}=89.4\\ \\mathrm{m/s^2}\\)。",
+    "stance_label": "89.4"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

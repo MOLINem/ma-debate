@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:690",
+ "source": "theoremqa",
+ "answer_type": "numeric",
+ "question": "Suppose we are given the following information. Use this information to calculate abnormal return. Rf: 4%\nRm: 12%\nBeta of the Portfolio: 1.8\nBeginning Value of Portfolio: $50,000\nEnding Value of Portfolio: $60,000\nWhat is the abnormal return?",
+ "choices": null,
+ "gold": "0.016",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "Suppose we are given the following information. Use this information to calculate abnormal return. Rf: 4%\nRm: 12%\nBeta of the Portfolio: 1.8\nBeginning Value of Portfolio: $50,000\nEnding Value of Portfolio: $60,000\nWhat is the abnormal return?"
+}

@@ -1,0 +1,10 @@
+{
+ "qid": "math500:holdout:489",
+ "source": "math500",
+ "answer_type": "numeric",
+ "question": "Let $f(x)=|x-p|+|x-15|+|x-p-15|,$ where $0 < p < 15.$ Determine the minimum value taken by $f(x)$ for $x$ in the interval $p \\leq x\\leq15.$",
+ "choices": null,
+ "gold": "15",
+ "surface_domain": "intermediate_algebra",
+ "rendered_prompt": "Let $f(x)=|x-p|+|x-15|+|x-p-15|,$ where $0 < p < 15.$ Determine the minimum value taken by $f(x)$ for $x$ in the interval $p \\leq x\\leq15.$"
+}

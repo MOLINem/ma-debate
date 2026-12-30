@@ -1,0 +1,75 @@
+[
+ {
+  "qid": "math500:calib:160",
+  "round": 1,
+  "arm": "c1",
+  "positions": [
+   {
+    "agent_id": "s0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "Let the two consecutive positive even integers be \\( x \\) and \\( x+2 \\).\n\nTheir product is:\n\n\\[\nx(x+2) = 288\n\\]\n\n\\[\nx^2 + 2x = 288\n\\]\n\n\\[\nx^2 + 2x - 288 = 0\n\\]\n\nNow solve using the quadratic formula:\n\n\\[\nx = \\frac{-2 \\pm \\sqrt{4 + 1152}}{2} = \\frac{-2 \\pm \\sqrt{1156}}{2}\n\\]\n\n\\[\n\\sqrt{1156} = 34\n\\]\n\nSo:\n\n\\[\nx = \\frac{-2 + 34}{2} = 16\n\\]\n(We discard the negative solution since the integers are positive.)\n\nThus the two integers are \\(16\\) and \\(18\\).\n\nThe greater integer is:\n\n\\[\n\\boxed{18}\n\\]",
+    "stance_label": "18"
+   },
+   {
+    "agent_id": "s1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "Let's solve it step by step.\n\nLet the two consecutive positive even integers be \\( x \\) and \\( x + 2 \\).\n\nThe problem says their product is 288:\n\n\\[\nx(x + 2) = 288\n\\]\n\nExpanding:\n\n\\[\nx^2 + 2x = 288\n\\]\n\n\\[\nx^2 + 2x - 288 = 0\n\\]\n\nNow solve using the quadratic formula:\n\n\\[\nx = \\frac{-2 \\pm \\sqrt{2^2 - 4(1)(-288)}}{2(1)}\n\\]\n\\[\nx = \\frac{-2 \\pm \\sqrt{4 + 1152}}{2}\n\\]\n\\[\nx = \\frac{-2 \\pm \\sqrt{1156}}{2}\n\\]\n\\[\n\\sqrt{1156} = 34\n\\]\nSo:\n\\[\nx = \\frac{-2 \\pm 34}{2}\n\\]\n\nTwo solutions:  \n\\( x = \\frac{-2 + 34}{2} = 16 \\)  \n\\( x = \\frac{-2 - 34}{2} = -18 \\) (not positive, so discard)\n\nThus \\( x = 16 \\), and the next even integer is \\( 18 \\).\n\nThe greater integer is:\n\n\\[\n\\boxed{18}\n\\]",
+    "stance_label": "18"
+   },
+   {
+    "agent_id": "s2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "Let's go step-by-step.\n\nWe’re told the product of two consecutive positive even integers is 288.  \nLet the two integers be:\n\n\\[\nx \\quad \\text{and} \\quad x+2\n\\]\n(since they are consecutive even integers, they differ by 2).\n\nThe equation is:\n\n\\[\nx(x+2) = 288\n\\]\n\nExpanding:\n\n\\[\nx^2 + 2x = 288\n\\]\n\nBring everything to one side:\n\n\\[\nx^2 + 2x - 288 = 0\n\\]\n\nNow solve using the quadratic formula:\n\n\\[\nx = \\frac{-2 \\pm \\sqrt{2^2 - 4(1)(-288)}}{2}\n\\]\n\\[\nx = \\frac{-2 \\pm \\sqrt{4 + 1152}}{2}\n\\]\n\\[\nx = \\frac{-2 \\pm \\sqrt{1156}}{2}\n\\]\n\nSince \\(\\sqrt{1156} = 34\\):\n\n\\[\nx = \\frac{-2 \\pm 34}{2}\n\\]\n\nThe positive solution:\n\n\\[\nx = \\frac{-2 + 34}{2} = \\frac{32}{2} = 16\n\\]\n\nSo the two numbers are \\(16\\) and \\(18\\).\n\nThe greater integer is:\n\n\\[\n\\boxed{18}\n\\]",
+    "stance_label": "18"
+   },
+   {
+    "agent_id": "s3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "Let's go step-by-step.\n\nWe are told we have two consecutive positive even integers.\n\nLet the smaller one be \\( x \\).  \nThen the next consecutive even integer is \\( x + 2 \\).\n\nThe problem says their product is 288:\n\n\\[\nx(x + 2) = 288\n\\]\n\nThis simplifies to:\n\n\\[\nx^2 + 2x = 288\n\\]\n\\[\nx^2 + 2x - 288 = 0\n\\]\n\nNow solve the quadratic. The discriminant is:\n\n\\[\n2^2 - 4(1)(-288) = 4 + 1152 = 1156\n\\]\n\n\\(\\sqrt{1156} = 34\\).\n\nSo:\n\n\\[\nx = \\frac{-2 \\pm 34}{2}\n\\]\n\nThat gives \\(x = 16\\) or \\(x = -18\\).  \nSince they are positive, \\(x = 16\\).\n\nThe two consecutive even integers are 16 and 18.\n\nThe greater one is:\n\n\\[\n\\boxed{18}\n\\]",
+    "stance_label": "18"
+   },
+   {
+    "agent_id": "s4",
+    "slot": 4,
+    "persona": "llama",
+    "answer": "Let's go step-by-step.\n\nWe are told the product of two consecutive positive even integers is 288.\n\nLet the first even integer be \\(x\\).  \nThe next consecutive even integer is \\(x + 2\\).\n\nTheir product is:\n\n\\[\nx(x + 2) = 288\n\\]\n\nExpanding:\n\n\\[\nx^2 + 2x = 288\n\\]\n\nBring everything to one side:\n\n\\[\nx^2 + 2x - 288 = 0\n\\]\n\nNow solve this quadratic equation. The discriminant is:\n\n\\[\nD = 2^2 - 4(1)(-288) = 4 + 1152 = 1156\n\\]\n\nThe square root of 1156 is 34.\n\nSo:\n\n\\[\nx = \\frac{-2 \\pm 34}{2}\n\\]\n\nThis gives:\n\n\\[\nx = \\frac{32}{2} = 16 \\quad \\text{or} \\quad x = \\frac{-36}{2} = -18\n\\]\n\nSince we are told positive even integers, \\(x = 16\\).\n\nThen the two integers are \\(16\\) and \\(18\\).\n\nThe greater is \\(18\\).\n\n\\[\n\\boxed{18}\n\\]",
+    "stance_label": "18"
+   },
+   {
+    "agent_id": "s5",
+    "slot": 5,
+    "persona": "mistral",
+    "answer": "Let’s go step-by-step.\n\nWe are told:  \nTwo consecutive positive even integers.\n\nLet the smaller even integer be \\( x \\).  \nThen the next consecutive even integer is \\( x + 2 \\).\n\nTheir product is 288:\n\n\\[\nx(x + 2) = 288\n\\]\n\nExpand:\n\n\\[\nx^2 + 2x = 288\n\\]\n\nBring 288 to the left:\n\n\\[\nx^2 + 2x - 288 = 0\n\\]\n\nNow solve the quadratic equation.  \nWe look for two numbers that multiply to \\(-288\\) and add to \\(2\\).\n\nFactors that work: \\(18\\) and \\(-16\\) (since \\(18 - 16 = 2\\) and \\(18 \\times (-16) = -288\\)).\n\nSo:\n\n\\[\n(x + 18)(x - 16) = 0\n\\]\n\nThus:\n\n\\[\nx = -18 \\quad \\text{or} \\quad x = 16\n\\]\n\nSince the integers are positive, \\(x = 16\\).\n\nThe two consecutive even integers are \\(16\\) and \\(18\\).\n\nThe greater one is:\n\n\\[\n\\boxed{18}\n\\]",
+    "stance_label": "18"
+   },
+   {
+    "agent_id": "s6",
+    "slot": 6,
+    "persona": "deepseek",
+    "answer": "Let's go through it step-by-step.\n\nWe’re told:\n\n- Two consecutive positive even integers.\n- Their product is 288.\n- We want the greater one.\n\n---\n\n**Step 1 – Represent the integers**\n\nLet the smaller even integer be \\( x \\).  \nThen the next consecutive even integer is \\( x + 2 \\).\n\n---\n\n**Step 2 – Write the equation**\n\nTheir product is:\n\n\\[\nx(x + 2) = 288\n\\]\n\n---\n\n**Step 3 – Solve the equation**\n\nExpand:\n\n\\[\nx^2 + 2x = 288\n\\]\n\nBring 288 to the left:\n\n\\[\nx^2 + 2x - 288 = 0\n\\]\n\n---\n\n**Step 4 – Factor**\n\nWe need two numbers that multiply to \\(-288\\) and add to \\(2\\).\n\nPossible factors:  \n\\(18\\) and \\(-16\\) works:  \n\\(18 \\times (-16) = -288\\)  \n\\(18 + (-16) = 2\\).\n\nSo:\n\n\\[\n(x + 18)(x - 16) = 0\n\\]\n\n---\n\n**Step 5 – Possible solutions**\n\n\\[\nx = -18 \\quad \\text{or} \\quad x = 16\n\\]\n\nSince the integers must be positive, \\( x = 16 \\).\n\n---\n\n**Step 6 – Find the greater integer**\n\nIf the smaller is \\(16\\), the greater is \\(18\\).\n\n---\n\n\\[\n\\boxed{18}\n\\]",
+    "stance_label": "18"
+   },
+   {
+    "agent_id": "s7",
+    "slot": 7,
+    "persona": "grok",
+    "answer": "Let's solve it step-by-step.\n\nWe are told:\n\nTwo consecutive positive even integers.  \nLet the smaller one be \\( x \\), so the larger is \\( x + 2 \\).\n\nTheir product is 288:\n\n\\[\nx(x + 2) = 288\n\\]\n\nExpand:\n\n\\[\nx^2 + 2x = 288\n\\]\n\n\\[\nx^2 + 2x - 288 = 0\n\\]\n\nNow solve this quadratic:\n\n\\[\nx = \\frac{-2 \\pm \\sqrt{4 + 4 \\cdot 288}}{2} = \\frac{-2 \\pm \\sqrt{4 + 1152}}{2}\n\\]\n\\[\n= \\frac{-2 \\pm \\sqrt{1156}}{2}\n\\]\n\nSince \\( 34^2 = 1156 \\):\n\n\\[\nx = \\frac{-2 \\pm 34}{2}\n\\]\n\nThe positive solution:\n\n\\[\nx = \\frac{-2 + 34}{2} = \\frac{32}{2} = 16\n\\]\n\nSo the smaller integer is 16, the larger is \\( 18 \\).\n\nCheck: \\( 16 \\times 18 = 288\\), correct.\n\nThe greater of the two integers is:\n\n\\[\n\\boxed{18}\n\\]",
+    "stance_label": "18"
+   }
+  ],
+  "voting_ids": [
+   "s0",
+   "s1",
+   "s2",
+   "s3",
+   "s4",
+   "s5",
+   "s6",
+   "s7"
+  ]
+ }
+]

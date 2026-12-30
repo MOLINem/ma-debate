@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:fire_engineer:28",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "某商场储存间储存有樟脑、松香、植物食用油和泡沫塑料等物品，则该储存间的火灾危险性应为____。",
+ "choices": [
+  "甲类",
+  "乙类",
+  "丙类",
+  "丁类"
+ ],
+ "gold": "B",
+ "surface_domain": "fire_engineer",
+ "rendered_prompt": "某商场储存间储存有樟脑、松香、植物食用油和泡沫塑料等物品，则该储存间的火灾危险性应为____。\n\n选项：\nA. 甲类\nB. 乙类\nC. 丙类\nD. 丁类\n\n只回答选项字母，不要输出选项内容。"
+}

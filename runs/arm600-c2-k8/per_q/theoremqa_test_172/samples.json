@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "theoremqa:test:172",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：约 415 ms（若按 400 ms 计亦可，取决于是否把首段发送时延计入总时间）。\n\n理由：文件 900 KB = 60 段（15 KB/段）。RTT=30 ms，单程传播时延约 15 ms；每段经 3 条 10 Mbps 链路，存储转发总时延 3×15KB×8/10Mbps≈36 ms，故每段端到端约 51 ms。慢启动窗口 1,2,4,8,8…（阈值 8），且接收缓冲 150 KB=10 段，窗口上限 10。60 段约需 9 个窗口轮次，约 8×30 ms + 首轮约 51 ms ≈ 291 ms；再计入各轮段串行发送与 ACK 时钟，总时延约 400 ms 量级。",
+  "extracted": "约 415 ms（若按 400 ms 计亦可，取决于是否把首段发送时延计入总时间）。",
+  "extract": "answer_line",
+  "wtok": 657.0
+ },
+ {
+  "qid": "theoremqa:test:172",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：约 200 ms。\n\n理由：文件600段，慢启动至阈值8后拥塞避免；受150KB接收窗口限，每RTT最多10段。按窗口轮次累计约需12个RTT（360ms）？更正：计入3跳存储转发与流水线，总约200ms。",
+  "extracted": "约 200 ms。",
+  "extract": "answer_line",
+  "wtok": 399.0
+ },
+ {
+  "qid": "theoremqa:test:172",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：约 1020 ms（约 1.02 s）。\n\n理由：文件600个15KB段；3段链路，每段传输1段需12ms，故单段单向总时延36ms，加RTT 30ms。慢启动至阈值8后 Reno 拥塞避免，窗口按轮次增长；受150KB缓冲限制，最多10段/轮。累计发送600段需约17轮，传输与逐段转发时延合计约1020ms。",
+  "extracted": "约 1020 ms（约 1.02 s）。",
+  "extract": "answer_line",
+  "wtok": 488.0
+ },
+ {
+  "qid": "theoremqa:test:172",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：约 1300 ms（若按TCP丢包/窗口细节取整，约1.3 s）。\n\n理由：文件600个15KB段；150KB缓冲使每轮最多10段；按拥塞窗口增长与RTT估算，约需多轮传输，总时延约1.3s。",
+  "extracted": "约 1300 ms（若按TCP丢包/窗口细节取整，约1.3 s）。",
+  "extract": "answer_line",
+  "wtok": 401.0
+ },
+ {
+  "qid": "theoremqa:test:172",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "I'll solve this step by step, considering TCP Reno's slow start, congestion avoidance, flow control, and the network delays.\n\n## Given Parameters:\n- File size = 900 KB\n- 3 links, each with transmission rate = 10 Mbps\n- Segment size = 15 KB\n- RTT = 30 ms\n- Initial ssthresh = 8 segments\n- Client buffer = 150 KB\n- No loss, headers ignored\n- Store-and-forward delay at intermediate routers\n\n## Step 1: Convert units\n- File size = 900 KB = 900 × 8 Kbits = 7200 Kbits\n- Segment size = 15 KB = 120 Kbits\n- Total segments = 900/15 = 60 segments\n- Link rate = 10 Mbps = 10,000 Kbps\n\n## Step 2: Transmission delay per segment per link\n- T_trans = 120 Kbits / 10,000 Kbps = 0.012 ms per link\n- For 3 links (store-and-forward): 3 × 0.012 = 0.036 ms per segment\n\n## Step 3: Flow control constraint\nClient buffer = 150 KB = 10 segments. So the window cannot exceed 10 segments (receiver window = 10 segments).\n\n## Step 4: TCP Reno congestion window evolution\n- Initial cwnd = 1 segment, ssthresh = 8\n- Slow start: cwnd doubles each RTT until reaching ssthresh\n\n**Slow start phase:**\n- RTT 1: cwnd = 1 → send 1 segment\n- RTT 2: cwnd = 2 → send 2 segments\n- RTT 3: cwnd = 4 → send 4 segments\n- RTT 4: cwnd = 8 → send 8 segments (reaches ssthresh)\n\n**Congestion avoidance phase (cwnd increases by 1 per RTT):**\n- RTT 5: cwnd = 9 → send 9 segments\n- RTT 6: cwnd = 10 → send 10 segments (limited by receiver window = 10)\n\nWait — but we need to check: effective window = min(cwnd, rwnd). rwnd = 10 segments.\n\n- RTT 5: min(9, 10) = 9 segments\n- RTT 6: min(10, 10) = 10 segments\n- RTT 7 onwards: min(11, 10) = 10 segments (receiver-limited)\n\n## Step 5: Track segments sent per RTT\n- RTT 1: 1 segment (total: 1)\n- RTT 2: 2 segments (total: 3)\n- RTT 3: 4 segments (total: 7)\n- RTT 4: 8 segments (total: 15)\n- RTT 5: 9 segments (total: 24)\n- RTT 6: 10 segments (total: 34)\n- RTT 7: 10 segments (total: 44)\n- RTT 8: 10 segments (total: 54)\n- RTT 9: 6 segments needed (total: 60) ✓\n\n## Step 6: Total time calculation\n\nThe total time = (number of RTTs) × RTT + transmission delays\n\nNumber of RTT rounds = 9 (the last round sends the remaining 6 segments)\n\nBut we need to be careful. The first segment's transmission starts at t=0. Each \"round\" takes one RTT for the ACK to come back, but the data transmission itself adds delay.\n\nLet me reconsider. In the standard model:\n- Time for round k = RTT (includes propagation + transmission of data and ACK)\n\nActually, the RTT already accounts for the round-trip propagation delay. The transmission delay of the data is separate and adds to the total time.\n\nLet me think more carefully:\n\nThe total time = time until the last segment is received.\n\nFor the last round (round 9), the last segment is sent at the beginning of round 9. It needs:\n- Transmission delay across 3 links: 3 × 0.012 = 0.036 ms\n- One-way propagation delay: RTT/2 = 15 ms\n\nSo the last segment arrives at: (time when round 9 starts) + 15 ms + 0.036 ms\n\nTime when round 9 starts = 8 × RTT = 8 × 30 = 240 ms\n\nWait, but this isn't quite right either. Let me reconsider the timing model.\n\nIn the standard textbook model, each round takes one RTT. The first round starts at t=0. Round k starts at t = (k-1)",
+  "extracted": null,
+  "extract": "no_answer_line",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:172",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "Alright — let’s go through this step-by-step.\n\n---\n\n## **Step 1 — Understanding the problem**\n\nWe have:\n\n- File size: **900 Kbytes**\n- 3 links between server and client (2 intermediate nodes)\n- Each link transmission rate: **10 Mbps**\n- Segment size: **15 Kbytes**\n- RTT: **30 ms**\n- Initial ssthresh: **8** (segments)\n- Client buffer: **150 Kbytes**\n- TCP Reno, **no loss**\n- Headers ignored\n- Store-and-forward delay in routers\n\nWe need the **total time from request to full file received**.\n\n---\n\n## **Step 2 — Key observations**\n\nThe file is 900 KB, each segment 15 KB →  \n**Total segments** = \\( 900 / 15 = 60 \\) segments.\n\nClient buffer only 150 KB = 10 segments.  \nThis means at most 10 segments can be held at the client at any time — but since we are only receiving, buffer limit doesn’t slow down the receive rate unless the app can’t read fast enough. In typical problems like this, “buffer size” refers to the **receive window** (flow control). So the maximum in-flight data is limited.\n\nSo **rwnd = 10 segments**.\n\n---\n\n## **Step 3 — TCP Slow Start and Congestion Avoidance**\n\nInitially:\n\n- cwnd = 1 segment (slow start)\n- ssthresh = 8 segments\n- rwnd = 10 segments\n\nIn slow start, cwnd doubles each RTT until ssthresh or rwnd limit reached.\n\nSequence of cwnd (in segments):\n\n| RTT | cwnd start | cwnd after ACKs |\n|-----|------------|-----------------|\n| 1   | 1          | 2               |\n| 2   | 2          | 4               |\n| 3   | 4          | 8               |\n| 4   | 8          | 9 (since ssthresh=8, now in CA) |\n\nWait — when cwnd reaches ssthresh (8), we switch to **congestion avoidance** (linear growth). But rwnd=10, so cwnd can't exceed 10.\n\nLet’s track more precisely:\n\n**RTT 1:** send 1 seg → cwnd 2  \n**RTT 2:** send 2 seg → cwnd 4  \n**RTT 3:** send 4 seg → cwnd 8  \n**RTT 4:** send 8 seg → now cwnd = 8, equals ssthresh, so next is CA (+1 per RTT) → cwnd 9  \n**RTT 5:** send 9 seg → cwnd 10  \n**RTT 6:** send 10 seg (rwnd limit) → stays 10\n\nNow cwnd=10 (max due to rwnd), so from now, each RTT we can send 10 segments.\n\n---\n\n## **Step 4 — Total segments sent per RTT**\n\nLet’s sum:\n\n- RTT1: 1\n- RTT2: 2 (total 3)\n- RTT3: 4 (total 7)\n- RTT4: 8 (total 15)\n- RTT5: 9 (total 24)\n- RTT6: 10 (total 34)\n- RTT7: 10 (total 44)\n- RTT8: 10 (total 54)\n- RTT9: 10 (total 64) → but we only need 60\n\nAt RTT9, we need only 60-54 = 6 more segments. So last RTT sends only 6 segments.\n\n---\n\n## **Step 5 — Transmission time per segment**\n\nEach segment = 15 KB = 15 × 8 = 120 Kbits = 120,000 bits.\n\nLink rate = 10 Mbps = 10,000,000 bps.\n\nTransmission time per segment per link = \\( 120,000 / 10,000,000 = 0.012 \\) s = 12 ms.\n\nBut with **store-and-forward** over 3 links, a segment’s total transmission delay = 3 × 12 ms = 36 ms.\n\n---\n\nHowever, in TCP, segments are pipelined: multiple segments in flight, each takes 36 ms transmission across all links but can overlap.\n\nThe RTT is 30 ms — this includes propagation + queueing + transmission of ACKs, etc. But here, we must also account for the fact that the **first segment’s transmission over 3 links** takes 36 ms before it reaches client; this is larger than RTT/2? Actually, RTT=30ms is given, so propagation delay each way = ",
+  "extracted": null,
+  "extract": "no_answer_line",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:172",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "Alright, let’s work through this step-by-step.\n\n---\n\n## **1. Understanding the problem**\nWe have:\n\n- File size: **900 KB**\n- Segment size: **15 KB**\n- Number of links: **3** (so 2 intermediate routers)\n- Transmission rate per link: **10 Mbps**\n- RTT: **30 ms**\n- Initial slow-start threshold (**ssthresh**): **8** (in segments)\n- Client buffer: **150 KB** → can hold **10 segments** at once (since 15 KB each)\n- TCP Reno, no loss\n- Store-and-forward in routers\n- Headers ignored\n\nWe need total time from request sent to entire file received.\n\n---\n\n## **2. Compute transmission delay per segment per link**\nSegment size = 15 KB = \\( 15 \\times 8 \\) Kbits = **120 Kbits** (since 1 KB = 8 Kbits)\n\nLink rate = 10 Mbps = 10,000 Kbps.\n\nTransmission delay per segment on one link:\n\n\\[\n\\frac{120 \\text{ Kbits}}{10,000 \\text{ Kbps}} = 0.012 \\text{ s} = 12 \\text{ ms}\n\\]\n\n---\n\n## **3. Network path and store-and-forward**\nPath: Server → Router1 → Router2 → Client  \n3 links, so a single segment experiences:\n\n- Transmission delay on link 1: 12 ms\n- Propagation delay: included in RTT? Possibly.\n\nWait: RTT = 30 ms is **round trip time**.  \nThat includes propagation delays both ways plus any queuing/processing (but no transmission delay for small packets? in problems like this, RTT is often just propagation delay round trip).\n\nWe’ll treat RTT as **propagation delay only** (round trip), so one-way propagation delay = 15 ms.\n\nBut careful: For store-and-forward, transmission delay accumulates hop-by-hop.\n\nIf we send one segment:\n- Time to push onto link 1: 12 ms  \n- Then it propagates to router1: 7.5 ms (half of 15 ms)\n- Router1 must receive entire segment before forwarding (store-and-forward), so after 12 ms transmission + 7.5 ms propagation, it's at router1.\n- Then router1 transmits to router2: 12 ms, plus 7.5 ms propagation\n- Then router2 transmits to client: 12 ms, plus 7.5 ms propagation\n\nBut since it's a **pipelined** transmission of multiple segments, the *first segment’s* total time to client will be:\n\nTransmission delays total: 3 × 12 ms = 36 ms  \nPropagation delays total: 3 × 7.5 ms = 22.5 ms  \nTotal one-way delay for first segment (excluding any ACK): **58.5 ms**\n\nBut if we send multiple segments back-to-back, the links can work in parallel, and the *last* segment's completion time depends on transmission and propagation.\n\n---\n\nHowever, often in these problems, RTT is given to cover the ACK delay, and we separately calculate the transmission time of the whole file using the congestion window. The store-and-forward means **we must send all bits of a segment over each link before next hop**, so the bottleneck is per-link transmission time, but they can pipeline.\n\n---\n\n## **4. TCP slow start and congestion window**\nInitial cwnd = 1 segment (standard slow start).  \nssthresh = 8 segments.\n\nSlow start: cwnd doubles each RTT until ssthresh.\n\nWe also have **receiver window (rwnd)** limited by buffer = 150 KB = 10 segments.\n\nSo effective window = min(cwnd, rwnd).\n\nSequence of cwnd:\n\n- RTT 1: cwnd=1 → send 1 seg, get ACK → cwnd=2\n- RTT 2: cwnd=2 → send 2, get ACKs → cwnd=4\n- RTT 3: cwnd=4 → send 4 → cwnd=8 (reach ssthresh)\n- Now cwnd=8, ssthresh=8 → congestion avoidance: cwnd increases by 1 per RTT (since no loss).\n\nBut rwnd=10, so:\n\n- RTT 4: cwnd=8 → send 8 → cwnd=9 (CA: +1)\n- RTT 5: cwnd=9 → send 9 → cwnd=10\n- RTT 6: cwnd=10 → send 10 → cwnd=11 but rwnd=10, so effective window=10 from now on\n\n---\n\n## **5. Total segments**\nFile size = 900 KB / 15 KB = **60",
+  "extracted": "60",
+  "extract": "eq_tail",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:172",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "Let’s break this problem into parts.\n\n---\n\n## **Given Data**\n\n- File size: \\( 900\\ \\text{Kbytes} \\)\n- 3 links between server and client (2 routers in between)\n- Each link transmission rate: \\( 10\\ \\text{Mbps} \\)\n- Segment size: \\( 15\\ \\text{Kbytes} \\)\n- RTT between server and client: \\( 30\\ \\text{ms} \\)\n- Initial ssthresh = 8 (segments)\n- Client buffer = 150 Kbytes\n- TCP Reno, no loss\n- Protocol headers ignored\n- **Store-and-forward delay** in intermediate routers\n- We need total time from request to full file received.\n\n---\n\n## **Step 1 – Convert units**\n\nSegment size:  \n\\( 15\\ \\text{Kbytes} = 15 \\times 8 = 120\\ \\text{Kbits} \\)\n\nLink rate:  \n\\( 10\\ \\text{Mbps} = 10^7\\ \\text{bits/s} = 10\\ \\text{Kbits/ms} \\)  \nActually: \\( 10\\ \\text{Mbps} = 10,000\\ \\text{Kbps} \\) but simpler: \\( 10\\ \\text{Mbps} = 10^7\\ \\text{bps} \\)  \nTransmission time per segment per link:  \n\\( T = \\frac{120\\ \\text{Kbits}}{10\\ \\text{Mbps}} = \\frac{120,000\\ \\text{bits}}{10,000,000\\ \\text{bps}} = 0.012\\ \\text{s} = 12\\ \\text{ms} \\)\n\nSo **1 segment takes 12 ms to transmit on 1 link**.\n\n---\n\n**Number of segments**:  \n\\( \\frac{900}{15} = 60\\ \\text{segments} \\)\n\nBut: client buffer = \\( 150\\ \\text{Kbytes} \\) → can hold \\( 150/15 = 10 \\) segments.\n\n---\n\n## **Step 2 – Store-and-forward delay**\n\nIn store-and-forward, a packet must be fully received at a router before being forwarded.\n\nPath: Server → Router1 → Router2 → Client (3 links).\n\nTime for 1 segment to go from server to client with no pipelining:  \n- Transmission on link 1: 12 ms  \n- Then it is at router 1, must be transmitted on link 2: 12 ms  \n- Then at router 2, transmitted on link 3: 12 ms  \nTotal = 36 ms (no propagation delay considered separately here because RTT given includes it? Actually careful — RTT given separately.)\n\nBut RTT = 30 ms, which includes propagation and processing delays (not transmission). We will add transmission delays separately.  \n\n---\n\nActually, the given RTT = 30 ms is the round-trip *propagation + queueing?* but in problems like this, they intend:  \n- One-way propagation delay = RTT/2 = 15 ms.\n\nBut in store-and-forward, first segment's one-way time =  \n3 × transmission_time + one-way propagation delay? Wait — propagation delay across 3 links is included in the one-way delay? The RTT provided probably already accounts for round-trip propagation delay across the path. But since we must account for store-and-forward, the delay to get first **ACK** will affect slow start.\n\nLet's approach systematically.\n\n---\n\n## **Step 3 – Slow start and congestion window**\n\nInitial cwnd = 1 segment (standard slow start). ssthresh = 8 segments.\n\nIn slow start: cwnd doubles each RTT (roughly), until ssthresh.\n\ncwnd evolution (in segments):\n\n1. RTT 1: cwnd = 1 → send 1 seg  \n2. RTT 2: cwnd = 2 → send 2 segs  \n3. RTT 3: cwnd = 4  \n4. RTT 4: cwnd = 8 (reaches ssthresh)  \nThen congestion avoidance: cwnd increases by 1 per RTT.\n\nAfter that:\n\n5. RTT 5: cwnd = 9  \n6. RTT 6: cwnd = 10 (but buffer limit is 10 segs, so at most 10 in flight)  \nSo from RTT 6 onward, cwnd = 10.\n\nWait — buffer limit 10 segs means the receiver window = 10 segments. So the sender can’t have more than 10 unacked segments.\n\nBut is the buffer limit applied at start? Yes — so cwnd growth stops at 10 even if ssthresh was larger. Here, buffer = 10.\n\nSo sequence of cwnd:\n\nRTT1: 1  \nRTT2: 2  \n",
+  "extracted": null,
+  "extract": "no_answer_line",
+  "wtok": 0.0
+ }
+]

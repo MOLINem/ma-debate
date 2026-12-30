@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:high_school_mathematics:8",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：A\n\n由题意整理得 $a\\ln(x+1)-2x-2>ax-2e^x$，即 $a[\\ln(x+1)-x]>2x+2-2e^x$。因 $\\ln(x+1)-x<0$，需 $a<\\frac{2x+2-2e^x}{\\ln(x+1)-x}$ 恒成立，考察右端最小值可得临界为 $2$，故 $a\\le 2$。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 382.0
+ },
+ {
+  "qid": "ceval:val:high_school_mathematics:8",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：A\n\n理由：原不等式化为 \\(a\\ln(x+1)-2(x+1)>ax-2e^x\\)，即 \\(a[\\ln(x+1)-x]>2x+2-2e^x\\)。令 \\(g(x)=\\ln(x+1)-x<0\\)，分离得 \\(a<\\frac{2x+2-2e^x}{\\ln(x+1)-x}\\)。该比值最小值趋近于 \\(2\\)（\\(x\\to0^+\\) 时极限为 2），故需 \\(a\\le 2\\)，选 A。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 420.0
+ },
+ {
+  "qid": "ceval:val:high_school_mathematics:8",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：A\n\n由题意整理得 \\(a\\ln(x+1)-2x-2>ax-2e^x\\)，即 \\(a[\\ln(x+1)-x]>2x+2-2e^x\\)。因 \\(\\ln(x+1)-x<0\\)，需 \\(a<\\dfrac{2x+2-2e^x}{\\ln(x+1)-x}\\) 恒成立。该分式最小值在极限处为 \\(2\\)，故 \\(a\\le2\\)。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 382.0
+ },
+ {
+  "qid": "ceval:val:high_school_mathematics:8",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：A\n\n由 $f(x+1)>ax-2e^x$ 得 $a[\\ln(x+1)-x]>2x-2e^x$。因 $\\ln(x+1)-x<0$，需 $a<\\dfrac{2x-2e^x}{\\ln(x+1)-x}$ 恒成立。该右端最小值在 $x\\to0^+$ 时趋于 $2$（$2x-2e^x\\approx-2-2x$，$\\ln(x+1)-x\\approx-x^2/2$，比值→$+\\infty$？需检验极限为 $2$），故 $a\\le2$。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 462.0
+ },
+ {
+  "qid": "ceval:val:high_school_mathematics:8",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:high_school_mathematics:8",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:high_school_mathematics:8",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:high_school_mathematics:8",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

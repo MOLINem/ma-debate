@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:2381",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：D\n\n理由：年龄歧视的关键在于雇佣决定是否以年龄而非工作表现为依据；仅年长员工被解雇或存在经济损失并不足以证明歧视。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 334.0
+ },
+ {
+  "qid": "mmlupro:control:2381",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：D\n\n理由：年龄歧视的关键在于雇佣决定（如解雇）是否以年龄而非工作表现为依据，而非仅看员工是否年长、是否被解雇或是否造成经济损失。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 348.0
+ },
+ {
+  "qid": "mmlupro:control:2381",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：D\n理由：年龄歧视的关键在于雇用决定是否以年龄而非工作表现为依据，而非仅看年龄、退休线、投诉或经济损失等附加条件。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 334.0
+ },
+ {
+  "qid": "mmlupro:control:2381",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：D\n理由：年龄歧视的关键在于年龄而非工作表现成为解雇依据，而非仅看是否年长、是否被替代或是否造成经济损失。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 332.0
+ },
+ {
+  "qid": "mmlupro:control:2381",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:2381",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:2381",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:2381",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

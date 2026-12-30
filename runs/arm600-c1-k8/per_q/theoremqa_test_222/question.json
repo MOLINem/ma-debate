@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:222",
+ "source": "theoremqa",
+ "answer_type": "numeric",
+ "question": "The current price of gold is $412 per ounce. The storage cost is $2 per ounce per year, payable quaterly in advance. Assuming a constant intrest rate of 9% compounded quarterly, what is the theoretial forward price of gold for delivery in 9 months?",
+ "choices": null,
+ "gold": "442.02",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "The current price of gold is $412 per ounce. The storage cost is $2 per ounce per year, payable quaterly in advance. Assuming a constant intrest rate of 9% compounded quarterly, what is the theoretial forward price of gold for delivery in 9 months?"
+}

@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:college_economics:13",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "科斯定理假设交易成本为____",
+ "choices": [
+  "0",
+  "1",
+  "大于1",
+  "大于0小于1"
+ ],
+ "gold": "A",
+ "surface_domain": "college_economics",
+ "rendered_prompt": "科斯定理假设交易成本为____\n\n选项：\nA. 0\nB. 1\nC. 大于1\nD. 大于0小于1\n\n只回答选项字母，不要输出选项内容。"
+}

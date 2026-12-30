@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:physician:9",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "前置胎盘发生产后出血的原因____",
+ "choices": [
+  "子宫下段组织脆弱收缩力差",
+  "子宫下段血运丰富",
+  "两者均有关",
+  "两者均无关"
+ ],
+ "gold": "C",
+ "surface_domain": "physician",
+ "rendered_prompt": "前置胎盘发生产后出血的原因____\n\n选项：\nA. 子宫下段组织脆弱收缩力差\nB. 子宫下段血运丰富\nC. 两者均有关\nD. 两者均无关\n\n只回答选项字母，不要输出选项内容。"
+}

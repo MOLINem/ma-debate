@@ -1,0 +1,19 @@
+{
+ "qid": "mmlupro:control:7171",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "Which of the following is not a characteristic of oligopoly?",
+ "choices": [
+  "P = MC.",
+  "Non-price competition.",
+  "Price-maker.",
+  "Few firms.",
+  "Strong barriers to entry.",
+  "Perfect knowledge.",
+  "Homogeneous product.",
+  "Limited competition."
+ ],
+ "gold": "A",
+ "surface_domain": "economics",
+ "rendered_prompt": "Which of the following is not a characteristic of oligopoly?\n\n选项：\nA. P = MC.\nB. Non-price competition.\nC. Price-maker.\nD. Few firms.\nE. Strong barriers to entry.\nF. Perfect knowledge.\nG. Homogeneous product.\nH. Limited competition.\n\n只回答选项字母，不要输出选项内容。"
+}

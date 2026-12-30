@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:education_science:19",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "有学者强调，教育要根据一个民族固有的特征来定，这种观点体现了____",
+ "choices": [
+  "生产力对教育的影响和制约",
+  "政治制度对教育的影响和制约",
+  "文化对教育的影响和制约",
+  "经济制度对教育的影响和制约"
+ ],
+ "gold": "C",
+ "surface_domain": "education_science",
+ "rendered_prompt": "有学者强调，教育要根据一个民族固有的特征来定，这种观点体现了____\n\n选项：\nA. 生产力对教育的影响和制约\nB. 政治制度对教育的影响和制约\nC. 文化对教育的影响和制约\nD. 经济制度对教育的影响和制约\n\n只回答选项字母，不要输出选项内容。"
+}

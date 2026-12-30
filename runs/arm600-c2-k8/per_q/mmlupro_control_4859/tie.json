@@ -1,0 +1,39 @@
+{
+ "qid": "mmlupro:control:4859",
+ "arm": "c2",
+ "k": 2,
+ "tie": true,
+ "tie_type": "T3",
+ "counts": [
+  {
+   "rep": "E",
+   "n": 2,
+   "idxs": [
+    0,
+    2
+   ]
+  },
+  {
+   "rep": "A",
+   "n": 2,
+   "idxs": [
+    1,
+    3
+   ]
+  }
+ ],
+ "equiv_merges": [
+  [
+   "E",
+   "E"
+  ],
+  [
+   "A",
+   "A"
+  ]
+ ],
+ "chosen": "E",
+ "earliest_idx": 0,
+ "gold": "E",
+ "tie_contains_correct": true
+}

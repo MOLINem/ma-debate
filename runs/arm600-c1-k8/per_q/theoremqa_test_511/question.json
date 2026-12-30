@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:511",
+ "source": "theoremqa",
+ "answer_type": "numeric",
+ "question": "What is the number of labelled forests on 8 vertices with 5 connected components, such that vertices 1, 2, 3, 4, 5 all belong to different connected components?",
+ "choices": null,
+ "gold": "320",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "What is the number of labelled forests on 8 vertices with 5 connected components, such that vertices 1, 2, 3, 4, 5 all belong to different connected components?"
+}

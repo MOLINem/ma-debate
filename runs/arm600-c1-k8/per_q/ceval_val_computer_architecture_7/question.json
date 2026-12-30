@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:computer_architecture:7",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "计算机的指令系统是计算机____的接口。",
+ "choices": [
+  "数据和指令",
+  "命令和显示",
+  "输入系统和输出系统",
+  "软件和硬件"
+ ],
+ "gold": "D",
+ "surface_domain": "computer_architecture",
+ "rendered_prompt": "计算机的指令系统是计算机____的接口。\n\n选项：\nA. 数据和指令\nB. 命令和显示\nC. 输入系统和输出系统\nD. 软件和硬件\n\n只回答选项字母，不要输出选项内容。"
+}

@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:tax_accountant:46",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "境外旅客购物离境退税的方式包括现金退税和银行转账退税两种方式。自行选择退税方式时，退税额应未超过____元。",
+ "choices": [
+  "500",
+  "1000",
+  "5000",
+  "10000"
+ ],
+ "gold": "D",
+ "surface_domain": "tax_accountant",
+ "rendered_prompt": "境外旅客购物离境退税的方式包括现金退税和银行转账退税两种方式。自行选择退税方式时，退税额应未超过____元。\n\n选项：\nA. 500\nB. 1000\nC. 5000\nD. 10000\n\n只回答选项字母，不要输出选项内容。"
+}

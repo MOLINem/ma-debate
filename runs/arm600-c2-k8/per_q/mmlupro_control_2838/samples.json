@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:2838",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：A\n\n理由：F₁中存活黄鼠为杂合子Y^l y^L（占1/2），非黄鼠为纯合子y^L y^L（占1/4），Y^l Y^l死亡。故A正确。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 656.0
+ },
+ {
+  "qid": "mmlupro:control:2838",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：A\n\n理由：黄鼠为杂合子Y^l y^L，互交后Y^lY^l胚胎致死，存活黄鼠为Y^l y^L，非黄鼠为y^L y^L，比例2:1。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 654.0
+ },
+ {
+  "qid": "mmlupro:control:2838",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：A\n\n理由：F₁中Y^lY^l死亡，存活黄色为杂合Y^ly^L，非黄色为y^Ly^L；比例2黄:1非黄符合显性纯合致死。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 640.0
+ },
+ {
+  "qid": "mmlupro:control:2838",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：A\n\n理由：F₁中存活黄鼠为杂合子Y^l y^L，占2/4；非黄鼠为y^L y^L，占1/4；Y^lY^l致死。故黄鼠为Y^l y^L，非黄鼠为y^L y^L。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 686.0
+ },
+ {
+  "qid": "mmlupro:control:2838",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:2838",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:2838",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:2838",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

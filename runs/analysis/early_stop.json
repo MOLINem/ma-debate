@@ -1,0 +1,95 @@
+{
+ "frontier": [
+  {
+   "k": 1,
+   "acc": 0.66,
+   "mean_wtok": 609.6,
+   "total_wtok": 365768
+  },
+  {
+   "k": 2,
+   "acc": 0.665,
+   "mean_wtok": 1227.4,
+   "total_wtok": 736446
+  },
+  {
+   "k": 3,
+   "acc": 0.6833,
+   "mean_wtok": 1851.6,
+   "total_wtok": 1110964
+  },
+  {
+   "k": 4,
+   "acc": 0.6933,
+   "mean_wtok": 2496.2,
+   "total_wtok": 1497718
+  },
+  {
+   "k": 5,
+   "acc": 0.695,
+   "mean_wtok": 3120.4,
+   "total_wtok": 1872222
+  },
+  {
+   "k": 6,
+   "acc": 0.7,
+   "mean_wtok": 3746.5,
+   "total_wtok": 2247908
+  },
+  {
+   "k": 7,
+   "acc": 0.7017,
+   "mean_wtok": 4391.5,
+   "total_wtok": 2634872
+  },
+  {
+   "k": 8,
+   "acc": 0.7017,
+   "mean_wtok": 5035.2,
+   "total_wtok": 3021138
+  }
+ ],
+ "stop_by_threshold": [
+  {
+   "thr": 0.5,
+   "mean_samples": 2.5,
+   "acc": 0.7033,
+   "total_wtok": 1066586,
+   "token_save_pct": 64.7
+  },
+  {
+   "thr": 0.6,
+   "mean_samples": 2.56,
+   "acc": 0.7033,
+   "total_wtok": 1092795,
+   "token_save_pct": 63.8
+  },
+  {
+   "thr": 0.75,
+   "mean_samples": 2.79,
+   "acc": 0.7017,
+   "total_wtok": 1208914,
+   "token_save_pct": 60.0
+  },
+  {
+   "thr": 0.8,
+   "mean_samples": 2.86,
+   "acc": 0.7,
+   "total_wtok": 1230680,
+   "token_save_pct": 59.3
+  },
+  {
+   "thr": 1.0,
+   "mean_samples": 2.94,
+   "acc": 0.7,
+   "total_wtok": 1250817,
+   "token_save_pct": 58.6
+  }
+ ],
+ "duplicate_votes": {
+  "mode_vote_share": 0.821,
+  "first_sample_is_majority": 0.843,
+  "n": 592
+ },
+ "note": "探索性；C1 同源 self-consistency；阈值停的 acc 用 core/judge 对 gold 判，None 记错"
+}

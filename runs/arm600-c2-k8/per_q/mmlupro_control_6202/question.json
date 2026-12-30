@@ -1,0 +1,21 @@
+{
+ "qid": "mmlupro:control:6202",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "The World Health Organization recommends zinc supplements for which groups of people?\n",
+ "choices": [
+  "Men with high physical activity levels",
+  "All women over the age of 50",
+  "All children in high income areas with low prevalence of stunting",
+  "Elderly people with low incomes",
+  "Adolescents in high-stress environments",
+  "Children with severe malnutrition or diarrhoea",
+  "All children in low income areas with high prevalence of stunting",
+  "Patients recovering from major surgery",
+  "Pregnant and lactating women",
+  "All adults in areas with high prevalence of zinc deficiency"
+ ],
+ "gold": "F",
+ "surface_domain": "health",
+ "rendered_prompt": "The World Health Organization recommends zinc supplements for which groups of people?\n\n选项：\nA. Men with high physical activity levels\nB. All women over the age of 50\nC. All children in high income areas with low prevalence of stunting\nD. Elderly people with low incomes\nE. Adolescents in high-stress environments\nF. Children with severe malnutrition or diarrhoea\nG. All children in low income areas with high prevalence of stunting\nH. Patients recovering from major surgery\nI. Pregnant and lactating women\nJ. All adults in areas with high prevalence of zinc deficiency\n\n只回答选项字母，不要输出选项内容。"
+}

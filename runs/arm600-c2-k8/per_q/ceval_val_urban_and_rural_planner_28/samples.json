@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:urban_and_rural_planner:28",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：C\n理由：《人民防空法》规定城市防护类别、防护标准由国务院、中央军事委员会规定，而非仅由中央军事委员会规定，故C表述不准确。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 222.0
+ },
+ {
+  "qid": "ceval:val:urban_and_rural_planner:28",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：C\n《人民防空法》规定城市防护类别和防护标准由国务院、中央军事委员会规定，并非仅由中央军事委员会规定，故C不符合。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 216.0
+ },
+ {
+  "qid": "ceval:val:urban_and_rural_planner:28",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：C\n《人民防空法》规定城市防护类别和防护标准由国务院、中央军事委员会规定，而非仅由中央军事委员会规定。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 208.0
+ },
+ {
+  "qid": "ceval:val:urban_and_rural_planner:28",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：C\n理由：《人民防空法》规定城市防护类别、防护标准由国务院、中央军事委员会规定，并非仅由中央军事委员会规定，故C表述不准确。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 222.0
+ },
+ {
+  "qid": "ceval:val:urban_and_rural_planner:28",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:urban_and_rural_planner:28",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:urban_and_rural_planner:28",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:urban_and_rural_planner:28",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

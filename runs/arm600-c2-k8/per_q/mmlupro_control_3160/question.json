@@ -1,0 +1,21 @@
+{
+ "qid": "mmlupro:control:3160",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "In chick embryos, the extraembryonic membrane that provides nourishment to the fetus is the",
+ "choices": [
+  "amnion",
+  "blastoderm",
+  "embryonic disc",
+  "chorion",
+  "yolk sac",
+  "eggshell",
+  "egg yolk",
+  "placenta",
+  "zona pellucida",
+  "allantois"
+ ],
+ "gold": "G",
+ "surface_domain": "biology",
+ "rendered_prompt": "In chick embryos, the extraembryonic membrane that provides nourishment to the fetus is the\n\n选项：\nA. amnion\nB. blastoderm\nC. embryonic disc\nD. chorion\nE. yolk sac\nF. eggshell\nG. egg yolk\nH. placenta\nI. zona pellucida\nJ. allantois\n\n只回答选项字母，不要输出选项内容。"
+}

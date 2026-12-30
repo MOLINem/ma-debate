@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:middle_school_physics:6",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：C  \n理由：静止列车受重力与支持力，二者作用在同一物体上、大小相等方向相反，是一对平衡力；压力与支持力才是相互作用力。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 252.0
+ },
+ {
+  "qid": "ceval:val:middle_school_physics:6",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：C\n\n理由：列车静止，重力与支持力等大、反向、共线且作用于同一物体，是一对平衡力；压力与支持力才是相互作用力，重力与压力作用对象不同，不是相互作用力。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 274.0
+ },
+ {
+  "qid": "ceval:val:middle_school_physics:6",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：C  \n理由：静止列车受重力和支持力，二者大小相等、方向相反、作用在同一物体上，是一对平衡力；压力与支持力才是相互作用力。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 254.0
+ },
+ {
+  "qid": "ceval:val:middle_school_physics:6",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：C\n\n理由：静止列车受重力和铁轨支持力，二者大小相等、方向相反、作用在同一物体上，是一对平衡力；压力与支持力才是相互作用力。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 258.0
+ },
+ {
+  "qid": "ceval:val:middle_school_physics:6",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:middle_school_physics:6",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:middle_school_physics:6",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:middle_school_physics:6",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

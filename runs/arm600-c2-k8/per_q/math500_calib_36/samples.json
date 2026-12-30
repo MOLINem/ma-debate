@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "math500:calib:36",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：\\(3,5,7\\)。\n\n理由：令 \\(a=x-3,\\ b=x-7\\)，则 \\(a+b=2x-10\\)。原式为 \\(a^3+b^3=(a+b)^3\\)，即 \\(3ab(a+b)=0\\)。故 \\(a=0\\)、\\(b=0\\) 或 \\(a+b=0\\)，得 \\(x=3,7,5\\)。",
+  "extracted": "\\(3,5,7\\)。",
+  "extract": "answer_line",
+  "wtok": 304.0
+ },
+ {
+  "qid": "math500:calib:36",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：3, 5, 7\n\n理由：令 \\(a=x-3,\\ b=x-7\\)，则 \\(a+b=2x-10\\)。方程化为 \\(a^3+b^3=(a+b)^3\\)，即 \\(3ab(a+b)=0\\)。故 \\(x=3\\)、\\(x=7\\) 或 \\(x=5\\)。",
+  "extracted": "3, 5, 7",
+  "extract": "answer_line",
+  "wtok": 280.0
+ },
+ {
+  "qid": "math500:calib:36",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：3, 5, 7\n\n理由：令 \\(a=x-3,\\ b=x-7\\)，则 \\(a+b=2x-10\\)。方程化为 \\(a^3+b^3=(a+b)^3\\)，即 \\(3ab(a+b)=0\\)。故 \\(a=0\\Rightarrow x=3\\)，\\(b=0\\Rightarrow x=7\\)，\\(a+b=0\\Rightarrow x=5\\)。",
+  "extracted": "3, 5, 7",
+  "extract": "answer_line",
+  "wtok": 310.0
+ },
+ {
+  "qid": "math500:calib:36",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：3，5，7\n\n理由：令 \\(a=x-3,\\ b=x-7\\)，则 \\(a+b=2x-10\\)，原式为 \\(a^3+b^3=(a+b)^3\\)，即 \\(-3ab(a+b)=0\\)。故 \\(a=0\\) 得 \\(x=3\\)；\\(b=0\\) 得 \\(x=7\\)；\\(a+b=0\\) 得 \\(x=5\\)。",
+  "extracted": "3，5，7",
+  "extract": "answer_line",
+  "wtok": 318.0
+ },
+ {
+  "qid": "math500:calib:36",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "Alright, let's go step-by-step.\n\nWe want to solve\n\n\\[\n(x - 3)^3 + (x - 7)^3 = (2x - 10)^3.\n\\]\n\n---\n\n### Step 1 – Notice symmetry\nThe numbers 3 and 7 average to 5.  \nAlso, \\(2x - 10 = 2(x - 5)\\).\n\nLet’s set \\(y = x - 5\\).  \nThen:\n\n- \\(x - 3 = y + 2\\)\n- \\(x - 7 = y - 2\\)\n- \\(2x - 10 = 2y\\)\n\n---\n\n### Step 2 – Rewrite the equation\nThe equation becomes:\n\n\\[\n(y+2)^3 + (y-2)^3 = (2y)^3.\n\\]\n\n---\n\n### Step 3 – Expand the left-hand side\nRecall:  \n\\((y+2)^3 = y^3 + 6y^2 + 12y + 8\\)  \n\\((y-2)^3 = y^3 - 6y^2 + 12y - 8\\)\n\nAdding them:\n\n- \\(y^3 + y^3 = 2y^3\\)\n- \\(6y^2 - 6y^2 = 0\\)\n- \\(12y + 12y = 24y\\)\n- \\(8 - 8 = 0\\)\n\nSo LHS = \\(2y^3 + 24y\\).\n\n---\n\n### Step 4 – Equation becomes\n\\[\n2y^3 + 24y = 8y^3.\n\\]\n\n---\n\n### Step 5 – Bring all terms to one side\n\\[\n2y^3 + 24y - 8y^3 = 0\n\\]\n\\[\n-6y^3 + 24y = 0\n\\]\nMultiply by -1:\n\\[\n6y^3 - 24y = 0\n\\]\nFactor:\n\\[\n6y(y^2 - 4) = 0\n\\]\n\\[\n6y(y - 2)(y + 2) = 0.\n\\]\n\n---\n\n### Step 6 – Solve for \\(y\\)\nSo \\(y = 0\\), \\(y = 2\\), or \\(y = -2\\).\n\n---\n\n### Step 7 – Back to \\(x\\)\nRecall \\(y = x - 5\\).\n\n- If \\(y = 0\\), \\(x = 5\\)\n- If \\(y = 2\\), \\(x = 7\\)\n- If \\(y = -2\\), \\(x = 3\\)\n\n---\n\n### Step 8 – Check\nFor \\(x=3\\): LHS = \\(0^3 + (-4)^3 = -64\\), RHS = \\((6-10)^3 = (-4)^3 = -64\\). Works.\n\nFor \\(x=5\\): LHS = \\(2^3 + (-2)^3 = 8 - 8 = 0\\), RHS = \\(0^3 = 0\\). Works.\n\nFor \\(x=7\\): LHS = \\(4^3 + 0^3 = 64\\), RHS = \\((14-10)^3 = 4^3 = 64\\). Works.\n\n---\n\n\\[\n\\boxed{3, 5, 7}\n\\]",
+  "extracted": "3, 5, 7",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:calib:36",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "Alright, let's work through it step-by-step.\n\nWe have:\n\n\\[\n(x - 3)^3 + (x - 7)^3 = (2x - 10)^3\n\\]\n\n---\n\n### Step 1 – Notice symmetry\nThe numbers \\(3\\) and \\(7\\) average to \\(5\\).  \nAlso, \\(2x - 10 = 2(x - 5)\\).\n\nLet’s center things around \\(x = 5\\).  \nLet:\n\n\\[\nt = x - 5\n\\]\nThen:\n\n- \\(x - 3 = t + 2\\)\n- \\(x - 7 = t - 2\\)\n- \\(2x - 10 = 2t\\)\n\nThe equation becomes:\n\n\\[\n(t + 2)^3 + (t - 2)^3 = (2t)^3\n\\]\n\n---\n\n### Step 2 – Expand\nWe know:\n\\[\n(t+2)^3 = t^3 + 6t^2 + 12t + 8\n\\]\n\\[\n(t-2)^3 = t^3 - 6t^2 + 12t - 8\n\\]\nAdding them:\n\n\\[\n(t+2)^3 + (t-2)^3 = 2t^3 + 24t\n\\]\n\nRight-hand side:\n\n\\[\n(2t)^3 = 8t^3\n\\]\n\nSo:\n\n\\[\n2t^3 + 24t = 8t^3\n\\]\n\n---\n\n### Step 3 – Simplify\n\\[\n2t^3 + 24t - 8t^3 = 0\n\\]\n\\[\n-6t^3 + 24t = 0\n\\]\nFactor:\n\\[\n-6t(t^2 - 4) = 0\n\\]\nSo:\n\\[\n-6t(t - 2)(t + 2) = 0\n\\]\n\n---\n\n### Step 4 – Solve for \\(t\\)\n\\(t = 0\\) or \\(t = 2\\) or \\(t = -2\\).\n\n---\n\n### Step 5 – Back to \\(x\\)\nSince \\(t = x - 5\\):\n\n- \\(t = 0 \\Rightarrow x = 5\\)\n- \\(t = 2 \\Rightarrow x = 7\\)\n- \\(t = -2 \\Rightarrow x = 3\\)\n\n---\n\n### Step 6 – Check\n- \\(x = 3\\): LHS = \\(0^3 + (-4)^3 = -64\\), RHS = \\((-4)^3 = -64\\), works.\n- \\(x = 5\\): LHS = \\(2^3 + (-2)^3 = 8 - 8 = 0\\), RHS = \\(0^3 = 0\\), works.\n- \\(x = 7\\): LHS = \\(4^3 + 0^3 = 64\\), RHS = \\(4^3 = 64\\), works.\n\n---\n\n\\[\n\\boxed{3, 5, 7}\n\\]",
+  "extracted": "3, 5, 7",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:calib:36",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "Let’s go step-by-step.\n\nWe have:\n\n\\[\n(x - 3)^3 + (x - 7)^3 = (2x - 10)^3\n\\]\n\n---\n\n### Step 1 – Notice a possible symmetry\n\nThe left-hand side has terms \\((x-3)\\) and \\((x-7)\\). Their average is:\n\n\\[\n\\frac{(x-3) + (x-7)}{2} = \\frac{2x - 10}{2} = x - 5.\n\\]\n\nAlso note \\(2x - 10 = 2(x - 5)\\). This might let us simplify by setting:\n\nLet \n\\[\ny = x - 5.\n\\]\nThen:\n\\[\nx - 3 = y + 2, \\quad x - 7 = y - 2, \\quad 2x - 10 = 2y.\n\\]\n\n---\n\n### Step 2 – Rewrite the equation\n\nEquation becomes:\n\n\\[\n(y + 2)^3 + (y - 2)^3 = (2y)^3.\n\\]\n\n---\n\n### Step 3 – Expand the left-hand side\n\nWe recall:\n\\[\n(a+b)^3 + (a-b)^3 = 2a^3 + 6ab^2.\n\\]\nHere \\(a = y\\), \\(b = 2\\).\n\nSo:\n\\[\n(y+2)^3 + (y-2)^3 = 2y^3 + 6y(2^2) = 2y^3 + 24y.\n\\]\n\n---\n\n### Step 4 – Equation becomes\n\n\\[\n2y^3 + 24y = 8y^3.\n\\]\n\n---\n\n### Step 5 – Rearrange\n\n\\[\n2y^3 + 24y - 8y^3 = 0\n\\]\n\\[\n-6y^3 + 24y = 0\n\\]\nMultiply by -1:\n\\[\n6y^3 - 24y = 0\n\\]\nFactor:\n\\[\n6y(y^2 - 4) = 0\n\\]\n\\[\n6y(y - 2)(y + 2) = 0.\n\\]\n\n---\n\n### Step 6 – Solve for \\(y\\)\n\n\\(y = 0\\), \\(y = 2\\), \\(y = -2\\).\n\n---\n\n### Step 7 – Back to \\(x\\)\n\nSince \\(y = x - 5\\):\n\n- \\(y = 0 \\implies x = 5\\)\n- \\(y = 2 \\implies x = 7\\)\n- \\(y = -2 \\implies x = 3\\)\n\n---\n\n### Step 8 – Check\n\nFor \\(x = 5\\): LHS = \\((2)^3 + (-2)^3 = 8 - 8 = 0\\), RHS = \\(0^3 = 0\\). Works.\n\nFor \\(x = 7\\): LHS = \\(4^3 + 0^3 = 64\\), RHS = \\((4)^3 = 64\\). Works.\n\nFor \\(x = 3\\): LHS = \\(0^3 + (-4)^3 = -64\\), RHS = \\((-4)^3 = -64\\). Works.\n\n---\n\n\\[\n\\boxed{3, 5, 7}\n\\]",
+  "extracted": "3, 5, 7",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:calib:36",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "Alright, let's go step-by-step.\n\nWe have the equation:\n\n\\[\n(x - 3)^3 + (x - 7)^3 = (2x - 10)^3\n\\]\n\n---\n\n### Step 1 – Notice structure\nObserve that \\(2x - 10 = 2(x - 5)\\),  \nAnd \\(x - 3\\) and \\(x - 7\\) are symmetric about \\(x = 5\\).\n\nLet’s set \\(y = x - 5\\). Then:\n\n- \\(x - 3 = y + 2\\)\n- \\(x - 7 = y - 2\\)\n- \\(2x - 10 = 2y\\)\n\nThis simplifies the equation to:\n\n\\[\n(y + 2)^3 + (y - 2)^3 = (2y)^3\n\\]\n\n---\n\n### Step 2 – Expand the left-hand side\nWe use the identity:  \n\\((a+b)^3 + (a-b)^3 = 2a^3 + 6ab^2\\).\n\nHere \\(a = y\\), \\(b = 2\\):\n\n\\[\n(y+2)^3 + (y-2)^3 = 2y^3 + 6y(2^2) = 2y^3 + 24y\n\\]\n\n---\n\n### Step 3 – The equation becomes:\n\\[\n2y^3 + 24y = 8y^3\n\\]\n\n---\n\n### Step 4 – Rearrange\n\\[\n2y^3 + 24y - 8y^3 = 0\n\\]\n\\[\n-6y^3 + 24y = 0\n\\]\nFactor:\n\\[\n-6y(y^2 - 4) = 0\n\\]\nSo:\n\\[\ny = 0, \\quad y = 2, \\quad y = -2\n\\]\n\n---\n\n### Step 5 – Back to \\(x\\)\nSince \\(y = x - 5\\):\n\n- \\(y = 0 \\implies x = 5\\)\n- \\(y = 2 \\implies x = 7\\)\n- \\(y = -2 \\implies x = 3\\)\n\n---\n\n### Step 6 – Check for duplicates or missed solutions\nWe should check if any step divided by zero (no). We had a cubic equation, so 3 roots is fine.\n\nLet’s quickly verify:\n\n- \\(x=3\\): \\((0)^3 + (-4)^3 = -64\\), RHS \\(( -4)^3 = -64\\) ✅\n- \\(x=5\\): \\(2^3 + (-2)^3 = 8 - 8 = 0\\), RHS \\(0^3 = 0\\) ✅\n- \\(x=7\\): \\(4^3 + 0^3 = 64\\), RHS \\(4^3 = 64\\) ✅\n\n---\n\n\\[\n\\boxed{3, 5, 7}\n\\]",
+  "extracted": "3, 5, 7",
+  "extract": "boxed",
+  "wtok": 0.0
+ }
+]

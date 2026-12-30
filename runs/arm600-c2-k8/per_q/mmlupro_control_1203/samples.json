@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:1203",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：I\n\n租期届满后继续付租、收租，形成周期性租赁（通常按月），终止需提前通知；题干问“届满后立即、在收下一张租金前”驱逐，最强抗辩是未给终止周期性租赁所需通知。",
+  "extracted": "I",
+  "extract": "answer_line",
+  "wtok": 487.0
+ },
+ {
+  "qid": "mmlupro:control:1203",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：F\n\n理由：三年期租约到期即终止，无需另行通知；但若房东在期限届满前已接受下一月租金，则可能构成以行为续租或放弃到期终止权，学生可据此抗辩。",
+  "extracted": "F",
+  "extract": "answer_line",
+  "wtok": 477.0
+ },
+ {
+  "qid": "mmlupro:control:1203",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：F\n\n理由：三年期租约届满后，若房东在期满前已收下下一月租金，则构成默示续租或同意继续占有，学生可据此主张不得立即驱逐；若尚未收租，则原定期租约自然终止，无需另行通知。",
+  "extracted": "F",
+  "extract": "answer_line",
+  "wtok": 499.0
+ },
+ {
+  "qid": "mmlupro:control:1203",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：F\n租赁期满后继续付租、收租会形成周期性租赁；若房东在三年期满前已收取下一月租金，则周期性租赁已开始，须先通知终止，不能立即驱逐。",
+  "extracted": "F",
+  "extract": "answer_line",
+  "wtok": 467.0
+ },
+ {
+  "qid": "mmlupro:control:1203",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "F",
+  "extracted": "F",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:1203",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "F",
+  "extracted": "F",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:1203",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "I",
+  "extracted": "I",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:1203",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "I",
+  "extracted": "I",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

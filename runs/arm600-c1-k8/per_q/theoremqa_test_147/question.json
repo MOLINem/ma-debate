@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:147",
+ "source": "theoremqa",
+ "answer_type": "numeric",
+ "question": "An investor has utility function $U(x) = x^{1/4}$ for salary. He has a new job offer which pays $80,000 with a bonus. The bonus will be $0, $10000, $20000, $30000, $40000, $50000, or $60000, each with equal probability. What is the certainty equivalent value of this job offer?",
+ "choices": null,
+ "gold": "108610",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "An investor has utility function $U(x) = x^{1/4}$ for salary. He has a new job offer which pays $80,000 with a bonus. The bonus will be $0, $10000, $20000, $30000, $40000, $50000, or $60000, each with equal probability. What is the certainty equivalent value of this job offer?"
+}

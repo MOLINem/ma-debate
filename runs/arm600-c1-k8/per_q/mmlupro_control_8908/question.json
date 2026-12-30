@@ -1,0 +1,21 @@
+{
+ "qid": "mmlupro:control:8908",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "Keri spent 3 hours on her homework. She spent equal amounts of time on all subjects. If Keri spent 1 over 2 hour on science, how many subjects did she study?",
+ "choices": [
+  "7 subjects",
+  "3 subjects",
+  "4 subjects",
+  "2 subjects",
+  "8 subjects",
+  "10 subjects",
+  "6 subjects",
+  "12 subjects",
+  "5 subjects",
+  "9 subjects"
+ ],
+ "gold": "G",
+ "surface_domain": "math",
+ "rendered_prompt": "Keri spent 3 hours on her homework. She spent equal amounts of time on all subjects. If Keri spent 1 over 2 hour on science, how many subjects did she study?\n\n选项：\nA. 7 subjects\nB. 3 subjects\nC. 4 subjects\nD. 2 subjects\nE. 8 subjects\nF. 10 subjects\nG. 6 subjects\nH. 12 subjects\nI. 5 subjects\nJ. 9 subjects\n\n只回答选项字母，不要输出选项内容。"
+}

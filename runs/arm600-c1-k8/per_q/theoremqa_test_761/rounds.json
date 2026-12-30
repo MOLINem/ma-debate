@@ -1,0 +1,75 @@
+[
+ {
+  "qid": "theoremqa:test:761",
+  "round": 1,
+  "arm": "c1",
+  "positions": [
+   {
+    "agent_id": "s0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "For a simple planar graph with \\(n \\ge 3\\) vertices, the maximum number of edges is:\n\n\\[\n3n - 6\n\\]\n\nWith \\(n = 30\\):\n\n\\[\n3(30) - 6 = 90 - 6 = 84\n\\]\n\nSo the maximum number of edges is **84**.\n\nThis bound is achievable (e.g., by a maximal planar graph / triangulation), provided \\(n \\ge 3\\).",
+    "stance_label": null
+   },
+   {
+    "agent_id": "s1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "For a simple planar graph with \\( n \\ge 3 \\) vertices, the maximum number of edges is:\n\n\\[\n3n - 6\n\\]\n\nSo for \\( n = 30 \\):\n\n\\[\n3(30) - 6 = 90 - 6 = 84\n\\]\n\n**Maximum number of edges: \\(\\boxed{84}\\)**\n\nThis bound is achievable (e.g., by a maximal planar graph / triangulation on 30 vertices).",
+    "stance_label": "84"
+   },
+   {
+    "agent_id": "s2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "For a simple planar graph with \\( n \\ge 3 \\) vertices, the maximum number of edges is \\( 3n - 6 \\).\n\nWith \\( n = 30 \\):\n\n\\[\n3(30) - 6 = 90 - 6 = 84\n\\]\n\nSo the maximum number of edges is **84**. This bound is achievable (e.g., by a maximal planar graph / triangulation) when \\( n \\ge 3 \\).",
+    "stance_label": null
+   },
+   {
+    "agent_id": "s3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "For a simple planar graph with \\( n \\ge 3 \\) vertices, the maximum number of edges is:\n\n\\[\ne \\le 3n - 6\n\\]\n\nFor \\( n = 30 \\):\n\n\\[\ne \\le 3(30) - 6 = 90 - 6 = 84\n\\]\n\nThis bound is achievable by a **triangulation** of the plane (a maximal planar graph), so the maximum is:\n\n\\[\n\\boxed{84}\n\\]",
+    "stance_label": "84"
+   },
+   {
+    "agent_id": "s4",
+    "slot": 4,
+    "persona": "llama",
+    "answer": "For a simple planar graph with \\( n \\ge 3 \\) vertices, the maximum number of edges is:\n\n\\[\n3n - 6\n\\]\n\nWith \\( n = 30 \\):\n\n\\[\n3(30) - 6 = 90 - 6 = 84\n\\]\n\nSo the maximum number of edges is **84**.\n\nThis bound is achievable (e.g., by a maximal planar graph / triangulation on 30 vertices).",
+    "stance_label": null
+   },
+   {
+    "agent_id": "s5",
+    "slot": 5,
+    "persona": "mistral",
+    "answer": "For a simple planar graph with \\( n \\ge 3 \\) vertices, the maximum number of edges is:\n\n\\[\nm \\le 3n - 6\n\\]\n\nPlugging in \\( n = 30 \\):\n\n\\[\nm \\le 3(30) - 6 = 90 - 6 = 84\n\\]\n\nSo the maximum number of edges is **84**.\n\nThis bound is achievable (e.g., by a maximal planar graph / triangulation on 30 vertices).",
+    "stance_label": null
+   },
+   {
+    "agent_id": "s6",
+    "slot": 6,
+    "persona": "deepseek",
+    "answer": "For a simple planar graph with \\( n \\ge 3 \\) vertices, the maximum number of edges is \\( 3n - 6 \\).\n\nWith \\( n = 30 \\):\n\n\\[\n3(30) - 6 = 90 - 6 = 84\n\\]\n\nSo the maximum number of edges is **84**.",
+    "stance_label": "So the maximum number of edges is 84."
+   },
+   {
+    "agent_id": "s7",
+    "slot": 7,
+    "persona": "grok",
+    "answer": "For a simple planar graph with \\( n \\ge 3 \\) vertices, the maximum number of edges is:\n\n\\[\n3n - 6\n\\]\n\nWith \\( n = 30 \\):\n\n\\[\n3(30) - 6 = 90 - 6 = 84\n\\]\n\nSo the maximum number of edges is **84**.\n\nThis bound is achieved by triangulated planar graphs (all faces triangular), assuming \\( n \\ge 3 \\).",
+    "stance_label": null
+   }
+  ],
+  "voting_ids": [
+   "s0",
+   "s1",
+   "s2",
+   "s3",
+   "s4",
+   "s5",
+   "s6",
+   "s7"
+  ]
+ }
+]

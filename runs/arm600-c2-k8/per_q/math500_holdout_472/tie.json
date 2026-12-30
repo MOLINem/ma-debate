@@ -1,0 +1,39 @@
+{
+ "qid": "math500:holdout:472",
+ "arm": "c2",
+ "k": 2,
+ "tie": true,
+ "tie_type": "T3",
+ "counts": [
+  {
+   "rep": "\\(137\\frac{1}{2}\\) 英里",
+   "n": 2,
+   "idxs": [
+    0,
+    1
+   ]
+  },
+  {
+   "rep": "\\(137\\frac{1}{2}\\)",
+   "n": 2,
+   "idxs": [
+    2,
+    3
+   ]
+  }
+ ],
+ "equiv_merges": [
+  [
+   "\\(137\\frac{1}{2}\\) 英里",
+   "\\(137\\frac{1}{2}\\) 英里"
+  ],
+  [
+   "\\(137\\frac{1}{2}\\)",
+   "\\(137\\frac{1}{2}\\)"
+  ]
+ ],
+ "chosen": "\\(137\\frac{1}{2}\\) 英里",
+ "earliest_idx": 0,
+ "gold": "137 \\frac{1}{2}",
+ "tie_contains_correct": false
+}

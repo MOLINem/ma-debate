@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:civil_servant:22",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "3，7，16，107，____",
+ "choices": [
+  "1704",
+  "1072",
+  "1707",
+  "1068"
+ ],
+ "gold": "C",
+ "surface_domain": "civil_servant",
+ "rendered_prompt": "3，7，16，107，____\n\n选项：\nA. 1704\nB. 1072\nC. 1707\nD. 1068\n\n只回答选项字母，不要输出选项内容。"
+}

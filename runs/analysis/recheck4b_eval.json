@@ -1,0 +1,33 @@
+{
+ "n_qids": 600,
+ "rows": 1800,
+ "dist_(rounds,correct,none)": {
+  "3,0,0": 282,
+  "3,0,1": 10,
+  "3,0,2": 12,
+  "3,0,3": 75,
+  "3,1,0": 5,
+  "3,1,2": 2,
+  "3,2,0": 3,
+  "3,2,1": 1,
+  "3,3,0": 210
+ },
+ "stable_right": 210,
+ "stable_wrong": 379,
+ "mixed": 11,
+ "baseline_agree_n": 600,
+ "baseline_right": 236,
+ "of_baseline_right_stable3": 210,
+ "difficulty_stable_base": {
+  "难": 139,
+  "异常": 15,
+  "简单": 195,
+  "中间": 251
+ },
+ "difficulty_old_base": {
+  "异常": 26,
+  "简单": 210,
+  "难": 128,
+  "中间": 236
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "qid": "mmlupro:control:1693",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "A corporation under the authority of a state statute sued to have condemned 1,000 acres of forested land owned by a timber company, which it planned to develop for use as a state recreational area. After a hearing, the state court ordered possession of the land surrendered to the corporation, upon deposit in court of a sum deemed adequate to cover damages that might be awarded. The timber company immediately commenced an action to enjoin the court-ordered sale of their property. Which of the following would be the best ground for upholding the state court's order?",
+ "choices": [
+  "The power of eminent domain may only be delegated to a public authority through a legislative determination.",
+  "The Fifth Amendment's power of eminent domain incorporated by the Fourteenth Amendment as applicable to the states does not require that payment be made prior to condemnation of the property.",
+  "The power of eminent domain may only be delegated to a private enterprise for a non-public related use or activity.",
+  "The corporation has not demonstrated that the recreational area is a necessity.",
+  "The power of eminent domain may only be delegated directly to a private enterprise for a public related use or activity.",
+  "The corporation has not provided adequate compensation for the land.",
+  "The power of eminent domain may only be used for non-commercial purposes.",
+  "The injured party has not proved such irreparable injury to use as amounts to a \"taking. \"",
+  "The corporation is not authorized to use the power of eminent domain under state statute.",
+  "The corporation has not followed due process in obtaining the land."
+ ],
+ "gold": "E",
+ "surface_domain": "law",
+ "rendered_prompt": "A corporation under the authority of a state statute sued to have condemned 1,000 acres of forested land owned by a timber company, which it planned to develop for use as a state recreational area. After a hearing, the state court ordered possession of the land surrendered to the corporation, upon deposit in court of a sum deemed adequate to cover damages that might be awarded. The timber company immediately commenced an action to enjoin the court-ordered sale of their property. Which of the following would be the best ground for upholding the state court's order?\n\n选项：\nA. The power of eminent domain may only be delegated to a public authority through a legislative determination.\nB. The Fifth Amendment's power of eminent domain incorporated by the Fourteenth Amendment as applicable to the states does not require that payment be made prior to condemnation of the property.\nC. The power of eminent domain may only be delegated to a private enterprise for a non-public related use or activity.\nD. The corporation has not demonstrated that the recreational area is a necessity.\nE. The power of eminent domain may only be delegated directly to a private enterprise for a public related use or activity.\nF. The corporation has not provided adequate compensation for the land.\nG. The power of eminent domain may only be used for non-commercial purposes.\nH. The injured party has not proved such irreparable injury to use as amounts to a \"taking. \"\nI. The corporation is not authorized to use the power of eminent domain under state statute.\nJ. The corporation has not followed due process in obtaining the land.\n\n只回答选项字母，不要输出选项内容。"
+}

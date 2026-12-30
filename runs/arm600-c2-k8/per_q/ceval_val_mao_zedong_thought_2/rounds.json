@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "ceval:val:mao_zedong_thought:2",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "D",
+    "stance_label": "D"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "D",
+    "stance_label": "D"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "D",
+    "stance_label": "D"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "D",
+    "stance_label": "D"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "ceval:val:mao_zedong_thought:2",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：D\n21世纪前10年，我国经济体制改革的核心任务是建立比较完善的社会主义市场经济体制，这是党的十五大、十六大明确提出的历史课题；A、B属发展战略与目标，C是国企改革的具体任务。",
+    "stance_label": "D"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：D\n\n21世纪前10年，我国经济体制改革的核心任务是建立比较完善的社会主义市场经济体制，这是党的十五大等文件明确提出的阶段性目标；其余选项或属战略举措，或属具体任务。",
+    "stance_label": "D"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：D\n21世纪前10年，我国经济体制改革的目标是建立比较完善的社会主义市场经济体制，这是党的十五大等文件明确提出的历史课题。",
+    "stance_label": "D"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：D\n本题问21世纪前10年我国经济体制必须解决好的历史课题，对应建立比较完善的社会主义市场经济体制，故选D。",
+    "stance_label": "D"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

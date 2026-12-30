@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:modern_chinese_history:7",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：D\n\n戊戌变法由康有为、梁启超等维新派推动，其阶级基础是新兴的民族资产阶级，反映其政治经济诉求；农民阶级、开明地主、爱国知识分子均非其阶级基础。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 207.0
+ },
+ {
+  "qid": "ceval:val:modern_chinese_history:7",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：D\n戊戌变法由康有为、梁启超等维新派推动，其社会基础主要是正在形成中的民族资产阶级及与之相联系的开明士绅、知识分子，故阶级基础选民族资产阶级。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 201.0
+ },
+ {
+  "qid": "ceval:val:modern_chinese_history:7",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：D\n戊戌变法由康有为、梁启超等维新派推动，反映民族资产阶级和开明士绅的利益诉求，但维新派自身力量薄弱，缺乏群众基础，最终失败。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 199.0
+ },
+ {
+  "qid": "ceval:val:modern_chinese_history:7",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：D\n戊戌变法由康有为、梁启超等维新派推动，反映民族资产阶级和开明地主中维新力量的政治诉求，其阶级基础通常表述为民族资产阶级。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 193.0
+ },
+ {
+  "qid": "ceval:val:modern_chinese_history:7",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:modern_chinese_history:7",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:modern_chinese_history:7",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:modern_chinese_history:7",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

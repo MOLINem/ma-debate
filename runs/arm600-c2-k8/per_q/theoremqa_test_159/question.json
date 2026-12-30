@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:159",
+ "source": "theoremqa",
+ "answer_type": "symbolic",
+ "question": "A Chord based distributed hash table (DHT) with 25 address space is used in a peer- to-peer file sharing network. There are currently 5 active peers in the network with node ID N3, N8, N15, N19 and N30. Show all the target key (in ascending order, ignore the node's identifier itself) for N3.",
+ "choices": null,
+ "gold": "[4, 5, 7, 11, 19]",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "A Chord based distributed hash table (DHT) with 25 address space is used in a peer- to-peer file sharing network. There are currently 5 active peers in the network with node ID N3, N8, N15, N19 and N30. Show all the target key (in ascending order, ignore the node's identifier itself) for N3."
+}

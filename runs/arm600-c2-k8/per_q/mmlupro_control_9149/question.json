@@ -1,0 +1,21 @@
+{
+ "qid": "mmlupro:control:9149",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "In Fig. 21-26, particle 1 of charge $-5.00 q$ and particle 2 of charge $+2.00 q$ are held at separation $L$ on an $x$ axis. If particle 3 of unknown charge $q_3$ is to be located such that the net electrostatic force on it from particles 1 and 2 is zero, what must be the $x$ coordinate of particle 3?",
+ "choices": [
+  "$4.23$ $L$",
+  "$0.87$ $L$",
+  "$2.00$ $L$",
+  "$1.35$ $L$",
+  "$3.67$ $L$",
+  "$1.00$ $L$",
+  "$5.00$ $L$",
+  "$4.50$ $L$",
+  "$2.72$ $L$",
+  "$6.15$ $L$"
+ ],
+ "gold": "I",
+ "surface_domain": "physics",
+ "rendered_prompt": "In Fig. 21-26, particle 1 of charge $-5.00 q$ and particle 2 of charge $+2.00 q$ are held at separation $L$ on an $x$ axis. If particle 3 of unknown charge $q_3$ is to be located such that the net electrostatic force on it from particles 1 and 2 is zero, what must be the $x$ coordinate of particle 3?\n\n选项：\nA. $4.23$ $L$\nB. $0.87$ $L$\nC. $2.00$ $L$\nD. $1.35$ $L$\nE. $3.67$ $L$\nF. $1.00$ $L$\nG. $5.00$ $L$\nH. $4.50$ $L$\nI. $2.72$ $L$\nJ. $6.15$ $L$\n\n只回答选项字母，不要输出选项内容。"
+}

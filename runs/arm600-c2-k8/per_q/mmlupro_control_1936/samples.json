@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:1936",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：I\n\n理由：拍卖“无保留价”时，拍卖人不得撤回已开拍的物品，须将拍品卖给最高出价人；女子以100美元应价后，男子拒绝成交并撤拍构成违约。",
+  "extracted": "I",
+  "extract": "answer_line",
+  "wtok": 636.0
+ },
+ {
+  "qid": "mmlupro:control:1936",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：I\n\n理由：无保留拍卖中，拍卖人一旦将物品交付拍卖，即不得撤回；最高应价者成立合同。男子宣布无保留却因出价低而撤走钢琴，构成违约，女子可胜诉。",
+  "extracted": "I",
+  "extract": "answer_line",
+  "wtok": 640.0
+ },
+ {
+  "qid": "mmlupro:control:1936",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：I\n\n理由：无保留拍卖中，拍卖人一旦将物品交付拍卖，即不得撤回，除非无人应价；女子已作出最高应价，拍卖人却因嫌价低而撤拍，构成违约，故女子胜诉。",
+  "extracted": "I",
+  "extract": "answer_line",
+  "wtok": 644.0
+ },
+ {
+  "qid": "mmlupro:control:1936",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：I\n\n理由：拍卖明示“无保留价”，依UCC规则，拍卖人不得在无保留价拍卖中撤回拍品；女士的最高应价即成立合同，故其可诉违约。",
+  "extracted": "I",
+  "extract": "answer_line",
+  "wtok": 628.0
+ },
+ {
+  "qid": "mmlupro:control:1936",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "I",
+  "extracted": "I",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:1936",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "I",
+  "extracted": "I",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:1936",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "I",
+  "extracted": "I",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:1936",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "I",
+  "extracted": "I",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

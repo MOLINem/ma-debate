@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "math500:holdout:301",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：5.4\n\n70年代邮票：巴西12枚×6¢、法国12枚×6¢、秘鲁6枚×4¢、西班牙13枚×5¢。总价 = 72+72+24+65 = 233¢，共 12+12+6+13 = 43 枚。平均 = 233/43 ≈ 5.4186，四舍五入为 5.4¢。",
+  "extracted": "5.4",
+  "extract": "answer_line",
+  "wtok": 1043.0
+ },
+ {
+  "qid": "math500:holdout:301",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：5.4\n\n理由：70年代邮票按国家数量为巴西12张、法国12张、秘鲁6张、西班牙13张。总价 \\(12\\times6+12\\times6+6\\times4+13\\times5=233\\) 美分，共 \\(12+12+6+13=43\\) 张，平均 \\(233/43\\approx5.42\\)，四舍五入为5.4。",
+  "extracted": "5.4",
+  "extract": "answer_line",
+  "wtok": 1041.0
+ },
+ {
+  "qid": "math500:holdout:301",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：5.4\n\n理由：70年代邮票按国家数量为巴西12、法国12、秘鲁6、西班牙13，共43枚。总价 \\(12\\times6+12\\times6+6\\times4+13\\times5=72+72+24+65=233\\) 分，平均 \\(233/43\\approx5.4186\\)，四舍五入为5.4美分。",
+  "extracted": "5.4",
+  "extract": "answer_line",
+  "wtok": 1031.0
+ },
+ {
+  "qid": "math500:holdout:301",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：5.4\n\n70年代邮票数量：巴西12枚、法国12枚、秘鲁6枚、西班牙13枚，共 \\(12+12+6+13=43\\) 枚。总价：\\(12\\times6+12\\times6+6\\times4+13\\times5=72+72+24+65=233\\) 分。平均价 \\(233\\div43\\approx5.419\\)，四舍五入到十分位为 \\(5.4\\) 分。",
+  "extracted": "5.4",
+  "extract": "answer_line",
+  "wtok": 1067.0
+ },
+ {
+  "qid": "math500:holdout:301",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "Let’s go step-by-step.\n\n---\n\nWe have a table of stamps by country and decade. The rows are:\n\n- Brazil\n- France\n- Peru\n- Spain\n\nThe columns are decades: 50s, 60s, 70s, 80s.\n\nWe only care about the **70s** column.\n\nFrom the diagram, the 70s column has:\n\n- Brazil: 12\n- France: 12\n- Peru: 6\n- Spain: 13\n\n---\n\n**Step 1: Prices per stamp**\n\n- Brazil: 6 cents each\n- France: 6 cents each\n- Peru: 4 cents each\n- Spain: 5 cents each\n\n---\n\n**Step 2: Total number of 70s stamps**\n\n\\[\n12 + 12 + 6 + 13 = 43\n\\]\n\n---\n\n**Step 3: Total cost of 70s stamps**\n\nBrazil: \\(12 \\times 6 = 72\\) cents  \nFrance: \\(12 \\times 6 = 72\\) cents  \nPeru: \\(6 \\times 4 = 24\\) cents  \nSpain: \\(13 \\times 5 = 65\\) cents  \n\nSum:\n\n\\[\n72 + 72 + 24 + 65 = 233 \\ \\text{cents}\n\\]\n\n---\n\n**Step 4: Average price**\n\n\\[\n\\frac{233}{43} \\approx 5.4186\n\\]\n\nRounded to nearest tenth:\n\n\\[\n5.4\n\\]\n\n---\n\n\\[\n\\boxed{5.4}\n\\]",
+  "extracted": "5.4",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:holdout:301",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "Let's go step-by-step.\n\n---\n\nWe have a table by **country** and **decade**.\n\nFrom the table:\n\n**Rows (countries):**\n- Brazil\n- France\n- Peru\n- Spain\n\n**Columns (decades):**\n- 50s\n- 60s\n- 70s\n- 80s\n\nThe numbers in the table are **counts of stamps** for each country and decade.\n\nLooking at the 70s column:\n\n- Brazil: \\(12\\) stamps\n- France: \\(12\\) stamps\n- Peru: \\(6\\) stamps\n- Spain: \\(13\\) stamps\n\n---\n\n### Step 1: Prices per stamp by country\nFrom the problem:\n\n- Brazil: \\(6\\) cents each\n- France: \\(6\\) cents each\n- Peru: \\(4\\) cents each\n- Spain: \\(5\\) cents each\n\n---\n\n### Step 2: Find total stamps in 70s\n\\[\n12 + 12 + 6 + 13 = 43 \\text{ stamps}\n\\]\n\n---\n\n### Step 3: Total cost of 70s stamps\n- Brazil: \\(12 \\times 6 = 72\\) cents\n- France: \\(12 \\times 6 = 72\\) cents\n- Peru: \\(6 \\times 4 = 24\\) cents\n- Spain: \\(13 \\times 5 = 65\\) cents\n\nSum:\n\\[\n72 + 72 + 24 + 65 = 233 \\text{ cents}\n\\]\n\n---\n\n### Step 4: Average price per stamp\n\\[\n\\frac{233}{43} \\approx 5.4186 \\text{ cents}\n\\]\n\nRounded to nearest tenth:  \n\\[\n5.4\n\\]\n\n---\n\n\\[\n\\boxed{5.4}\n\\]",
+  "extracted": "5.4",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:holdout:301",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "Let's go step-by-step.\n\n---\n\nWe have Juan’s stamps organized by country (Brazil, France, Peru, Spain) and by decade (50s, 60s, 70s, 80s).\n\nWe are told the prices:\n\n- Brazil and France: 6 cents each\n- Peru: 4 cents each\n- Spain: 5 cents each\n\n---\n\nFirst, let's focus **only on the 70's stamps**.\n\nFrom the table, the 70’s column is:\n\nRow order (top to bottom in the table):\n\n- Brazil: 12 stamps  \n- France: 12 stamps  \n- Peru: 6 stamps  \n- Spain: 13 stamps\n\n---\n\n**Step 1: Calculate total number of 70’s stamps.**\n\n\\[\n12 + 12 + 6 + 13 = 43\n\\]\n\n---\n\n**Step 2: Calculate total price of those 70’s stamps.**\n\n- Brazil: \\( 12 \\times 6 = 72\\) cents\n- France: \\(12 \\times 6 = 72\\) cents\n- Peru: \\(6 \\times 4 = 24\\) cents\n- Spain: \\(13 \\times 5 = 65\\) cents\n\nSum:\n\n\\[\n72 + 72 = 144\n\\]\n\\[\n144 + 24 = 168\n\\]\n\\[\n168 + 65 = 233 \\text{ cents total}\n\\]\n\n---\n\n**Step 3: Average price (in cents) for 70’s stamps.**\n\n\\[\n\\text{Average} = \\frac{233}{43} \\approx 5.4186...\n\\]\n\n---\n\n**Step 4: Round to nearest tenth of a cent.**\n\n\\[\n5.4186... \\to 5.4\n\\]\n\n---\n\n\\[\n\\boxed{5.4}\n\\]",
+  "extracted": "5.4",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:holdout:301",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "Let's go step-by-step.\n\n---\n\nWe’re asked for the **average price** of Juan’s **70's stamps**.\n\nFrom the chart, the 70's column is:\n\n- Brazil: 12 stamps\n- France: 12 stamps\n- Peru: 6 stamps\n- Spain: 13 stamps\n\n---\n\n**Step 1 – Prices per country (from the problem):**\n\n- Brazil = 6 cents each  \n- France = 6 cents each  \n- Peru = 4 cents each  \n- Spain = 5 cents each  \n\n---\n\n**Step 2 – Total cost of 70's stamps:**\n\nBrazil: \\(12 \\times 6 = 72\\) cents  \nFrance: \\(12 \\times 6 = 72\\) cents  \nPeru: \\(6 \\times 4 = 24\\) cents  \nSpain: \\(13 \\times 5 = 65\\) cents  \n\nTotal cost = \\(72 + 72 + 24 + 65 = 233\\) cents  \n\n---\n\n**Step 3 – Total number of 70's stamps:**\n\n\\(12 + 12 + 6 + 13 = 43\\) stamps  \n\n---\n\n**Step 4 – Average price:**\n\n\\[\n\\frac{233}{43} \\approx 5.4186\n\\]\n\n---\n\n**Step 5 – Round to nearest tenth:**\n\n\\(5.4186\\) rounds to \\(5.4\\).\n\n---\n\n\\[\n\\boxed{5.4}\n\\]",
+  "extracted": "5.4",
+  "extract": "boxed",
+  "wtok": 0.0
+ }
+]

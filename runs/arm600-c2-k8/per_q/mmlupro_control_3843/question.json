@@ -1,0 +1,21 @@
+{
+ "qid": "mmlupro:control:3843",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "A wine has an acetic acid (CH_3 COOH, 60 g/formula weight) content of 0.66% by weight. If the density of the wine is 1.11 g/ml, what is the formality of the acid?",
+ "choices": [
+  "1.6 × 10^-3 F",
+  "1.5 × 10^-3 F",
+  "1.4 × 10^-3 F",
+  "0.8 × 10^-3 F",
+  "0.9 × 10^-3 F",
+  "1.3 × 10^-3 F",
+  "1.2 × 10^-3 F",
+  "1.1 × 10^-3 F",
+  "1.0 × 10^-3 F",
+  "2.0 × 10^-3 F"
+ ],
+ "gold": "G",
+ "surface_domain": "chemistry",
+ "rendered_prompt": "A wine has an acetic acid (CH_3 COOH, 60 g/formula weight) content of 0.66% by weight. If the density of the wine is 1.11 g/ml, what is the formality of the acid?\n\n选项：\nA. 1.6 × 10^-3 F\nB. 1.5 × 10^-3 F\nC. 1.4 × 10^-3 F\nD. 0.8 × 10^-3 F\nE. 0.9 × 10^-3 F\nF. 1.3 × 10^-3 F\nG. 1.2 × 10^-3 F\nH. 1.1 × 10^-3 F\nI. 1.0 × 10^-3 F\nJ. 2.0 × 10^-3 F\n\n只回答选项字母，不要输出选项内容。"
+}

@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "mmlupro:control:1450",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "E",
+    "stance_label": "E"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "E",
+    "stance_label": "E"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "E",
+    "stance_label": "E"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "E",
+    "stance_label": "E"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "mmlupro:control:1450",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：E\n\n理由：停电属突发故障，顾客滞留五小时系过失未尽合理保障义务所致，可主张过失侵权；无故意伤害、拘禁或合同违约等情形。",
+    "stance_label": "E"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：E\n\n理由：停电属突发故障，顾客被困五小时系过失所致；滑雪场对缆车乘客负有合理注意义务，未能及时救援造成其受困，构成过失侵权。其余选项缺乏故意、拘禁或合同违约等要件。",
+    "stance_label": "E"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：E\n\n理由：电力故障致顾客被困五小时，属于度假村未能合理维护或应对的风险，构成过失侵权（negligence）；无故意、非法拘禁或合同违约等要件。",
+    "stance_label": "E"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：E\n理由：滑雪场对缆车乘客负有合理注意义务，停电致其滞留五小时并受惊，属过失侵权，可主张negligence；无故意、非法拘禁或合同违约等要件。",
+    "stance_label": "E"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

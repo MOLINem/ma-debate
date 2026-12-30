@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "theoremqa:test:292",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：0.40 rad/s\n\n理由：门绕铰链转动惯量 \\(I_d=\\frac13 ML^2=\\frac13\\times15\\times1^2=5\\,\\mathrm{kg\\,m^2}\\)。子弹击中门中心，力臂 \\(r=0.5\\,\\mathrm m\\)，角动量 \\(L=mvr=0.01\\times400\\times0.5=2\\,\\mathrm{kg\\,m^2/s}\\)。嵌入后总惯量 \\(I=5+m r^2\\approx5.0025\\)，故 \\(\\omega=L/I\\approx0.40\\,\\mathrm{rad/s}\\)。",
+  "extracted": "0.40 rad/s",
+  "extract": "answer_line",
+  "wtok": 441.0
+ },
+ {
+  "qid": "theoremqa:test:292",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：0.40 rad/s\n\n理由：子弹击中门中心，距转轴 \\(r=0.5\\ \\text{m}\\)，角动量 \\(L=mvr=0.01\\times400\\times0.5=2\\ \\text{kg·m}^2/\\text{s}\\)。门转动惯量 \\(I=\\frac13 ML^2=\\frac13\\times15\\times1^2=5\\ \\text{kg·m}^2\\)，子弹嵌入后 \\(I'=5+0.01\\times0.5^2\\approx5\\)。故 \\(\\omega=L/I'\\approx0.40\\ \\text{rad/s}\\)。",
+  "extracted": "0.40 rad/s",
+  "extract": "answer_line",
+  "wtok": 447.0
+ },
+ {
+  "qid": "theoremqa:test:292",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：0.40 rad/s\n\n理由：角动量守恒：\\(m v (L/2)=I\\omega\\)。门绕铰链转动惯量 \\(I=\\frac13 M L^2=\\frac13(15)(1)^2=5\\ \\text{kg·m}^2\\)；子弹嵌入后 \\(I'\\approx I\\)。故 \\(\\omega=\\frac{0.010\\times400\\times0.5}{5}=0.40\\ \\text{rad/s}\\)。",
+  "extracted": "0.40 rad/s",
+  "extract": "answer_line",
+  "wtok": 383.0
+ },
+ {
+  "qid": "theoremqa:test:292",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：0.40 rad/s\n\n理由：门绕铰链轴转动惯量 \\(I=\\frac13 ML^2=\\frac13\\times15\\times1^2=5\\ \\text{kg·m}^2\\)。子弹击中门中心，角动量 \\(L=mv\\frac{L}{2}=0.01\\times400\\times0.5=2\\ \\text{kg·m}^2/\\text{s}\\)。嵌入后总惯量 \\(I'=5+0.01\\times0.5^2\\approx5.0025\\)。由角动量守恒 \\(\\omega=L/I'\\approx2/5.0025\\approx0.40\\ \\text{rad/s}\\)。",
+  "extracted": "0.40 rad/s",
+  "extract": "answer_line",
+  "wtok": 469.0
+ },
+ {
+  "qid": "theoremqa:test:292",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "Let's go step-by-step.\n\n---\n\n**Step 1: Identify the system and use conservation of angular momentum**\n\nThe bullet embeds in the door, so it’s an inelastic collision, but angular momentum about the hinge axis is conserved because there are no external torques about that axis (ignoring friction).\n\nInitial angular momentum = Final angular momentum.\n\n---\n\n**Step 2: Initial angular momentum**\n\nBefore collision:\n\n- Bullet mass \\( m_b = 0.010\\ \\text{kg} \\)\n- Bullet speed \\( v = 400\\ \\text{m/s} \\)\n- The bullet strikes the **center of the door**, which is \\(0.50\\ \\text{m}\\) from the hinge (door width = 1.00 m).\n\nThe bullet's angular momentum about the hinge:\n\n\\[\nL_i = m_b v r = (0.010)(400)(0.50)\n\\]\n\\[\nL_i = 2.0\\ \\text{kg·m}^2/\\text{s}\n\\]\n\nThe door is initially at rest, so its angular momentum is zero.\n\n---\n\n**Step 3: Final angular momentum**\n\nAfter embedding, the bullet is at \\( r = 0.50\\ \\text{m} \\) from the hinge, moving with the door.\n\nMoment of inertia of the door about hinge:\n\nFor a door of mass \\(M = 15\\ \\text{kg}\\), width \\(d = 1.00\\ \\text{m}\\), rotating about its edge:\n\n\\[\nI_{\\text{door}} = \\frac{1}{3} M d^2 = \\frac{1}{3}(15)(1.00^2) = 5.0\\ \\text{kg·m}^2\n\\]\n\nMoment of inertia of bullet after embedding (treat as point mass at \\(r = 0.50\\ \\text{m}\\)):\n\n\\[\nI_{\\text{bullet}} = m_b r^2 = (0.010)(0.50^2) = 0.0025\\ \\text{kg·m}^2\n\\]\n\nTotal moment of inertia:\n\n\\[\nI_{\\text{total}} = 5.0 + 0.0025 = 5.0025\\ \\text{kg·m}^2\n\\]\n\n---\n\n**Step 4: Solve for angular speed \\(\\omega\\)**\n\nConservation of angular momentum:\n\n\\[\nL_i = I_{\\text{total}} \\omega\n\\]\n\\[\n2.0 = 5.0025\\, \\omega\n\\]\n\\[\n\\omega \\approx \\frac{2.0}{5.0025} \\approx 0.3998\\ \\text{rad/s}\n\\]\n\n---\n\n**Step 5: Final answer**\n\n\\[\n\\boxed{0.40\\ \\text{rad/s}}\n\\]",
+  "extracted": "0.40\\ \\text{rad/s}",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:292",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "I need to work through this rotational collision problem step by step.\n\n**Given:**\n- Door width: w = 1.00 m\n- Door mass: M = 15 kg\n- Bullet mass: m = 10 g = 0.010 kg\n- Bullet speed: v = 400 m/s\n- Bullet strikes at the center of the door (distance from hinge = w/2 = 0.50 m)\n- Bullet embeds in the door (perfectly inelastic collision)\n\n**Approach:** Use conservation of angular momentum about the hinge axis.\n\n**Initial angular momentum (about hinge):**\nThe bullet travels perpendicular to the door and strikes at distance r = 0.50 m from the hinge.\n\n$$L_i = m v r = (0.010)(400)(0.50) = 2.0 \\text{ kg·m²/s}$$\n\n**Moment of inertia of the door about hinge:**\nFor a uniform door rotating about its edge:\n$$I_{door} = \\frac{1}{3} M w^2 = \\frac{1}{3}(15)(1.00)^2 = 5.0 \\text{ kg·m²}$$\n\n**Moment of inertia of embedded bullet:**\n$$I_{bullet} = m r^2 = (0.010)(0.50)^2 = 0.0025 \\text{ kg·m²}$$\n\n**Total final moment of inertia:**\n$$I_f = 5.0 + 0.0025 = 5.0025 \\text{ kg·m²}$$\n\n**Conservation of angular momentum:**\n$$L_i = I_f \\omega$$\n$$\\omega = \\frac{2.0}{5.0025} = 0.3998 \\text{ rad/s}$$\n\n$$\\boxed{\\omega \\approx 0.40 \\text{ rad/s}}$$",
+  "extracted": "\\omega \\approx 0.40 \\text{ rad/s}",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:292",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "Alright, let's go through this step-by-step.\n\n---\n\n## **Step 1 – Identify the problem type**\nThis is a **conservation of angular momentum** problem.  \nThe bullet embeds into the door, so it's a perfectly inelastic collision in terms of rotation.\n\nWe take the system = door + bullet.  \nThere is no external torque about the hinge axis during the collision, so **angular momentum about the hinge is conserved**.\n\n---\n\n## **Step 2 – Known values**\n- Door width \\( w = 1.00\\ \\text{m} \\)  \n- Door mass \\( M = 15\\ \\text{kg} \\)  \n- Bullet mass \\( m = 10\\ \\text{g} = 0.010\\ \\text{kg} \\)  \n- Bullet speed \\( v = 400\\ \\text{m/s} \\)  \n- The bullet strikes the **center** of the door: distance from hinge = \\( r = 0.50\\ \\text{m} \\)\n\nDoor's moment of inertia about hinge (rod about end):  \nFor a uniform thin rectangular door rotating about vertical hinge at one edge:  \n\\[\nI_\\text{door} = \\frac{1}{3} M w^2\n\\]\nThis assumes the door's mass is uniformly distributed along its width. Height doesn’t matter for rotation about the vertical axis.\n\n---\n\n## **Step 3 – Initial angular momentum**\nBefore collision, only the bullet has angular momentum about the hinge.\n\nThe bullet’s angular momentum:  \n\\[\nL_i = m v r\n\\]\nHere \\( r = 0.50\\ \\text{m} \\) (distance perpendicular from hinge axis to the bullet’s line of motion).\n\n\\[\nL_i = (0.010)(400)(0.50) = 2.0\\ \\text{kg·m²/s}\n\\]\n\n---\n\n## **Step 4 – Final moment of inertia**\nAfter embedding, the bullet is at \\( r = 0.50\\ \\text{m} \\) from the hinge, so its contribution to moment of inertia:\n\n\\[\nI_\\text{bullet} = m r^2 = (0.010)(0.50)^2 = 0.010 \\times 0.25 = 0.0025\\ \\text{kg·m²}\n\\]\n\nDoor’s moment of inertia:  \n\\[\nI_\\text{door} = \\frac{1}{3} (15)(1.00)^2 = 5.0\\ \\text{kg·m²}\n\\]\n\nTotal final moment of inertia:\n\\[\nI_f = 5.0 + 0.0025 = 5.0025\\ \\text{kg·m²}\n\\]\n\n---\n\n## **Step 5 – Conservation of angular momentum**\n\\[\nL_i = I_f \\omega_f\n\\]\n\\[\n2.0 = 5.0025 \\, \\omega_f\n\\]\n\\[\n\\omega_f = \\frac{2.0}{5.0025} \\approx 0.3998\\ \\text{rad/s}\n\\]\n\n---\n\n## **Step 6 – Final answer**\n\\[\n\\boxed{0.40\\ \\text{rad/s}}\n\\]",
+  "extracted": "0.40\\ \\text{rad/s}",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:292",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "We can solve this using **conservation of angular momentum** about the hinge.\n\n---\n\n**Step 1 – Understand the system**\n\n- Door width: \\( w = 1.00 \\, \\text{m} \\)\n- Door mass: \\( M = 15 \\, \\text{kg} \\)\n- Bullet mass: \\( m = 0.010 \\, \\text{kg} \\)\n- Bullet speed: \\( v = 400 \\, \\text{m/s} \\)\n- The bullet strikes the **center** of the door (0.50 m from hinge) and embeds.\n\n---\n\n**Step 2 – Moment of inertia of the door**\n\nFor a door rotating about its hinge (one edge), the moment of inertia is:\n\n\\[\nI_{\\text{door}} = \\frac{1}{3} M w^2\n\\]\n\\[\nI_{\\text{door}} = \\frac{1}{3} (15)(1.00)^2 = 5.0 \\, \\text{kg·m}^2\n\\]\n\n---\n\n**Step 3 – Angular momentum of the bullet before collision**\n\nRelative to the hinge, the bullet’s angular momentum is:\n\n\\[\nL_i = m v r\n\\]\nwhere \\( r = 0.50 \\, \\text{m} \\) (distance from hinge to center of door).\n\n\\[\nL_i = (0.010)(400)(0.50) = 2.0 \\, \\text{kg·m}^2/\\text{s}\n\\]\n\n---\n\n**Step 4 – After collision**\n\nThe bullet is embedded at \\( r = 0.50 \\, \\text{m} \\), so its contribution to moment of inertia is:\n\n\\[\nI_{\\text{bullet}} = m r^2 = (0.010)(0.50)^2 = 0.0025 \\, \\text{kg·m}^2\n\\]\n\nTotal moment of inertia after collision:\n\n\\[\nI_{\\text{total}} = I_{\\text{door}} + I_{\\text{bullet}} = 5.0 + 0.0025 = 5.0025 \\, \\text{kg·m}^2\n\\]\n\n---\n\n**Step 5 – Conservation of angular momentum**\n\n\\[\nL_i = I_{\\text{total}} \\, \\omega\n\\]\n\\[\n\\omega = \\frac{2.0}{5.0025} \\approx 0.3998 \\, \\text{rad/s}\n\\]\n\n---\n\n**Final Answer:**\n\n\\[\n\\boxed{0.40 \\, \\text{rad/s}}\n\\]",
+  "extracted": "0.40 \\, \\text{rad/s}",
+  "extract": "boxed",
+  "wtok": 0.0
+ }
+]

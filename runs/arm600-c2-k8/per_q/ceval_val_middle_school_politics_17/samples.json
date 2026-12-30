@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:middle_school_politics:17",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：A\n\n理由：我国谋求自身发展、提高国际竞争力，关键是把提升发展质量放在首位，推动经济由高速增长转向高质量发展。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 204.0
+ },
+ {
+  "qid": "ceval:val:middle_school_politics:17",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：A\n\n理由：我国积极谋求自身发展、提高国际竞争力，核心是推动高质量发展，把提升发展质量放在首位，而非单纯追求规模或某一产业、国防实力。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 220.0
+ },
+ {
+  "qid": "ceval:val:middle_school_politics:17",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：A\n\n理由：我国谋求自身发展、提高国际竞争力，应把提升发展质量放在首位，推动经济由高速增长转向高质量发展，这是适应全球竞争新形势的必然要求。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 224.0
+ },
+ {
+  "qid": "ceval:val:middle_school_politics:17",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：A\n\n理由：我国积极谋求自身发展，要把提升发展质量放在首位，推动经济由高速增长转向高质量发展，提高国际竞争力。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 204.0
+ },
+ {
+  "qid": "ceval:val:middle_school_politics:17",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:middle_school_politics:17",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:middle_school_politics:17",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:middle_school_politics:17",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

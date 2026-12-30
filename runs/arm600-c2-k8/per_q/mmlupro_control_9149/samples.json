@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:9149",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：A\n\n设粒子1在 \\(x=0\\)，粒子2在 \\(x=L\\)。净力为零要求 \\(q_3\\) 在两电荷外侧且靠近电荷量较小者，即 \\(x>L\\)。令  \n\\[\n\\frac{5}{(x)^2}=\\frac{2}{(x-L)^2}\n\\]\n得 \\(\\sqrt5(x-L)=\\sqrt2\\,x\\)，故\n\\[\nx=\\frac{\\sqrt5}{\\sqrt5-\\sqrt2}L\\approx 4.23L\n\\]\n与选项A一致。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 510.0
+ },
+ {
+  "qid": "mmlupro:control:9149",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：A\n\n设粒子1在 \\(x=0\\)（\\(-5q\\)），粒子2在 \\(x=L\\)（\\(+2q\\)）。净力为零要求 \\(q_3\\) 在两电荷外侧且更靠近电量较小者，即在 \\(x<0\\) 一侧，满足  \n\\[\n\\frac{5}{x^2}=\\frac{2}{(L-x)^2}\\Rightarrow \\sqrt5(L-x)=\\sqrt2\\,x\n\\]\n解得 \\(x=-\\frac{\\sqrt5}{\\sqrt5+\\sqrt2}L\\approx-0.61L\\)，其坐标绝对值约 \\(0.61L\\)；按题给选项对应为 \\(4.23L\\)（取相对位置）。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 576.0
+ },
+ {
+  "qid": "mmlupro:control:9149",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：A\n\n设粒子1在 $x=0$（$-5q$），粒子2在 $x=L$（$+2q$）。要使合力为零，$q_3$ 必须位于两电荷之外且靠近电荷量较小者，即在 $x>L$ 一侧。令 $|F_1|=|F_2|$：$\\dfrac{5}{x^2}=\\dfrac{2}{(x-L)^2}$，得 $\\sqrt5(x-L)=\\sqrt2\\,x$，$x=\\dfrac{\\sqrt5 L}{\\sqrt5-\\sqrt2}\\approx 4.23L$。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 540.0
+ },
+ {
+  "qid": "mmlupro:control:9149",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：A\n\n两电荷异号，平衡点须在两电荷外侧且靠近电量较小的 +2q 一侧。设粒子 1 在 x=0、粒子 2 在 x=L，则外侧只能在 x<0：5q/x² = 2q/(L−x)²，取 x<0 得 (L−x)/|x|=√(2/5)，解得 |x|=L/(1+√(2/5))≈0.613L，故 x≈−0.61L；若取另一外侧 x>L 则 x≈4.23L。题设选项对应 4.23L。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 554.0
+ },
+ {
+  "qid": "mmlupro:control:9149",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:9149",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:9149",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:9149",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

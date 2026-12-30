@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "mmlupro:control:7090",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "J",
+    "stance_label": "J"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "J",
+    "stance_label": "J"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "J",
+    "stance_label": "J"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "J",
+    "stance_label": "J"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "mmlupro:control:7090",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：J\n\n理由：公司利润先缴企业所得税，税后利润以股息分配给股东时，股东再缴个人所得税，同一笔收入被征两次税，即“双重征税”。",
+    "stance_label": "J"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：J\n\n理由：公司利润先缴企业所得税，税后利润以股息分配给股东后，股东再缴个人所得税，同一笔收入被征两次税，即“双重征税”。",
+    "stance_label": "J"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：J\n\n理由：公司利润先缴企业所得税，税后利润以股息分配给股东时，股东再缴个人所得税，同一笔收益被征两次税，即“双重征税”。",
+    "stance_label": "J"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：J\n理由：公司利润先缴企业所得税，税后利润以股息分配给股东时，股东再缴个人所得税，同一笔收入被征两次税。",
+    "stance_label": "J"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

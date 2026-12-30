@@ -1,0 +1,21 @@
+{
+ "qid": "mmlupro:control:5424",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "According to Alfred Weber's least-cost theory, which one of the following costs of production is the most important factor in locating an industry?",
+ "choices": [
+  "Rent",
+  "Market demand",
+  "Labor",
+  "Transport",
+  "Raw materials",
+  "Energy",
+  "Climate",
+  "Government regulations",
+  "Taxes",
+  "Agglomeration costs"
+ ],
+ "gold": "D",
+ "surface_domain": "other",
+ "rendered_prompt": "According to Alfred Weber's least-cost theory, which one of the following costs of production is the most important factor in locating an industry?\n\n选项：\nA. Rent\nB. Market demand\nC. Labor\nD. Transport\nE. Raw materials\nF. Energy\nG. Climate\nH. Government regulations\nI. Taxes\nJ. Agglomeration costs\n\n只回答选项字母，不要输出选项内容。"
+}

@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:6202",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：F, G, I, J\n\n理由：WHO 推荐锌补充用于腹泻儿童、重度营养不良儿童、锌缺乏高流行区人群，以及孕妇和哺乳期妇女；不推荐普遍用于健康成人、老年人或高收入低流行区儿童。",
+  "extracted": "F",
+  "extract": "generic",
+  "wtok": 330.0
+ },
+ {
+  "qid": "mmlupro:control:6202",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：F, G, I, J\n\n理由：WHO推荐锌补充用于腹泻儿童、严重营养不良儿童、锌缺乏高发地区儿童及孕妇哺乳期妇女，以及锌缺乏高发地区人群；不推荐普遍补充给高体力活动男性、50岁以上女性或高收入低发育迟缓地区儿童。",
+  "extracted": "F",
+  "extract": "generic",
+  "wtok": 348.0
+ },
+ {
+  "qid": "mmlupro:control:6202",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：F, I\n\n理由：WHO明确推荐锌补充用于腹泻儿童和严重营养不良儿童，以及孕妇和哺乳期妇女；其余选项缺乏WHO普遍推荐的依据。",
+  "extracted": "F",
+  "extract": "generic",
+  "wtok": 288.0
+ },
+ {
+  "qid": "mmlupro:control:6202",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：F, I\n\n理由：WHO 明确推荐锌补充用于腹泻儿童和严重营养不良儿童，以及孕妇和哺乳期妇女；其他选项并非 WHO 普遍推荐的对象。",
+  "extracted": "F",
+  "extract": "generic",
+  "wtok": 292.0
+ },
+ {
+  "qid": "mmlupro:control:6202",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "F, I",
+  "extracted": null,
+  "extract": "no_answer_line",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:6202",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "F, G, I, J",
+  "extracted": null,
+  "extract": "no_answer_line",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:6202",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "F, G, I, J",
+  "extracted": null,
+  "extract": "no_answer_line",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:6202",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "F, G, I, J",
+  "extracted": null,
+  "extract": "no_answer_line",
+  "wtok": 0.0
+ }
+]

@@ -1,0 +1,70 @@
+{
+ "qid": "theoremqa:test:475",
+ "arm": "c1",
+ "k": 8,
+ "tie": true,
+ "tie_type": "T2",
+ "counts": [
+  {
+   "rep": "RTO ≈ 114.28 ms",
+   "n": 1,
+   "idxs": [
+    0
+   ]
+  },
+  {
+   "rep": "RTO ≈ 114.28 ms** (approximately 114 ms)",
+   "n": 1,
+   "idxs": [
+    1
+   ]
+  },
+  {
+   "rep": "RTO = RTTs + 4 * RTT",
+   "n": 1,
+   "idxs": [
+    2
+   ]
+  },
+  {
+   "rep": "= 8.67276 +",
+   "n": 1,
+   "idxs": [
+    3
+   ]
+  },
+  {
+   "rep": "114.28 \\text{ ms}",
+   "n": 1,
+   "idxs": [
+    4
+   ]
+  },
+  {
+   "rep": null,
+   "n": 1,
+   "idxs": [
+    5
+   ]
+  },
+  {
+   "rep": null,
+   "n": 1,
+   "idxs": [
+    6
+   ]
+  },
+  {
+   "rep": null,
+   "n": 1,
+   "idxs": [
+    7
+   ]
+  }
+ ],
+ "equiv_merges": [],
+ "chosen": "RTO ≈ 114.28 ms",
+ "earliest_idx": 0,
+ "gold": "114.28",
+ "tie_contains_correct": true
+}

@@ -1,0 +1,23 @@
+{
+ "qid": "math500:calib:30",
+ "arm": "c2",
+ "answer_type": "symbolic",
+ "final_answer": "\\(52_8\\)",
+ "correct": true,
+ "reason": "symbolic|normalized_equal",
+ "tie": false,
+ "tie_type": null,
+ "calls_n": 8,
+ "wtok": 2791.0,
+ "budget_k": 8,
+ "B": 3520.0,
+ "rel_gap": 0.20710227272727272,
+ "equal_cost_quality": "reference",
+ "first_round_agreement": false,
+ "rounds_n": 2,
+ "over_budget": false,
+ "ref_wtok": 3520.0,
+ "n_samples": 8,
+ "cost_usd_total": 0.00039074000000000004,
+ "ts": "2026-12-28T13:15:35Z"
+}

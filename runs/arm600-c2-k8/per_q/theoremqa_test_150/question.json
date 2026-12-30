@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:150",
+ "source": "theoremqa",
+ "answer_type": "numeric",
+ "question": "The bandwidth of an analog signal is 4kHz. An A/D converter is used to convert the signal from analog to digital. What is the minimum sampling rate for eliminating the aliasing problem? (in kHz)",
+ "choices": null,
+ "gold": "8",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "The bandwidth of an analog signal is 4kHz. An A/D converter is used to convert the signal from analog to digital. What is the minimum sampling rate for eliminating the aliasing problem? (in kHz)"
+}

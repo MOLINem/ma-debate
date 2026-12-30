@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:527",
+ "source": "theoremqa",
+ "answer_type": "choice",
+ "question": "Is cos(\\pi/8) equal to (\\sqrt{2+\\sqrt{2}})/2?",
+ "choices": null,
+ "gold": "True",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "Is cos(\\pi/8) equal to (\\sqrt{2+\\sqrt{2}})/2?"
+}

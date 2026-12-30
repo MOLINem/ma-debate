@@ -1,0 +1,70 @@
+{
+ "qid": "theoremqa:test:230",
+ "arm": "c1",
+ "k": 8,
+ "tie": true,
+ "tie_type": "T2",
+ "counts": [
+  {
+   "rep": "\\text{tr}(\\text{Cov}) = \\frac{83}{12} \\approx 6.917",
+   "n": 1,
+   "idxs": [
+    0
+   ]
+  },
+  {
+   "rep": null,
+   "n": 1,
+   "idxs": [
+    1
+   ]
+  },
+  {
+   "rep": null,
+   "n": 1,
+   "idxs": [
+    2
+   ]
+  },
+  {
+   "rep": null,
+   "n": 1,
+   "idxs": [
+    3
+   ]
+  },
+  {
+   "rep": null,
+   "n": 1,
+   "idxs": [
+    4
+   ]
+  },
+  {
+   "rep": "6.9167",
+   "n": 1,
+   "idxs": [
+    5
+   ]
+  },
+  {
+   "rep": null,
+   "n": 1,
+   "idxs": [
+    6
+   ]
+  },
+  {
+   "rep": null,
+   "n": 1,
+   "idxs": [
+    7
+   ]
+  }
+ ],
+ "equiv_merges": [],
+ "chosen": "\\text{tr}(\\text{Cov}) = \\frac{83}{12} \\approx 6.917",
+ "earliest_idx": 0,
+ "gold": "-0.166",
+ "tie_contains_correct": false
+}

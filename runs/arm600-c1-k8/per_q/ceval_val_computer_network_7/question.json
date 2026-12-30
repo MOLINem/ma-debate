@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:computer_network:7",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "TCP“三次握手”过程中，第二次“握手”时，发送的报文段中____标志位被置为1。",
+ "choices": [
+  "SYN",
+  "ACK",
+  "ACK和RST",
+  "SYN和ACK"
+ ],
+ "gold": "D",
+ "surface_domain": "computer_network",
+ "rendered_prompt": "TCP“三次握手”过程中，第二次“握手”时，发送的报文段中____标志位被置为1。\n\n选项：\nA. SYN\nB. ACK\nC. ACK和RST\nD. SYN和ACK\n\n只回答选项字母，不要输出选项内容。"
+}

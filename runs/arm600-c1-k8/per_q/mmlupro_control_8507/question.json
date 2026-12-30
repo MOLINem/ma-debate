@@ -1,0 +1,21 @@
+{
+ "qid": "mmlupro:control:8507",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "Approximate the area under the curve y=2^{x} between x=-1 and x=3 using the Trapezoidal rule with n=4 subintervals.",
+ "choices": [
+  "14.0",
+  "8.5",
+  "11.25",
+  "9.75",
+  "15.25",
+  "10.5",
+  "10.0",
+  "12.0",
+  "13.5",
+  "9.0"
+ ],
+ "gold": "C",
+ "surface_domain": "math",
+ "rendered_prompt": "Approximate the area under the curve y=2^{x} between x=-1 and x=3 using the Trapezoidal rule with n=4 subintervals.\n\n选项：\nA. 14.0\nB. 8.5\nC. 11.25\nD. 9.75\nE. 15.25\nF. 10.5\nG. 10.0\nH. 12.0\nI. 13.5\nJ. 9.0\n\n只回答选项字母，不要输出选项内容。"
+}

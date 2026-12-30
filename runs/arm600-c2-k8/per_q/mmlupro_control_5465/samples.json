@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:5465",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：A\n理由：人寿保险中，投保人为他人利益支付保费，受益人取得不可撤销利益时构成赠与；两名子女各为独立受赠人，故为两次赠与。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 268.0
+ },
+ {
+  "qid": "mmlupro:control:5465",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：C\n\n人寿保险中，投保人支付保费并不构成对受益人的赠与；只有发生保险事故、受益人实际取得保险金时才可能涉及赠与。此处纳税人仅为合同所有人和付费人，未发生给付，故无赠与。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 290.0
+ },
+ {
+  "qid": "mmlupro:control:5465",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：C\n\n人寿保险中，投保人支付保费并保有保单所有权，受益人的指定本身不构成赠与；只有保单权利实际转移时才可能产生赠与。本题未发生权利转移，故无赠与。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 278.0
+ },
+ {
+  "qid": "mmlupro:control:5465",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：C\n理由：为自身人寿保险支付保费并指定子女为受益人，不属于赠与税意义上的财产转移赠与；仅在保险金实际支付给受益人时才可能产生赠与问题。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 266.0
+ },
+ {
+  "qid": "mmlupro:control:5465",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:5465",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:5465",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:5465",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

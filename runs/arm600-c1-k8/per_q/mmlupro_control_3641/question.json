@@ -1,0 +1,21 @@
+{
+ "qid": "mmlupro:control:3641",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "The diffusion coefficient of a particular kind of t-RNA molecule is $D=1.0 \\times 10^{-11} \\mathrm{~m}^2 \\mathrm{~s}^{-1}$ in the medium of a cell interior. How long does it take molecules produced in the cell nucleus to reach the walls of the cell at a distance $1.0 \\mu \\mathrm{m}$, corresponding to the radius of the cell?",
+ "choices": [
+  "1.2 $10^{-2} \\mathrm{~s}$",
+  "2.0 $10^{-2} \\mathrm{~s}$",
+  "5.5 $10^{-2} \\mathrm{~s}$",
+  "1.7 $10^{-2} \\mathrm{~s}$",
+  "4.0 $10^{-2} \\mathrm{~s}$",
+  "8.0 $10^{-2} \\mathrm{~s}$",
+  "6.0 $10^{-2} \\mathrm{~s}$",
+  "2.5 $10^{-2} \\mathrm{~s}$",
+  "3.0 $10^{-2} \\mathrm{~s}$",
+  "0.7 $10^{-2} \\mathrm{~s}$"
+ ],
+ "gold": "D",
+ "surface_domain": "chemistry",
+ "rendered_prompt": "The diffusion coefficient of a particular kind of t-RNA molecule is $D=1.0 \\times 10^{-11} \\mathrm{~m}^2 \\mathrm{~s}^{-1}$ in the medium of a cell interior. How long does it take molecules produced in the cell nucleus to reach the walls of the cell at a distance $1.0 \\mu \\mathrm{m}$, corresponding to the radius of the cell?\n\n选项：\nA. 1.2 $10^{-2} \\mathrm{~s}$\nB. 2.0 $10^{-2} \\mathrm{~s}$\nC. 5.5 $10^{-2} \\mathrm{~s}$\nD. 1.7 $10^{-2} \\mathrm{~s}$\nE. 4.0 $10^{-2} \\mathrm{~s}$\nF. 8.0 $10^{-2} \\mathrm{~s}$\nG. 6.0 $10^{-2} \\mathrm{~s}$\nH. 2.5 $10^{-2} \\mathrm{~s}$\nI. 3.0 $10^{-2} \\mathrm{~s}$\nJ. 0.7 $10^{-2} \\mathrm{~s}$\n\n只回答选项字母，不要输出选项内容。"
+}

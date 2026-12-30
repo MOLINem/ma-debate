@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "math500:holdout:336",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：26000\n\n理由：利用平方差公式 \\(a^2-b^2=(a+b)(a-b)\\)。这里 \\(513+487=1000\\)，\\(513-487=26\\)，所以 \\(513^2-487^2=1000\\times 26=26000\\)。",
+  "extracted": "26000",
+  "extract": "answer_line",
+  "wtok": 216.0
+ },
+ {
+  "qid": "math500:holdout:336",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：26000\n\n理由：利用平方差公式，\\(513^2-487^2=(513-487)(513+487)=26\\times1000=26000\\)。",
+  "extracted": "26000",
+  "extract": "answer_line",
+  "wtok": 164.0
+ },
+ {
+  "qid": "math500:holdout:336",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：26000\n\n理由：利用平方差公式 \\(513^2-487^2=(513-487)(513+487)=26\\times1000=26000\\)。",
+  "extracted": "26000",
+  "extract": "answer_line",
+  "wtok": 162.0
+ },
+ {
+  "qid": "math500:holdout:336",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：26000\n\n理由：用平方差公式 \\(513^2-487^2=(513+487)(513-487)=1000\\times 26=26000\\)。",
+  "extracted": "26000",
+  "extract": "answer_line",
+  "wtok": 164.0
+ },
+ {
+  "qid": "math500:holdout:336",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "We can use the difference of squares formula:\n\n\\[\na^2 - b^2 = (a - b)(a + b)\n\\]\n\nHere, \\(a = 513\\) and \\(b = 487\\).\n\n\\[\n513^2 - 487^2 = (513 - 487)(513 + 487)\n\\]\n\nFirst, compute the differences and sums:\n\n\\[\n513 - 487 = 26\n\\]\n\\[\n513 + 487 = 1000\n\\]\n\nNow multiply:\n\n\\[\n26 \\times 1000 = 26000\n\\]\n\n\\[\n\\boxed{26000}\n\\]",
+  "extracted": "26000",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:holdout:336",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "We can use the difference of squares formula:\n\n\\[\na^2 - b^2 = (a - b)(a + b)\n\\]\n\nHere, \\(a = 513\\) and \\(b = 487\\).\n\nFirst, compute \\(a - b\\):\n\n\\[\n513 - 487 = 26\n\\]\n\nNext, compute \\(a + b\\):\n\n\\[\n513 + 487 = 1000\n\\]\n\nNow multiply:\n\n\\[\n26 \\times 1000 = 26000\n\\]\n\nSo the value is:\n\n\\[\n\\boxed{26000}\n\\]",
+  "extracted": "26000",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:holdout:336",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "Alright, let's go step-by-step.\n\nWe want:  \n\\[\n513^2 - 487^2\n\\]\n\n---\n\n### Step 1: Recognize a difference of squares\nThe formula is:\n\\[\na^2 - b^2 = (a - b)(a + b)\n\\]\nHere, \\(a = 513\\), \\(b = 487\\).\n\n---\n\n### Step 2: Compute \\(a - b\\) and \\(a + b\\)\n\\[\na - b = 513 - 487 = 26\n\\]\n\\[\na + b = 513 + 487 = 1000\n\\]\n\n---\n\n### Step 3: Apply the formula\n\\[\n513^2 - 487^2 = 26 \\times 1000 = 26000\n\\]\n\n---\n\n\\[\n\\boxed{26000}\n\\]",
+  "extracted": "26000",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:holdout:336",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "We are given:\n\n\\[\n513^2 - 487^2\n\\]\n\nThis is a difference of squares:\n\n\\[\na^2 - b^2 = (a - b)(a + b)\n\\]\n\nHere, \\(a = 513\\) and \\(b = 487\\).\n\nStep 1: Calculate \\(a - b\\):\n\n\\[\n513 - 487 = 26\n\\]\n\nStep 2: Calculate \\(a + b\\):\n\n\\[\n513 + 487 = 1000\n\\]\n\nStep 3: Multiply:\n\n\\[\n26 \\times 1000 = 26000\n\\]\n\nThus, the value is:\n\n\\[\n\\boxed{26000}\n\\]",
+  "extracted": "26000",
+  "extract": "boxed",
+  "wtok": 0.0
+ }
+]

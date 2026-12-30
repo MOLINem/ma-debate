@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:3120",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：J\n\nDDWw × ddww：后代全为 Dd（高），Ww 与 ww 各占 1/2，故为 1 高紫 : 1 高白。",
+  "extracted": "J",
+  "extract": "answer_line",
+  "wtok": 389.0
+ },
+ {
+  "qid": "mmlupro:control:3120",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：J\n\nDDWw × ddww：子代高/矮比为 Dd 全为高；花色 Ww×ww 得 1 紫:1 白。故为 1 高紫:1 高白。",
+  "extracted": "J",
+  "extract": "answer_line",
+  "wtok": 401.0
+ },
+ {
+  "qid": "mmlupro:control:3120",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：J\n\nDDWw × ddww：后代全为Dd（高）。Ww×ww → 1/2 Ww（紫）、1/2 ww（白），故高紫:高白=1:1。",
+  "extracted": "J",
+  "extract": "answer_line",
+  "wtok": 399.0
+ },
+ {
+  "qid": "mmlupro:control:3120",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：J\n理由：DDWw × ddww，后代高矮全为 Dd（高）；花色 Ww×ww 得 1 紫:1 白，故表型为 1 高紫:1 高白。",
+  "extracted": "J",
+  "extract": "answer_line",
+  "wtok": 403.0
+ },
+ {
+  "qid": "mmlupro:control:3120",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "J",
+  "extracted": "J",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:3120",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "J",
+  "extracted": "J",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:3120",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "J",
+  "extracted": "J",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:3120",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "J",
+  "extracted": "J",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

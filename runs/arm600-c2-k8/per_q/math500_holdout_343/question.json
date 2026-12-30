@@ -1,0 +1,10 @@
+{
+ "qid": "math500:holdout:343",
+ "source": "math500",
+ "answer_type": "symbolic",
+ "question": "How many license plates can be formed if every license plate has 2 different letters (A through Z) followed by 2 different one digit (0-9) numbers?",
+ "choices": null,
+ "gold": "58,500",
+ "surface_domain": "counting_&_probability",
+ "rendered_prompt": "How many license plates can be formed if every license plate has 2 different letters (A through Z) followed by 2 different one digit (0-9) numbers?"
+}

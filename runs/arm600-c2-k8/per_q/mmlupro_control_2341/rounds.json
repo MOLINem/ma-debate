@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "mmlupro:control:2341",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "D",
+    "stance_label": "D"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "D",
+    "stance_label": "D"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "D",
+    "stance_label": "D"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "D",
+    "stance_label": "D"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "mmlupro:control:2341",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：D\n\n理由：来访者已31岁，属成年人；未经其同意向母亲透露任何治疗信息或进展均违反保密原则。即使母亲出于关心，也只能在未获授权时拒绝讨论，最多建议她直接与儿子沟通或鼓励儿子授权。",
+    "stance_label": "D"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：D\n\n理由：来访者已31岁，属成年人；未经其同意向母亲透露任何治疗信息均违反保密原则。即使只是“一般性建议”，也可能间接确认其接受治疗，故应直接说明无法讨论。",
+    "stance_label": "D"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：D\n来访者31岁且已成年，未经其同意向母亲透露治疗信息或讨论其状况，违反保密原则与知情同意；也不能借“一般性建议”变相披露，故应婉拒并说明可鼓励儿子直接沟通。",
+    "stance_label": "D"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：D\n理由：来访者已31岁，属成年人；未经其书面同意，不能向母亲透露其病情或治疗进展。即使母亲出于关心，也只能在保密框架外提供一般性支持建议，不能讨论个案。",
+    "stance_label": "D"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

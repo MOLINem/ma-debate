@@ -1,0 +1,10 @@
+{
+ "qid": "math500:holdout:344",
+ "source": "math500",
+ "answer_type": "numeric",
+ "question": "Let \\[f(n) =\n\\begin{cases}\n4n+3 &\\text{if }n<a, \\\\\n7n-12 &\\text{if }n\\ge{a}.\n\\end{cases}\n\\]Find $a$ if the graph of $y=f(n)$ is continuous.",
+ "choices": null,
+ "gold": "5",
+ "surface_domain": "intermediate_algebra",
+ "rendered_prompt": "Let \\[f(n) =\n\\begin{cases}\n4n+3 &\\text{if }n<a, \\\\\n7n-12 &\\text{if }n\\ge{a}.\n\\end{cases}\n\\]Find $a$ if the graph of $y=f(n)$ is continuous."
+}

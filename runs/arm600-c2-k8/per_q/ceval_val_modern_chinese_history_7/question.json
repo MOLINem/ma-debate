@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:modern_chinese_history:7",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "戊戌变法的阶级基础是____",
+ "choices": [
+  "农民阶级",
+  "开明地主",
+  "爱国知识分子",
+  "民族资产阶级"
+ ],
+ "gold": "D",
+ "surface_domain": "modern_chinese_history",
+ "rendered_prompt": "戊戌变法的阶级基础是____\n\n选项：\nA. 农民阶级\nB. 开明地主\nC. 爱国知识分子\nD. 民族资产阶级\n\n只回答选项字母，不要输出选项内容。"
+}

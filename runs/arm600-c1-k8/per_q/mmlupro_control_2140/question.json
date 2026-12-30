@@ -1,0 +1,20 @@
+{
+ "qid": "mmlupro:control:2140",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "At the outset of group counseling, the therapist should explain char the obligation of the group member to respect confidentiality is",
+ "choices": [
+  "on the “honor system” only",
+  "protected by state/provincial laws",
+  "less of an issue than it is in individual therapy",
+  "mandated by federal law",
+  "the legal responsibility of the therapist",
+  "only applicable to the therapist",
+  "only necessary if sensitive information is shared",
+  "dependent on the group's consensus",
+  "not applicable in group settings"
+ ],
+ "gold": "A",
+ "surface_domain": "psychology",
+ "rendered_prompt": "At the outset of group counseling, the therapist should explain char the obligation of the group member to respect confidentiality is\n\n选项：\nA. on the “honor system” only\nB. protected by state/provincial laws\nC. less of an issue than it is in individual therapy\nD. mandated by federal law\nE. the legal responsibility of the therapist\nF. only applicable to the therapist\nG. only necessary if sensitive information is shared\nH. dependent on the group's consensus\nI. not applicable in group settings\n\n只回答选项字母，不要输出选项内容。"
+}

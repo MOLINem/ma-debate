@@ -1,0 +1,10 @@
+{
+ "qid": "math500:calib:126",
+ "source": "math500",
+ "answer_type": "symbolic",
+ "question": "Let $F(z)=\\frac{z+i}{z-i}$ for all complex numbers $z\\not= i,$ and let $z_n=F(z_{n-1})$ for all positive integers $n.$ Given that $z_0=\\frac 1{137}+i,$ find $z_{2002}.$",
+ "choices": null,
+ "gold": "1+274i",
+ "surface_domain": "intermediate_algebra",
+ "rendered_prompt": "Let $F(z)=\\frac{z+i}{z-i}$ for all complex numbers $z\\not= i,$ and let $z_n=F(z_{n-1})$ for all positive integers $n.$ Given that $z_0=\\frac 1{137}+i,$ find $z_{2002}.$"
+}

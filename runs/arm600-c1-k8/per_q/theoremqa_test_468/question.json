@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:468",
+ "source": "theoremqa",
+ "answer_type": "numeric",
+ "question": "For an American perpetual option within the Black-Scholes framework, you are given: (i) $h_1 + h_2$ = 7/9 (ii) The continuously compounded risk-free interest rate is 5%. (iii) σ = 0.30. What is the value of $h_1$?",
+ "choices": null,
+ "gold": "1.51",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "For an American perpetual option within the Black-Scholes framework, you are given: (i) $h_1 + h_2$ = 7/9 (ii) The continuously compounded risk-free interest rate is 5%. (iii) σ = 0.30. What is the value of $h_1$?"
+}

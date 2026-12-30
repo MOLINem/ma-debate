@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "theoremqa:test:527",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：是的。由半角公式 \\(\\cos^2(\\pi/8)=\\frac{1+\\cos(\\pi/4)}{2}=\\frac{2+\\sqrt2}{4}\\)，取正值得 \\(\\cos(\\pi/8)=\\frac{\\sqrt{2+\\sqrt2}}{2}\\)。",
+  "extracted": "的。由半角公式 \\(\\cos^2(\\pi/8)=\\frac{1+\\cos(\\pi/4)}{2}=\\frac{2+\\sqrt2}{4}\\)，取正值得 \\(\\cos(\\pi/8)=\\frac{\\sqrt{2+\\sqrt2}}{2}\\)。",
+  "extract": "answer_line",
+  "wtok": 279.0
+ },
+ {
+  "qid": "theoremqa:test:527",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：是的，\\(\\cos(\\pi/8)=(\\sqrt{2+\\sqrt{2}})/2\\)。\n\n理由：由半角公式 \\(\\cos(\\pi/8)=\\sqrt{(1+\\cos(\\pi/4))/2}=\\sqrt{(1+\\sqrt2/2)/2}=\\sqrt{2+\\sqrt2}/2\\)，且 \\(\\pi/8\\) 在第一象限，取正值。",
+  "extracted": "的，\\(\\cos(\\pi/8)=(\\sqrt{2+\\sqrt{2}})/2\\)。",
+  "extract": "answer_line",
+  "wtok": 323.0
+ },
+ {
+  "qid": "theoremqa:test:527",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：是。  \n因为 \\(\\cos\\frac{\\pi}{8}=\\sqrt{\\frac{1+\\cos(\\pi/4)}{2}}=\\sqrt{\\frac{1+\\sqrt2/2}{2}}=\\frac{\\sqrt{2+\\sqrt2}}{2}\\)。",
+  "extracted": "。",
+  "extract": "answer_line",
+  "wtok": 266.0
+ },
+ {
+  "qid": "theoremqa:test:527",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：是，等式成立。\n\n理由：由半角公式 \\(\\cos^2(\\theta/2)=\\frac{1+\\cos\\theta}{2}\\)，取 \\(\\theta=\\pi/4\\)，得 \\(\\cos(\\pi/8)=\\sqrt{\\frac{1+\\sqrt2/2}{2}}=\\frac{\\sqrt{2+\\sqrt2}}{2}\\)。",
+  "extracted": "，等式成立。",
+  "extract": "answer_line",
+  "wtok": 304.0
+ },
+ {
+  "qid": "theoremqa:test:527",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "Yes.  \n\n\\[\n\\cos\\frac{\\pi}{8}=\\frac{\\sqrt{2+\\sqrt{2}}}{2}\n\\]\n\nThis follows from the half-angle formula:\n\n\\[\n\\cos\\frac{\\theta}{2}=\\sqrt{\\frac{1+\\cos\\theta}{2}}\n\\]\n\nTaking \\(\\theta=\\frac{\\pi}{4}\\), so \\(\\cos\\theta=\\frac{\\sqrt2}{2}\\):\n\n\\[\n\\cos\\frac{\\pi}{8}\n=\\sqrt{\\frac{1+\\frac{\\sqrt2}{2}}{2}}\n=\\sqrt{\\frac{2+\\sqrt2}{4}}\n=\\frac{\\sqrt{2+\\sqrt2}}{2}.\n\\]\n\nSo the equality is correct.",
+  "extracted": null,
+  "extract": "no_answer_line",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:527",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "Yes.  \n\n\\[\n\\cos\\left(\\frac{\\pi}{8}\\right)=\\frac{\\sqrt{2+\\sqrt{2}}}{2}\n\\]\n\nThis follows from the half-angle identity:\n\n\\[\n\\cos\\left(\\frac{\\theta}{2}\\right)=\\sqrt{\\frac{1+\\cos\\theta}{2}}\n\\]\n\nTaking \\(\\theta=\\frac{\\pi}{4}\\), we get\n\n\\[\n\\cos\\left(\\frac{\\pi}{8}\\right)\n=\\sqrt{\\frac{1+\\cos(\\pi/4)}{2}}\n=\\sqrt{\\frac{1+\\frac{\\sqrt2}{2}}{2}}\n=\\sqrt{\\frac{2+\\sqrt2}{4}}\n=\\frac{\\sqrt{2+\\sqrt2}}{2}.\n\\]\n\nSo the equality is correct.",
+  "extracted": null,
+  "extract": "no_answer_line",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:527",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "Yes, that’s correct.\n\n\\[\n\\cos\\left(\\frac{\\pi}{8}\\right)=\\frac{\\sqrt{2+\\sqrt{2}}}{2}\n\\]\n\nThis follows from the half-angle formula:\n\n\\[\n\\cos\\left(\\frac{\\theta}{2}\\right)=\\sqrt{\\frac{1+\\cos\\theta}{2}}\n\\]\n\nTaking \\(\\theta=\\frac{\\pi}{4}\\), we have \\(\\cos(\\pi/4)=\\frac{\\sqrt{2}}{2}\\), so\n\n\\[\n\\cos\\left(\\frac{\\pi}{8}\\right)\n=\\sqrt{\\frac{1+\\frac{\\sqrt{2}}{2}}{2}}\n=\\sqrt{\\frac{2+\\sqrt{2}}{4}}\n=\\frac{\\sqrt{2+\\sqrt{2}}}{2}.\n\\]",
+  "extracted": null,
+  "extract": "no_answer_line",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:527",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "Yes.  \n\n\\[\n\\cos\\left(\\frac{\\pi}{8}\\right)=\\cos 22.5^\\circ=\\frac{\\sqrt{2+\\sqrt{2}}}{2}.\n\\]\n\nThis follows from the half-angle formula:\n\n\\[\n\\cos\\left(\\frac{\\theta}{2}\\right)=\\sqrt{\\frac{1+\\cos\\theta}{2}},\n\\]\n\nwith \\(\\theta=\\frac{\\pi}{4}\\), since \\(\\cos(\\pi/4)=\\frac{\\sqrt{2}}{2}\\):\n\n\\[\n\\cos\\left(\\frac{\\pi}{8}\\right)\n=\\sqrt{\\frac{1+\\frac{\\sqrt{2}}{2}}{2}}\n=\\sqrt{\\frac{2+\\sqrt{2}}{4}}\n=\\frac{\\sqrt{2+\\sqrt{2}}}{2}.\n\\]",
+  "extracted": null,
+  "extract": "no_answer_line",
+  "wtok": 0.0
+ }
+]

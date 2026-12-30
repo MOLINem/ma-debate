@@ -1,0 +1,75 @@
+[
+ {
+  "qid": "math500:holdout:387",
+  "round": 1,
+  "arm": "c1",
+  "positions": [
+   {
+    "agent_id": "s0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "Let’s go step-by-step.\n\nWe have:  \n\\[\nf(x) = 5x^2 + 3x + 4\n\\]\n\nWe need \\( f(-2) \\).  \n\nFirst, substitute \\( x = -2 \\):  \n\\[\nf(-2) = 5(-2)^2 + 3(-2) + 4\n\\]\n\nCalculate \\((-2)^2 = 4\\):  \n\\[\n5(4) + 3(-2) + 4\n\\]\n\nMultiply:  \n\\[\n20 - 6 + 4\n\\]\n\nNow add/subtract:  \n\\[\n20 - 6 = 14\n\\]  \n\\[\n14 + 4 = 18\n\\]\n\nSo:  \n\\[\n\\boxed{18}\n\\]",
+    "stance_label": "18"
+   },
+   {
+    "agent_id": "s1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "Let’s go step-by-step.\n\nWe have:  \n\\( f(x) = 5x^2 + 3x + 4 \\)\n\nWe want \\( f(-2) \\):\n\n1. Substitute \\( x = -2 \\):\n\\[\nf(-2) = 5(-2)^2 + 3(-2) + 4\n\\]\n\n2. Calculate \\( (-2)^2 = 4 \\):\n\\[\n5(4) + 3(-2) + 4\n\\]\n\n3. Multiply:\n\\[\n20 - 6 + 4\n\\]\n\n4. Add and subtract:\n\\[\n20 - 6 = 14\n\\]\n\\[\n14 + 4 = 18\n\\]\n\nSo the value is:\n\\[\n\\boxed{18}\n\\]",
+    "stance_label": "18"
+   },
+   {
+    "agent_id": "s2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "Let's evaluate \\( f(-2) \\) step by step.\n\nWe have:  \n\\[\nf(x) = 5x^2 + 3x + 4\n\\]\n\nSubstitute \\( x = -2 \\):  \n\\[\nf(-2) = 5(-2)^2 + 3(-2) + 4\n\\]  \n\\[\n= 5(4) - 6 + 4\n\\]  \n\\[\n= 20 - 6 + 4\n\\]  \n\\[\n= 14 + 4 = 18\n\\]\n\n\\[\n\\boxed{18}\n\\]",
+    "stance_label": "18"
+   },
+   {
+    "agent_id": "s3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "Let's go step-by-step.\n\nWe are given:\n\n\\[\nf(x) = 5x^2 + 3x + 4\n\\]\n\nWe need \\( f(-2) \\).\n\nStep 1: Substitute \\( x = -2 \\) into the function:\n\n\\[\nf(-2) = 5(-2)^2 + 3(-2) + 4\n\\]\n\nStep 2: Calculate \\( (-2)^2 = 4 \\):\n\n\\[\n5(4) + 3(-2) + 4\n\\]\n\nStep 3: Multiply:\n\n\\[\n20 - 6 + 4\n\\]\n\nStep 4: Combine:\n\n\\[\n20 - 6 = 14\n\\]\n\\[\n14 + 4 = 18\n\\]\n\nFinal answer:\n\n\\[\n\\boxed{18}\n\\]",
+    "stance_label": "18"
+   },
+   {
+    "agent_id": "s4",
+    "slot": 4,
+    "persona": "llama",
+    "answer": "We have \\( f(x) = 5x^2 + 3x + 4 \\).  \n\nFirst, substitute \\( x = -2 \\):\n\n\\[\nf(-2) = 5(-2)^2 + 3(-2) + 4\n\\]\n\nCalculate each term:\n\n- \\( (-2)^2 = 4 \\), so \\( 5 \\times 4 = 20 \\)  \n- \\( 3 \\times (-2) = -6 \\)  \n- The constant is \\( +4 \\)  \n\nNow add them:\n\n\\[\n20 - 6 + 4 = 18\n\\]\n\n\\[\n\\boxed{18}\n\\]",
+    "stance_label": "18"
+   },
+   {
+    "agent_id": "s5",
+    "slot": 5,
+    "persona": "mistral",
+    "answer": "Let's go step-by-step.\n\nWe are given:\n\n\\[\nf(x) = 5x^2 + 3x + 4\n\\]\n\nWe want \\( f(-2) \\).\n\n**Step 1: Substitute \\( x = -2 \\)**  \n\\[\nf(-2) = 5(-2)^2 + 3(-2) + 4\n\\]\n\n**Step 2: Evaluate \\( (-2)^2 \\)**  \n\\[\n(-2)^2 = 4\n\\]\nSo:\n\\[\n5(4) + 3(-2) + 4\n\\]\n\n**Step 3: Multiply**  \n\\[\n20 - 6 + 4\n\\]\n\n**Step 4: Add/subtract from left to right**  \n\\[\n20 - 6 = 14\n\\]\n\\[\n14 + 4 = 18\n\\]\n\n**Final answer**:\n\\[\n\\boxed{18}\n\\]",
+    "stance_label": "18"
+   },
+   {
+    "agent_id": "s6",
+    "slot": 6,
+    "persona": "deepseek",
+    "answer": "We have \\( f(x) = 5x^2 + 3x + 4 \\).  \n\nStep 1: Substitute \\( x = -2 \\) into the function:  \n\\[\nf(-2) = 5(-2)^2 + 3(-2) + 4\n\\]\n\nStep 2: Compute \\( (-2)^2 = 4 \\), so  \n\\[\n5 \\cdot 4 = 20\n\\]\n\nStep 3: Compute \\( 3(-2) = -6 \\).\n\nStep 4: Combine:  \n\\[\n20 - 6 + 4 = 18\n\\]\n\n\\[\n\\boxed{18}\n\\]",
+    "stance_label": "18"
+   },
+   {
+    "agent_id": "s7",
+    "slot": 7,
+    "persona": "grok",
+    "answer": "We have:\n\n\\[\nf(x) = 5x^2 + 3x + 4\n\\]\n\nSubstitute \\( x = -2 \\):\n\n\\[\nf(-2) = 5(-2)^2 + 3(-2) + 4\n\\]\n\\[\n= 5(4) - 6 + 4\n\\]\n\\[\n= 20 - 6 + 4\n\\]\n\\[\n= 18\n\\]\n\n\\[\n\\boxed{18}\n\\]",
+    "stance_label": "18"
+   }
+  ],
+  "voting_ids": [
+   "s0",
+   "s1",
+   "s2",
+   "s3",
+   "s4",
+   "s5",
+   "s6",
+   "s7"
+  ]
+ }
+]

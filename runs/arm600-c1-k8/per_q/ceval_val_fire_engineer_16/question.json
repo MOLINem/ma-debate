@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:fire_engineer:16",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "易燃材料的露天堆场宜设置在天然水源充足的地方，并宜布置在本单位或本地区全年最小频率风向的____。",
+ "choices": [
+  "上风侧",
+  "下风侧",
+  "侧风向",
+  "下风或侧风向"
+ ],
+ "gold": "A",
+ "surface_domain": "fire_engineer",
+ "rendered_prompt": "易燃材料的露天堆场宜设置在天然水源充足的地方，并宜布置在本单位或本地区全年最小频率风向的____。\n\n选项：\nA. 上风侧\nB. 下风侧\nC. 侧风向\nD. 下风或侧风向\n\n只回答选项字母，不要输出选项内容。"
+}

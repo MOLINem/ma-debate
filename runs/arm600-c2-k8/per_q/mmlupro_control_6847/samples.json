@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:6847",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：D\n\n季节性调整旨在剔除节假日、天气等可预期的短期波动，从而更准确地显现经济的真实长期趋势。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 243.0
+ },
+ {
+  "qid": "mmlupro:control:6847",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：D\n\n季节性调整旨在剔除季节因素造成的短期波动，从而更准确地反映经济的真实长期趋势。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 237.0
+ },
+ {
+  "qid": "mmlupro:control:6847",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：D\n\n季节性调整旨在剔除节假日、气候等周期性短期波动，使数据更真实反映经济的内在趋势，便于识别长期走向。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 251.0
+ },
+ {
+  "qid": "mmlupro:control:6847",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：D\n季节性调整旨在剔除季节因素造成的短期波动，从而更准确地反映经济数据的真实长期趋势。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 239.0
+ },
+ {
+  "qid": "mmlupro:control:6847",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:6847",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:6847",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:6847",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

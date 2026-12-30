@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:metrology_engineer:4",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "计量的最终目的是____。",
+ "choices": [
+  "实现单位统一",
+  "为国民经济和科学技术发展服务",
+  "维护人民利益",
+  "确保量值准确"
+ ],
+ "gold": "B",
+ "surface_domain": "metrology_engineer",
+ "rendered_prompt": "计量的最终目的是____。\n\n选项：\nA. 实现单位统一\nB. 为国民经济和科学技术发展服务\nC. 维护人民利益\nD. 确保量值准确\n\n只回答选项字母，不要输出选项内容。"
+}

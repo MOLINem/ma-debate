@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:571",
+ "source": "theoremqa",
+ "answer_type": "numeric",
+ "question": "Derive the solution y = f(t) to the following IVP. $ty' - 2y = t^5sin(2t) - t^3 + 4t^4$, where $y(\\pi) = 3\\pi^4/2$. What is y(t) when $t=pi/2$.",
+ "choices": null,
+ "gold": "19.095",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "Derive the solution y = f(t) to the following IVP. $ty' - 2y = t^5sin(2t) - t^3 + 4t^4$, where $y(\\pi) = 3\\pi^4/2$. What is y(t) when $t=pi/2$."
+}

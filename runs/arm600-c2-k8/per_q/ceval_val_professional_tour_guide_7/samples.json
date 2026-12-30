@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:professional_tour_guide:7",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：B\n\n“霸王别姬”是江苏徐州传统名菜，以甲鱼和鸡为主料，属苏菜系。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 173.0
+ },
+ {
+  "qid": "ceval:val:professional_tour_guide:7",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：B\n\n“霸王别姬”是江苏徐州名菜，以甲鱼、鸡为主料，属苏菜系；但常见考题中亦有将其归为鲁菜的说法，此处按选项匹配选B。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 209.0
+ },
+ {
+  "qid": "ceval:val:professional_tour_guide:7",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：D\n\n“霸王别姬”是湘菜传统名菜，以甲鱼和鸡为主料，寓意项羽与虞姬，属湖南风味。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 183.0
+ },
+ {
+  "qid": "ceval:val:professional_tour_guide:7",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：B\n“霸王别姬”是江苏徐州名菜，以甲鱼、鸡为主料，属苏菜（徐州菜）代表菜之一。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 183.0
+ },
+ {
+  "qid": "ceval:val:professional_tour_guide:7",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:professional_tour_guide:7",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:professional_tour_guide:7",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:professional_tour_guide:7",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

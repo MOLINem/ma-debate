@@ -1,0 +1,161 @@
+{
+ "model": "attn_transformer",
+ "cv": 5,
+ "device": "cuda",
+ "d_model": 64,
+ "nhead": 4,
+ "layers": 2,
+ "epochs": 12,
+ "acc": 0.515,
+ "macro_f1": 0.2987,
+ "confusion": [
+  [
+   1,
+   0,
+   102,
+   25
+  ],
+  [
+   0,
+   0,
+   16,
+   10
+  ],
+  [
+   3,
+   0,
+   190,
+   43
+  ],
+  [
+   1,
+   0,
+   91,
+   118
+  ]
+ ],
+ "classes": [
+  "难",
+  "异常",
+  "中间",
+  "简单"
+ ],
+ "trivial_baseline_acc": 0.3933,
+ "binary_cloud_both_wrong": {
+  "base_rate": 0.257,
+  "auc": 0.5551,
+  "thresholds": [
+   {
+    "tau": 0.05,
+    "trigger_rate": 0.998,
+    "prec_wrong": 0.304,
+    "hybrid_acc": 0.695,
+    "delta_pt": -0.17
+   },
+   {
+    "tau": 0.1,
+    "trigger_rate": 0.988,
+    "prec_wrong": 0.305,
+    "hybrid_acc": 0.695,
+    "delta_pt": -0.17
+   },
+   {
+    "tau": 0.2,
+    "trigger_rate": 0.805,
+    "prec_wrong": 0.335,
+    "hybrid_acc": 0.6933,
+    "delta_pt": -0.33
+   },
+   {
+    "tau": 0.3,
+    "trigger_rate": 0.342,
+    "prec_wrong": 0.356,
+    "hybrid_acc": 0.695,
+    "delta_pt": -0.17
+   },
+   {
+    "tau": 0.4,
+    "trigger_rate": 0.078,
+    "prec_wrong": 0.34,
+    "hybrid_acc": 0.69,
+    "delta_pt": -0.67
+   }
+  ]
+ },
+ "binary_c1_wrong": {
+  "base_rate": 0.303,
+  "auc": 0.5885,
+  "thresholds": [
+   {
+    "tau": 0.05,
+    "trigger_rate": 1.0,
+    "prec_wrong": 0.303,
+    "hybrid_acc": 0.695,
+    "delta_pt": -0.17
+   },
+   {
+    "tau": 0.1,
+    "trigger_rate": 0.998,
+    "prec_wrong": 0.304,
+    "hybrid_acc": 0.695,
+    "delta_pt": -0.17
+   },
+   {
+    "tau": 0.2,
+    "trigger_rate": 0.988,
+    "prec_wrong": 0.305,
+    "hybrid_acc": 0.695,
+    "delta_pt": -0.17
+   },
+   {
+    "tau": 0.3,
+    "trigger_rate": 0.962,
+    "prec_wrong": 0.305,
+    "hybrid_acc": 0.695,
+    "delta_pt": -0.17
+   },
+   {
+    "tau": 0.4,
+    "trigger_rate": 0.842,
+    "prec_wrong": 0.329,
+    "hybrid_acc": 0.6933,
+    "delta_pt": -0.33
+   },
+   {
+    "tau": 0.5,
+    "trigger_rate": 0.763,
+    "prec_wrong": 0.343,
+    "hybrid_acc": 0.695,
+    "delta_pt": -0.17
+   },
+   {
+    "tau": 0.6,
+    "trigger_rate": 0.707,
+    "prec_wrong": 0.349,
+    "hybrid_acc": 0.695,
+    "delta_pt": -0.17
+   },
+   {
+    "tau": 0.7,
+    "trigger_rate": 0.552,
+    "prec_wrong": 0.375,
+    "hybrid_acc": 0.6867,
+    "delta_pt": -1.0
+   },
+   {
+    "tau": 0.8,
+    "trigger_rate": 0.312,
+    "prec_wrong": 0.364,
+    "hybrid_acc": 0.6867,
+    "delta_pt": -1.0
+   },
+   {
+    "tau": 0.9,
+    "trigger_rate": 0.06,
+    "prec_wrong": 0.306,
+    "hybrid_acc": 0.6933,
+    "delta_pt": -0.33
+   }
+  ]
+ }
+}

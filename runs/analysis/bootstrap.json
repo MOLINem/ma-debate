@@ -1,0 +1,17 @@
+{
+ "n_paired": 600,
+ "acc_c1": 0.6966666666666667,
+ "acc_c2": 0.695,
+ "delta_pt": -0.16666666666667052,
+ "ci95_lo": -2.666666666666667,
+ "ci95_hi": 2.3333333333333335,
+ "boot_se_pt": 1.26007385145122,
+ "discordant": {
+  "c1_only": 29,
+  "c2_only": 28
+ },
+ "mcnemar_p_two_sided": 1.0,
+ "delta_margin_pt": 3.0,
+ "verdict": "equivalent (CI within +/-delta, TOST pass)",
+ "itt": true
+}

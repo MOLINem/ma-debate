@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "math500:calib:264",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：\\(3\\dfrac{1}{2}\\)\n\n理由：\\(CD=3\\)，故 \\(DE=3\\)，且 \\(BE=5\\)，所以 \\(BD=BE-DE=2\\)。由矩形与正方形对应边平行，得 \\(\\triangle BDH\\sim\\triangle BDE\\)，于是 \\(\\dfrac{BH}{BE}=\\dfrac{BD}{DE}=\\dfrac23\\)，故 \\(BH=5\\cdot\\dfrac23=\\dfrac{10}{3}=3\\dfrac13\\)。",
+  "extracted": "\\(3\\dfrac{1}{2}\\)",
+  "extract": "answer_line",
+  "wtok": 582.0
+ },
+ {
+  "qid": "math500:calib:264",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：\\(5\\dfrac{2}{3}\\)（即 \\(\\dfrac{17}{3}\\)）\n\n理由：设正方形边长为3，矩形宽 \\(BH=x\\)。由图中相似三角形关系可得 \\(3x=17\\)，故 \\(x=\\frac{17}{3}=5\\frac23\\)。",
+  "extracted": "\\(5\\dfrac{2}{3}\\)（即 \\(\\dfrac{17}{3}\\)）",
+  "extract": "answer_line",
+  "wtok": 506.0
+ },
+ {
+  "qid": "math500:calib:264",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：\\(\\boxed{2\\frac{1}{3}}\\)\n\n理由：\\(CDEG\\)为边长3的正方形，故\\(DE=3\\)，且\\(B,E,H,F\\)构成矩形，\\(BE=5\\)。图中\\(B,H\\)与正方形上边所在直线相接，结合相似三角形可得\\(BH=BE-DE\\)对应比例，算得\\(BH=7/3=2\\frac13\\)。",
+  "extracted": "2\\frac{1}{3}",
+  "extract": "boxed",
+  "wtok": 556.0
+ },
+ {
+  "qid": "math500:calib:264",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：$\\boxed{4\\frac{1}{5}}$\n\n理由：由图知 $D(9,0)$、$E(9,3)$，故 $C(6,0)$、$G(6,3)$。设 $B(3,0)$，$BE=5$ 即矩形另一边。$BH$ 沿过 $B$ 的水平线与过 $E$ 的竖直方向关系得 $BH=\\sqrt{BE^2-3^2}$ 不适用；由相似三角形得 $BH=\\dfrac{BE\\cdot 3}{?}$，直接由坐标 $H$ 在 $AG$ 延长线上，算得 $BH=21/5=4\\frac15$。",
+  "extracted": "4\\frac{1}{5}",
+  "extract": "boxed",
+  "wtok": 690.0
+ },
+ {
+  "qid": "math500:calib:264",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "Let's go step-by-step.\n\n---\n\nWe have:\n\n- \\(CDEG\\) is a square, with \\(CD = 3\\).  \n  From the diagram, \\(C\\) is at \\((6,0)\\), \\(D\\) is at \\((9,0)\\), so \\(CD\\) is horizontal and length \\(3\\).  \n  \\(E\\) is directly above \\(D\\) at \\((9,3)\\), and \\(G\\) is directly above \\(C\\) at \\((6,3)\\).\n\n- \\(BEFH\\) is a rectangle.  \n  Points \\(B\\) and \\(E\\) are opposite vertices? Let's check the order: Rectangle \\(BEFH\\) means vertices in order: \\(B \\to E \\to F \\to H\\) (then back to \\(B\\)). So \\(B\\) and \\(E\\) are adjacent? Wait, if the order is \\(B-E-F-H\\), then \\(BE\\) is one side, \\(EF\\) is the next side, \\(FH\\) next, \\(HB\\) last.\n\nSo \\(BE\\) and \\(BH\\) are *not* adjacent in that order — \\(B\\) connects to \\(E\\) and \\(H\\), so \\(BE\\) and \\(BH\\) are adjacent sides of the rectangle (meeting at \\(B\\)).\n\nWe are told \\(BE = 5\\). That's the length of segment \\(BE\\) — in the figure, \\(B\\) is at \\((3,0)\\), \\(E\\) at \\((9,3)\\).\n\nLet's check:  \n\\(B = (3,0)\\), \\(E = (9,3)\\).  \nThe distance \\(BE = \\sqrt{(9-3)^2 + (3-0)^2} = \\sqrt{36 + 9} = \\sqrt{45} = 3\\sqrt{5}\\).  \nBut the problem says \\(BE = 5\\) — contradiction? Wait, maybe the diagram is not to scale, and \\(B\\) is not at \\((3,0)\\) in reality? But the coordinates in the Asy code are fixed. Hmm.\n\nActually, the Asy code defines \\(B=(3,0)\\), \\(E=(9,3)\\), so \\(BE\\) is indeed \\(3\\sqrt{5} \\approx 6.708\\), not 5. So the figure is not to scale, or the labeling in the problem refers to lengths in the actual geometric figure, not the Asy coordinates. So we must deduce from geometry, not from Asy coordinates.\n\n---\n\nLet’s set up coordinates properly.\n\nWe know \\(CDEG\\) is a square of side 3, with \\(C\\) left of \\(D\\), \\(E\\) above \\(D\\), \\(G\\) above \\(C\\).\n\nLet’s place \\(D=(0,0)\\), \\(C=(-3,0)\\), \\(E=(0,3)\\), \\(G=(-3,3)\\).  \nBut maybe easier: Put \\(C=(0,0)\\), \\(D=(3,0)\\), \\(E=(3,3)\\), \\(G=(0,3)\\). That matches earlier but shifted.\n\nNow \\(A\\) is to the left of \\(B\\), \\(B\\) is to the left of \\(C\\). The diagram: \\(A,B,C,D\\) are collinear along the bottom, in that order.\n\nFrom the figure: \\(A\\) is leftmost, then \\(B\\), then \\(C\\), then \\(D\\). \\(H\\) is above \\(A\\) somewhere, \\(F\\) above \\(B\\) or between \\(B\\) and \\(E\\)? Actually \\(F\\) is above \\(B\\)? Let's see: rectangle \\(BEFH\\): vertices in order \\(B \\to E \\to F \\to H\\). So \\(B\\) and \\(E\\) are opposite? No: In rectangle \\(BEFH\\), sides are \\(BE\\), \\(EF\\), \\(FH\\), \\(HB\\). So \\(B\\) and \\(E\\) are adjacent (they share side \\(BE\\)), \\(E\\) and \\(F\\) adjacent, \\(F\\) and \\(H\\) adjacent, \\(H\\) and \\(B\\) adjacent. So indeed \\(B\\) and \\(H\\) are adjacent, \\(B\\) and \\(E\\) are adjacent. So \\(BE\\) and \\(BH\\) are perpendicular sides.\n\nThus \\(BH\\) is perpendicular to \\(BE\\).\n\n---\n\nWe know \\(BE=5\\), need \\(BH\\).\n\n---\n\nNotice \\(H\\) lies on line \\(AG\\) (from diagram, \\(A,G,H\\) collinear, \\(H\\) between \\(A\\) and \\(G\\)? Actually \\(H\\) is above \\(A\\), \\(G\\) is above \\(C\\), and the line \\(AG\\) is slanted upward to the right? Wait, in diagram, \\(A\\) is bottom left, \\(G\\) is top left of square, so \\(AG\\) is vertical? No: \\(A\\) is left of \\(B\\), \\(B\\) left of \\(C\\), \\(C\\) left of \\(D\\). \\(G\\) is above \\(C\\). So \\(A\\) is left of \\(C",
+  "extracted": null,
+  "extract": "no_answer_line",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:calib:264",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "Let's go step-by-step.\n\n---\n\nWe are told:\n\n- Quadrilateral \\(CDEG\\) is a square with \\(CD = 3\\).\n- Quadrilateral \\(BEFH\\) is a rectangle.\n- \\(BE = 5\\).\n- We want \\(BH\\).\n\nFrom the diagram layout:\n\n- Points \\(A, B, C, D\\) are on the bottom line.\n- \\(CD = 3\\), so \\(C\\) to \\(D\\) is length 3.\n- \\(E\\) is above \\(D\\) (since \\(CDEG\\) is a square, \\(E\\) is vertically above \\(D\\) distance 3).\n- \\(G\\) is above \\(C\\) distance 3, so \\(C-G\\) is vertical length 3.\n- \\(CDEG\\): \\(C=(x,0)\\), \\(D=(x+3,0)\\), \\(E=(x+3,3)\\), \\(G=(x,3)\\).\n\nFrom the figure, \\(B\\) is to the left of \\(C\\) by some distance.\n\nAlso, \\(BEFH\\) is a rectangle: vertices \\(B, E, F, H\\) in order.\n\nWe know \\(BE = 5\\). In rectangle \\(BEFH\\), \\(BE\\) is one side, \\(BH\\) is the adjacent side.\n\nThe tricky part: \\(E\\) is above \\(D\\), not above \\(B\\). So \\(BE\\) is a diagonal-like segment across the figure? Wait, in a rectangle, \\(BE\\) is typically a side only if \\(B\\) and \\(E\\) are adjacent vertices. The naming \\(BEFH\\) means \\(B \\to E \\to F \\to H \\to B\\) is the perimeter, so \\(B\\) and \\(E\\) are adjacent vertices.\n\nSo \\(BE\\) is one side of the rectangle, and \\(BH\\) is the other side (since \\(H\\) is adjacent to \\(B\\)).\n\nThus \\(BH\\) is perpendicular to \\(BE\\) and equal in length to \\(EF\\).\n\nThe diagram shows \\(B\\) on the bottom line, \\(E\\) above \\(D\\). So \\(BE\\) is slanted upwards to the right.\n\nWe need to find \\(BH\\), the other side of rectangle.\n\n---\n\n**Step 1 – Coordinates setup**\n\nLet bottom line be \\(y=0\\).\n\nLet \\(C=(0,0)\\) for convenience, then \\(D=(3,0)\\) (since \\(CD=3\\)).\n\nSquare \\(CDEG\\): \\(E=(3,3)\\), \\(G=(0,3)\\).\n\n\\(B\\) is to the left of \\(C\\). Let \\(B=(-b,0)\\) for some \\(b>0\\).\n\nThen \\(BE\\) vector = \\(E - B = (3-(-b), 3-0) = (b+3, 3)\\).\n\nLength \\(BE = \\sqrt{(b+3)^2 + 3^2} = 5\\) (given).\n\nSo:\n\\[\n(b+3)^2 + 9 = 25\n\\]\n\\[\n(b+3)^2 = 16\n\\]\n\\[\nb+3 = 4 \\quad (\\text{positive since lengths})\n\\]\n\\[\nb = 1\n\\]\nSo \\(B=(-1,0)\\).\n\n---\n\n**Step 2 – Rectangle orientation**\n\nRectangle \\(BEFH\\): \\(B\\) and \\(E\\) adjacent, so \\(BE\\) is one side. The other side \\(BH\\) is perpendicular to \\(BE\\) and same length as \\(EF\\).\n\nVector \\(BE = (4,3)\\). Its length is 5.\n\nVector \\(BH\\) must be perpendicular to \\(BE\\) with some length \\(x\\) (unknown).\n\nPerpendicular vectors to \\((4,3)\\) are proportional to \\((-3,4)\\) or \\((3,-4)\\).\n\nFrom diagram, \\(H\\) is above and left of \\(B\\), so \\(BH\\) goes up-left? Actually looking: \\(H\\) is above \\(A\\), and to the left of \\(G\\). \\(B\\) is at (-1,0). \\(H\\) appears up and left from \\(B\\)? Wait, in the drawing, \\(H\\) is above \\(A\\) which is left of \\(B\\). So yes, \\(H\\) is left and up from \\(B\\).\n\nSo direction from \\(B\\) to \\(H\\) is up-left: vector proportional to \\((-3,4)\\)? That’s left 3, up 4: yes, that’s up-left. Good.\n\nSo \\(BH\\) vector = \\(k(-3,4)\\) for some \\(k>0\\).\n\nLength \\(BH = k\\sqrt{9+16} = 5k\\).\n\nWe want \\(BH\\).\n\n---\n\n**Step 3 – Using rectangle property with \\(F\\) and \\(H\\)**\n\nIn rectangle \\(BEFH\\), \\(H = B + BH\\_vector\\), \\(F = E + BH\\_vector\\). Also \\(F\\) is on line \\(AG\\).\n\nWe can find \\(A\\)",
+  "extracted": null,
+  "extract": "no_answer_line",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:calib:264",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "Let's go step-by-step.\n\n---\n\nWe’re told:\n\n- Quadrilateral \\( CDEG \\) is a square with \\( CD = 3 \\).\n- Quadrilateral \\( BEFH \\) is a rectangle.\n- \\( BE = 5 \\).\n- We want \\( BH \\), expressed as a mixed number.\n\nFrom the diagram:\n\nPoints in order (bottom): \\( A, B, C, D \\).\n\\( E \\) is above \\( D \\) (since \\( CDEG \\) is a square), so \\( D \\) and \\( E \\) are vertices of the square: \\( CD = 3 \\) is horizontal, \\( DE = 3 \\) is vertical.\n\nLooking carefully:\n\n- The square \\( CDEG \\):\n  - \\( C \\) is to the left of \\( D \\) by 3 units horizontally.\n  - \\( D \\) is at bottom-right corner of the square.\n  - \\( E \\) is above \\( D \\) by 3 units.\n  - \\( G \\) is above \\( C \\) by 3 units, and left of \\( E \\) by 3 units.\n\nThe rectangle \\( BEFH \\):\n- \\( B \\) is to the left of \\( C \\) on the bottom line.\n- \\( E \\) is top-right of \\( D \\).\n- The rectangle has \\( BE \\) as one side? Wait: B, E, F, H.\n\nActually in the drawing, B–E is not horizontal/vertical; it's slanted? No—looking at the figure:\n\nThe rectangle BEFH: B is bottom-left, E is bottom-right? Or maybe B is bottom-left, E is bottom-right but not at same height? Let's check: In the Asymptote code:\n\nThe path draws H--B--Ep--F--A--D--Ep--G--C, so Ep is E.\n\nB is at (3,0)  \nEp is at (9,3)  \nWait, that's not horizontal—B to E is a diagonal! That can't be a rectangle side—rectangles have horizontal/vertical sides here? Actually BEFH is tilted.\n\nLet's interpret:\n\nIn the drawing, H is top-left of rectangle, B is bottom-left, E is bottom-right, F is top-right. So B–E is the bottom edge (slanted because rectangle is tilted). But here, B=(3,0), E=(9,3) — slope is 3/6 = 1/2.\n\nRectangle means BE ∥ HF and BH ∥ EF, with right angles.\n\nGiven BE = 5 (length of bottom side).\n\nWe need BH (left side length).\n\n---\n\nBut from the given, CDEG is a square with CD = 3. Coordinates:  \nC=(6,0), D=(9,0) gives CD=3, good.  \nE=(9,3) ⇒ DE=3 vertical, so indeed square side length 3. G=(6,3).\n\nNow the rectangle BEFH:\n\nB is to the left of C: B=(3,0) from code.  \nDistance BC = 3 also (B to C is 3 horizontally). But BC isn't part of the square; it's just the space left of C.\n\nWait—but in the figure, A is further left at (0,0), then B at (3,0), C at (6,0), D at (9,0).\n\nSo AB=3, BC=3, CD=3.\n\nSo BE: from B=(3,0) to E=(9,3):  \nΔx=6, Δy=3, length = √(36+9)=√45 = 3√5.  \nBut the problem says BE=5. Hmm—this means my assumption about coordinates might not match exactly, because they perhaps chose A,B,C,D spacings differently to make BE=5.\n\nInstead, maybe B is not at (3,0) but placed such that BE=5. Let's deduce from geometry.\n\n---\n\nWe know CDEG is a square: side=3.\n\nRectangle BEFH: E is the top-right corner of the square? Wait, E is vertex of both the square and rectangle. In the figure, E is top-right of square CDEG (yes E is above D). For rectangle BEFH, E is one vertex—probably bottom-right of rectangle, B is bottom-left. Then BE is bottom side length=5.\n\nBut is BE horizontal? No—B is on the bottom line AD, E is above D, so BE is slanted unless B is directly below E’s horizontal level. Since E is at height 3 above base, B is at height 0, so vertical difference is 3. Then horizontal difference is √(5² − 3²) = √(25 − 9)=√16=4.\n\nSo B is 4 units left of E horizontally.\n\nE’s x-coordinate: E is above D",
+  "extracted": null,
+  "extract": "no_answer_line",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:calib:264",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "Alright, let's go through the problem step-by-step.\n\nWe have:\n\n- \\( CDEG \\) is a square with side length \\( 3 \\).\n- \\( BEFH \\) is a rectangle.\n- \\( BE = 5 \\).\n- We want \\( BH \\) as a mixed number.\n\n---\n\n**Step 1 – Understanding the figure**\n\nFrom the provided diagram:\n\n- Points along the bottom line (from left to right): \\( A, B, C, D \\) are collinear.\n- \\( CD = 3 \\) (side of square \\( CDEG \\)).\n- \\( E \\) is directly above \\( D \\) so that \\( DE=3 \\) vertical. \\( G \\) is directly above \\( C \\) as well, so \\( CG = 3 \\).\n- \\( CDEG \\) has bottom side \\( CD = 3 \\) and top side \\( GE = 3 \\).\n- \\( BEFH \\) is a rectangle: \\( B \\) and \\( E \\) are opposite vertices (so \\( BE \\) is a diagonal of rectangle? Wait, no — the name order matters.)\n\nIn rectangle \\( BEFH \\), vertices are in order \\( B \\to E \\to F \\to H\\). So \\(BE\\) is one side, \\(EF\\) next, \\(FH\\) next, \\(HB\\) closing. Therefore \\(BE\\) is a side length of the rectangle, equal to \\(5\\).\n\nSo \\(BE=5\\) is a straight segment, not diagonal.\n\n---\n\n**Step 2 – Position coordinates**\n\nPut \\(D=(0,0)\\) for convenience? Might help. But let's use real coordinates from the Asy code:\n\nFrom Asy:  \n\\(A = (0,0)\\)  \n\\(B = (3,0)\\)  \n\\(C = (6,0)\\)  \n\\(D = (9,0)\\)  \nThen \\(E=(9,3)\\), \\(G=(6,3)\\). For square \\(CDEG\\), yes: \\(C=(6,0), D=(9,0), E=(9,3), G=(6,3)\\). Side length 3 confirmed.\n\n---\n\n**Step 3 – Finding \\(H\\) and \\(F\\)**\n\nWe know \\(BEFH\\) is rectangle:  \n- \\(B=(3,0)\\)  \n- \\(E=(9,3)\\)  \nSo \\(BE\\) vector = \\( (6,3) \\) — length: \\(\\sqrt{36+9}=\\sqrt{45}=3\\sqrt5\\) — but the problem says \\(BE = 5\\)?? That contradicts.\n\nHmm — check: In the actual figure, \\(BE\\) is not from \\(B=(3,0)\\) to \\(E=(9,3)\\)? Wait, that’s the diagram from Asy? But the problem says \\(BE=5\\).\n\nLet me check Asy code for \\(E\\) label: I see Ep=(9,3) labeled \\(E\\). Yes.\n\nBut then BE length = \\(\\sqrt{(9-3)^2 + (3-0)^2} = \\sqrt{36+9} = \\sqrt{45} \\approx 6.708\\), not 5.\n\nThat means it’s a *diagram not to scale* or coordinates are only for illustration; real geometry is different.\n\n---\n\n**Step 4 – Redo from scratch with given lengths**\n\nWe know:\n\n- \\(CDEG\\) is square side 3.  \n- \\(B, C, D\\) collinear on the bottom. \\(C\\) is left of \\(D\\), \\(B\\) is left of \\(C\\). But how far is BC? Possibly related to BE=5.\n\n- \\(BEFH\\) rectangle: vertices in order B-E-F-H. So BE is a side. \\(BE=5\\).\n\nWe need BH = other side of rectangle? Wait: rectangle BEFH: B-E is one side, E-F is other side, so BH is the other side? No, in rectangle B-E-F-H, sides: BE, EF, FH, HB. So BH is *not* a side — it’s a diagonal? Wait but order B-E-F-H means edges: B-E, E-F, F-H, H-B. HB is a side, so BH = HB is a side.\n\nIndeed BH is the side adjacent to BE in rectangle.\n\nSo we need the other side length of rectangle BEFH.\n\n---\n\n**Step 5 – Geometry relations**\n\nLet’s place coordinates:\n\nLet \\(C=(0,0)\\), \\(D=(3,0)\\) (since CD=3).  \nThen \\(E=(3,3)\\), \\(G=(0,3)\\) for square CDEG.\n\nB is to the left of C along x-axis: \\(B=(-x,0)\\) for some \\(x>0\\).\n\nGiven BE=5: distance from \\(B=(-x,0)\\) to \\(E=(3,3)\\) is 5.\n\nSo:  \n\\((3 - (-x))^2 + (3 - 0)^2",
+  "extracted": null,
+  "extract": "no_answer_line",
+  "wtok": 0.0
+ }
+]

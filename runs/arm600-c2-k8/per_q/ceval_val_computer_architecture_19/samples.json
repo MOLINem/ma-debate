@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:computer_architecture:19",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：D\n通用寄存器用于暂存运算数据和运算结果，可由程序员编程访问；存放指令的是指令寄存器，存放程序状态字的是状态寄存器，本身带计数或移位逻辑的是专用寄存器。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 216.0
+ },
+ {
+  "qid": "ceval:val:computer_architecture:19",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：D\n通用寄存器用于暂存运算数据和结果，是CPU中可由指令直接访问的通用存储单元；指令寄存器、状态字寄存器、计数器等属于专用寄存器，故D正确。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 214.0
+ },
+ {
+  "qid": "ceval:val:computer_architecture:19",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：D\n通用寄存器用于暂存操作数、地址和运算结果，可由程序员编程使用；程序状态字放在状态寄存器，计数与移位逻辑属于专用寄存器。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 204.0
+ },
+ {
+  "qid": "ceval:val:computer_architecture:19",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：D\n通用寄存器用于暂存运算数据、地址及运算结果，可由程序员编程访问，故D正确；A指令寄存器、B程序状态字寄存器均属专用寄存器，C计数/移位逻辑是专用功能寄存器特征。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 232.0
+ },
+ {
+  "qid": "ceval:val:computer_architecture:19",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:computer_architecture:19",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:computer_architecture:19",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:computer_architecture:19",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

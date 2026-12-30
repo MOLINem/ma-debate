@@ -1,0 +1,42 @@
+{
+ "qid": "theoremqa:test:172",
+ "arm": "c2",
+ "k": 4,
+ "tie": true,
+ "tie_type": "T4",
+ "counts": [
+  {
+   "rep": "约 415 ms（若按 400 ms 计亦可，取决于是否把首段发送时延计入总时间）。",
+   "n": 1,
+   "idxs": [
+    0
+   ]
+  },
+  {
+   "rep": "约 200 ms。",
+   "n": 1,
+   "idxs": [
+    1
+   ]
+  },
+  {
+   "rep": "约 1020 ms（约 1.02 s）。",
+   "n": 1,
+   "idxs": [
+    2
+   ]
+  },
+  {
+   "rep": "约 1300 ms（若按TCP丢包/窗口细节取整，约1.3 s）。",
+   "n": 1,
+   "idxs": [
+    3
+   ]
+  }
+ ],
+ "equiv_merges": [],
+ "chosen": "约 415 ms（若按 400 ms 计亦可，取决于是否把首段发送时延计入总时间）。",
+ "earliest_idx": 0,
+ "gold": "918",
+ "tie_contains_correct": false
+}

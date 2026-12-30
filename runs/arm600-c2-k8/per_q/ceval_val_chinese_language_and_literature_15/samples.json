@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:chinese_language_and_literature:15",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：C\n汤显祖是明代戏曲家，代表作《牡丹亭》，被誉为“中国十六世纪的莎士比亚”。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 165.0
+ },
+ {
+  "qid": "ceval:val:chinese_language_and_literature:15",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：C\n汤显祖是明代戏曲家，代表作《牡丹亭》，因作品的人文精神与艺术成就被比作“中国十六世纪的莎士比亚”。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 183.0
+ },
+ {
+  "qid": "ceval:val:chinese_language_and_literature:15",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：C\n汤显祖是明代戏曲家，代表作《牡丹亭》，被誉为“中国十六世纪的莎士比亚”。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 165.0
+ },
+ {
+  "qid": "ceval:val:chinese_language_and_literature:15",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：C\n汤显祖是明代戏曲家，代表作《牡丹亭》，与莎士比亚同时代，故被誉为“中国十六世纪的莎士比亚”。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 177.0
+ },
+ {
+  "qid": "ceval:val:chinese_language_and_literature:15",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:chinese_language_and_literature:15",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:chinese_language_and_literature:15",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:chinese_language_and_literature:15",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

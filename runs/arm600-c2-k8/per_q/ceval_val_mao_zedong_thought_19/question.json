@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:mao_zedong_thought:19",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "正式把毛泽东思想确立为党的指导思想并首次写进党章的是____",
+ "choices": [
+  "中共六大",
+  "中共七大",
+  "中共八大",
+  "中共十二大"
+ ],
+ "gold": "B",
+ "surface_domain": "mao_zedong_thought",
+ "rendered_prompt": "正式把毛泽东思想确立为党的指导思想并首次写进党章的是____\n\n选项：\nA. 中共六大\nB. 中共七大\nC. 中共八大\nD. 中共十二大\n\n只回答选项字母，不要输出选项内容。"
+}

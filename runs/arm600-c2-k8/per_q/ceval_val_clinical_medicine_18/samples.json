@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:clinical_medicine:18",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：A\n结核球为类圆形结节或肿块影，边界较清，X线片上与周围型肺癌的团块影最相似，易混淆。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 198.0
+ },
+ {
+  "qid": "ceval:val:clinical_medicine:18",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：A\n\n结核球为干酪样坏死灶被纤维包膜包裹形成的球形病灶，边缘光滑、密度较高，X线片上呈孤立结节或肿块影，与周围型肺癌的球形肿块表现最为相似，故最易混淆。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 234.0
+ },
+ {
+  "qid": "ceval:val:clinical_medicine:18",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：A\n结核球为干酪样坏死灶被纤维包膜包裹形成的球形病灶，X线上呈孤立结节或肿块，边缘可分叶、有毛刺，与周围型肺癌表现相似，最易混淆。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 226.0
+ },
+ {
+  "qid": "ceval:val:clinical_medicine:18",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：A\n结核球为干酪样坏死灶被纤维包膜包裹形成的球形病灶，X线上呈孤立性结节或肿块，边缘光滑或分叶，与周围型肺癌的球形肿块表现相似，最易混淆。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 228.0
+ },
+ {
+  "qid": "ceval:val:clinical_medicine:18",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:clinical_medicine:18",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:clinical_medicine:18",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:clinical_medicine:18",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

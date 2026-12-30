@@ -1,0 +1,21 @@
+{
+ "qid": "mmlupro:control:2918",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "Within a few weeks of treatment with the drug 3TC, a patient's HIV population consists entirely of 3TC-resistant viruses. How can this result best be explained?",
+ "choices": [
+  "The patient was initially infected with a 3TC-resistant strain of the virus.",
+  "The patient's immune system developed a resistance to 3TC, causing the drug to become ineffective.",
+  "The 3TC drug triggered a mutation in the HIV virus, causing it to become resistant.",
+  "The patient's body started producing 3TC-resistant viruses in response to the drug treatment.",
+  "A few drug-resistant viruses were present at the start of treatment, and natural selection increased their frequency.",
+  "The HIV virus can naturally resist any form of drug treatment.",
+  "The patient must have become reinfected with 3TC-resistant viruses.",
+  "HIV began making drug-resistant versions of reverse transcriptase in response to the drug.",
+  "The 3TC drug led to an increase in the production of HIV viruses.",
+  "HIV can change its surface proteins and resist vaccines."
+ ],
+ "gold": "E",
+ "surface_domain": "biology",
+ "rendered_prompt": "Within a few weeks of treatment with the drug 3TC, a patient's HIV population consists entirely of 3TC-resistant viruses. How can this result best be explained?\n\n选项：\nA. The patient was initially infected with a 3TC-resistant strain of the virus.\nB. The patient's immune system developed a resistance to 3TC, causing the drug to become ineffective.\nC. The 3TC drug triggered a mutation in the HIV virus, causing it to become resistant.\nD. The patient's body started producing 3TC-resistant viruses in response to the drug treatment.\nE. A few drug-resistant viruses were present at the start of treatment, and natural selection increased their frequency.\nF. The HIV virus can naturally resist any form of drug treatment.\nG. The patient must have become reinfected with 3TC-resistant viruses.\nH. HIV began making drug-resistant versions of reverse transcriptase in response to the drug.\nI. The 3TC drug led to an increase in the production of HIV viruses.\nJ. HIV can change its surface proteins and resist vaccines.\n\n只回答选项字母，不要输出选项内容。"
+}

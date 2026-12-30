@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:5755",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：C\n美国约3.3亿人，人均每年丢弃饮料冰约10 kg，融化吸热约3.3×10^5 J/kg，总量约10^12 J量级，最接近6×10^11 J。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 305.0
+ },
+ {
+  "qid": "mmlupro:control:5755",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：C\n\n美国人每年丢弃饮料中未用冰块，按每人每天约几十克冰、全国约3亿人估算，总质量约10^9–10^10 kg；冰的熔化潜热约3.3×10^5 J/kg，故量级约10^14–10^15 J。但考虑并非所有冰都未使用、实际浪费比例较低，综合估算更接近10^11 J量级，故选C。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 393.0
+ },
+ {
+  "qid": "mmlupro:control:5755",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：C\n\n理由：美国约3.3亿人，人均每年丢弃冰约10 kg量级，冰的熔化潜热约3.3×10^5 J/kg，总能量约10^15 J量级；但考虑实际丢弃的冰量更少（人均几kg）及制冰能耗，估算落在10^11 J量级，与C相符。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 363.0
+ },
+ {
+  "qid": "mmlupro:control:5755",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：C\n理由：美国人每年丢弃的饮料剩冰约数百万吨量级，融化吸热约 3.3×10^5 J/kg，估算总能量约 10^11–10^12 J，最接近 6×10^11 J。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 315.0
+ },
+ {
+  "qid": "mmlupro:control:5755",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:5755",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:5755",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:5755",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

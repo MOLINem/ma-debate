@@ -1,0 +1,23 @@
+{
+ "qid": "theoremqa:test:398",
+ "arm": "c2",
+ "answer_type": "numeric",
+ "final_answer": "\\(\\Delta p \\approx 5.0\\times10^{-25}\\ \\text{kg·m/s}\\)",
+ "correct": null,
+ "reason": "numeric|pred_symbolic_symbolic_parse_fail",
+ "tie": false,
+ "tie_type": null,
+ "calls_n": 8,
+ "wtok": 4451.0,
+ "budget_k": 8,
+ "B": 3520.0,
+ "rel_gap": 0.26448863636363634,
+ "equal_cost_quality": "reference",
+ "first_round_agreement": false,
+ "rounds_n": 2,
+ "over_budget": true,
+ "ref_wtok": 3520.0,
+ "n_samples": 8,
+ "cost_usd_total": 0.00062314,
+ "ts": "2026-12-28T14:01:01Z"
+}

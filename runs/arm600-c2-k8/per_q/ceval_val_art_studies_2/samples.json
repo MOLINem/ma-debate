@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:art_studies:2",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：C\n莎士比亚是英国文艺复兴时期戏剧家，不属于法国古典主义戏剧代表人物；高乃依、拉辛、莫里哀均为古典主义代表。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 183.0
+ },
+ {
+  "qid": "ceval:val:art_studies:2",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：C\n莎士比亚是英国文艺复兴时期剧作家，不属于法国古典主义戏剧代表人物；高乃依、拉辛、莫里哀均为古典主义代表。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 183.0
+ },
+ {
+  "qid": "ceval:val:art_studies:2",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：C\n莎士比亚是英国文艺复兴时期戏剧家，不属于法国古典主义戏剧代表人物；高乃依、拉辛、莫里哀均为古典主义代表。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 183.0
+ },
+ {
+  "qid": "ceval:val:art_studies:2",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：C\n\n莎士比亚是英国文艺复兴时期戏剧家，不属于法国古典主义戏剧代表人物；高乃依、拉辛、莫里哀均为古典主义戏剧代表。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 185.0
+ },
+ {
+  "qid": "ceval:val:art_studies:2",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:art_studies:2",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:art_studies:2",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:art_studies:2",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

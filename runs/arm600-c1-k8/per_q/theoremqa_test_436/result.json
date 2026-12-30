@@ -1,0 +1,23 @@
+{
+ "qid": "theoremqa:test:436",
+ "arm": "c1",
+ "answer_type": "choice",
+ "final_answer": "t\\,v' = \\frac{v - 3}{1 - v}",
+ "correct": null,
+ "reason": "choice|gold_parse_fail",
+ "tie": true,
+ "tie_type": "T2",
+ "calls_n": 8,
+ "wtok": 7472.0,
+ "budget_k": 8,
+ "B": 3520.0,
+ "rel_gap": 1.1227272727272728,
+ "equal_cost_quality": "out_of_tolerance",
+ "first_round_agreement": false,
+ "rounds_n": 1,
+ "over_budget": true,
+ "ref_wtok": 3520.0,
+ "n_samples": 8,
+ "cost_usd_total": 0.00104608,
+ "ts": "2026-12-28T09:50:50Z"
+}

@@ -1,0 +1,10 @@
+{
+ "qid": "math500:holdout:442",
+ "source": "math500",
+ "answer_type": "numeric",
+ "question": "Let $f(x) = 2^x.$ Find $\\sqrt{f(f(f(f(1))))}.$",
+ "choices": null,
+ "gold": "256",
+ "surface_domain": "algebra",
+ "rendered_prompt": "Let $f(x) = 2^x.$ Find $\\sqrt{f(f(f(f(1))))}.$"
+}

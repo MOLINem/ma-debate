@@ -1,0 +1,42 @@
+{
+ "qid": "theoremqa:test:527",
+ "arm": "c2",
+ "k": 4,
+ "tie": true,
+ "tie_type": "T4",
+ "counts": [
+  {
+   "rep": "的。由半角公式 \\(\\cos^2(\\pi/8)=\\frac{1+\\cos(\\pi/4)}{2}=\\frac{2+\\sqrt2}{4}\\)，取正值得 \\(\\cos(\\pi/8)=\\frac{\\sqrt{2+\\sqrt2}}{2}\\)。",
+   "n": 1,
+   "idxs": [
+    0
+   ]
+  },
+  {
+   "rep": "的，\\(\\cos(\\pi/8)=(\\sqrt{2+\\sqrt{2}})/2\\)。",
+   "n": 1,
+   "idxs": [
+    1
+   ]
+  },
+  {
+   "rep": "。",
+   "n": 1,
+   "idxs": [
+    2
+   ]
+  },
+  {
+   "rep": "，等式成立。",
+   "n": 1,
+   "idxs": [
+    3
+   ]
+  }
+ ],
+ "equiv_merges": [],
+ "chosen": "的。由半角公式 \\(\\cos^2(\\pi/8)=\\frac{1+\\cos(\\pi/4)}{2}=\\frac{2+\\sqrt2}{4}\\)，取正值得 \\(\\cos(\\pi/8)=\\frac{\\sqrt{2+\\sqrt2}}{2}\\)。",
+ "earliest_idx": 0,
+ "gold": "True",
+ "tie_contains_correct": false
+}

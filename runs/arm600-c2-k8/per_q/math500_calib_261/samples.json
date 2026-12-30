@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "math500:calib:261",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：76\n\n因为 \\(AB\\) 是直径，所以圆周角 \\(\\angle C=90^\\circ\\)。又已知 \\(\\angle A=14^\\circ\\)，故 \\(\\angle B=180^\\circ-90^\\circ-14^\\circ=76^\\circ\\)。",
+  "extracted": "76",
+  "extract": "answer_line",
+  "wtok": 222.0
+ },
+ {
+  "qid": "math500:calib:261",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：76°\n\n理由：AB为直径，所以∠C=90°（直径所对圆周角为直角）。三角形内角和为180°，故∠B=180°−90°−14°=76°。",
+  "extracted": "76°",
+  "extract": "answer_line",
+  "wtok": 202.0
+ },
+ {
+  "qid": "math500:calib:261",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：76°\n\n理由：AB 是直径，所以圆周角 ∠ACB = 90°。三角形内角和为 180°，故 ∠B = 180° − 90° − 14° = 76°。",
+  "extracted": "76°",
+  "extract": "answer_line",
+  "wtok": 206.0
+ },
+ {
+  "qid": "math500:calib:261",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：76\n\n理由：AB 是直径，所以圆周角 \\(\\angle C=90^\\circ\\)。三角形内角和为 \\(180^\\circ\\)，因此 \\(\\angle B=180^\\circ-90^\\circ-14^\\circ=76^\\circ\\)。",
+  "extracted": "76",
+  "extract": "answer_line",
+  "wtok": 218.0
+ },
+ {
+  "qid": "math500:calib:261",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "Let's go step-by-step.\n\n---\n\nWe have triangle \\(ABC\\) inscribed in a circle with \\(AB\\) as a diameter.\n\n**Step 1: Understanding the geometry**\n\n- \\(AB\\) is a diameter, so by Thales' theorem, any point \\(C\\) on the circle (other than \\(A\\) or \\(B\\)) will form a right angle at \\(C\\).  \nThat means \\(\\angle ACB = 90^\\circ\\).\n\nSo we know:\n\n\\[\n\\angle C = 90^\\circ\n\\]\n\n---\n\n**Step 2: Using the given angle**\n\nWe are told \\(\\angle A = 14^\\circ\\).\n\n---\n\n**Step 3: Sum of angles in a triangle**\n\nThe sum of angles in any triangle is \\(180^\\circ\\):\n\n\\[\n\\angle A + \\angle B + \\angle C = 180^\\circ\n\\]\n\\[\n14^\\circ + \\angle B + 90^\\circ = 180^\\circ\n\\]\n\\[\n\\angle B + 104^\\circ = 180^\\circ\n\\]\n\\[\n\\angle B = 76^\\circ\n\\]\n\n---\n\n**Step 4: Conclusion**\n\nThe measure of \\(\\angle B\\) is:\n\n\\[\n\\boxed{76}\n\\]",
+  "extracted": "76",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:calib:261",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "Alright, let's go step-by-step.\n\n---\n\nWe have triangle \\(ABC\\) inscribed in a circle.\n\n**Step 1 – Interpret the given info**\n\nIt’s given that \\(AB\\) is a diameter of the circle. That’s important: any angle subtended by a diameter at the circumference is a right angle.\n\nThat means:\n\n\\[\n\\angle ACB = 90^\\circ\n\\]\n\nbecause \\(C\\) lies on the circle, and \\(AB\\) is the diameter.\n\n---\n\n**Step 2 – Use the angle sum of a triangle**\n\nWe’re given \\(\\angle A = 14^\\circ\\).\n\nIn triangle \\(ABC\\), the sum of angles is:\n\n\\[\n\\angle A + \\angle B + \\angle C = 180^\\circ\n\\]\n\nWe know \\(\\angle A = 14^\\circ\\) and \\(\\angle C = 90^\\circ\\).\n\nSo:\n\n\\[\n14^\\circ + \\angle B + 90^\\circ = 180^\\circ\n\\]\n\n---\n\n**Step 3 – Solve for \\(\\angle B\\)**\n\n\\[\n\\angle B + 104^\\circ = 180^\\circ\n\\]\n\\[\n\\angle B = 76^\\circ\n\\]\n\n---\n\n**Step 4 – Conclusion**\n\n\\[\n\\boxed{76}\n\\]",
+  "extracted": "76",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:calib:261",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "Let’s go step-by-step.\n\n---\n\n**Step 1: Interpret the problem.**\n\nWe have triangle \\(ABC\\) inscribed in a circle, with \\(AB\\) as a diameter.  \nThis means the circle’s center lies on \\(AB\\), and \\(AB\\) is the longest chord — a diameter.\n\n---\n\n**Step 2: Use the property of a triangle in a semicircle.**\n\nA key geometry fact: If a triangle is inscribed in a circle and one side is a diameter, then the angle opposite that side is a right angle (Thales' theorem).\n\nHere, \\(AB\\) is the diameter, so the angle opposite to \\(AB\\) is \\(\\angle C\\).  \nThus:\n\n\\[\n\\angle C = 90^\\circ\n\\]\n\n---\n\n**Step 3: Use the sum of angles in a triangle.**\n\nWe know:\n\n\\[\n\\angle A + \\angle B + \\angle C = 180^\\circ\n\\]\nGiven \\(\\angle A = 14^\\circ\\) and \\(\\angle C = 90^\\circ\\):\n\n\\[\n14^\\circ + \\angle B + 90^\\circ = 180^\\circ\n\\]\n\\[\n\\angle B + 104^\\circ = 180^\\circ\n\\]\n\\[\n\\angle B = 76^\\circ\n\\]\n\n---\n\n**Step 4: Conclusion.**\n\n\\[\n\\boxed{76}\n\\]",
+  "extracted": "76",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:calib:261",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "We are given:\n\n- Triangle \\(ABC\\) is inscribed in a circle.\n- \\(AB\\) is a diameter.\n- \\(\\angle A = 14^\\circ\\).\n- Need \\(\\angle B\\).\n\n---\n\n**Step 1 – Recall circle geometry fact**  \nIf \\(AB\\) is a diameter, then the angle subtended by \\(AB\\) at the circumference, \\(\\angle ACB\\), is a right angle (Thales' theorem).\n\nSo:\n\\[\n\\angle C = 90^\\circ\n\\]\n\n---\n\n**Step 2 – Use triangle angle sum**  \nIn triangle \\(ABC\\):\n\\[\n\\angle A + \\angle B + \\angle C = 180^\\circ\n\\]\nWe know:\n\\[\n14^\\circ + \\angle B + 90^\\circ = 180^\\circ\n\\]\n\\[\n\\angle B + 104^\\circ = 180^\\circ\n\\]\n\\[\n\\angle B = 76^\\circ\n\\]\n\n---\n\n**Step 3 – Conclusion**  \n\\[\n\\boxed{76}\n\\]",
+  "extracted": "76",
+  "extract": "boxed",
+  "wtok": 0.0
+ }
+]

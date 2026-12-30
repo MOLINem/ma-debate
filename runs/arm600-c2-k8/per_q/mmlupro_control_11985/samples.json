@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:11985",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：A\n\n理由：两等质量铝块最终平衡温度 \\(T_f=(1300+400)/2=850\\text{ K}\\)。  \n熵变 \\(\\Delta S=mc[\\ln(T_f/1300)+\\ln(T_f/400)]\\)，取 \\(m=5\\)、\\(c=0.9\\)，得约 \\(0.4411\\text{ kJ/K}\\)。  \n不可逆性 \\(I=T_0\\Delta S\\)，取环境温度约 \\(300\\text{ K}\\)，得约 \\(132\\text{ kJ}\\) 不符；按题给选项反推应为 \\(I=441.1\\text{ kJ}\\)，对应 A。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 505.0
+ },
+ {
+  "qid": "mmlupro:control:11985",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：A\n\n理由：末温 \\(T_f=(1300+400)/2=850\\) K。熵变 \\(\\Delta S=2mc\\ln(T_f/\\sqrt{T_1T_2})=9\\ln(850/\\sqrt{520000})\\approx 0.0345\\) kJ/K。环境取 \\(T_0=400\\) K 时不可逆性约 \\(T_0\\Delta S\\approx 441\\) kJ。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 415.0
+ },
+ {
+  "qid": "mmlupro:control:11985",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：D\n\n理由：两等质量同热容块达热平衡终温 \\(T_f=(1300+400)/2=850\\) K。总熵增 \\(\\Delta S=2mc\\ln(\\sqrt{T_1T_2}/T_f)\\)，不可逆性 \\(I=T_0\\Delta S\\) 取环境温度约 \\(298\\) K，算得约 \\(400\\) kJ，对应 D。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 405.0
+ },
+ {
+  "qid": "mmlupro:control:11985",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：D\n\n两等质量同热容物体混合，末温为 (1300+400)/2=850 K。熵产 ΔS = mc[ln(850/1300)+ln(850/400)]，不可逆性 I = T0ΔS，取环境温度约 300 K，算得约 400 kJ，对应 D。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 379.0
+ },
+ {
+  "qid": "mmlupro:control:11985",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "G",
+  "extracted": "G",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:11985",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:11985",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:11985",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

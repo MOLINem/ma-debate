@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "math500:holdout:334",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：-120\n\n理由：三式相加得 \\(2(a+b+c)=0\\)，故 \\(a+b+c=0\\)。于是 \\(c=-8\\)，\\(a=3\\)，\\(b=5\\)，所以 \\(abc=3\\cdot5\\cdot(-8)=-120\\)。",
+  "extracted": "-120",
+  "extract": "answer_line",
+  "wtok": 228.0
+ },
+ {
+  "qid": "math500:holdout:334",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：-120  \n理由：三式相加得 \\(2(a+b+c)=0\\)，故 \\(a+b+c=0\\)。于是 \\(c=-8,\\ a=3,\\ b=5\\)，所以 \\(abc=3\\times5\\times(-8)=-120\\)。",
+  "extracted": "-120",
+  "extract": "answer_line",
+  "wtok": 220.0
+ },
+ {
+  "qid": "math500:holdout:334",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：-120\n\n理由：三式相加得 2(a+b+c)=0，所以 a+b+c=0。于是 c=-8，a=3，b=5，故 abc=3×5×(-8)=-120。",
+  "extracted": "-120",
+  "extract": "answer_line",
+  "wtok": 206.0
+ },
+ {
+  "qid": "math500:holdout:334",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：-120\n\n理由：三式相加得 \\(2(a+b+c)=0\\)，所以 \\(a+b+c=0\\)。于是 \\(c=-(a+b)=-8\\)，\\(a=-(b+c)=3\\)，\\(b=-(a+c)=5\\)。因此 \\(abc=3\\times5\\times(-8)=-120\\)。",
+  "extracted": "-120",
+  "extract": "answer_line",
+  "wtok": 252.0
+ },
+ {
+  "qid": "math500:holdout:334",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "We have the system:\n\n\\[\n\\begin{cases}\na + b = 8 \\\\\nb + c = -3 \\\\\na + c = -5\n\\end{cases}\n\\]\n\n**Step 1 – Add all three equations:**\n\n\\[\n(a+b) + (b+c) + (a+c) = 8 + (-3) + (-5)\n\\]\n\\[\n2a + 2b + 2c = 0\n\\]\n\\[\na + b + c = 0\n\\]\n\n**Step 2 – Solve for each variable:**\n\nFrom \\(a+b+c=0\\):\n\n- \\(a = (a+b+c) - (b+c) = 0 - (-3) = 3\\)\n- \\(b = (a+b+c) - (a+c) = 0 - (-5) = 5\\)\n- \\(c = (a+b+c) - (a+b) = 0 - 8 = -8\\)\n\n**Step 3 – Compute product:**\n\n\\[\nabc = 3 \\times 5 \\times (-8) = -120\n\\]\n\n\\[\n\\boxed{-120}\n\\]",
+  "extracted": "-120",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:holdout:334",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "We have the system:\n\n\\[\na + b = 8\n\\]\n\\[\nb + c = -3\n\\]\n\\[\na + c = -5\n\\]\n\nWe can solve by adding all three equations:\n\n\\[\n(a+b) + (b+c) + (a+c) = 8 + (-3) + (-5)\n\\]\n\\[\n2a + 2b + 2c = 0\n\\]\n\\[\na + b + c = 0\n\\]\n\nNow, from \\(a+b+c = 0\\), we can find each variable.\n\nFrom \\(a+b=8\\) and \\(a+b+c=0\\):\n\\[\n8 + c = 0 \\implies c = -8\n\\]\n\nFrom \\(b+c = -3\\):\n\\[\nb - 8 = -3 \\implies b = 5\n\\]\n\nFrom \\(a+c = -5\\):\n\\[\na - 8 = -5 \\implies a = 3\n\\]\n\nCheck: \\(a+b = 3+5=8\\), \\(b+c = 5-8=-3\\), \\(a+c=3-8=-5\\). Works.\n\nSo:\n\\[\nabc = 3 \\times 5 \\times (-8) = -120\n\\]\n\n\\[\n\\boxed{-120}\n\\]",
+  "extracted": "-120",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:holdout:334",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "Alright, let's go step-by-step.\n\nWe have the system:\n\n\\[\na + b = 8\n\\]\n\\[\nb + c = -3\n\\]\n\\[\na + c = -5\n\\]\n\n---\n\n**Step 1: Solve for \\(a, b, c\\)**\n\nWe can add all three equations:\n\n\\[\n(a+b) + (b+c) + (a+c) = 8 + (-3) + (-5)\n\\]\n\nThe left-hand side simplifies:\n\n\\[\na + b + b + c + a + c = 2a + 2b + 2c = 2(a+b+c)\n\\]\n\nThe right-hand side is:\n\n\\[\n8 - 3 - 5 = 0\n\\]\n\nSo:\n\n\\[\n2(a+b+c) = 0\n\\]\n\\[\na+b+c = 0\n\\]\n\n---\n\n**Step 2: Find each variable**\n\nFrom \\(a+b+c=0\\):\n\n- \\(a+b = 8\\) implies \\(c = (a+b+c) - (a+b) = 0 - 8 = -8\\).\n\n- \\(b+c = -3\\) implies \\(a = 0 - (-3) = 3\\).\n\n- \\(a+c = -5\\) implies \\(b = 0 - (-5) = 5\\).\n\nLet’s verify: \\(a=3\\), \\(b=5\\), \\(c=-8\\).\n\nCheck sums:\n\n- \\(a+b = 3+5=8\\) ✔\n- \\(b+c = 5+(-8)=-3\\) ✔\n- \\(a+c = 3+(-8)=-5\\) ✔\n\n---\n\n**Step 3: Compute \\(abc\\)**\n\n\\[\nabc = 3 \\times 5 \\times (-8) = 15 \\times (-8) = -120\n\\]\n\n---\n\n\\[\n\\boxed{-120}\n\\]",
+  "extracted": "-120",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:holdout:334",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "We are given the system:\n\n\\[\na + b = 8\n\\]\n\\[\nb + c = -3\n\\]\n\\[\na + c = -5\n\\]\n\n---\n\n**Step 1: Solve for \\(a, b, c\\).**\n\nAdd all three equations:\n\n\\[\n(a+b) + (b+c) + (a+c) = 8 + (-3) + (-5)\n\\]\n\\[\n2a + 2b + 2c = 0\n\\]\n\\[\na + b + c = 0\n\\]\n\n---\n\n**Step 2: Use \\(a+b+c=0\\) along with given sums.**\n\nFrom \\(a+b=8\\) and \\(a+b+c=0\\):\n\\[\n8 + c = 0 \\implies c = -8\n\\]\n\nFrom \\(b+c=-3\\):\n\\[\nb + (-8) = -3 \\implies b = 5\n\\]\n\nFrom \\(a+c=-5\\):\n\\[\na + (-8) = -5 \\implies a = 3\n\\]\n\n---\n\n**Step 3: Verify sums:**\n- \\(a+b = 3+5=8\\) ✅\n- \\(b+c = 5+(-8) = -3\\) ✅\n- \\(a+c = 3+(-8) = -5\\) ✅\n\n---\n\n**Step 4: Find \\(abc\\):**\n\\[\nabc = 3 \\times 5 \\times (-8) = -120\n\\]\n\n\\[\n\\boxed{-120}\n\\]",
+  "extracted": "-120",
+  "extract": "boxed",
+  "wtok": 0.0
+ }
+]

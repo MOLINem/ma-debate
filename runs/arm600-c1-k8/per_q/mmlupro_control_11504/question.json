@@ -1,0 +1,15 @@
+{
+ "qid": "mmlupro:control:11504",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "If a Hexadecimal number needs to convert to binary. For each hexadecimal digit, there will be how many bits",
+ "choices": [
+  "1",
+  "2",
+  "4",
+  "8"
+ ],
+ "gold": "C",
+ "surface_domain": "engineering",
+ "rendered_prompt": "If a Hexadecimal number needs to convert to binary. For each hexadecimal digit, there will be how many bits\n\n选项：\nA. 1\nB. 2\nC. 4\nD. 8\n\n只回答选项字母，不要输出选项内容。"
+}

@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "mmlupro:control:1976",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "E",
+    "stance_label": "E"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "E",
+    "stance_label": "E"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "E",
+    "stance_label": "E"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "E",
+    "stance_label": "E"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "mmlupro:control:1976",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：E\n\n护士目睹外科医生销毁术后X光片，属于与案件相关的间接证据（可能显示对己不利证据的销毁意识），具有相关性。其证明力大小应由陪审团判断，而非由法官预先排除。",
+    "stance_label": "E"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：E\n\n护士亲眼目睹外科医生销毁术后X光片，属相关性证据（涉及可能的不利证据销毁，可支持过失与损害赔偿主张），并非传闻或附带事项。其证明力与偏见之权衡不致使证据被排除，应由陪审团评定其证明分量。",
+    "stance_label": "E"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：E\n\n证据相关性：故意销毁术后X光片可推断该证据对其不利，与过失争议相关；属间接证据，可采，证明力由陪审团衡量。",
+    "stance_label": "E"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：E\n\n证据显示一方故意毁坏与争点相关的证据，可作不利推定，具有相关性；是否故意及证明力大小属陪审团判断，故可采纳，由陪审团衡量其分量。",
+    "stance_label": "E"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

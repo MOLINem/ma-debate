@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:223",
+ "source": "theoremqa",
+ "answer_type": "symbolic",
+ "question": "Let a undirected graph G with edges E = {<0,2>, <2,4>, <3,4>, <1,4>}, which <A,B> represent Node A is connected to Node B. What is the minimum vertex cover of G if 0 is one of vertex cover? Represent the vertex cover in a list of ascending order.",
+ "choices": null,
+ "gold": "[0, 4]",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "Let a undirected graph G with edges E = {<0,2>, <2,4>, <3,4>, <1,4>}, which <A,B> represent Node A is connected to Node B. What is the minimum vertex cover of G if 0 is one of vertex cover? Represent the vertex cover in a list of ascending order."
+}

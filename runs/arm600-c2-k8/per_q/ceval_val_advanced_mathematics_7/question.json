@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:advanced_mathematics:7",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "计算二重积分:$\\iint_D{x\\mathrm{d}x\\mathrm{d}y}=$.其中$D$为由直线$y=-x+2,x$轴以及曲线$y=\\sqrt{2x-x^2}$所围成的平面区域.____",
+ "choices": [
+  "$\\frac{\\pi}{4}+\\frac{1}{3}$",
+  "$\\frac{\\pi}{2}+\\frac{1}{3}$",
+  "$\\frac{\\pi}{2}+\\frac{1}{4}$",
+  "$\\frac{\\pi}{2}+\\frac{2}{3}$"
+ ],
+ "gold": "A",
+ "surface_domain": "advanced_mathematics",
+ "rendered_prompt": "计算二重积分:$\\iint_D{x\\mathrm{d}x\\mathrm{d}y}=$.其中$D$为由直线$y=-x+2,x$轴以及曲线$y=\\sqrt{2x-x^2}$所围成的平面区域.____\n\n选项：\nA. $\\frac{\\pi}{4}+\\frac{1}{3}$\nB. $\\frac{\\pi}{2}+\\frac{1}{3}$\nC. $\\frac{\\pi}{2}+\\frac{1}{4}$\nD. $\\frac{\\pi}{2}+\\frac{2}{3}$\n\n只回答选项字母，不要输出选项内容。"
+}

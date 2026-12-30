@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "mmlupro:control:8306",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "H",
+    "stance_label": "H"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "H",
+    "stance_label": "H"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "H",
+    "stance_label": "H"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "H",
+    "stance_label": "H"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "mmlupro:control:8306",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：H\n\n在单位正方形内，\\(x+y\\le1\\) 的部分是直角三角形，积分 \\(\\int_0^1\\int_0^{1-x}(1-x-y)\\,dy\\,dx=\\int_0^1\\frac{(1-x)^2}{2}dx=\\frac16\\approx0.16667\\)。",
+    "stance_label": "H"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：H\n\n积分区域为三角形 \\(x\\ge0,y\\ge0,x+y\\le1\\)，被积函数 \\(1-x-y\\)。该积分等于 \\(\\int_0^1\\int_0^{1-x}(1-x-y)\\,dy\\,dx=\\frac16\\approx0.16667\\)。",
+    "stance_label": "H"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：H\n\n理由：在单位正方形内，区域为三角形 \\(x\\ge0,y\\ge0,x+y\\le1\\)，积分\n\\[\n\\int_0^1\\int_0^{1-x}(1-x-y)\\,dy\\,dx\n=\\frac12\\int_0^1(1-x)^2dx=\\frac16\\approx0.16667.\n\\]",
+    "stance_label": "H"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：H\n\n积分区域为 \\(x,y\\ge0,\\ x+y\\le1\\)，被积函数 \\(1-x-y\\)。  \n\\[\n\\int_0^1\\int_0^{1-x}(1-x-y)\\,dy\\,dx\n=\\int_0^1\\frac{(1-x)^2}{2}\\,dx\n=\\frac16\\approx0.16667\n\\]",
+    "stance_label": "H"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

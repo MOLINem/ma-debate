@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "ceval:val:computer_network:3",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "C",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "C",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "C",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "C",
+    "stance_label": "C"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "ceval:val:computer_network:3",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：D\n\n理由：TCP/UDP端口空间相互独立，同一端口号可分别用于TCP和UDP，故C正确；TSAD应为“IP+端口”组合，但D表述为“IP和端口的组合”本身没错，问题在于错误项应选D（TSAD实为传输层服务访问点，即IP地址+端口号，但选项表述不完整/不准确）。",
+    "stance_label": "D"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：C\nTCP和UDP是不同传输层协议，端口空间相互独立，同一端口号可分别被TCP和UDP使用，故C错误。",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：C\nTCP和UDP是不同协议，各自有独立的端口空间，同一端口号可分别被TCP和UDP使用（如53端口），故C错误。TSAP是IP与端口组合，D正确。",
+    "stance_label": "C"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：C\n理由：TCP和UDP是不同传输层协议，各自拥有独立的端口空间，因此同一端口号可同时被TCP和UDP使用，C错误。",
+    "stance_label": "C"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

@@ -1,0 +1,10 @@
+{
+ "qid": "math500:holdout:350",
+ "source": "math500",
+ "answer_type": "numeric",
+ "question": "Find the units digit of $18^6.$",
+ "choices": null,
+ "gold": "4",
+ "surface_domain": "number_theory",
+ "rendered_prompt": "Find the units digit of $18^6.$"
+}

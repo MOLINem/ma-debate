@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:5262",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：F\n\n理由：测试销售高估，应从发货凭证追查至销售日记账，验证已发货才入账；若销售日记账中的记录找不到对应发货凭证，即为虚构或提前确认收入。",
+  "extracted": "F",
+  "extract": "answer_line",
+  "wtok": 304.0
+ },
+ {
+  "qid": "mmlupro:control:5262",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：F\n\n理由：测试销售高估，应从发货凭证追查至销售日记账，验证已发货才入账；若销售日记账有记录却无对应发货凭证，说明可能虚构销售。",
+  "extracted": "F",
+  "extract": "answer_line",
+  "wtok": 302.0
+ },
+ {
+  "qid": "mmlupro:control:5262",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：F\n\n理由：测试销售高估，应从发货凭证追查至销售日记账，验证已发货才入账；若销售日记账中的记录无对应发货凭证，即为虚构或提前确认收入的高估。",
+  "extracted": "F",
+  "extract": "answer_line",
+  "wtok": 308.0
+ },
+ {
+  "qid": "mmlupro:control:5262",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：F\n\n要查销售高估，应从发货凭证追查到销售日记账：若销售已入账但无对应发货凭证，即为虚增销售。",
+  "extracted": "F",
+  "extract": "answer_line",
+  "wtok": 282.0
+ },
+ {
+  "qid": "mmlupro:control:5262",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "E",
+  "extracted": "E",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:5262",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "E",
+  "extracted": "E",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:5262",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "E",
+  "extracted": "E",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:5262",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "E",
+  "extracted": "E",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

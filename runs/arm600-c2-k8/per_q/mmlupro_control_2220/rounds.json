@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "mmlupro:control:2220",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "G",
+    "stance_label": "G"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "G",
+    "stance_label": "G"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "G",
+    "stance_label": "G"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "G",
+    "stance_label": "G"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "mmlupro:control:2220",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：G\n理由：20世纪50年代氯丙嗪等抗精神病药物问世，使许多患者症状得以控制、可在社区治疗，成为去机构化的重要推动因素。",
+    "stance_label": "G"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：G\n\n理由：20世纪中叶抗精神病药物（如氯丙嗪）问世，使许多患者症状得以控制，可在社区治疗，推动了去机构化。",
+    "stance_label": "G"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：G\n\n理由：20世纪中期抗精神病药物（如氯丙嗪）问世，使许多患者症状得以控制，可在社区治疗，推动了去机构化。",
+    "stance_label": "G"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：G\n\n理由：20世纪中期抗精神病药物（如氯丙嗪）问世，使许多患者症状得以控制，可在社区治疗，推动了精神病人去机构化。",
+    "stance_label": "G"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

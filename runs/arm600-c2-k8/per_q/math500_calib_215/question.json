@@ -1,0 +1,10 @@
+{
+ "qid": "math500:calib:215",
+ "source": "math500",
+ "answer_type": "numeric",
+ "question": "If $x^2 - x - 1 = 0$, what is the value of $x^3 - 2x + 1$?",
+ "choices": null,
+ "gold": "2",
+ "surface_domain": "algebra",
+ "rendered_prompt": "If $x^2 - x - 1 = 0$, what is the value of $x^3 - 2x + 1$?"
+}

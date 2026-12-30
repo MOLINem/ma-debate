@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "theoremqa:test:587",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "By Fermat's Little Theorem, if \\(p\\) is prime and \\(a\\) is an integer, then\n\n\\[\na^p \\equiv a \\pmod{p}\n\\]\n\nso\n\n\\[\na^p - a \\equiv 0 \\pmod{p}.\n\\]\n\nTherefore,\n\n\\[\n(a^p - a) \\bmod p = 0.\n\\]\n\nThis holds for all integers \\(a\\), including when \\(p \\mid a\\) (in which case both sides are \\(0 \\bmod p\\)).",
+    "stance_label": null
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "By Fermat’s Little Theorem, if \\(p\\) is prime and \\(a\\) is any integer, then\n\n\\[\na^p \\equiv a \\pmod{p}.\n\\]\n\nTherefore,\n\n\\[\na^p - a \\equiv 0 \\pmod{p}.\n\\]\n\nSo the answer is:\n\n\\[\n\\boxed{0}\n\\]\n\nThis holds for all integers \\(a\\), including when \\(p\\) divides \\(a\\) (then both sides are \\(0 \\bmod p\\)).",
+    "stance_label": "0"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "By Fermat’s little theorem, if \\(p\\) is prime and \\(a\\) is an integer, then\n\n\\[\na^p \\equiv a \\pmod p.\n\\]\n\nSo,\n\n\\[\n(a^p - a) \\equiv 0 \\pmod p.\n\\]\n\nTherefore, the answer is:\n\n\\[\n\\boxed{0}\n\\]\n\nThis holds for every integer \\(a\\), including when \\(p \\mid a\\), in which case both sides are \\(0 \\pmod p\\).",
+    "stance_label": "0"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "If \\(p\\) is prime and \\(a\\) is an integer, then by **Fermat’s Little Theorem**:\n\n\\[\na^p \\equiv a \\pmod{p}\n\\]\n\nSo:\n\n\\[\na^p - a \\equiv 0 \\pmod{p}\n\\]\n\nThus:\n\n\\[\n\\boxed{(a^p - a) \\bmod p = 0}\n\\]\n\nThis holds for every integer \\(a\\), including when \\(p \\mid a\\) (in which case both sides are \\(0 \\bmod p\\)).",
+    "stance_label": "(a^p - a) \\bmod p = 0"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "theoremqa:test:587",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：0。\n\n理由：这是费马小定理：若 p 为素数，则对任意整数 a，都有 a^p ≡ a (mod p)，因此 (a^p − a) mod p = 0。",
+    "stance_label": "0。"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：0\n\n理由：由费马小定理，对任意整数 \\(a\\) 和素数 \\(p\\)，都有 \\(a^p \\equiv a \\pmod p\\)，因此 \\(a^p-a\\) 能被 \\(p\\) 整除，余数为 0。",
+    "stance_label": "0"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：0\n\n理由：由费马小定理，对任意整数 \\(a\\) 和素数 \\(p\\)，都有 \\(a^p \\equiv a \\pmod p\\)，因此 \\(a^p-a\\) 能被 \\(p\\) 整除，余数为 0。",
+    "stance_label": "0"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：0（即 \\(a^p \\equiv a \\pmod p\\)）。\n\n理由：这是费马小定理；当 \\(p\\mid a\\) 时两边模 \\(p\\) 都为 0，当 \\(p\\nmid a\\) 时 \\(a^{p-1}\\equiv 1\\pmod p\\)，故 \\(a^p-a\\equiv 0\\)。",
+    "stance_label": "0（即 \\(a^p \\equiv a \\pmod p\\)）。"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

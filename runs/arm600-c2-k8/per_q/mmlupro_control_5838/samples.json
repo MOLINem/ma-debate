@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:5838",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：B\nS公司按持股比例将40万美元应税所得计入股东：40%×400,000＝160,000美元，Carson应申报16万美元。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 319.0
+ },
+ {
+  "qid": "mmlupro:control:5838",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：B\n\nS公司为穿透实体，Carson应按40%持股比例报告公司应税所得：$400,000 × 40% = $160,000；分配本身不额外计税。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 331.0
+ },
+ {
+  "qid": "mmlupro:control:5838",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：B\nCarson持股40%，S公司按比例穿透所得为$400,000×40%=$160,000，股利分配不重复计入。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 315.0
+ },
+ {
+  "qid": "mmlupro:control:5838",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：B\nS公司按持股比例将40万美元所得计入股东所得，Carson占40%，应报16万美元；分配不另计。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 311.0
+ },
+ {
+  "qid": "mmlupro:control:5838",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:5838",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:5838",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:5838",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "math500:calib:262",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：4\n\n理由：方程化为 \\(10^x=10000=10^4\\)，所以 \\(x=4\\)。",
+  "extracted": "4",
+  "extract": "answer_line",
+  "wtok": 143.0
+ },
+ {
+  "qid": "math500:calib:262",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：4\n\n理由：$10^4 - 10 = 10000 - 10 = 9990$，等式成立，所以 $x = 4$。",
+  "extracted": "4",
+  "extract": "answer_line",
+  "wtok": 163.0
+ },
+ {
+  "qid": "math500:calib:262",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：4\n\n理由：由 \\(10^x-10=9990\\)，得 \\(10^x=10000=10^4\\)，所以 \\(x=4\\)。",
+  "extracted": "4",
+  "extract": "answer_line",
+  "wtok": 163.0
+ },
+ {
+  "qid": "math500:calib:262",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：4  \n理由：由 \\(10^x-10=9990\\)，得 \\(10^x=10000=10^4\\)，所以 \\(x=4\\)。",
+  "extracted": "4",
+  "extract": "answer_line",
+  "wtok": 163.0
+ },
+ {
+  "qid": "math500:calib:262",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "Let's solve step-by-step.\n\nWe are given:\n\n\\[\n10^x - 10 = 9990\n\\]\n\n---\n\n**Step 1: Isolate \\(10^x\\)**\n\nAdd 10 to both sides:\n\n\\[\n10^x = 9990 + 10\n\\]\n\\[\n10^x = 10000\n\\]\n\n---\n\n**Step 2: Express 10000 as a power of 10**\n\nWe know:\n\n\\[\n10000 = 10^4\n\\]\n\nSo:\n\n\\[\n10^x = 10^4\n\\]\n\n---\n\n**Step 3: Equate exponents**\n\nSince the bases are the same:\n\n\\[\nx = 4\n\\]\n\n---\n\n\\[\n\\boxed{4}\n\\]",
+  "extracted": "4",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:calib:262",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "Alright, let’s go through this step-by-step.\n\nWe have the equation:\n\n\\[\n10^x - 10 = 9990\n\\]\n\n---\n\n**Step 1: Isolate \\(10^x\\)**\n\nAdd 10 to both sides:\n\n\\[\n10^x = 9990 + 10\n\\]\n\\[\n10^x = 10000\n\\]\n\n---\n\n**Step 2: Recognize \\(10000\\) as a power of 10**\n\nWe know:\n\n\\[\n10000 = 10^4\n\\]\n\n---\n\n**Step 3: Equate exponents**\n\nSince \\(10^x = 10^4\\), it follows that:\n\n\\[\nx = 4\n\\]\n\n---\n\n**Final answer:**\n\n\\[\n\\boxed{4}\n\\]",
+  "extracted": "4",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:calib:262",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "Alright, let's go step-by-step.\n\nWe have:\n\n\\[\n10^x - 10 = 9990\n\\]\n\n---\n\n**Step 1: Isolate the exponential term**\n\nAdd 10 to both sides:\n\n\\[\n10^x = 9990 + 10\n\\]\n\\[\n10^x = 10000\n\\]\n\n---\n\n**Step 2: Express 10000 as a power of 10**\n\nWe know:\n\\[\n10000 = 10^4\n\\]\nbecause \\(10^1 = 10\\), \\(10^2 = 100\\), \\(10^3 = 1000\\), \\(10^4 = 10000\\).\n\n---\n\n**Step 3: Equate exponents**\n\nSince we have:\n\\[\n10^x = 10^4\n\\]\nand the bases are equal (and positive, not 1), the exponents must be equal:\n\n\\[\nx = 4\n\\]\n\n---\n\n**Final answer:**\n\\[\n\\boxed{4}\n\\]",
+  "extracted": "4",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:calib:262",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "Let's solve step by step.\n\nWe have:  \n\\[\n10^x - 10 = 9990\n\\]\n\n**Step 1:** Add 10 to both sides.  \n\\[\n10^x = 9990 + 10\n\\]  \n\\[\n10^x = 10000\n\\]\n\n**Step 2:** Recognize that \\(10000\\) is a power of 10.  \n\\[\n10000 = 10^4\n\\]\n\n**Step 3:** Therefore,  \n\\[\n10^x = 10^4\n\\]  \nSo  \n\\[\nx = 4\n\\]\n\n**Final Answer:**  \n\\[\n\\boxed{4}\n\\]",
+  "extracted": "4",
+  "extract": "boxed",
+  "wtok": 0.0
+ }
+]

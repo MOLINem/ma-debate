@@ -1,0 +1,42 @@
+{
+ "qid": "math500:calib:104",
+ "arm": "c2",
+ "k": 4,
+ "tie": true,
+ "tie_type": "T4",
+ "counts": [
+  {
+   "rep": "\\(20\\sqrt{5}\\)",
+   "n": 1,
+   "idxs": [
+    0
+   ]
+  },
+  {
+   "rep": "\\(20\\sqrt{2}\\)",
+   "n": 1,
+   "idxs": [
+    1
+   ]
+  },
+  {
+   "rep": "28",
+   "n": 1,
+   "idxs": [
+    2
+   ]
+  },
+  {
+   "rep": "\\(20\\sqrt{10}\\)",
+   "n": 1,
+   "idxs": [
+    3
+   ]
+  }
+ ],
+ "equiv_merges": [],
+ "chosen": "\\(20\\sqrt{5}\\)",
+ "earliest_idx": 0,
+ "gold": "40",
+ "tie_contains_correct": false
+}

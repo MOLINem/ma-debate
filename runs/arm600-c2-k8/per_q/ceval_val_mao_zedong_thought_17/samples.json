@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:mao_zedong_thought:17",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：B\n\n毛泽东思想开始形成于土地革命战争时期，以农村包围城市、武装夺取政权道路理论的提出为标志。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 303.0
+ },
+ {
+  "qid": "ceval:val:mao_zedong_thought:17",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：B\n毛泽东思想开始形成于土地革命战争时期，以农村包围城市、武装夺取政权道路理论为标志。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 295.0
+ },
+ {
+  "qid": "ceval:val:mao_zedong_thought:17",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：B\n毛泽东思想开始形成于土地革命战争时期，以农村包围城市、武装夺取政权道路理论的提出为标志。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 287.0
+ },
+ {
+  "qid": "ceval:val:mao_zedong_thought:17",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：B\n毛泽东思想初步形成于土地革命战争时期，以农村包围城市、武装夺取政权道路理论等为代表，故选项B。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 319.0
+ },
+ {
+  "qid": "ceval:val:mao_zedong_thought:17",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:mao_zedong_thought:17",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:mao_zedong_thought:17",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:mao_zedong_thought:17",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

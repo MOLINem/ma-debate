@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "theoremqa:test:170",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：a\n\n理由：HSI 中 H 表示色调，蓝色约为 \\(2\\pi/3\\)（约 0.667π）。Color 1 的 H=π，与蓝色相差约 0.333π；Color 2 的 H=0.5π，相差约 0.167π。但 Color 2 饱和度 0.8、亮度 0.3，颜色偏暗且偏青；Color 1 亮度 0.5 更接近典型蓝色观感。综合看，Color 1 更像蓝色。",
+  "extracted": "a",
+  "extract": "answer_line",
+  "wtok": 375.0
+ },
+ {
+  "qid": "theoremqa:test:170",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：a\n\n理由：HSI中H为色调，蓝色约在240°（即约4π/3）。Color 1的H=π（180°），比Color 2的H=0.5π（90°）更接近蓝色；且Color 1饱和度较低、亮度适中，更偏蓝灰，而Color 2接近黄绿。故Color 1更接近蓝色。",
+  "extracted": "a",
+  "extract": "answer_line",
+  "wtok": 307.0
+ },
+ {
+  "qid": "theoremqa:test:170",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：a\n\n理由：HSI 中 H 为色调，蓝色约在 \\(2\\pi/3\\)（120°）附近。Color 1 的 \\(H=\\pi\\)（180°）比 Color 2 的 \\(H=0.5\\pi\\)（90°）更接近蓝色；且 Color 2 饱和度高达 0.8，呈鲜艳青绿色，更不像蓝。故 Color 1 更接近蓝色。",
+  "extracted": "a",
+  "extract": "answer_line",
+  "wtok": 325.0
+ },
+ {
+  "qid": "theoremqa:test:170",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：a  \n理由：HSI 中 H 为色调，蓝色约在 \\(2\\pi/3\\sim4\\pi/3\\) 附近。Color 1 的 \\(H=\\pi\\) 正落在蓝色区；Color 2 的 \\(H=0.5\\pi\\) 偏青绿，且饱和度更高，看起来更不像蓝色。",
+  "extracted": "a",
+  "extract": "answer_line",
+  "wtok": 283.0
+ },
+ {
+  "qid": "theoremqa:test:170",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "Alright, let's go through this step-by-step.\n\n---\n\nWe have two colors in HSI (Hue, Saturation, Intensity) format:\n\n- **Color 1:** \\((H, S, I) = (\\pi, 0.3, 0.5)\\)\n- **Color 2:** \\((H, S, I) = (0.5\\pi, 0.8, 0.3)\\)\n\nIn the HSI model:\n- **Hue (H)** is the angle in degrees or radians (0 to \\(2\\pi\\)), where:\n  - \\(0\\) (or \\(2\\pi\\)) corresponds to **red**\n  - \\(\\frac{\\pi}{3}\\) (~60°) corresponds to **yellow**\n  - \\(\\frac{2\\pi}{3}\\) (~120°) corresponds to **green**\n  - \\(\\pi\\) (180°) corresponds to **cyan**\n  - \\(\\frac{4\\pi}{3}\\) (~240°) corresponds to **blue**\n  - \\(\\frac{5\\pi}{3}\\) (~300°) corresponds to **magenta**\n\nWait — we should check the standard mapping:  \nActually, in the standard HSI color wheel:\n- 0 → Red  \n- \\(\\pi/3\\) → Yellow  \n- \\(2\\pi/3\\) → Green  \n- \\(\\pi\\) → Cyan  \n- \\(4\\pi/3\\) → Blue  \n- \\(5\\pi/3\\) → Magenta  \n- \\(2\\pi\\) → Red again.\n\n---\n\n**Color 1:** Hue = \\(\\pi\\) → that's **cyan**. Cyan is halfway between green and blue, but not as close to blue as actual blue (which is \\(4\\pi/3\\) ≈ 240°). The angular distance from \\(\\pi\\) (180°) to blue (240°) is \\(60°\\) (or \\(\\pi/3\\) radians).\n\n**Color 2:** Hue = \\(0.5\\pi\\) = \\(\\pi/2\\) (90°). That's between yellow (60°) and green (120°), so it's a yellowish-green. Its angular distance from blue (240°) is \\(240° - 90° = 150°\\), which is much farther from blue than 60°.\n\n---\n\nSo by hue alone, Color 1 (cyan) is closer in hue to blue than Color 2 (yellow-green).\n\nBut we should also check saturation and intensity:  \n- Blue is a \"cool\" color; high saturation and moderate intensity might make it look more vivid blue.\n- Color 1: Saturation 0.3 (low), Intensity 0.5 (medium) — will look pale, desaturated cyan.\n- Color 2: Saturation 0.8 (high), Intensity 0.3 (dark) — will look like a dark, vivid greenish-yellow.\n\nNeither is actually blue, but **cyan** (Color 1) is perceptually closer to blue than a dark yellow-green.\n\n---\n\n**Conclusion:** Color 1 looks closer to blue.\n\n\\[\n\\boxed{a}\n\\]",
+  "extracted": "a",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:170",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "Alright, let's go step-by-step.  \n\nWe are given two colors in **HSI** format:  \n- H = hue (angle, usually in radians or degrees)  \n- S = saturation (0 to 1)  \n- I = intensity (0 to 1)  \n\nThe question asks: **Which color looks closer to blue?**\n\n---\n\n**Step 1 – Recall what “blue” means in HSI**  \nIn the HSI color model, hue is represented as an angle around a color circle:  \n- Red = 0 radians (0°)  \n- Green = \\( \\frac{2\\pi}{3} \\) radians (120°)  \n- Blue = \\( \\frac{4\\pi}{3} \\) radians (240°)  \n\nSo \"blue\" hue ≈ \\( \\frac{4\\pi}{3} \\approx 4.19 \\) radians.\n\n---\n\n**Step 2 – Compare Color 1 hue**  \nColor 1: \\( H = \\pi \\) radians = 180°  \nThat’s exactly **cyan** in the HSI model (between green at 120° and blue at 240°).  \nDistance from blue hue (240°): |240° − 180°| = 60°.\n\n---\n\n**Step 3 – Compare Color 2 hue**  \nColor 2: \\( H = 0.5\\pi \\) radians = 90°  \nThat’s between red (0°) and green (120°), so it's in the yellow-green area.  \nDistance from blue hue (240°): 240° − 90° = 150°, but since hue is circular, we can also check the other direction: 360° − 150° = 210°? Actually, shortest distance is min(150°, 360°−150°=210°) = 150°. So 150° away from blue.\n\n---\n\n**Step 4 – Saturation and intensity check**  \nColor 1: S = 0.5, I = 0.3 → moderately saturated, darkish.  \nColor 2: S = 0.8, I = 0.3 → more saturated, also darkish.  \n\nSaturation affects vividness; high saturation makes color more vivid, but hue is the primary factor for “which is closer to blue” in terms of color identity.\n\n---\n\n**Step 5 – Conclusion**  \nColor 1 (hue = 180°, cyan) is only 60° from blue (240°).  \nColor 2 (hue = 90°, yellow-green) is 150° from blue.  \n\nThus **Color 1** is much closer in hue to blue.\n\n\\[\n\\boxed{a}\n\\]",
+  "extracted": "a",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:170",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "Let's carefully reason this through.\n\nWe’re given colors in **HSI** (Hue, Saturation, Intensity).\n\n---\n\n### Step 1 – Understand HSI\n- **Hue (H)** is an angle: 0 = red, \\(\\frac{\\pi}{3}\\) (60°) = yellow, \\(\\frac{2\\pi}{3}\\) (120°) = green, \\(\\pi\\) (180°) = cyan, \\(\\frac{4\\pi}{3}\\) (240°) = blue, \\(\\frac{5\\pi}{3}\\) (300°) = magenta.\n- **Saturation (S)** is from 0 to 1 (0 = white/gray, 1 = fully saturated).\n- **Intensity (I)** is from 0 to 1 (brightness).\n\n---\n\n### Step 2 – Interpret Color 1: \\((\\pi, 0.3, 0.5)\\)\n- **Hue = \\(\\pi\\)** → 180° → **cyan**.\n- **Saturation = 0.3** → quite desaturated (grayish cyan).\n- **Intensity = 0.5** → medium brightness.\n\nCyan is not blue, but it’s somewhat close in hue (blue is 240°, cyan is 180°, difference = 60°).\n\n---\n\n### Step 3 – Interpret Color 2: \\((0.5\\pi, 0.8, 0.3)\\)\n- **Hue = 0.5π = 90°** → between yellow (60°) and green (120°), closer to yellow-green.\n- **Saturation = 0.8** → highly saturated.\n- **Intensity = 0.3** → dark.\n\nHue 90° is far from blue (240°): difference = 150°, which is much farther than Color 1’s 60° difference.\n\n---\n\n### Step 4 – Compare \"closeness to blue\"\n- Blue hue: \\(\\frac{4\\pi}{3} \\approx 240^\\circ\\).\n- Color 1: 180° → difference = 60°.\n- Color 2: 90° → difference = 150°.\n\nIn hue terms, Color 1 is closer to blue. Saturation and intensity don’t change the hue angle difference—Color 1 is more cyan-ish (blue-green), Color 2 is yellowish-green.\n\nEven though Color 1 has low saturation, it’s still the closer hue to blue.\n\n---\n\n**Conclusion:** Color 1 looks closer to blue.\n\n\\[\n\\boxed{a}\n\\]",
+  "extracted": "a",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:170",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "Let's go step-by-step.\n\n---\n\n**Step 1 – Recall what HSI means**\n\nHSI = Hue, Saturation, Intensity.\n\n- **Hue (H)** is an angle (0 to \\(2\\pi\\) radians, or 0° to 360°), representing the pure color.\n- **Saturation (S)** is from 0 to 1 – how pure the color is.\n- **Intensity (I)** is from 0 to 1 – brightness.\n\nIn the standard HSI model:\n\n- 0 (or 0 radians) = Red  \n- \\( \\frac{2\\pi}{3} \\) radians (~120°) = Green  \n- \\( \\frac{4\\pi}{3} \\) radians (~240°) = Blue  \n- \\( 2\\pi \\) wraps back to Red.  \n\n---\n\n**Step 2 – Analyze Color 1**\n\nColor 1: \\((H, S, I) = (\\pi, 0.3, 0.5)\\)\n\nHue = \\( \\pi \\) radians = 180°, which lies between Green (120°) and Blue (240°).\n\nThe hue angle \\( \\pi \\) corresponds to **Cyan** in HSI (since cyan is at 180° in RGB-based HSI).\n\nDistance from Blue (240°) in hue:\n\n\\(240° - 180° = 60°\\) away from blue.\n\nSaturation = 0.3 (low saturation → looks washed out, more grayish).\n\nIntensity = 0.5 (medium brightness).\n\nBecause saturation is low, the color will appear grayish-cyan, not vivid blue.\n\n---\n\n**Step 3 – Analyze Color 2**\n\nColor 2: \\((H, S, I) = (0.5\\pi, 0.8, 0.3)\\)\n\nHue = \\(0.5\\pi\\) radians = 90°, which is between Red (0°) and Green (120°).  \n90° is actually **Yellow-Green** / chartreuse-ish in HSI.\n\nDistance from Blue (240°):\n\n240° − 90° = 150° — very far in hue.\n\nHowever, saturation is high (0.8), so it’s a vivid yellow-green, but still nowhere near blue in hue.\n\n---\n\n**Step 4 – Compare “looks closer to blue”**\n\nWe compare hue distance to blue:\n\n- Color 1: 60° from blue (cyan-ish, low saturation).\n- Color 2: 150° from blue (yellow-green, high saturation).\n\nHue distance is the main perceptual factor: Color 1 is closer in hue to blue than Color 2.\n\nLow saturation in Color 1 makes it grayish, but still **closer to blue** than a saturated yellow-green.\n\n---\n\n**Step 5 – Conclusion**\n\nThe color that looks closer to blue is **Color 1**.\n\n---\n\n\\[\n\\boxed{(a)}\n\\]",
+  "extracted": "(a)",
+  "extract": "boxed",
+  "wtok": 0.0
+ }
+]

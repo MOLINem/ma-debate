@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:college_economics:45",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "序数效用论对消费者偏好的假设包括____",
+ "choices": [
+  "边际效用递减",
+  "货币边际效用不变",
+  "传递性",
+  "不饱和性"
+ ],
+ "gold": "D",
+ "surface_domain": "college_economics",
+ "rendered_prompt": "序数效用论对消费者偏好的假设包括____\n\n选项：\nA. 边际效用递减\nB. 货币边际效用不变\nC. 传递性\nD. 不饱和性\n\n只回答选项字母，不要输出选项内容。"
+}

@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:7380",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：F\n在5%显著性水平下，100家中有约5家会因随机性“显著跑赢”，实际仅3家，低于随机预期，不构成市场无效的证据。",
+  "extracted": "F",
+  "extract": "answer_line",
+  "wtok": 361.0
+ },
+ {
+  "qid": "mmlupro:control:7380",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：F\n\n在5%显著性水平下，100次独立检验中约有5次会因随机性而“显著”，实际只有3次，低于随机预期，不能构成市场无效的证据。",
+  "extracted": "F",
+  "extract": "answer_line",
+  "wtok": 363.0
+ },
+ {
+  "qid": "mmlupro:control:7380",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：F\n\n在有效市场下，100家中有3家显著“击败市场”在统计上并不异常：按5%显著性水平，纯随机也会有约5家（期望5家）显著。3家甚至少于随机预期，因此不构成市场无效的证据。",
+  "extracted": "F",
+  "extract": "answer_line",
+  "wtok": 395.0
+ },
+ {
+  "qid": "mmlupro:control:7380",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：F\n在100个独立检验中，按5%显著性水平，纯随机也会有约5个“显著跑赢”，实际只有3个，反而少于偶然预期，不能作为市场无效的证据。",
+  "extracted": "F",
+  "extract": "answer_line",
+  "wtok": 367.0
+ },
+ {
+  "qid": "mmlupro:control:7380",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "F",
+  "extracted": "F",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:7380",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "F",
+  "extracted": "F",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:7380",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "F",
+  "extracted": "F",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:7380",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "F",
+  "extracted": "F",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

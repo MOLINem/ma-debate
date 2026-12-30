@@ -1,0 +1,10 @@
+{
+ "qid": "math500:calib:43",
+ "source": "math500",
+ "answer_type": "symbolic",
+ "question": "For $0 \\le x \\le 40$ and $0 \\le y \\le 50,$ find the minimum value of\n\\[\\sqrt{x^2 + 400} + \\sqrt{y^2 + 900} + \\sqrt{x^2 + y^2 - 80x - 100y + 4100}.\\]",
+ "choices": null,
+ "gold": "70 \\sqrt{2}",
+ "surface_domain": "intermediate_algebra",
+ "rendered_prompt": "For $0 \\le x \\le 40$ and $0 \\le y \\le 50,$ find the minimum value of\n\\[\\sqrt{x^2 + 400} + \\sqrt{y^2 + 900} + \\sqrt{x^2 + y^2 - 80x - 100y + 4100}.\\]"
+}

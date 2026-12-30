@@ -1,0 +1,42 @@
+{
+ "qid": "theoremqa:test:268",
+ "arm": "c2",
+ "k": 4,
+ "tie": true,
+ "tie_type": "T4",
+ "counts": [
+  {
+   "rep": "\\(c=\\dfrac{2}{3}\\)。",
+   "n": 1,
+   "idxs": [
+    0
+   ]
+  },
+  {
+   "rep": "\\(c=\\frac{4}{9}\\)。",
+   "n": 1,
+   "idxs": [
+    1
+   ]
+  },
+  {
+   "rep": "\\(c=0\\)。",
+   "n": 1,
+   "idxs": [
+    2
+   ]
+  },
+  {
+   "rep": "\\(c=\\dfrac{3\\sqrt2}{4}\\)（约 \\(1.0607\\)）。",
+   "n": 1,
+   "idxs": [
+    3
+   ]
+  }
+ ],
+ "equiv_merges": [],
+ "chosen": "\\(c=\\dfrac{2}{3}\\)。",
+ "earliest_idx": 0,
+ "gold": "0.444444",
+ "tie_contains_correct": false
+}

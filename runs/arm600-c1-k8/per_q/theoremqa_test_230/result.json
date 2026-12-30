@@ -1,0 +1,23 @@
+{
+ "qid": "theoremqa:test:230",
+ "arm": "c1",
+ "answer_type": "numeric",
+ "final_answer": "\\text{tr}(\\text{Cov}) = \\frac{83}{12} \\approx 6.917",
+ "correct": null,
+ "reason": "numeric|pred_symbolic_symbolic_parse_fail",
+ "tie": true,
+ "tie_type": "T2",
+ "calls_n": 8,
+ "wtok": 16456.0,
+ "budget_k": 8,
+ "B": 3520.0,
+ "rel_gap": 3.675,
+ "equal_cost_quality": "out_of_tolerance",
+ "first_round_agreement": false,
+ "rounds_n": 1,
+ "over_budget": true,
+ "ref_wtok": 3520.0,
+ "n_samples": 8,
+ "cost_usd_total": 0.00230384,
+ "ts": "2026-12-28T09:31:44Z"
+}

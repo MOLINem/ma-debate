@@ -1,0 +1,21 @@
+{
+ "qid": "mmlupro:control:7090",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "What is meant by the \"double taxation\" problem in the corporate income tax system?",
+ "choices": [
+  "Double taxation refers to applying two different types of taxes on the same income source",
+  "Double taxation means that taxes are applied both to revenue and profits of a corporation",
+  "Double taxation is when an individual is taxed twice on their personal income for the same tax year",
+  "Double taxation refers to paying taxes twice in two different tax years",
+  "Double taxation refers to the process of taxing imported goods twice",
+  "Double taxation refers to companies paying the same tax in two different states",
+  "Double taxation occurs when two or more shareholders are taxed for the same income",
+  "Double taxation refers to paying both state and federal taxes",
+  "Double taxation arises when a corporation is taxed for its earnings and also for the investments it makes with those earnings",
+  "Double taxation refers to the fact that some corporate income is taxed twice: once at the corporate level and again at the personal level when dividends are distributed to stockholders."
+ ],
+ "gold": "J",
+ "surface_domain": "economics",
+ "rendered_prompt": "What is meant by the \"double taxation\" problem in the corporate income tax system?\n\n选项：\nA. Double taxation refers to applying two different types of taxes on the same income source\nB. Double taxation means that taxes are applied both to revenue and profits of a corporation\nC. Double taxation is when an individual is taxed twice on their personal income for the same tax year\nD. Double taxation refers to paying taxes twice in two different tax years\nE. Double taxation refers to the process of taxing imported goods twice\nF. Double taxation refers to companies paying the same tax in two different states\nG. Double taxation occurs when two or more shareholders are taxed for the same income\nH. Double taxation refers to paying both state and federal taxes\nI. Double taxation arises when a corporation is taxed for its earnings and also for the investments it makes with those earnings\nJ. Double taxation refers to the fact that some corporate income is taxed twice: once at the corporate level and again at the personal level when dividends are distributed to stockholders.\n\n只回答选项字母，不要输出选项内容。"
+}

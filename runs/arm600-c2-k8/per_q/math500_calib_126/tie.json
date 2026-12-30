@@ -1,0 +1,42 @@
+{
+ "qid": "math500:calib:126",
+ "arm": "c2",
+ "k": 4,
+ "tie": true,
+ "tie_type": "T4",
+ "counts": [
+  {
+   "rep": "\\(\\displaystyle z_{2002}=\\frac1{137}+i\\)。",
+   "n": 1,
+   "idxs": [
+    0
+   ]
+  },
+  {
+   "rep": "\\(z_{2002}=\\frac1{137}+i=z_0\\)。",
+   "n": 1,
+   "idxs": [
+    1
+   ]
+  },
+  {
+   "rep": "\\(z_{2002}=\\frac{1}{137}+i\\)。",
+   "n": 1,
+   "idxs": [
+    2
+   ]
+  },
+  {
+   "rep": "\\(z_{2002}=i-\\frac1{137}\\)",
+   "n": 1,
+   "idxs": [
+    3
+   ]
+  }
+ ],
+ "equiv_merges": [],
+ "chosen": "\\(\\displaystyle z_{2002}=\\frac1{137}+i\\)。",
+ "earliest_idx": 0,
+ "gold": "1+274i",
+ "tie_contains_correct": false
+}

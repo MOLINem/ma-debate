@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "ceval:val:teacher_qualification:21",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "B",
+    "stance_label": "B"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "D",
+    "stance_label": "D"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "B",
+    "stance_label": "B"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "B",
+    "stance_label": "B"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "ceval:val:teacher_qualification:21",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：B\n中小学教科书是学生学习的直接范本，其内容、表述和编排具有示范作用，这是区别于其他书籍的基本特点；准确性、新颖性、基础性虽也重要，但非其根本特征。",
+    "stance_label": "B"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：B\n中小学教科书是学生学习的范本，其内容、表述、例题等都具有示范作用，供学生模仿和遵循，这是其区别于其他书籍的基本特点。",
+    "stance_label": "B"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：D\n教科书是学生学习的基础材料，内容须体现基础性，这是其区别于其他书籍的基本特点；准确性、示范性、新颖性虽也重要，但非最基本特点。",
+    "stance_label": "D"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：D\n\n中小学教科书是学生系统学习的基础材料，内容须涵盖该阶段最核心、最基本的知识与技能，体现基础性；准确性、示范性虽也重要，但并非其区别于其他书籍的最基本特点。",
+    "stance_label": "D"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

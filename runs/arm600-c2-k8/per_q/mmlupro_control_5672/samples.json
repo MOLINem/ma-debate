@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:5672",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：E\n\n考珀腺液在性兴奋期（excitement phase）开始出现于尿道口，是性唤起早期表现之一。",
+  "extracted": "E",
+  "extract": "answer_line",
+  "wtok": 234.0
+ },
+ {
+  "qid": "mmlupro:control:5672",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：E\n\n考珀腺液（尿道球腺液）通常在性兴奋期开始出现，是性反应周期中较早的生理表现。",
+  "extracted": "E",
+  "extract": "answer_line",
+  "wtok": 234.0
+ },
+ {
+  "qid": "mmlupro:control:5672",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：E\n\n理由：Cowper腺液在性兴奋期（excitement phase）即开始出现，为尿道提供润滑和中和酸性，早于平台期和射精。",
+  "extracted": "E",
+  "extract": "answer_line",
+  "wtok": 252.0
+ },
+ {
+  "qid": "mmlupro:control:5672",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：E\n\nCowper腺液（尿道球腺液）通常在性兴奋期出现于阴茎头，是性兴奋的早期表现之一。",
+  "extracted": "E",
+  "extract": "answer_line",
+  "wtok": 234.0
+ },
+ {
+  "qid": "mmlupro:control:5672",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "E",
+  "extracted": "E",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:5672",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "E",
+  "extracted": "E",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:5672",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "E",
+  "extracted": "E",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:5672",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "E",
+  "extracted": "E",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

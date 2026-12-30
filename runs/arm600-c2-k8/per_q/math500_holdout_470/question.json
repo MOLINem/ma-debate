@@ -1,0 +1,10 @@
+{
+ "qid": "math500:holdout:470",
+ "source": "math500",
+ "answer_type": "numeric",
+ "question": "Let $a,$ $b,$ $c,$ and $d$ be positive real numbers such that $a + b + c + d = 10.$  Find the maximum value of $ab^2 c^3 d^4.$",
+ "choices": null,
+ "gold": "27648",
+ "surface_domain": "intermediate_algebra",
+ "rendered_prompt": "Let $a,$ $b,$ $c,$ and $d$ be positive real numbers such that $a + b + c + d = 10.$  Find the maximum value of $ab^2 c^3 d^4.$"
+}

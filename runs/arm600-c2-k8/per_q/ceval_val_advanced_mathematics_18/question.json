@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:advanced_mathematics:18",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "求极限：$\\lim_{x\\rightarrow0}\\frac{\\tan2x^2-x^2}{\\sin x^2+3x^2}=$____",
+ "choices": [
+  "$\\frac{1}{2}$",
+  "$\\frac{1}{4}$",
+  "$\\frac{1}{8}$",
+  "$\\frac{3}{5}$"
+ ],
+ "gold": "B",
+ "surface_domain": "advanced_mathematics",
+ "rendered_prompt": "求极限：$\\lim_{x\\rightarrow0}\\frac{\\tan2x^2-x^2}{\\sin x^2+3x^2}=$____\n\n选项：\nA. $\\frac{1}{2}$\nB. $\\frac{1}{4}$\nC. $\\frac{1}{8}$\nD. $\\frac{3}{5}$\n\n只回答选项字母，不要输出选项内容。"
+}

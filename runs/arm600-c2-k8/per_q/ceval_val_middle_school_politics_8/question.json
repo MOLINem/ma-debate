@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:middle_school_politics:8",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "坚持和发展中国特色社会主义的总任务是____\r\n\r\n①实现社会主义现代化 ②坚持以经济建设为中心\r\n③实现中华民族伟大复兴 ④坚持“五位一体”总布局",
+ "choices": [
+  "①②",
+  "①③",
+  "②④",
+  "③④"
+ ],
+ "gold": "B",
+ "surface_domain": "middle_school_politics",
+ "rendered_prompt": "坚持和发展中国特色社会主义的总任务是____\r\n\r\n①实现社会主义现代化 ②坚持以经济建设为中心\r\n③实现中华民族伟大复兴 ④坚持“五位一体”总布局\n\n选项：\nA. ①②\nB. ①③\nC. ②④\nD. ③④\n\n只回答选项字母，不要输出选项内容。"
+}

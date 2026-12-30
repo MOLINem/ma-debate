@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "mmlupro:control:10445",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：D\n\n理由：三者都能在 O(n log n) 内完成归并排序。数组用索引直接访问；单链表和双链表虽不能随机访问，但归并时用指针顺序遍历并重接节点即可，每层总代价 O(n)，共 O(log n) 层。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 304.0
+ },
+ {
+  "qid": "mmlupro:control:10445",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：D\n\n理由：数组可通过下标 O(1) 定位中点，归并时线性扫描；单/双链表可用快慢指针或维护长度 O(n) 找中点，归并只需顺序遍历拼接，整体均为 O(n log n)。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 282.0
+ },
+ {
+  "qid": "mmlupro:control:10445",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：D\n理由：链表可按指针拆分并在合并时线性重接，虽访问中点多需线性扫描，但每层总代价仍为 O(n)；数组可直接原地归并。三者每层均 O(n)，共 O(log n) 层，故均为 O(n log n)。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 298.0
+ },
+ {
+  "qid": "mmlupro:control:10445",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：D\n\n理由：归并排序的 O(n log n) 关键在于分割与合并均线性。数组可通过下标直接分割；单链表、双链表可用快慢指针或已知长度在线性时间内定位中点，合并时只需调整指针，均为 O(n) 每层，总 O(n log n)。",
+  "extracted": "D",
+  "extract": "answer_line",
+  "wtok": 306.0
+ },
+ {
+  "qid": "mmlupro:control:10445",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:10445",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:10445",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "mmlupro:control:10445",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "D",
+  "extracted": "D",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

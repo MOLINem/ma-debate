@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:metrology_engineer:11",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：B\n\n理由：型式评价合格后，由受理申请的那一级政府计量行政部门向申请单位颁发型式批准证书，而非计量技术机构或上级主管部门。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 200.0
+ },
+ {
+  "qid": "ceval:val:metrology_engineer:11",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：B\n型式评价合格后，由受理申请的政府计量行政部门审查并颁发型式批准证书，计量技术机构仅承担型式评价的技术工作。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 194.0
+ },
+ {
+  "qid": "ceval:val:metrology_engineer:11",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：B\n理由：型式评价由计量技术机构承担，但审查合格后颁发型式批准证书的机关是受理申请的政府计量行政部门，故为B。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 200.0
+ },
+ {
+  "qid": "ceval:val:metrology_engineer:11",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：B\n\n型式评价合格后，由受理申请的政府计量行政部门向申请单位颁发型式批准证书。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 176.0
+ },
+ {
+  "qid": "ceval:val:metrology_engineer:11",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:metrology_engineer:11",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:metrology_engineer:11",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:metrology_engineer:11",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:578",
+ "source": "theoremqa",
+ "answer_type": "choice",
+ "question": "Does r(t) = [8 - 4t^3, 2 + 5t^2, 9t^3] parametrize a line?",
+ "choices": null,
+ "gold": "False",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "Does r(t) = [8 - 4t^3, 2 + 5t^2, 9t^3] parametrize a line?"
+}

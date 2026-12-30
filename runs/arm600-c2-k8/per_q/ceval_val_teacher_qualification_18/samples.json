@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:teacher_qualification:18",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：B\n\n兰兰处于幼儿期（约1.5—3岁），学会走路后热衷自己穿衣、吃饭、探索，正是埃里克森理论中“自主对羞怯（自立对羞怯）”阶段，通过自主行动获得自主感。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 262.0
+ },
+ {
+  "qid": "ceval:val:teacher_qualification:18",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：B\n理由：兰兰处于幼儿期（约1.5—3岁），学会走路后热衷自己穿衣、吃饭、探索，正是埃里克森“自主对羞怯”阶段，培养自主性。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 246.0
+ },
+ {
+  "qid": "ceval:val:teacher_qualification:18",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：B\n理由：埃里克森认为1.5—3岁儿童通过自主穿衣、吃饭、探索等发展自主性，若受挫则产生羞怯怀疑，即“自立对羞怯”。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 242.0
+ },
+ {
+  "qid": "ceval:val:teacher_qualification:18",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：B\n\n理由：埃里克森认为1～3岁儿童通过自己穿衣、吃饭、探索等获得自主感，若受挫则产生羞怯怀疑，即“自主对羞怯”（自立对羞怯）。",
+  "extracted": "B",
+  "extract": "answer_line",
+  "wtok": 248.0
+ },
+ {
+  "qid": "ceval:val:teacher_qualification:18",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:teacher_qualification:18",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:teacher_qualification:18",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:teacher_qualification:18",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "B",
+  "extracted": "B",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

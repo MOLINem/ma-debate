@@ -1,0 +1,23 @@
+{
+ "qid": "math500:calib:31",
+ "arm": "c2",
+ "answer_type": "symbolic",
+ "final_answer": "\\(11\\sqrt{2}\\)",
+ "correct": true,
+ "reason": "symbolic|sympy",
+ "tie": false,
+ "tie_type": null,
+ "calls_n": 8,
+ "wtok": 1961.0,
+ "budget_k": 8,
+ "B": 3520.0,
+ "rel_gap": 0.44289772727272725,
+ "equal_cost_quality": "reference",
+ "first_round_agreement": true,
+ "rounds_n": 2,
+ "over_budget": false,
+ "ref_wtok": 3520.0,
+ "n_samples": 8,
+ "cost_usd_total": 0.00027454000000000004,
+ "ts": "2026-12-28T13:15:42Z"
+}

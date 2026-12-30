@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:67",
+ "source": "theoremqa",
+ "answer_type": "choice",
+ "question": "If there exists an ordered numbering of the nodes such that for each node there are no links going to a lower-numbered node, then there are no directed cycles in a directed graph. True or false?",
+ "choices": null,
+ "gold": "True",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "If there exists an ordered numbering of the nodes such that for each node there are no links going to a lower-numbered node, then there are no directed cycles in a directed graph. True or false?"
+}

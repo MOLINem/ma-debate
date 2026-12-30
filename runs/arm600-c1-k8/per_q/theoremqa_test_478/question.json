@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:478",
+ "source": "theoremqa",
+ "answer_type": "numeric",
+ "question": "Evaluate $\\lim _{x \\rightarrow 1^{-}} \\prod_{n=0}^{\\infty}(\\frac{1+x^{n+1}}{1+x^n})^{x^n}$?",
+ "choices": null,
+ "gold": "0.73575888",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "Evaluate $\\lim _{x \\rightarrow 1^{-}} \\prod_{n=0}^{\\infty}(\\frac{1+x^{n+1}}{1+x^n})^{x^n}$?"
+}

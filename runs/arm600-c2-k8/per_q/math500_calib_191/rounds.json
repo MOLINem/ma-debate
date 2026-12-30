@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "math500:calib:191",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "We are told the point \\((a, b)\\) lies on the line:\n\n\\[\n3x + 2y = 12\n\\]\n\nSubstitute \\(a = 4\\) for \\(x\\):\n\n\\[\n3(4) + 2b = 12\n\\]\n\n\\[\n12 + 2b = 12\n\\]\n\n\\[\n2b = 0\n\\]\n\n\\[\nb = 0\n\\]\n\nSo the value of \\(b\\) is:\n\n\\[\n\\boxed{0}\n\\]",
+    "stance_label": "0"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "We are given the equation:  \n\n\\[\n3x + 2y = 12\n\\]  \n\nThe point \\((a, b)\\) is on this line, and we are told \\(a = 4\\).  \nSo we substitute \\(x = 4\\) into the equation:\n\n\\[\n3(4) + 2b = 12\n\\]  \n\n\\[\n12 + 2b = 12\n\\]  \n\n\\[\n2b = 0\n\\]  \n\n\\[\nb = 0\n\\]  \n\nTherefore, the value of \\(b\\) is:\n\n\\[\n\\boxed{0}\n\\]",
+    "stance_label": "0"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "Let's go step-by-step.\n\nWe are given the line:\n\n\\[\n3x + 2y = 12\n\\]\n\nThe point \\((a, b)\\) lies on this line, so:\n\n\\[\n3a + 2b = 12\n\\]\n\nWe are told when \\(a = 4\\), we need \\(b\\).\n\nSubstitute \\(a = 4\\):\n\n\\[\n3(4) + 2b = 12\n\\]\n\\[\n12 + 2b = 12\n\\]\n\\[\n2b = 0\n\\]\n\\[\nb = 0\n\\]\n\nTherefore, the value of \\(b\\) is:\n\n\\[\n\\boxed{0}\n\\]",
+    "stance_label": "0"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "Let's go step-by-step.\n\nWe are told the point \\((a, b)\\) lies on the line:\n\n\\[\n3x + 2y = 12\n\\]\n\nWe are also told \\(a = 4\\), which means \\(x = 4\\) for that point.\n\n---\n\n**Step 1:** Substitute \\(x = 4\\) into the equation:\n\n\\[\n3(4) + 2y = 12\n\\]\n\n---\n\n**Step 2:** Simplify:\n\n\\[\n12 + 2y = 12\n\\]\n\n---\n\n**Step 3:** Subtract 12 from both sides:\n\n\\[\n2y = 0\n\\]\n\n---\n\n**Step 4:** Solve for \\(y\\):\n\n\\[\ny = 0\n\\]\n\nSince \\(b\\) is the \\(y\\)-coordinate, we have \\(b = 0\\).\n\n---\n\n\\[\n\\boxed{0}\n\\]",
+    "stance_label": "0"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "math500:calib:191",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：0\n\n将 \\(a=4\\) 代入 \\(3x+2y=12\\)，得 \\(3\\cdot4+2b=12\\)，即 \\(12+2b=12\\)，所以 \\(2b=0\\)，\\(b=0\\)。",
+    "stance_label": "0"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：0\n\n理由：将 \\(a=4\\) 代入 \\(3x+2y=12\\)，得 \\(3(4)+2b=12\\)，即 \\(12+2b=12\\)，所以 \\(2b=0\\)，\\(b=0\\)。",
+    "stance_label": "0"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：0  \n理由：将 \\(a=4\\) 代入 \\(3x+2y=12\\)，得 \\(3(4)+2b=12\\)，即 \\(12+2b=12\\)，所以 \\(2b=0\\)，\\(b=0\\)。",
+    "stance_label": "0"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：0  \n理由：将 \\(a=4\\) 代入直线方程 \\(3x+2y=12\\)，得 \\(3\\times4+2b=12\\)，即 \\(12+2b=12\\)，所以 \\(2b=0\\)，解得 \\(b=0\\)。",
+    "stance_label": "0"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

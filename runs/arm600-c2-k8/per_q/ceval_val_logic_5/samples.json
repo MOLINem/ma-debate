@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:logic:5",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：C\n\n理由：题干结构为“要P必须Q且R；有些学生R但非Q；因此有些R不能P”。C项同样为“要P必须Q且R；有些马Q但非R；因此有些Q不能P”，逻辑结构最相似。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 432.0
+ },
+ {
+  "qid": "ceval:val:logic:5",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：C\n\n题干结构：要A必须B且C；有些D对数学感兴趣但非B；因此有些D不能A。C项同样为“要A必须B且C；有些马B但非C；因此有些B不适合A”，结构最相似。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 428.0
+ },
+ {
+  "qid": "ceval:val:logic:5",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：C\n\n理由：题干结构为：要A必须B且C；有些D满足C但不满足B，因此有些D不能A。C项同样是“要A必须B且C；有些D满足B但不满足C，因此有些D不能A”，结构最相似。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 432.0
+ },
+ {
+  "qid": "ceval:val:logic:5",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：C\n\n理由：题干为“P必须Q且R；有些S有R但非Q；故有些S非P”，即否定必要条件之一推出不具备该条件。C项同为“必须强健且温顺；有些强健但不温顺；故有些不适于”，结构一致。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 440.0
+ },
+ {
+  "qid": "ceval:val:logic:5",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:logic:5",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:logic:5",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:logic:5",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

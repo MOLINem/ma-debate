@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "theoremqa:test:253",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "Let's go step-by-step.\n\n---\n\n**Step 1 – Understand the payoff**\n\nAn **asset-or-nothing put option** pays the value of the underlying asset at maturity if the option is in the money, otherwise pays nothing.\n\nHere, the payoff condition is:  \nThe index is down by more than 40% at the end of one year.  \nThat means payoff occurs if \\( S_T < 0.6 \\times S_0 = 600 \\).\n\nIf \\(S_T < 600\\), payoff = \\(S_T\\) (the asset itself, in cash equivalent).  \nIf \\(S_T \\geq 600\\), payoff = 0.\n\nSo the payoff can be written as:\n\n\\[\n\\text{Payoff} = S_T \\cdot \\mathbf{1}_{\\{S_T < 600\\}}\n\\]\n\n---\n\n**Step 2 – Risk-neutral valuation formula**\n\nUnder the risk-neutral measure, the price today is:\n\n\\[\nV_0 = e^{-rT} \\mathbb{E}^{\\mathbb{Q}}[S_T \\cdot \\mathbf{1}_{\\{S_T < K\\}}]\n\\]\nwhere \\(K = 600\\).\n\nWe know \\(S_T = S_0 e^{(r - q - \\frac12 \\sigma^2)T + \\sigma W_T^\\mathbb{Q}}\\).\n\nHere:  \n\\(S_0 = 1000\\), \\(r = 0.025\\), \\(q = 0.02\\), \\(\\sigma = 0.2\\), \\(T=1\\).\n\n---\n\n**Step 3 – Use known asset-or-nothing put formula**\n\nThe asset-or-nothing put option price formula (for payoff \\(S_T\\) if \\(S_T < K\\)) is:\n\n\\[\nV_0 = S_0 e^{-qT} N(-d_1)\n\\]\nwhere\n\\[\nd_1 = \\frac{\\ln(S_0/K) + (r - q + \\frac12\\sigma^2)T}{\\sigma\\sqrt{T}}\n\\]\nand \\(N\\) is the cumulative normal distribution.\n\n---\n\n**Step 4 – Compute \\(d_1\\)**\n\nFirst,  \n\\[\n\\ln(S_0/K) = \\ln(1000/600) = \\ln(1.6666667) \\approx 0.5108256\n\\]\n\nDrift term:  \n\\(r - q + 0.5\\sigma^2 = 0.025 - 0.02 + 0.5(0.04) = 0.005 + 0.02 = 0.025\\).\n\nMultiply by \\(T=1\\): 0.025.\n\nNumerator = \\(0.5108256 + 0.025 = 0.5358256\\).\n\nDenominator = \\(\\sigma\\sqrt{T} = 0.2\\).\n\nSo:\n\\[\nd_1 = 0.5358256 / 0.2 \\approx 2.679128\n\\]\n\n---\n\n**Step 5 – Compute \\(N(-d_1)\\)**\n\n\\(-d_1 \\approx -2.679128\\).\n\nFrom standard normal tables,  \n\\(N(-2.68) \\approx 0.003681\\)  \nMore precisely: \\(N(-2.679128) \\approx 0.003686\\).\n\n---\n\n**Step 6 – Compute price per option**\n\n\\[\nV_0 = 1000 \\times e^{-0.02} \\times 0.003686\n\\]\n\\(e^{-0.02} \\approx 0.9801987\\).\n\nSo:\n\\[\nV_0 \\approx 1000 \\times 0.9801987 \\times 0.003686\n\\]\nFirst multiply: \\(1000 \\times 0.9801987 \\approx 980.1987\\).\n\nThen \\(980.1987 \\times 0.003686 \\approx 3.613\\).\n\nSo price per option ≈ **3.61**.\n\n---\n\n**Step 7 – Total for one million options**\n\nOne million units → total value = \\(3.613 \\times 1,000,000 \\approx 3,613,000\\).\n\nIn millions: **3.613 million**.\n\n---\n\n**Step 8 – Final answer**\n\n\\[\n\\boxed{3.61}\n\\]\n(million dollars)",
+    "stance_label": "3.61"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "I'll solve this step-by-step using the Black-Scholes framework for an asset-or-nothing put option.\n\n## Understanding the Payoff\n\nAn **asset-or-nothing put** pays the **asset price** at maturity if the asset is below the strike, and **zero** otherwise.\n\nHere, the payoff is triggered only if the index is **down by more than 40%**, meaning:\n\n$$S_T < 0.60 \\times 1000 = 600$$\n\nSo the effective strike is $K = 600$, and the payoff is:\n$$\\text{Payoff} = S_T \\cdot \\mathbf{1}_{\\{S_T < 600\\}}$$\n\n## Given Parameters\n\n- $S_0 = 1000$\n- $K = 600$ (the barrier/strike for the \"down by more than 40%\" condition)\n- $r = 0.025$\n- $q = 0.02$ (dividend yield)\n- $\\sigma = 0.20$\n- $T = 1$\n- Number of options: $1{,}000{,}000$\n\n## Asset-or-Nothing Put Formula\n\nFor an asset-or-nothing put with strike $K$:\n\n$$V = S_0 e^{-qT} N(-d_1)$$\n\nwhere\n\n$$d_1 = \\frac{\\ln(S_0/K) + (r - q + \\frac{1}{2}\\sigma^2)T}{\\sigma\\sqrt{T}}$$\n\n## Computing $d_1$\n\n$$\\ln(S_0/K) = \\ln(1000/600) = \\ln(1.6667) = 0.510826$$\n\n$$(r - q + \\tfrac{1}{2}\\sigma^2)T = (0.025 - 0.02 + 0.02)(1) = 0.025$$\n\n$$d_1 = \\frac{0.510826 + 0.025}{0.20} = \\frac{0.535826}{0.20} = 2.67913$$\n\n## Computing $N(-d_1)$\n\n$$N(-2.67913) = 1 - N(2.67913)$$\n\nUsing standard normal tables: $N(2.68) \\approx 0.99632$\n\n$$N(-2.67913) \\approx 1 - 0.99632 = 0.00368$$\n\nMore precisely: $N(-2.679) \\approx 0.003688$\n\n## Computing the Option Price\n\n$$V = S_0 e^{-qT} N(-d_1) = 1000 \\times e^{-0.02} \\times 0.003688$$\n\n$$e^{-0.02} = 0.980199$$\n\n$$V = 1000 \\times 0.980199 \\times 0.003688 = 3.615$$\n\nSo each asset-or-nothing put is worth approximately **\\$3.615**.\n\n## Total Value\n\n$$\\text{Total} = 1{,}000{,}000 \\times 3.615 = 3{,}615{,}000$$\n\n## Answer\n\n$$\\boxed{\\text{Total price} \\approx \\$3.62 \\text{ million}}$$\n\nThe one million asset-or-nothing put options are worth approximately **\\$3.62 million** in total.",
+    "stance_label": "\\text{Total price} \\approx \\$3.62 \\text{ million}"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "Alright, let's go through this step by step.\n\n---\n\n## 1. Understanding the product\n\nWe have a **European asset-or-nothing put option**:\n\n- **Underlying**: Equity index fund, current price \\( S_0 = 1000 \\).\n- **Maturity**: \\( T = 1 \\) year.\n- **Dividend yield**: \\( q = 2\\% \\) (continuous).\n- **Volatility**: \\( \\sigma = 20\\% \\).\n- **Risk-free rate**: \\( r = 2.5\\% \\) (continuous).\n- **Payoff condition**: Only paid if the fund is **down by more than 40%** at maturity.\n\n\"Down by more than 40%\" means:\n\n\\[\nS_T < 0.6 S_0 = 600\n\\]\n\n\"Asset-or-nothing put\" means: if the condition is met, the payoff is the **asset price at maturity** \\( S_T \\), not the difference from strike. Here, there’s effectively a **digital trigger**: pay \\( S_T \\) if \\( S_T < 600 \\), else 0.\n\nWe can treat this as an **asset-or-nothing put** with a \"strike\" \\( K = 600 \\) where payoff is \\( S_T \\cdot 1_{\\{S_T < K\\}} \\).\n\n---\n\n## 2. Known formula\n\nFor a standard asset-or-nothing put:\n\nPayoff = \\( S_T \\) if \\( S_T < K \\), else 0.\n\nThe price at time 0:\n\n\\[\n\\text{Price} = S_0 e^{-qT} N(-d_1)\n\\]\n\nwhere\n\n\\[\nd_1 = \\frac{\\ln(S_0/K) + (r - q + \\frac{1}{2}\\sigma^2)T}{\\sigma \\sqrt{T}}\n\\]\n\nand \\(N(\\cdot)\\) is the standard normal CDF.\n\nThis formula comes from risk-neutral expectation \\( e^{-rT} E[S_T 1_{\\{S_T < K\\}}] \\), which simplifies to \\( S_0 e^{-qT} N(-d_1) \\).\n\n---\n\n## 3. Compute \\(d_1\\)\n\nParameters:\n\n- \\( S_0 = 1000 \\)\n- \\( K = 600 \\)\n- \\( r = 0.025 \\)\n- \\( q = 0.02 \\)\n- \\( \\sigma = 0.20 \\)\n- \\( T = 1 \\)\n\nFirst:\n\n\\[\n\\ln(S_0/K) = \\ln(1000/600) = \\ln(1.6666667) \\approx 0.5108256\n\\]\n\nDrift term:\n\n\\[\nr - q + \\frac12 \\sigma^2 = 0.025 - 0.02 + 0.5 \\times 0.04 = 0.005 + 0.02 = 0.025\n\\]\n\nMultiply by \\(T=1\\) gives 0.025.\n\nNumerator:\n\n\\[\n0.5108256 + 0.025 = 0.5358256\n\\]\n\nDenominator:\n\n\\[\n\\sigma \\sqrt{T} = 0.20 \\times 1 = 0.20\n\\]\n\nSo:\n\n\\[\nd_1 = 0.5358256 / 0.20 \\approx 2.679128\n\\]\n\n---\n\n## 4. Find \\(N(-d_1)\\)\n\n\\( -d_1 \\approx -2.679128 \\).\n\nFrom standard normal table, \\(N(-2.68) \\approx 0.00368\\).\n\nMore precisely using software: \\(N(-2.679128) \\approx 0.003688\\).\n\n---\n\n## 5. Price per option\n\n\\[\n\\text{Price} = S_0 e^{-qT} N(-d_1) = 1000 \\times e^{-0.02} \\times 0.003688\n\\]\n\n\\( e^{-0.02} \\approx 0.9801987 \\).\n\nMultiply:\n\n\\(1000 \\times 0.9801987 \\approx 980.1987\\).\n\nThen \\(980.1987 \\times 0.003688 \\approx 3.614\\).\n\nSo each option is worth about **3.614**.\n\n---\n\n## 6. Total for 1 million options\n\n1 million units:\n\n\\[\n3.614 \\times 1{,}000{,}000 = 3{,}614{,}000\n\\]\n\nIn millions: **3.614 million**.\n\n---\n\n## 7. Final answer\n\n\\[\n\\boxed{3.614}\n\\]",
+    "stance_label": "3.614"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "Alright, let’s work through this step-by-step.\n\n---\n\n## Step 1 – Understanding the payoff\n\nWe have an **asset-or-nothing put option**:\n\n- At maturity \\( T = 1 \\) year,  \n- It pays the value of the underlying asset *if* the asset is below a threshold; otherwise, it pays nothing.\n- But here, the threshold is \"down by more than 40%\" from the initial value of 1000.  \n  That means the payoff happens only if:\n\n  \\[\n  S_T < 1000 \\times (1 - 0.4) = 600\n  \\]\n\nThe payoff is:\n\n\\[\n\\text{Payoff} = \n\\begin{cases} \nS_T & \\text{if } S_T < 600 \\\\\n0 & \\text{if } S_T \\ge 600\n\\end{cases}\n\\]\n\nThat is indeed an asset-or-nothing **put** with strike \\( K = 600 \\).\n\n---\n\n## Step 2 – Known formula\n\nFor an asset-or-nothing call option (payoff = \\( S_T \\) if \\( S_T > K \\), else 0),  \nthe price is:\n\n\\[\nC_{AON} = S_0 e^{-qT} N(d_1)\n\\]\nwhere\n\\[\nd_1 = \\frac{\\ln(S_0/K) + (r - q + \\frac12 \\sigma^2)T}{\\sigma \\sqrt{T}}\n\\]\n\nFor an asset-or-nothing put option (payoff = \\( S_T \\) if \\( S_T < K \\), else 0),  \nthe price is:\n\n\\[\nP_{AON} = S_0 e^{-qT} N(-d_1)\n\\]\n(We can verify symmetry with call: \\(C_{AON} + P_{AON} = S_0 e^{-qT} \\) because one of them pays \\(S_T\\) for sure).\n\n---\n\n## Step 3 – Inputs\n\n- \\( S_0 = 1000 \\)\n- \\( K = 600 \\)\n- \\( r = 0.025 \\)\n- \\( q = 0.02 \\)\n- \\( \\sigma = 0.20 \\)\n- \\( T = 1 \\)\n\n---\n\n## Step 4 – Compute \\(d_1\\)\n\nFirst:\n\\[\n\\ln(S_0/K) = \\ln(1000/600) = \\ln(1.6666667) \\approx 0.5108256\n\\]\n\nDrift term:\n\\[\n(r - q + 0.5\\sigma^2) T = (0.025 - 0.02 + 0.5 \\times 0.04) \\times 1\n\\]\n\\[\n= (0.005 + 0.02) = 0.025\n\\]\n\nSum:\n\\[\n0.5108256 + 0.025 = 0.5358256\n\\]\n\nDenominator:\n\\[\n\\sigma\\sqrt{T} = 0.2 \\times 1 = 0.2\n\\]\n\nThus:\n\\[\nd_1 = \\frac{0.5358256}{0.2} \\approx 2.679128\n\\]\n\n---\n\n## Step 5 – Compute \\(N(-d_1)\\)\n\n\\( -d_1 \\approx -2.679128 \\)\n\nFrom standard normal table:  \n\\(N(-2.68) \\approx 0.00368\\) (more precisely, ~0.003681)\n\nLet’s check more precisely:  \n\\(N(2.68) \\approx 0.99632\\), so \\(N(-2.68) \\approx 0.00368\\).  \nWith \\(d_1 = 2.6791\\), \\(N(-d_1) \\approx 0.00367\\).\n\n---\n\n## Step 6 – Price per option\n\n\\[\nP_{AON} = S_0 e^{-qT} \\times N(-d_1)\n\\]\n\\[\n= 1000 \\times e^{-0.02} \\times 0.00367\n\\]\n\\[\ne^{-0.02} \\approx 0.9801987\n\\]\n\\[\n1000 \\times 0.9801987 = 980.1987\n\\]\n\\[\n980.1987 \\times 0.00367 \\approx 3.596\n\\]\n\nThat’s about \\(3.60\\) per option.\n\n---\n\n## Step 7 – Total for 1 million options\n\nOne million units means:\n\n\\[\n3.596 \\times 1{,}000{,}000 \\approx 3.596 \\text{ million}\n\\]\n\n---\n\n## Step 8 – Final answer\n\n\\[\n\\boxed{3.60}\n\\]\n\nThat is the price in millions.",
+    "stance_label": "3.60"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "theoremqa:test:253",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：约 3.62 百万美元。\n\n理由：这是带障碍条件的资产或无价值看跌期权，行权条件为 \\(S_T<0.6S_0\\)。按 Black-Scholes 计算，每份价值约 \\(3.62\\) 美元，乘以 100 万份得约 3.62 百万美元。",
+    "stance_label": "约 3.62 百万美元。"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：3.61\n\n理由：这是向下且跌幅超40%才支付的资产或无价值看跌期权，行权价 \\(K=1000\\times0.6=600\\)。按BS公式，价格 \\(=S e^{-qT}N(-d_1)-K e^{-rT}N(-d_2)\\)，其中 \\(d_1=[\\ln(S/K)+(r-q+\\sigma^2/2)T]/(\\sigma\\sqrt T)\\)，\\(d_2=d_1-\\sigma\\sqrt T\\)。代入得每份约3.61，一百万份即约3.61（百万）。",
+    "stance_label": "3.61"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：3.61\n\n理由：该期权为向下敲入式资产或无价值看跌期权，执行条件为 \\(S_T<600\\)。按 Black-Scholes 公式，\\(P=S_0e^{-qT}N(-d_1)-K e^{-rT}N(-d_2)\\)，其中 \\(K=600\\)，\\(d_1=\\frac{\\ln(1000/600)+(0.025-0.02+0.02)T}{0.2\\sqrt T}\\approx2.34\\)，\\(d_2\\approx2.14\\)。算得单份约 \\(3.61\\) 美元，一百万份约 \\(3.61\\) 百万美元。",
+    "stance_label": "3.61"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：3.61（百万美元）\n\n理由：该期权实为触发条件为 \\(S_T<600\\) 的资产或全无看跌。按BS公式，\\(d_1=\\frac{\\ln(1000/600)+(0.025-0.02+0.02)\\times1}{0.2}=2.756\\)，\\(d_2=d_1-0.2=2.556\\)。价格 \\(=1000e^{-0.02}N(-d_1)-600e^{-0.025}N(-d_2)\\approx 3.61\\) 百万。",
+    "stance_label": "3.61（百万美元）"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

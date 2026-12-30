@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:college_physics:2",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：C\n缝宽略变窄不改变两缝中心间距，故条纹间距不变；但两缝振幅不再相等，干涉极小处不能完全相消，强度不再为零。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 237.0
+ },
+ {
+  "qid": "ceval:val:college_physics:2",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：C\n\n双缝间距由缝中心位置决定，中心不变则间距不变；一缝变窄使两缝振幅不再相等，极小处不能完全相消，强度不再为零。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 239.0
+ },
+ {
+  "qid": "ceval:val:college_physics:2",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：C\n\n理由：条纹间距由双缝间距和波长决定，单缝宽度略变窄不改变缝间距，故间距不变；但两缝透光振幅不再相等，原相消处不能完全抵消，极小处强度不再为零。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 265.0
+ },
+ {
+  "qid": "ceval:val:college_physics:2",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：C\n\n理由：双缝间距d不变，条纹间距Δx=λD/d不变；一缝变窄使两缝光强不等，相干叠加时极小处振幅不能完全抵消，故极小处强度不再为零。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 257.0
+ },
+ {
+  "qid": "ceval:val:college_physics:2",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:college_physics:2",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:college_physics:2",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:college_physics:2",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

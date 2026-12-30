@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:high_school_mathematics:8",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "已知函数$f(x)=a \\ln x-2x$,若不等式$f(x+1)>a x-2e^{x}$在$x \\in \\left(0 +\\infty\\right)$上恒成立，则实数a的取值范围是____",
+ "choices": [
+  "$a{\\leq}2$",
+  "$a\\geq2$",
+  "$a{\\leq}0$",
+  "$0\\leq a\\leq2$"
+ ],
+ "gold": "A",
+ "surface_domain": "high_school_mathematics",
+ "rendered_prompt": "已知函数$f(x)=a \\ln x-2x$,若不等式$f(x+1)>a x-2e^{x}$在$x \\in \\left(0 +\\infty\\right)$上恒成立，则实数a的取值范围是____\n\n选项：\nA. $a{\\leq}2$\nB. $a\\geq2$\nC. $a{\\leq}0$\nD. $0\\leq a\\leq2$\n\n只回答选项字母，不要输出选项内容。"
+}

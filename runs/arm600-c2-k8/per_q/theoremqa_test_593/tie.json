@@ -1,0 +1,42 @@
+{
+ "qid": "theoremqa:test:593",
+ "arm": "c2",
+ "k": 4,
+ "tie": true,
+ "tie_type": "T4",
+ "counts": [
+  {
+   "rep": "\\(\\displaystyle \\frac{1}{9}\\)。",
+   "n": 1,
+   "idxs": [
+    0
+   ]
+  },
+  {
+   "rep": "\\(\\dfrac{2^{38}+2}{3(2^{40}-41)}\\)（约 \\(1/12\\)）。",
+   "n": 1,
+   "idxs": [
+    1
+   ]
+  },
+  {
+   "rep": "\\(\\displaystyle \\frac{2^{38}-2^{20}}{38\\binom{40}{2}}\\)，约为 \\(0.1062\\)，即约 \\(10.62\\%\\)。",
+   "n": 1,
+   "idxs": [
+    2
+   ]
+  },
+  {
+   "rep": "\\(\\dfrac{728}{2^{39}}\\)。",
+   "n": 1,
+   "idxs": [
+    3
+   ]
+  }
+ ],
+ "equiv_merges": [],
+ "chosen": "\\(\\displaystyle \\frac{1}{9}\\)。",
+ "earliest_idx": 0,
+ "gold": "0.1705",
+ "tie_contains_correct": false
+}

@@ -1,0 +1,39 @@
+{
+ "qid": "ceval:val:accountant:22",
+ "arm": "c2",
+ "k": 2,
+ "tie": true,
+ "tie_type": "T3",
+ "counts": [
+  {
+   "rep": "C",
+   "n": 2,
+   "idxs": [
+    0,
+    1
+   ]
+  },
+  {
+   "rep": "D",
+   "n": 2,
+   "idxs": [
+    2,
+    3
+   ]
+  }
+ ],
+ "equiv_merges": [
+  [
+   "C",
+   "C"
+  ],
+  [
+   "D",
+   "D"
+  ]
+ ],
+ "chosen": "C",
+ "earliest_idx": 0,
+ "gold": "D",
+ "tie_contains_correct": true
+}

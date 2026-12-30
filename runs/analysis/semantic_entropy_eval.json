@@ -1,0 +1,19 @@
+{
+ "n": 600,
+ "c1_8samples": {
+  "auc_H": 0.703,
+  "auc_H_norm": 0.708,
+  "auc_maxshare_inv": 0.734,
+  "auc_k": 0.68
+ },
+ "b4_5samples": {
+  "n": 600,
+  "auc_H": 0.671,
+  "auc_H_norm": 0.669,
+  "auc_maxshare_inv": 0.678,
+  "auc_k": 0.664
+ },
+ "b4_se_vs_c1wrong": {
+  "auc_H": 0.592
+ }
+}

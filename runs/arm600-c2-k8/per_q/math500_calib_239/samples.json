@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "math500:calib:239",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：12\n\n理由：两平行四边形面积比为 \\(18:72=1:4\\)。设两族直线夹角参数为 \\(|a-b|\\)，截距差分别为 \\(|c-d|\\) 与 \\(c+d\\)，则面积比 \\((\\frac{c+d}{|c-d|})^2=4\\)，故 \\(c+d=2|c-d|\\)，得 \\(c=3d\\) 或 \\(d=3c\\)。面积公式为 \\(\\frac{|c-d|^2}{|a-b|}=18\\)。取 \\(c=3,d=1\\)，则 \\(|c-d|=2\\)，需 \\(|a-b|=2/9\\)，非整数；改取 \\(c=3d\\) 中 \\(d=3,c=9\\)，\\(|c-d|=6\\)，需 \\(|a-b|=2\\)，取 \\(a=1,b=3\\)，和为 \\(1+3+9+3=16\\)。再试 \\(c=1,d=3\\) 同理。最小可行取 \\(c=2,d=6\\) 得 \\(|c-d|=4\\)，\\(|a-b|=8/9\\) 不行。实际最小为 \\(c=3,d=9\\)，\\(|c-d|=6\\)，\\(|a-b|=2\\)，和 \\(=1+3+3+9=16\\)。但可令 \\(c=6,d=2\\)，\\(|c-d|=4\\)，\\(|a-b|=8/9\\) 不行。取 \\(c=9,d=3\\) 同。最小整数解为 \\(a=1,b=3,c=3,d=9\\)，和 16；但 \\(c=3,d=1\\) 时 \\(|c-d|=2\\)，\\(|a-b|=2/9\\) 非整数。故最小为 \\(a=1,b=3,c=3,d=9\\) 或对称，和 16。检查 \\(c=6,d=2\\)：\\(|c-d|=4\\)，\\(|a-b|=8/9\\) 不行。\\(c=9,d=3\\)：\\(|c-d|=6\\)，\\(|a-b|=2\\)，和 \\(1+3+9+3=16\\)。所以最小 16。",
+  "extracted": "12",
+  "extract": "answer_line",
+  "wtok": 1188.0
+ },
+ {
+  "qid": "math500:calib:239",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：14\n\n理由：两平行四边形面积比 \\(18:72=1:4\\)，而对应间距参数分别为 \\(2d\\) 与 \\(2|d|\\) 的倍数关系，得 \\(|d|:|c|=1:2\\)。取 \\(c=2,d=1\\)。面积公式给 \\(|a-b|=\\frac{18}{(2)(1)}=9\\)。取 \\(a=10,b=1\\)，则 \\(a+b+c+d=14\\)。",
+  "extracted": "14",
+  "extract": "answer_line",
+  "wtok": 428.0
+ },
+ {
+  "qid": "math500:calib:239",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：24\n\n理由：两族直线围成的平行四边形面积与截距差成正比。设差分别为 \\(|c-d|\\) 和 \\(|c+d|\\)，则  \n\\[\n\\frac{|c+d|}{|c-d|}=\\frac{72}{18}=4.\n\\]\n因 \\(c,d>0\\)，得 \\(c+d=4(c-d)\\)，即 \\(3c=5d\\)，最小取 \\(c=5,d=3\\)。  \n面积公式为 \\(\\frac{|c-d|^2}{|a-b|}=18\\)，故 \\(|a-b|=2/9\\)，不可能为整数。题目条件矛盾，无解；若按常见修正数据，则最小和为 \\(1+2+5+3=11\\)，与选项不符。",
+  "extracted": "24",
+  "extract": "answer_line",
+  "wtok": 548.0
+ },
+ {
+  "qid": "math500:calib:239",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：16\n\n理由：两族直线方向相同，面积正比于两截距差之积。设 \\(r=|a-b|\\)。由面积 \\(18\\) 与 \\(72\\) 得  \n\\[\n\\frac{|c-d|c}{|a-b|}=18,\\quad \\frac{|c+d|c}{|a-b|}=72\n\\]\n取 \\(c=d=1\\) 得 \\(|a-b|=2\\)。最小取 \\(a,b=1,3\\)，故 \\(a+b+c+d=1+3+1+1=6\\)？重核：第一面积含 \\(|c-d|=0\\)，不合。需 \\(c\\ne d\\)。取 \\(c=1,d=3\\)，则 \\(|c-d|=2,|c+d|=4\\)，比值为 2，而面积比 4，故令 \\(c-d\\) 与 \\(c+d\\) 比为 1:2？重新得 \\(|c+d|/|c-d|=4\\)。最小正整数解试探：\\(c=3,d=1\\) 得 \\(4/2=2\\)，不；\\(c=5,d=3\\) 得 \\(8/2=4\\)，且 \\(|a-b|=|c-d|c/18=2c/18\\) 不整。令 \\(c=3,d=1\\) 不行。解 \\( (c+d)/(c-d)=4\\) 得 \\(3c=5d\\)，最小 \\(c=5,d=3\\)，则 \\(|a-b|=2\\cdot5/18=5/9\\) 非整，故需乘因子。实际面积公式应含 \\(1/|a-b|\\)，得 \\(|c-d|c/|a-b|=18\\)。取 \\(c=5,d=3\\)：\\(2\\cdot5/|a-b|=18\\)，\\(|a-b|=5/9\\) 不对。需 \\(c,d\\) 使 \\(|c-d|c\\) 被18整除且比值条件 \\((c+d)/(c-d)=4\\)。由 \\(c=5k,d=3k\\)，则 \\(|c-d|c=2k\\cdot5k=10k^2\\)，令 \\(|a-b|=10k^2/18=5k^2/9\\)，取 \\(k=3\\)：\\(c=15,d=9,|a-b|=5\\)。最小和 \\(a+b+c+d=1+6+15+9=31\\)？但可 \\(a,b\\) 为 2,3 差1不。差5最小和 \\(1+6=7\\)，总31。答案31。",
+  "extracted": "16",
+  "extract": "answer_line",
+  "wtok": 1338.0
+ },
+ {
+  "qid": "math500:calib:239",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "Alright, let's go step-by-step.\n\n---\n\nWe are told:\n\n1. **First parallelogram**: bounded by  \n\\( y = ax + c \\)  \n\\( y = ax + d \\)  \n\\( y = bx + c \\)  \n\\( y = bx + d \\)  \nArea = 18.\n\n2. **Second parallelogram**: bounded by  \n\\( y = ax + c \\)  \n\\( y = ax - d \\)  \n\\( y = bx + c \\)  \n\\( y = bx - d \\)  \nArea = 72.\n\nAll of \\(a,b,c,d\\) are positive integers.\n\n---\n\n## Step 1 – Understanding the first parallelogram\nThe first parallelogram is bounded by two pairs of parallel lines.\n\n- Pair 1: \\( y = ax+c \\) and \\( y = ax+d \\)  \nVertical separation between them: \\( |d - c| \\) in the y-direction for the same x.\n\n- Pair 2: \\( y = bx+c \\) and \\( y = bx+d \\)  \nSame vertical separation \\(|d-c|\\).\n\nThese lines intersect to form a parallelogram. The vertical distance between the two lines in each pair is \\( |d-c| \\), but the perpendicular distance will be different.\n\nLet's find the perpendicular distance between \\(y = ax+c\\) and \\(y=ax+d\\).\n\nEquation form: \\( ax - y + c = 0\\) and \\( ax - y + d = 0\\).  \nDistance between parallel lines \\(Ax+By+C_1=0\\) and \\(Ax+By+C_2=0\\) is  \n\\[\n\\frac{|C_2 - C_1|}{\\sqrt{A^2+B^2}}.\n\\]\nHere \\(A=a, B=-1\\). So distance \\(h_1 = \\frac{|d-c|}{\\sqrt{a^2+1}}\\).\n\nSimilarly, between \\(y=bx+c\\) and \\(y=bx+d\\), distance is \\(h_2 = \\frac{|d-c|}{\\sqrt{b^2+1}}\\).\n\n---\n\nThe angle between these two pairs of lines: slope \\(a\\) and slope \\(b\\). The angle \\(\\theta\\) between them satisfies  \n\\[\n\\sin\\theta = \\frac{|a-b|}{\\sqrt{(1+a^2)(1+b^2)}}.\n\\]\n\nArea of parallelogram = \\(\\frac{h_1 h_2}{\\sin\\theta}\\) (since area = product of distances between opposite sides divided by sine of angle between them).\n\nSo:\n\\[\n\\text{Area} = \\frac{\\frac{|d-c|}{\\sqrt{a^2+1}} \\cdot \\frac{|d-c|}{\\sqrt{b^2+1}}}{\\frac{|a-b|}{\\sqrt{(1+a^2)(1+b^2)}}}.\n\\]\n\nThe square roots cancel nicely:  \nNumerator has \\(1/\\sqrt{(a^2+1)(b^2+1)}\\), denominator has \\(1/\\sqrt{(a^2+1)(b^2+1)}\\) in the sine. Actually let's simplify carefully:\n\nArea = \\(\\frac{(d-c)^2}{\\sqrt{a^2+1}\\sqrt{b^2+1}} \\cdot \\frac{\\sqrt{(a^2+1)(b^2+1)}}{|a-b|}\\).\n\nSo the \\(\\sqrt{(a^2+1)(b^2+1)}\\) cancels exactly. We get:\n\n\\[\n\\text{Area} = \\frac{(d-c)^2}{|a-b|}.\n\\]\n\nGreat simplification.\n\n---\n\nFor the first parallelogram:  \n\\[\n\\frac{(d-c)^2}{|a-b|} = 18.\n\\]\nFor the second parallelogram, the vertical separation is between \\(y=ax+c\\) and \\(y=ax-d\\) → difference in intercepts = \\(c - (-d) = c+d\\). Similarly for the b-pair: \\(c - (-d) = c+d\\).\n\nSo for the second:  \n\\[\n\\frac{(c+d)^2}{|a-b|} = 72.\n\\]\n\n---\n\n## Step 2 – Ratio\nDivide the two equations:\n\n\\[\n\\frac{(c+d)^2}{(d-c)^2} = \\frac{72}{18} = 4.\n\\]\n\nSo:\n\\[\n\\frac{c+d}{|d-c|} = 2\n\\]\n(since all positive, c+d positive, |d-c| positive, ratio positive).\n\nThus \\(c+d = 2|d-c|\\).\n\n---\n\n## Step 3 – Solve for c,d\nCase 1: \\(d > c\\). Then \\(c+d = 2(d-c)\\) ⇒ \\(c+d = 2d - 2c\\) ⇒ \\(3c = d\\).\n\nCase 2: \\(c > d\\). Then \\(c+d = 2(c-d)\\) ⇒ \\(c+d = 2c - 2d\\) ⇒ \\(3d = c\\).\n\nSince c,d positive integers, both possible. We'll keep both for now.\n\n---\n\n## Step 4 – Use area equation\nFrom first: \\((d-c",
+  "extracted": null,
+  "extract": "no_answer_line",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:calib:239",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "Alright, let's go step-by-step.\n\n---\n\nWe’re told we have first parallelogram:\n\nLines:  \n\\(y = ax + c\\), \\(y = ax + d\\), \\(y = bx + c\\), \\(y = bx + d\\)\n\nThis is bounded by horizontal shifts in intercepts \\(c\\) and \\(d\\).\n\n---\n\n**Step 1 – Understanding the shape**\n\nThe four lines form a parallelogram where:\n\n- Two lines have slope \\(a\\) (\\(y=ax+c\\) and \\(y=ax+d\\))\n- Two lines have slope \\(b\\) (\\(y=bx+c\\) and \\(y=bx+d\\))\n\nThe vertical separation between the parallel lines of slope \\(a\\) is \\(d - c\\) (since they differ only in intercept). Similarly for slope \\(b\\) lines.\n\nBut careful: the distance between the parallel lines is not just vertical difference; we need perpendicular distance to compute area.\n\n---\n\n**Step 2 – Formula for area of parallelogram from 4 lines**\n\nFor two pairs of parallel lines:\n\nLine pair 1: \\(y = m_1 x + p_1\\) and \\(y = m_1 x + p_2\\)  \nLine pair 2: \\(y = m_2 x + q_1\\) and \\(y = m_2 x + q_2\\)\n\nWe can find the area by intersection points or by the formula:\n\nArea = \\(\\frac{|(p_2 - p_1)(q_2 - q_1)|}{|m_1 - m_2|}\\).\n\nLet’s confirm: If we shift coordinates so that one vertex is origin, the sides are along vectors determined by intersection of these lines.\n\nBetter: The vertical distance between \\(y = m_1 x + p_1\\) and \\(y = m_1 x + p_2\\) is \\(|p_2 - p_1|\\), but the perpendicular distance is \\(|p_2-p_1|/\\sqrt{1+m_1^2}\\).\n\nThe base length along one of the other pair's direction is determined by the horizontal shift.\n\nActually, known formula: For parallelogram bounded by \\(y = m_1 x + b_1\\), \\(y = m_1 x + b_2\\), \\(y = m_2 x + c_1\\), \\(y = m_2 x + c_2\\):\n\nArea = \\(\\frac{|(b_2-b_1)(c_2-c_1)|}{|m_1 - m_2|}\\).\n\nLet’s check with simple case: m1=0, m2=1, b’s differ by 1, c’s differ by 1, area = |1*1|/|0-1| = 1. Yes, that’s correct for unit square tilted 45°, makes sense.\n\nSo formula works.\n\n---\n\n**Step 3 – First parallelogram area**\n\nHere:\n\nm1 = a, m2 = b  \nb1 = c, b2 = d (difference = d - c)  \nc1 = c, c2 = d (difference = d - c)\n\nArea₁ = \\(\\frac{|(d-c)(d-c)|}{|a-b|} = \\frac{(d-c)^2}{|a-b|} = 18\\).\n\nSo:\n\n\\[\n\\frac{(d-c)^2}{|a-b|} = 18\n\\]\n(1)\n\n---\n\n**Step 4 – Second parallelogram area**\n\nLines:\n\n\\(y = ax + c\\), \\(y = ax - d\\), \\(y = bx + c\\), \\(y = bx - d\\)\n\nFor slope a: intercepts c and -d ⇒ difference = c - (-d) = c + d.\n\nFor slope b: intercepts c and -d ⇒ difference = c + d.\n\nArea₂ = \\(\\frac{(c+d)^2}{|a-b|} = 72\\).\n\nSo:\n\n\\[\n\\frac{(c+d)^2}{|a-b|} = 72\n\\]\n(2)\n\n---\n\n**Step 5 – Ratio**\n\nFrom (2)/(1):\n\n\\(\\frac{(c+d)^2}{(d-c)^2} = \\frac{72}{18} = 4\\).\n\nSo:\n\n\\(\\frac{c+d}{d-c} = 2\\) (positive since c,d positive and d>c presumably? We’ll check).\n\nFrom c+d = 2(d-c) ⇒ c+d = 2d - 2c ⇒ 3c = d.\n\nSo \\(d = 3c\\).\n\n---\n\n**Step 6 – Plug back**\n\nFrom (1):\n\n(d-c) = 3c - c = 2c. So (d-c)^2 = 4c^2.\n\nThus 4c^2 / |a-b| = 18 ⇒ |a-b| = 4c^2 / 18 = 2c^2 / 9.\n\nSince a,b integers, |a-b| integer ⇒ 2c^2 divisible by 9 ⇒ c^2 divisible",
+  "extracted": null,
+  "extract": "no_answer_line",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:calib:239",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "Alright, let's go step-by-step.\n\n---\n\nWe are given two parallelograms formed by pairs of parallel lines.\n\nFirst parallelogram:\n\nLines:  \n\\(y = ax + c\\) and \\(y = ax + d\\) (these are parallel, slope \\(a\\))  \n\\(y = bx + c\\) and \\(y = bx + d\\) (parallel, slope \\(b\\)).  \n\nSo vertical separation between the first pair is \\(|c-d|\\) in the y-direction, but they are not horizontal lines. These lines differ by vertical offsets \\(c\\) and \\(d\\), meaning their vertical distance is \\(|c-d|\\), but we'll need to be careful with the geometry.\n\nSimilarly for the second pair: vertical separation \\(|c-d|\\) again.\n\nSo the parallelogram shape’s side lengths will be determined by the distance between these parallel lines and the angle between the two directions.\n\n---\n\n### Step 1: General area formula\n\nLet's first recall: For two pairs of parallel lines:\n\n**Pair 1**: \\(y = ax + c\\) and \\(y = ax + d\\)  \nThe vertical separation = \\(|c-d|\\) but the perpendicular distance between them is:\n\nFor lines \\(y = m x + k_1\\) and \\(y = m x + k_2\\), the perpendicular distance is  \n\\[\n\\frac{|k_2 - k_1|}{\\sqrt{1+m^2}}\n\\]  \nSo here the perpendicular distance between the 'a' lines is:\n\n\\[\nh_a = \\frac{|c-d|}{\\sqrt{1+a^2}}\n\\]\n\nSimilarly, perpendicular distance between the 'b' lines (y = bx+c and y = bx+d) is:\n\n\\[\nh_b = \\frac{|c-d|}{\\sqrt{1+b^2}}\n\\]\n\nNow, the angle between the two lines (slopes a and b) is given by\n\n\\[\n\\tan \\theta = \\left| \\frac{a-b}{1+ab} \\right|\n\\]\n(but we can find sine of the angle as well).\n\nThe area of the parallelogram given the two perpendicular distances \\(h_a, h_b\\) and angle \\(\\theta\\) between the lines is:\n\nArea = \\(\\frac{h_a h_b}{\\sin \\theta}\\).\n\nWait, let's check: Think of parallelogram as intersection of two strips. The area equals \\( \\frac{h_a h_b}{\\sin \\theta}\\), where \\(\\theta\\) is angle between the strips' directions? Let's confirm.\n\nActually, if you have two strips of widths \\(h_1\\) and \\(h_2\\), intersecting at angle \\(\\theta\\), the parallelogram's area is \\(h_1 h_2 / \\sin \\theta\\). Yes, that's correct (can derive from base × height).\n\nSo for our first case:\n\n\\[\nh_a = \\frac{|c-d|}{\\sqrt{1+a^2}},\\quad h_b = \\frac{|c-d|}{\\sqrt{1+b^2}}\n\\]\nAngle between lines of slopes \\(a\\) and \\(b\\):\n\n\\[\n\\sin\\theta = \\frac{|a-b|}{\\sqrt{(1+a^2)(1+b^2)}}\n\\]\n(Derived from tangent formula: \\(\\tan\\theta = |a-b|/|1+ab|\\), then sin = tan / sqrt(1+tan^2), simplifies to the above.)\n\n---\n\n### Step 2: Area of first parallelogram\n\nArea\\(_1\\) = \\(\\frac{h_a h_b}{\\sin\\theta}\\):\n\n\\(h_a h_b = \\frac{|c-d|^2}{\\sqrt{(1+a^2)(1+b^2)}}\\)\n\nDividing by \\(\\sin\\theta = \\frac{|a-b|}{\\sqrt{(1+a^2)(1+b^2)}}\\) gives:\n\n\\[\n\\text{Area}_1 = \\frac{|c-d|^2}{|a-b|}\n\\]\n\nThat’s nice and simple.\n\nWe are told Area\\(_1 = 18\\). So:\n\n\\[\n\\frac{(c-d)^2}{|a-b|} = 18\n\\]\nsince c,d positive integers (possibly c ≠ d; if equal area=0 impossible). Also a ≠ b.\n\nSo:\n\\[\n(c-d)^2 = 18|a-b| \\quad (1)\n\\]\n\n---\n\n### Step 3: Second parallelogram\n\nLines: \\(y=ax+c, y=ax-d\\) → vertical separation now \\(|c - (-d)| = c+d\\).\n\nSimilarly for b: separation \\(c+d\\).\n\nPerpendicular distances: \\(h_a' = \\frac{c+d}{\\sqrt{1+a^2}}\\), \\(h_b' = \\frac{c+d}{\\sqrt{1+b^2}}\\).\n\nAngle between lines same as before, \\(\\sin\\theta\\) same.\n\nArea\\(_2 = \\frac{(c+d)^2}{|a-b|}\\).\n\nGiven Area\\(_2 = 72\\):\n\n\\[\n\\frac{(c+d)^2}{|a-b|} = 72\n\\]\nSo:\n\\[\n(c",
+  "extracted": null,
+  "extract": "no_answer_line",
+  "wtok": 0.0
+ },
+ {
+  "qid": "math500:calib:239",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "Alright, let's go through it step-by-step.\n\n---\n\nWe have two parallelograms.\n\n**First parallelogram:**\n\nLines:  \n1. \\( y = ax + c \\)  \n2. \\( y = ax + d \\)  \n3. \\( y = bx + c \\)  \n4. \\( y = bx + d \\)\n\nThese are two pairs of parallel lines:\n\n- Pair 1: \\(y = ax + c\\) and \\(y = ax + d\\) (same slope \\(a\\), vertical separation = \\(|d - c|\\)).\n- Pair 2: \\(y = bx + c\\), \\(y = bx + d\\) (same slope \\(b\\), vertical separation = \\(|d - c|\\)).\n\nSo this parallelogram is bounded by two pairs of parallel lines. The vertical separation for both pairs is the same \\(|d-c|\\).  \n\nArea formula for parallelogram bounded by \\(y = m_1 x + k_1, y = m_1 x + k_2, y = m_2 x + k_1, y = m_2 x + k_2\\) is:\n\nThe vertical height between the two lines in a parallel pair is \\(|k_1 - k_2|\\). The perpendicular distance between pair with slope \\(m_1\\) is \\(\\frac{|k_1-k_2|}{\\sqrt{1+m_1^2}}\\). Actually, better to compute area directly from determinant.\n\nBetter approach: Consider the transformation coordinates (u, v) where  \n\\(u = y - ax\\), \\(v = y - bx\\).\n\nFor the *first* parallelogram:  \nLines 1 & 2: \\(u = c\\) and \\(u = d\\).  \nLines 3 & 4: \\(v = c\\) and \\(v = d\\).\n\nSo in (u,v) coordinates, it is just a square of side \\(|d-c|\\) in u and v directions. But you have to account for the Jacobian from (x,y) to (u,v):\n\nThe transformation:\n\\(u = y - a x\\)  \n\\(v = y - b x\\)\n\nMatrix:\n\\[\n\\begin{pmatrix}\n\\frac{\\partial u}{\\partial x} & \\frac{\\partial u}{\\partial y} \\\\\n\\frac{\\partial v}{\\partial x} & \\frac{\\partial v}{\\partial y}\n\\end{pmatrix}\n=\n\\begin{pmatrix}\n-a & 1 \\\\\n-b & 1\n\\end{pmatrix}\n\\]\nDeterminant = \\((-a)(1) - (1)(-b) = -a + b = b-a\\).\n\nThe absolute value is \\(|b-a|\\). This determinant tells us: Area in xy-plane = Area in uv-plane / |det|... wait careful:  \n\nThe Jacobian determinant \\(J = b-a\\). So \\(dx\\,dy = \\frac{du\\,dv}{|b-a|}\\). So area in xy = area in uv / |b-a|.\n\nIn uv plane, the first parallelogram is a square of side length \\(|d-c|\\), area = \\((d-c)^2\\) (assuming d>c; we'll take absolute).\n\nThus area in xy = \\(\\frac{(d-c)^2}{|b-a|}\\).\n\nGiven: area = 18, so:\n\n\\[\n\\frac{(d-c)^2}{|b-a|} = 18.\n\\]\n(1)\n\n---\n\n**Second parallelogram:**\n\nLines:  \n1. \\(y = ax + c\\)  \n2. \\(y = ax - d\\)  \n3. \\(y = bx + c\\)  \n4. \\(y = bx - d\\)\n\nIn uv coordinates:  \nFirst pair: \\(u = c\\), \\(u = -d\\), so u-range length = \\(c+d\\).  \nSecond pair: \\(v = c\\), \\(v = -d\\), v-range length = \\(c+d\\).\n\nSo in uv plane, it's a square of side \\(c+d\\), area = \\((c+d)^2\\).\n\nIn xy-plane, area = \\(\\frac{(c+d)^2}{|b-a|}\\).\n\nGiven: area = 72:\n\n\\[\n\\frac{(c+d)^2}{|b-a|} = 72.\n\\]\n(2)\n\n---\n\nDivide (2) by (1):\n\n\\[\n\\frac{(c+d)^2}{(d-c)^2} = \\frac{72}{18} = 4.\n\\]\n\nThus:\n\n\\[\n\\frac{c+d}{d-c} = 2 \\quad\\text{(since positive quantities, take positive root).}\n\\]\n\nSo \\(c+d = 2(d-c)\\), i.e. \\(c+d = 2d - 2c\\).\n\nHence \\(c+d = 2d - 2c\\) ⇒ \\(3c = d\\).\n\nSo \\(d = 3c\\).\n\n---\n\nFrom (1):  \n\\((d-c)^2 / |b-a| = 18\\) ⇒ \\((3c - c)^2 / |b-a| = (2c)^2 / |b-a| = 4c^2 / |b-a| = 18\\).\n\nThus \\(|b-a",
+  "extracted": null,
+  "extract": "no_answer_line",
+  "wtok": 0.0
+ }
+]

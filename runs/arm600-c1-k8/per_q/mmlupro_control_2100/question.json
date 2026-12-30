@@ -1,0 +1,18 @@
+{
+ "qid": "mmlupro:control:2100",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "Each of the following is a step taken by a therapist who is employing systematic desensitization EXCEPT",
+ "choices": [
+  "having the client confront the actual feared object or situation",
+  "instructing the client to picture each fearful image while maintaining a relaxed state",
+  "constructing a hierarchy of feared images",
+  "helping the client experience the desired state of relaxation through hypnosis",
+  "instructing the client to express their feelings about each feared image",
+  "using exposure therapy to desensitize the client to feared images",
+  "using guided imagery to help the client visualize confronting their fears"
+ ],
+ "gold": "D",
+ "surface_domain": "psychology",
+ "rendered_prompt": "Each of the following is a step taken by a therapist who is employing systematic desensitization EXCEPT\n\n选项：\nA. having the client confront the actual feared object or situation\nB. instructing the client to picture each fearful image while maintaining a relaxed state\nC. constructing a hierarchy of feared images\nD. helping the client experience the desired state of relaxation through hypnosis\nE. instructing the client to express their feelings about each feared image\nF. using exposure therapy to desensitize the client to feared images\nG. using guided imagery to help the client visualize confronting their fears\n\n只回答选项字母，不要输出选项内容。"
+}

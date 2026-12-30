@@ -1,0 +1,10 @@
+{
+ "qid": "theoremqa:test:494",
+ "source": "theoremqa",
+ "answer_type": "numeric",
+ "question": "For all $n>1$, define $a_n=\\sum_{k=1}^{n-1} \\frac{\\sin (\\frac{(2 k-1) \\pi}{2 n})}{\\cos ^2(\\frac{(k-1) \\pi}{2n}) \\cos ^2 (\\frac{k \\pi}{2n})}$. What is the limit of $a_n/n^3$ as $n$ goes to infinity?",
+ "choices": null,
+ "gold": "0.258",
+ "surface_domain": "unlabeled",
+ "rendered_prompt": "For all $n>1$, define $a_n=\\sum_{k=1}^{n-1} \\frac{\\sin (\\frac{(2 k-1) \\pi}{2 n})}{\\cos ^2(\\frac{(k-1) \\pi}{2n}) \\cos ^2 (\\frac{k \\pi}{2n})}$. What is the limit of $a_n/n^3$ as $n$ goes to infinity?"
+}

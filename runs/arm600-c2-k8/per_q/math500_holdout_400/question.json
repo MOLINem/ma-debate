@@ -1,0 +1,10 @@
+{
+ "qid": "math500:holdout:400",
+ "source": "math500",
+ "answer_type": "symbolic",
+ "question": "In the circle with center $Q$, radii $AQ$ and $BQ$ form a right angle. The two smaller regions are tangent semicircles, as shown. The radius of the circle with center $Q$ is 14 inches. What is the radius of the smaller semicircle? Express your answer as a common fraction.",
+ "choices": null,
+ "gold": "\\frac{14}{3}",
+ "surface_domain": "geometry",
+ "rendered_prompt": "In the circle with center $Q$, radii $AQ$ and $BQ$ form a right angle. The two smaller regions are tangent semicircles, as shown. The radius of the circle with center $Q$ is 14 inches. What is the radius of the smaller semicircle? Express your answer as a common fraction."
+}

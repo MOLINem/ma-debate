@@ -1,0 +1,42 @@
+{
+ "qid": "theoremqa:test:230",
+ "arm": "c2",
+ "k": 4,
+ "tie": true,
+ "tie_type": "T4",
+ "counts": [
+  {
+   "rep": "10",
+   "n": 1,
+   "idxs": [
+    0
+   ]
+  },
+  {
+   "rep": "\\(10.5\\)",
+   "n": 1,
+   "idxs": [
+    1
+   ]
+  },
+  {
+   "rep": "$\\operatorname{tr}(\\mathrm{Cov})=\\frac{83}{12}$。理由：$x$ 两维方差均为 $5/3$，$y$ 两维方差为 $8/3$ 与 $11/12$，协方差矩阵对角元之和即迹，合计 $\\frac{83}{12}$。",
+   "n": 1,
+   "idxs": [
+    2
+   ]
+  },
+  {
+   "rep": "\\(\\operatorname{tr}(Cov)=3.5\\)",
+   "n": 1,
+   "idxs": [
+    3
+   ]
+  }
+ ],
+ "equiv_merges": [],
+ "chosen": "10",
+ "earliest_idx": 0,
+ "gold": "-0.166",
+ "tie_contains_correct": false
+}

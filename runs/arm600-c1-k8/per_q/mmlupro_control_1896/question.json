@@ -1,0 +1,20 @@
+{
+ "qid": "mmlupro:control:1896",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "An experienced equestrian rider sued a woman, claiming that her horse kicked and injured the rider. At trial, the rider testified that he was attending a horse show when, without provocation, he was kicked by a gray stallion with a black tail. The rider then called the woman as an adverse witness and asked her the following question: \"Isn't it true that you are the owner and trainer of a gray stallion with a black tail?\" After answering affirmatively, the woman was not asked any further questions on direct examination. Whereupon in cross- examination, the woman was then asked, \"Isn't it true that your horse is very gentle and would not kick anyone unless provoked?\"Upon objection by the rider's attorney, the rider's strongest argument would be that the woman's proffered testimony is",
+ "choices": [
+  "inadmissible, because it is hearsay evidence.",
+  "inadmissible as an improper form of impeachment.",
+  "inadmissible as substantive evidence to show that the horse must have been provoked.",
+  "inadmissible, because the woman's testimony contradicts the rider's account.",
+  "inadmissible as beyond the scope of the woman's direct testimony.",
+  "admissible as it provides evidence of the horse's general behavior.",
+  "inadmissible, because the woman's testimony is biased.",
+  "admissible as it is relevant to the case.",
+  "admissible, because it can refute the rider's claim."
+ ],
+ "gold": "E",
+ "surface_domain": "law",
+ "rendered_prompt": "An experienced equestrian rider sued a woman, claiming that her horse kicked and injured the rider. At trial, the rider testified that he was attending a horse show when, without provocation, he was kicked by a gray stallion with a black tail. The rider then called the woman as an adverse witness and asked her the following question: \"Isn't it true that you are the owner and trainer of a gray stallion with a black tail?\" After answering affirmatively, the woman was not asked any further questions on direct examination. Whereupon in cross- examination, the woman was then asked, \"Isn't it true that your horse is very gentle and would not kick anyone unless provoked?\"Upon objection by the rider's attorney, the rider's strongest argument would be that the woman's proffered testimony is\n\n选项：\nA. inadmissible, because it is hearsay evidence.\nB. inadmissible as an improper form of impeachment.\nC. inadmissible as substantive evidence to show that the horse must have been provoked.\nD. inadmissible, because the woman's testimony contradicts the rider's account.\nE. inadmissible as beyond the scope of the woman's direct testimony.\nF. admissible as it provides evidence of the horse's general behavior.\nG. inadmissible, because the woman's testimony is biased.\nH. admissible as it is relevant to the case.\nI. admissible, because it can refute the rider's claim.\n\n只回答选项字母，不要输出选项内容。"
+}

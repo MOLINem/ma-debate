@@ -1,0 +1,15 @@
+{
+ "qid": "ceval:val:clinical_medicine:20",
+ "source": "ceval",
+ "answer_type": "choice",
+ "question": "急性粒细胞性白血病时，瘤细胞在骨膜下浸润，聚集成肿块，称为____",
+ "choices": [
+  "棕色瘤",
+  "黄色瘤",
+  "绿色瘤",
+  "Wilms瘤"
+ ],
+ "gold": "C",
+ "surface_domain": "clinical_medicine",
+ "rendered_prompt": "急性粒细胞性白血病时，瘤细胞在骨膜下浸润，聚集成肿块，称为____\n\n选项：\nA. 棕色瘤\nB. 黄色瘤\nC. 绿色瘤\nD. Wilms瘤\n\n只回答选项字母，不要输出选项内容。"
+}

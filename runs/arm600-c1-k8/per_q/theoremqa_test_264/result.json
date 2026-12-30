@@ -1,0 +1,23 @@
+{
+ "qid": "theoremqa:test:264",
+ "arm": "c1",
+ "answer_type": "symbolic",
+ "final_answer": "[5]",
+ "correct": null,
+ "reason": "symbolic|symbolic_parse_fail",
+ "tie": false,
+ "tie_type": null,
+ "calls_n": 8,
+ "wtok": 13718.0,
+ "budget_k": 8,
+ "B": 3520.0,
+ "rel_gap": 2.8971590909090907,
+ "equal_cost_quality": "out_of_tolerance",
+ "first_round_agreement": false,
+ "rounds_n": 1,
+ "over_budget": true,
+ "ref_wtok": 3520.0,
+ "n_samples": 8,
+ "cost_usd_total": 0.0019205200000000002,
+ "ts": "2026-12-28T09:37:10Z"
+}

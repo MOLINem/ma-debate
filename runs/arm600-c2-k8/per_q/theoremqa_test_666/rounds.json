@@ -1,0 +1,84 @@
+[
+ {
+  "qid": "theoremqa:test:666",
+  "round": 1,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "Alright, let's go step-by-step.\n\nWe have the integral:\n\n\\[\n\\iint_S y \\, dx \\, dy\n\\]\nwhere \\(S\\) is a semicircle of diameter 1, centered at \\(C(1/2, 0)\\), above the x-axis (so \\(y > 0\\)).\n\n---\n\n## Step 1 – Understanding the region\n\nThe semicircle has diameter 1, so radius \\(R = 1/2\\).\n\nCenter \\(C = (1/2,0)\\).\n\nSince it lies above the x-axis, the semicircle is the upper half of a circle of radius \\(1/2\\) centered at \\((1/2,0)\\).\n\nIn Cartesian coordinates:\n\nThe full circle would be:\n\\[\n(x - 1/2)^2 + y^2 = (1/2)^2\n\\]\nFor the upper semicircle, \\(y \\ge 0\\).\n\n---\n\n## Step 2 – Converting to polar coordinates\n\nWe can use polar coordinates centered at the circle’s center.\n\nLet:\n\\[\nx = \\frac12 + r\\cos\\theta\n\\]\n\\[\ny = r\\sin\\theta\n\\]\nwith \\(0 \\le r \\le 1/2\\), and for the upper semicircle, \\(0 \\le \\theta \\le \\pi\\).\n\nThe Jacobian for the transformation \\((x,y) \\to (r,\\theta)\\) is \\(r\\).\n\n---\n\n## Step 3 – The integrand\n\nThe integrand is \\(y = r\\sin\\theta\\).\n\nSo:\n\\[\ny \\, dx \\, dy = (r\\sin\\theta) \\cdot r \\, dr \\, d\\theta = r^2 \\sin\\theta \\, dr \\, d\\theta\n\\]\n\n---\n\n## Step 4 – Limits\n\n\\(r\\) from \\(0\\) to \\(1/2\\), \\(\\theta\\) from \\(0\\) to \\(\\pi\\).\n\n---\n\n## Step 5 – Integral\n\n\\[\nI = \\int_{\\theta=0}^{\\pi} \\int_{r=0}^{1/2} r^2 \\sin\\theta \\, dr \\, d\\theta\n\\]\n\nSeparate:\n\\[\nI = \\left( \\int_0^\\pi \\sin\\theta \\, d\\theta \\right) \\left( \\int_0^{1/2} r^2 \\, dr \\right)\n\\]\n\n\\(\\int_0^\\pi \\sin\\theta \\, d\\theta = [-\\cos\\theta]_0^\\pi = -\\cos\\pi + \\cos 0 = -(-1) + 1 = 2\\).\n\n\\(\\int_0^{1/2} r^2 \\, dr = \\left[ \\frac{r^3}{3} \\right]_0^{1/2} = \\frac{(1/2)^3}{3} = \\frac{1/8}{3} = \\frac{1}{24}\\).\n\nMultiply:\n\\[\nI = 2 \\cdot \\frac{1}{24} = \\frac{1}{12}\n\\]\n\n---\n\n## Step 6 – Final answer\n\n\\[\n\\boxed{\\frac{1}{12}}\n\\]",
+    "stance_label": "\\frac{1}{12}"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "Alright, let's go step-by-step.\n\nWe’re given:\n\n\\[\n\\iint_S y \\, dx \\, dy\n\\]\nwhere \\( S \\) is a semicircle of diameter 1 with center at \\( C(1/2, 0) \\) **above** the x-axis, so \\( y > 0 \\).\n\n---\n\n## Step 1 – Understand the region \\( S \\)\n\nThe semicircle has diameter 1, which means radius \\( R = 0.5 \\).\n\nIts center is at \\( (0.5, 0) \\), and since it is above the x-axis, its equation is:\n\n\\[\n(x - 0.5)^2 + y^2 \\le (0.5)^2, \\quad y \\ge 0\n\\]\n\nSo the full circle would be centered at (0.5, 0) with radius 0.5, but we take only the top half.\n\n---\n\n## Step 2 – Shift to polar coordinates\n\nThe circle is not centered at the origin, but at (0.5, 0).  \nOne way: shift coordinates so the center is at origin: let \\( X = x - 0.5 \\), \\( Y = y \\).  \nThen \\( X^2 + Y^2 \\le R^2\\) with \\( R = 0.5\\), \\(Y \\ge 0\\).\n\nIn these shifted coordinates, polar: \\( X = r \\cos\\theta \\), \\( Y = r\\sin\\theta\\), \\(0 \\le r \\le 0.5\\), \\(0 \\le \\theta \\le \\pi\\).\n\nBut the integrand \\( y \\) is just \\( Y \\) (since the shift is only in x), so \\( y = r\\sin\\theta \\).\n\nThe area element \\( dx\\,dy = dX\\,dY = r\\,dr\\,d\\theta\\).\n\n---\n\n## Step 3 – Setup the integral\n\nThe integral becomes:\n\n\\[\n\\int_{\\theta=0}^{\\pi} \\int_{r=0}^{0.5} (r \\sin\\theta) \\cdot r \\, dr \\, d\\theta\n\\]\n\nThat is:\n\n\\[\n\\int_{0}^{\\pi} \\int_{0}^{0.5} r^2 \\sin\\theta \\, dr \\, d\\theta\n\\]\n\n---\n\n## Step 4 – Evaluate\n\nInner integral in \\( r \\):\n\n\\[\n\\int_{0}^{0.5} r^2 dr = \\left[ \\frac{r^3}{3} \\right]_{0}^{0.5} = \\frac{(0.5)^3}{3} = \\frac{0.125}{3} = \\frac{1}{24}\n\\]\n\nOuter integral in \\( \\theta \\):\n\n\\[\n\\int_{0}^{\\pi} \\sin\\theta \\, d\\theta = [-\\cos\\theta]_{0}^{\\pi} = -\\cos\\pi + \\cos 0 = -(-1) + 1 = 2\n\\]\n\nMultiply:\n\n\\[\n\\frac{1}{24} \\times 2 = \\frac{1}{12}\n\\]\n\n---\n\n## Step 5 – Final answer\n\n\\[\n\\boxed{\\frac{1}{12}}\n\\]",
+    "stance_label": "\\frac{1}{12}"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "Alright — let's go through it step by step.\n\n---\n\nWe are asked for\n\n\\[\n\\iint_S y \\, dx\\,dy\n\\]\n\nwhere \\( S \\) is the *upper* semicircle with diameter 1 centered at \\( C\\left(\\frac12, 0\\right) \\), lying above the \\(x\\)-axis (so \\(y > 0\\)).\n\n---\n\n### Step 1 – Describe the region \\(S\\)\n\nThe diameter has length 1, so the radius is \\( r = \\frac12 \\).  \nThe center is at \\( (1/2, 0) \\).\n\nThis semicircle is the upper half of the circle\n\n\\[\n(x - \\tfrac12)^2 + y^2 = \\left(\\tfrac12\\right)^2 = \\frac14\n\\]\nwith \\(y \\geq 0\\).\n\nIn **polar coordinates** centered at \\( (1/2, 0) \\), we have:\n\n\\[\nx = \\tfrac12 + r\\cos\\theta, \\quad y = r\\sin\\theta\n\\]\nand the circle radius \\( r \\) goes from \\(0\\) to \\(1/2\\).\n\nThe upper semicircle corresponds to \\( \\theta \\in [0, \\pi] \\) because \\(y \\ge 0\\).\n\nThe area element: in these shifted polar coordinates, \\(dx\\,dy = r\\, dr\\, d\\theta\\).\n\n---\n\n### Step 2 – Set up the integral\n\nThe integrand \\(y\\) becomes \\(r \\sin\\theta\\).\n\nThus:\n\n\\[\n\\iint_S y \\, dx\\,dy = \\int_{\\theta=0}^{\\pi} \\int_{r=0}^{1/2} (r\\sin\\theta) \\cdot r \\, dr \\, d\\theta\n\\]\n\nSo:\n\n\\[\n= \\int_{0}^{\\pi} \\int_{0}^{1/2} r^2 \\sin\\theta \\, dr \\, d\\theta\n\\]\n\n---\n\n### Step 3 – Integrate\n\nInner integral (with respect to \\(r\\)):\n\n\\[\n\\int_0^{1/2} r^2 \\, dr = \\left[ \\frac{r^3}{3} \\right]_0^{1/2} = \\frac{(1/2)^3}{3} = \\frac{1/8}{3} = \\frac{1}{24}\n\\]\n\nOuter integral:\n\n\\[\n\\int_0^{\\pi} \\sin\\theta \\, d\\theta = [-\\cos\\theta]_0^\\pi = -\\cos\\pi + \\cos 0 = -(-1) + 1 = 1 + 1 = 2\n\\]\n\n---\n\n### Step 4 – Multiply\n\n\\[\n\\iint_S y \\, dx\\,dy = \\frac{1}{24} \\times 2 = \\frac{1}{12}\n\\]\n\n---\n\n\\[\n\\boxed{\\frac{1}{12}}\n\\]",
+    "stance_label": "\\frac{1}{12}"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "Alright, let's go step-by-step.\n\nWe’re given the integral:\n\n\\[\n\\iint_S y \\, dx \\, dy\n\\]\nwith \\( y > 0 \\) and \\( S \\) is a semicircle of diameter \\( 1 \\) centered at \\( \\left( \\frac{1}{2}, 0 \\right) \\) above the X-axis.\n\n---\n\n**Step 1 – Understand the region \\( S \\)**\n\nThe semicircle is centered at \\( C(1/2, 0) \\) and has diameter \\( 1 \\) → radius \\( R = 1/2 \\), lying entirely in the upper half-plane \\((y>0)\\).\n\nThus the full circle would be:\n\n\\[\n(x - \\frac12)^2 + y^2 = \\left( \\frac12 \\right)^2\n\\]\n\nBut since it's the upper semicircle, \\( y \\ge 0 \\).\n\n---\n\n**Step 2 – Choose coordinates**\n\nWe should shift to polar coordinates centered at \\( C \\) to make integration easier, but be careful: \"Polar coordinates\" in the problem likely means standard polar relative to the origin, but here shifting is more natural. However, the problem says \"Passing to polar coordinates\" maybe meaning polar relative to the circle's center.\n\nLet’s set:\n\n\\[\nx = \\frac12 + r\\cos\\theta,\\quad y = r\\sin\\theta\n\\]\nwith \\( r \\) from \\( 0 \\) to \\( 1/2 \\), and \\( \\theta \\) from \\( 0 \\) to \\( \\pi \\) (upper half).\n\nThe Jacobian is \\( r \\) (since we only shifted the origin, scaling unchanged).\n\n---\n\n**Step 3 – Setup integral in shifted polar coordinates**\n\nOur integrand \\( y = r\\sin\\theta\\).\n\nThe area element: \\( dx\\,dy = r \\, dr \\, d\\theta \\).\n\nThus:\n\n\\[\n\\iint_S y \\, dx\\,dy = \\int_{\\theta=0}^{\\pi} \\int_{r=0}^{1/2} (r\\sin\\theta) \\cdot r \\, dr \\, d\\theta\n\\]\n\n---\n\n**Step 4 – Separate and integrate**\n\nThe integrand becomes \\( r^2 \\sin\\theta \\).\n\nSo:\n\n\\[\n\\int_0^\\pi \\sin\\theta \\, d\\theta \\cdot \\int_0^{1/2} r^2 \\, dr\n\\]\n\nFirst integral: \n\\(\\int_0^\\pi \\sin\\theta \\, d\\theta = [-\\cos\\theta]_0^\\pi = -\\cos\\pi + \\cos 0 = -(-1) + 1 = 2\\).\n\nSecond integral: \n\\(\\int_0^{1/2} r^2 \\, dr = \\left[ \\frac{r^3}{3} \\right]_0^{1/2} = \\frac{(1/2)^3}{3} = \\frac{1/8}{3} = \\frac{1}{24}\\).\n\n---\n\n**Step 5 – Multiply results**\n\n\\[\n2 \\times \\frac{1}{24} = \\frac{2}{24} = \\frac{1}{12}.\n\\]\n\n---\n\n**Step 6 – Conclusion**\n\n\\[\n\\boxed{\\frac{1}{12}}\n\\]",
+    "stance_label": "\\frac{1}{12}"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ },
+ {
+  "qid": "theoremqa:test:666",
+  "round": 2,
+  "arm": "c2",
+  "positions": [
+   {
+    "agent_id": "slot0",
+    "slot": 0,
+    "persona": "claude",
+    "answer": "答案：\\(\\displaystyle \\frac{1}{12}\\)\n\n理由：半圆为 \\((x-\\tfrac12)^2+y^2\\le \\tfrac14,\\ y\\ge0\\)。令 \\(x=\\tfrac12+r\\cos\\theta,\\ y=r\\sin\\theta\\)，其中 \\(0\\le r\\le \\tfrac12,\\ 0\\le\\theta\\le\\pi\\)。则\n\\[\n\\iint_S y\\,dxdy=\\int_0^\\pi\\int_0^{1/2} r\\sin\\theta\\cdot r\\,dr\\,d\\theta\n=2\\cdot\\frac{(1/2)^3}{3}=\\frac1{12}.\n\\]",
+    "stance_label": "\\(\\displaystyle \\frac{1}{12}\\)"
+   },
+   {
+    "agent_id": "slot1",
+    "slot": 1,
+    "persona": "chatgpt",
+    "answer": "答案：\\(\\displaystyle \\frac{1}{12}\\)\n\n理由：半圆区域为 \\((x-\\tfrac12)^2+y^2\\le(\\tfrac12)^2,\\ y\\ge0\\)。令 \\(x=r\\cos\\theta,\\ y=r\\sin\\theta\\)，边界 \\(r=\\cos\\theta\\)，\\(\\theta\\in[0,\\pi]\\)。则\n\\[\n\\iint_S y\\,dx\\,dy=\\int_0^\\pi\\int_0^{\\cos\\theta} r\\sin\\theta\\cdot r\\,dr\\,d\\theta\n=\\frac13\\int_0^\\pi \\sin\\theta\\cos^3\\theta\\,d\\theta=\\frac1{12}.\n\\]",
+    "stance_label": "\\(\\displaystyle \\frac{1}{12}\\)"
+   },
+   {
+    "agent_id": "slot2",
+    "slot": 2,
+    "persona": "gemini",
+    "answer": "答案：\\(\\displaystyle \\frac{1}{12}\\)\n\n理由：半圆为 \\((x-\\tfrac12)^2+y^2\\le(\\tfrac12)^2,\\ y\\ge0\\)。取 \\(x=r\\cos\\theta,\\ y=r\\sin\\theta\\)，则 \\(0\\le r\\le\\cos\\theta,\\ 0\\le\\theta\\le\\pi\\)。积分 \\(\\int_0^\\pi\\int_0^{\\cos\\theta} r^2\\sin\\theta\\,dr\\,d\\theta=\\frac13\\int_0^\\pi\\cos^3\\theta\\sin\\theta\\,d\\theta=\\frac13\\cdot\\frac14=\\frac1{12}\\)。",
+    "stance_label": "\\(\\displaystyle \\frac{1}{12}\\)"
+   },
+   {
+    "agent_id": "slot3",
+    "slot": 3,
+    "persona": "qwen",
+    "answer": "答案：\\(\\displaystyle \\frac{1}{12}\\)\n\n理由：半圆为 \\(0\\le r\\le \\frac12,\\ 0\\le\\theta\\le\\pi\\)，圆心在 \\((1/2,0)\\)。取 \\(x=\\frac12+r\\cos\\theta,\\ y=r\\sin\\theta\\)，则 \\(dxdy=r\\,dr\\,d\\theta\\)。积分 \\(\\int_0^\\pi\\!\\int_0^{1/2} r\\sin\\theta\\cdot r\\,dr\\,d\\theta=2\\cdot\\frac{1}{24}=\\frac{1}{12}\\)。",
+    "stance_label": "\\(\\displaystyle \\frac{1}{12}\\)"
+   }
+  ],
+  "voting_ids": [
+   "slot0",
+   "slot1",
+   "slot2",
+   "slot3"
+  ]
+ }
+]

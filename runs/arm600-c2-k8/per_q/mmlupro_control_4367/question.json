@@ -1,0 +1,21 @@
+{
+ "qid": "mmlupro:control:4367",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "What is the equilibrium concentration of oxygen gas in fresh water at 25° C when exposed to air at a pressure of 760 torr? The Henry's law constant for oxygen in water at 25°C is 3.30 × 10^7torrs. Express your answer in milligrams of oxygen per liter.",
+ "choices": [
+  "65mg/l",
+  "32mg/l",
+  "41mg/l",
+  "20mg/l",
+  "10mg/l",
+  "29mg/l",
+  "75mg/l",
+  "8mg/l",
+  "47mg/l",
+  "55mg/l"
+ ],
+ "gold": "C",
+ "surface_domain": "chemistry",
+ "rendered_prompt": "What is the equilibrium concentration of oxygen gas in fresh water at 25° C when exposed to air at a pressure of 760 torr? The Henry's law constant for oxygen in water at 25°C is 3.30 × 10^7torrs. Express your answer in milligrams of oxygen per liter.\n\n选项：\nA. 65mg/l\nB. 32mg/l\nC. 41mg/l\nD. 20mg/l\nE. 10mg/l\nF. 29mg/l\nG. 75mg/l\nH. 8mg/l\nI. 47mg/l\nJ. 55mg/l\n\n只回答选项字母，不要输出选项内容。"
+}

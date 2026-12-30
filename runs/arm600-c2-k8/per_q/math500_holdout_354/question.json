@@ -1,0 +1,10 @@
+{
+ "qid": "math500:holdout:354",
+ "source": "math500",
+ "answer_type": "numeric",
+ "question": "The sum of 27 consecutive positive integers is $3^7$. What is their median?",
+ "choices": null,
+ "gold": "81",
+ "surface_domain": "algebra",
+ "rendered_prompt": "The sum of 27 consecutive positive integers is $3^7$. What is their median?"
+}

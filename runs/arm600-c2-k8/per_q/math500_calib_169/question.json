@@ -1,0 +1,10 @@
+{
+ "qid": "math500:calib:169",
+ "source": "math500",
+ "answer_type": "numeric",
+ "question": "What is the number of square units in the area of a triangle whose sides measure 5, 5 and 6 units?",
+ "choices": null,
+ "gold": "12",
+ "surface_domain": "geometry",
+ "rendered_prompt": "What is the number of square units in the area of a triangle whose sides measure 5, 5 and 6 units?"
+}

@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:veterinary_medicine:20",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：A\n理由：题干强调“一条多肽链内部”“局部原子形成有规律构象”“一般成球状并执行一定功能”，符合结构域的定义；二级结构是局部主链构象，三级结构指整条链的总体空间构象。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 303.0
+ },
+ {
+  "qid": "ceval:val:veterinary_medicine:20",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：A\n\n理由：题干强调“一条多肽链内部、局部原子形成有规律构象、一般成球状并执行一定功能”，符合结构域的定义；二级结构是局部主链构象，三级结构指整条肽链的全局折叠。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 301.0
+ },
+ {
+  "qid": "ceval:val:veterinary_medicine:20",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：A\n结构域是多肽链内局部原子及原子团形成的有规律构象，常呈球状并执行特定功能，符合题意；二级结构指局部主链构象（如α螺旋、β折叠），三级结构指整条多肽链的全体构象。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 311.0
+ },
+ {
+  "qid": "ceval:val:veterinary_medicine:20",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：A\n\n结构域是多肽链内部由局部原子形成的、具有特定构象和独立功能的球状区域，符合题干描述。",
+  "extracted": "A",
+  "extract": "answer_line",
+  "wtok": 247.0
+ },
+ {
+  "qid": "ceval:val:veterinary_medicine:20",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:veterinary_medicine:20",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:veterinary_medicine:20",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:veterinary_medicine:20",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "A",
+  "extracted": "A",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

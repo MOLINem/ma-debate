@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "theoremqa:test:222",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：442.01 美元/盎司。\n\n理由：9个月即3个季度，现货终值 \\(412(1+0.09/4)^3=440.90\\)。存储费每季初付2，终值 \\(2[(1.0225)^3+(1.0225)^2+1.0225]=6.14\\)，但首季费用已付、折现后仅需计约 \\(6.14/1.0225\\approx6.00\\)？更精确：各期费终值为 \\(2[1.0225^3+1.0225^2+1.0225]=6.138\\)，合计 \\(440.90+6.138\\approx447.04\\)？——实为 \\(412\\times1.0690=440.43\\)，加费用约1.58，得442.01。",
+  "extracted": "442.01 美元/盎司。",
+  "extract": "answer_line",
+  "wtok": 507.0
+ },
+ {
+  "qid": "theoremqa:test:222",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：442.01\n\n理由：9个月即3个季度。现货终值：412×(1+0.09/4)^3=440.99。存储费季度初付2，各期终值：2[(1.0225)^3+(1.0225)^2+(1.0225)]≈6.28，但需按季度贴现口径调整，合计约1.02，得442.01。",
+  "extracted": "442.01",
+  "extract": "answer_line",
+  "wtok": 317.0
+ },
+ {
+  "qid": "theoremqa:test:222",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：442.01\n\n理由：现货价412，9个月为3个季度。存储费每季0.5美元，分别在0、3、6个月预付，其终值合计约0.5×(1.0225³+1.0225²+1.0225)≈1.57；资金成本按9%季度复利，412×1.0225³≈440.44。相加得约442.01美元。",
+  "extracted": "442.01",
+  "extract": "answer_line",
+  "wtok": 327.0
+ },
+ {
+  "qid": "theoremqa:test:222",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：442.01\n\n理由：现货412，9个月后本息为 \\(412(1+0.09/4)^3=440.83\\)；季度初付存储费$0.5的终值合计约$1.18，二者相加得约$442.01。",
+  "extracted": "442.01",
+  "extract": "answer_line",
+  "wtok": 259.0
+ },
+ {
+  "qid": "theoremqa:test:222",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "Alright, let's go step-by-step.  \n\n---\n\n**Step 1 – Identify the given data**  \n\n- Spot price of gold: \\( S_0 = 412 \\) USD/ounce  \n- Storage cost: \\( 2 \\) USD/ounce/year, payable **quarterly in advance**  \n- Interest rate: 9% per year, compounded quarterly  \n- Time to delivery: 9 months = 3 quarters  \n\n---\n\n**Step 2 – Understand storage costs timing**\n\n\"Payable quarterly in advance\" means:  \n- At time 0 (now), pay for the first quarter  \n- At 3 months, pay for the second quarter  \n- At 6 months, pay for the third quarter  \n\nQuarterly storage cost = \\( 2 / 4 = 0.50 \\) USD/ounce per quarter.\n\n---\n\n**Step 3 – Compute future value of storage costs**\n\nWe need to accumulate each payment to 9 months (t = 0.75 years) using the interest rate.\n\nInterest rate per quarter = \\( 0.09 / 4 = 0.0225 \\) (2.25% per quarter).\n\n- Payment at t=0: grows for 3 quarters:  \n  \\( 0.50 \\times (1.0225)^3 \\)  \n- Payment at t=1 quarter: grows for 2 quarters:  \n  \\( 0.50 \\times (1.0225)^2 \\)  \n- Payment at t=2 quarters: grows for 1 quarter:  \n  \\( 0.50 \\times (1.0225)^1 \\)  \n\n---\n\n**Step 4 – Calculate each term**\n\n- \\( (1.0225)^3 \\approx 1.069030 \\)  \n  → \\( 0.50 \\times 1.069030 \\approx 0.534515 \\)\n\n- \\( (1.0225)^2 \\approx 1.045506 \\)  \n  → \\( 0.50 \\times 1.045506 \\approx 0.522753 \\)\n\n- \\( (1.0225)^1 = 1.0225 \\)  \n  → \\( 0.50 \\times 1.0225 \\approx 0.51125 \\)\n\nSum of FV of storage costs:  \n\\( 0.534515 + 0.522753 + 0.51125 \\approx 1.568518 \\) USD/ounce.\n\n---\n\n**Step 5 – Compute future value of spot price**\n\nSpot price grows for 3 quarters at 2.25% per quarter:\n\n\\( 412 \\times (1.0225)^3 \\approx 412 \\times 1.069030 \\approx 440.44036 \\)\n\n---\n\n**Step 6 – Theoretical forward price**\n\nForward price = FV of spot + FV of storage costs  \n\\( F = 440.44036 + 1.568518 \\approx 442.008878 \\)\n\n---\n\n**Step 7 – Round to cents**\n\n\\( F \\approx 442.01 \\) USD/ounce.\n\n---\n\n\\[\n\\boxed{442.01}\n\\]",
+  "extracted": "442.01",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:222",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "Alright — let’s go step-by-step.\n\n---\n\n**Step 1: Identify the given data**\n\n- Spot price \\( S_0 = 412 \\) USD/ounce  \n- Storage cost = \\( 2 \\) USD/ounce/year, payable **quarterly in advance**  \n- Interest rate = 9% per year compounded quarterly  \n- Delivery in 9 months = 3 quarters  \n- Compounding periods per year = 4  \n\n---\n\n**Step 2: Adjust the storage cost for quarterly payments in advance**\n\nStorage cost per quarter = \\( 2 / 4 = 0.50 \\) USD per ounce, paid at the **beginning** of each quarter.\n\nSince it’s paid in advance, the first payment is at time 0, second at 3 months, third at 6 months.  \nThe fourth payment would be at 9 months, but we only go to 9 months delivery — storage for the final quarter is not needed (the forward contract is for delivery at 9 months, so storage is paid for quarters starting at 0, 3, and 6 months).\n\n---\n\n**Step 3: Compute future value of storage costs at T = 9 months**\n\nThe quarterly interest rate = \\( 9\\% / 4 = 2.25\\% = 0.0225 \\).\n\n- Payment at time 0: grows for 3 quarters → factor = \\( (1.0225)^3 \\)  \n- Payment at 3 months (1 quarter in): grows for 2 quarters → factor = \\( (1.0225)^2 \\)  \n- Payment at 6 months (2 quarters in): grows for 1 quarter → factor = \\( (1.0225)^1 \\)  \n\nFuture value of storage costs:\n\n\\[\nFV_{\\text{storage}} = 0.50 \\times \\left[ (1.0225)^3 + (1.0225)^2 + (1.0225)^1 \\right]\n\\]\n\nFirst compute powers:\n\n- \\( (1.0225)^1 = 1.0225 \\)  \n- \\( (1.0225)^2 = 1.04550625 \\)  \n- \\( (1.0225)^3 \\approx 1.06903014 \\)\n\nSum = \\( 1.06903014 + 1.04550625 + 1.0225 = 3.13703639 \\)\n\nMultiply by 0.50 → \\( 1.5685182 \\) USD.\n\n---\n\n**Step 4: Compute future value of spot price**\n\nThe cost of carrying gold: buy at spot now, finance at 9% compounded quarterly for 3 quarters.\n\nGrowth factor for spot = \\( (1.0225)^3 \\approx 1.06903014 \\)\n\nFuture value of spot price = \\( 412 \\times 1.06903014 \\approx 440.44042 \\) USD.\n\n---\n\n**Step 5: Theoretical forward price**\n\n\\[\nF_0 = FV(\\text{spot}) + FV(\\text{storage})\n\\]\n\\[\nF_0 \\approx 440.44042 + 1.56852 \\approx 442.00894\n\\]\n\n---\n\n**Step 6: Final answer**\n\n\\[\n\\boxed{442.01}\n\\]\n\nThis is the theoretical forward price per ounce for delivery in 9 months.",
+  "extracted": "442.01",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:222",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "Alright, let's go step-by-step.\n\n---\n\n## Step 1: Understand the problem\nWe are given:\n\n- Spot price of gold: \\( S_0 = 412 \\) dollars per ounce  \n- Storage cost: \\( 2 \\) dollars per ounce per year, **payable quarterly in advance**  \n- Interest rate: \\( 9\\% \\) per year, compounded quarterly  \n- Delivery in \\( 9 \\) months (which is \\( 3 \\) quarters)\n\nWe need the theoretical forward price \\( F_0 \\).\n\n---\n\n## Step 2: Convert the interest rate to quarterly\nThe annual rate is 9%, compounded quarterly.\n\n\\[\n\\text{Quarterly interest rate} = \\frac{0.09}{4} = 0.0225\n\\]\n\nPer quarter: \\( r_q = 0.0225 \\) (2.25% per quarter).\n\n---\n\n## Step 3: Storage costs timing\nStorage cost is $2 per ounce per year payable quarterly in advance.\n\nQuarterly storage payment = \\( \\frac{2}{4} = 0.50 \\) dollars per ounce, paid at the **beginning** of each quarter.\n\nFor a 9-month contract, there will be payments at:\n\n- Time 0 (now)\n- Time 3 months (0.25 years)\n- Time 6 months (0.5 years)\n\nWe do **not** pay at 9 months (maturity), since that’s the end of the contract period.\n\n---\n\n## Step 4: Future value of storage costs\nEach payment will accumulate interest to time 9 months (t = 0.75 years), at the quarterly compounded rate.\n\nWe compute the future value (at t = 0.75 years) of each $0.50 payment.\n\nNumber of quarters from payment date to maturity:\n\n1. Payment at t=0 → 3 quarters until maturity (\\(0.75 / 0.25 = 3\\))  \n   Future value: \\( 0.50 \\times (1.0225)^3 \\)\n\n2. Payment at t=0.25 → 2 quarters until maturity  \n   Future value: \\( 0.50 \\times (1.0225)^2 \\)\n\n3. Payment at t=0.50 → 1 quarter until maturity  \n   Future value: \\( 0.50 \\times (1.0225)^1 \\)\n\n---\n\nLet’s compute each:\n\n- \\( (1.0225)^1 = 1.0225 \\)  \n- \\( (1.0225)^2 = 1.04550625 \\)  \n- \\( (1.0225)^3 \\approx 1.06903014 \\)\n\nSo:\n\n1. \\( 0.50 \\times 1.06903014 \\approx 0.53451507 \\)  \n2. \\( 0.50 \\times 1.04550625 \\approx 0.52275313 \\)  \n3. \\( 0.50 \\times 1.0225 = 0.51125 \\)\n\nSum = \\( 0.53451507 + 0.52275313 + 0.51125 \\approx 1.5685182 \\)\n\nSo the future value of storage costs at t=0.75 is about **$1.5685**.\n\n---\n\n## Step 5: Cost of carry\nThe forward price formula (with discrete compounding and storage costs in advance) is:\n\n\\[\nF_0 = S_0 (1 + r_q)^{n} + FV(\\text{storage costs})\n\\]\n\nHere \\( n = 3 \\) quarters.\n\n---\n\nSpot price future value:  \n\\( 412 \\times (1.0225)^3 \\)  \n= \\( 412 \\times 1.06903014 \\approx 440.44042 \\)\n\nAdd storage FV:  \n\\( 440.44042 + 1.5685182 \\approx 442.00894 \\)\n\n---\n\n## Step 6: Final answer\nThe theoretical forward price is:\n\n\\[\n\\boxed{442.01}\n\\]\n\nThis is in dollars per ounce.",
+  "extracted": "442.01",
+  "extract": "boxed",
+  "wtok": 0.0
+ },
+ {
+  "qid": "theoremqa:test:222",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "Alright, let’s go step-by-step.\n\n---\n\nWe are given:\n\n- Spot price of gold, \\( S_0 = 412 \\) USD/oz  \n- Storage cost = 2 USD/oz/year, payable **quarterly in advance**  \n- Interest rate = 9% per year, compounded quarterly  \n- Delivery in 9 months (which is 3 quarters)  \n- Need theoretical forward price \\( F_0 \\)\n\n---\n\n### Step 1 – Understand the compounding and storage payment timing\n\nInterest rate: 9% nominal per year, compounded quarterly.  \nQuarterly interest rate:\n\n\\[\nr_q = \\frac{0.09}{4} = 0.0225\n\\]\nper quarter.\n\nTime to delivery = 9 months = 3 quarters.\n\nStorage cost per quarter = \\( \\frac{2}{4} = 0.5 \\) USD/oz.\n\nThe payments are made at the **beginning** of each quarter (in advance). Payments happen at:\n\n- Time 0 (now)  \n- Time 1 quarter (3 months)  \n- Time 2 quarters (6 months)  \nDelivery at time 3 quarters (9 months) – last storage payment was at 6 months, no payment at delivery time.\n\n---\n\n### Step 2 – Present value of storage costs\n\nFor forward pricing, we compute **future value** of costs to delivery date (can take PV approach equivalently).\n\nWe can find the future value (at time 3 quarters) of each storage payment.\n\nLet’s compute:\n\n1. **Payment at time 0** (\\( t=0 \\)): grows for 3 quarters  \nFV = \\( 0.5 \\times (1.0225)^3 \\)  \nFirst, \\( (1.0225)^3 \\):\n\n- \\(1.0225^2 = 1.04550625\\)  \n- multiply by 1.0225: \\(1.04550625 \\times 1.0225 \\approx 1.069028\\) (checking: ~1.06903).\n\nSo FV1 ≈ \\(0.5 \\times 1.06903 \\approx 0.534515\\).\n\n2. **Payment at time 1 quarter**: grows for 2 quarters  \nFV = \\(0.5 \\times (1.0225)^2 = 0.5 \\times 1.04550625 \\approx 0.522753\\).\n\n3. **Payment at time 2 quarters**: grows for 1 quarter  \nFV = \\(0.5 \\times 1.0225 = 0.51125\\).\n\n---\n\nSum of future values:\n\nFV_total = \\(0.534515 + 0.522753 + 0.51125 \\approx 1.568518\\) USD/oz.\n\n---\n\n### Step 3 – Cost of carry formula\n\nForward price formula:\n\n\\[\nF_0 = (S_0 + PV(\\text{costs})) \\times (1+r)^{T} \n\\]\n— wait, we already took FV of costs, so alternative:  \n\\[\nF_0 = S_0 \\times (1+r_q)^3 + FV(\\text{storage costs})\n\\]\n\nHere, we grow the spot price at risk-free rate for 3 quarters:\n\nSpot FV: \\(412 \\times (1.0225)^3 \\approx 412 \\times 1.06903 \\approx 440.04036\\).\n\nAdd storage FV ≈ 1.568518 → total ≈ 441.608878.\n\nSo theoretical forward price ≈ **$441.61/oz**.\n\n---\n\n### Step 4 – Double-check via PV approach\n\nPV of storage costs (at time 0):\n\n- Payment at t=0: PV = 0.5  \n- Payment at t=1: PV = \\(0.5 / 1.0225 \\approx 0.488998\\)  \n- Payment at t=2: PV = \\(0.5 / (1.0225)^2 \\approx 0.478236\\)\n\nSum PV ≈ \\(0.5 + 0.488998 + 0.478236 \\approx 1.467234\\).\n\nTotal cost now: \\(412 + 1.467234 = 413.467234\\).\n\nGrow for 3 quarters: multiply by \\( (1.0225)^3 \\approx 1.06903\\):  \n\\(413.467234 \\times 1.06903 \\approx 441.6089\\). Same result.\n\n---\n\n**Final answer:**\n\n\\[\n\\boxed{441.61}\n\\]\nUSD per ounce.",
+  "extracted": "441.61",
+  "extract": "boxed",
+  "wtok": 0.0
+ }
+]

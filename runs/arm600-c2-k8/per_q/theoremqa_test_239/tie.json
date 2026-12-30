@@ -1,0 +1,42 @@
+{
+ "qid": "theoremqa:test:239",
+ "arm": "c2",
+ "k": 4,
+ "tie": true,
+ "tie_type": "T4",
+ "counts": [
+  {
+   "rep": "\\(L \\approx 3.9577\\)",
+   "n": 1,
+   "idxs": [
+    0
+   ]
+  },
+  {
+   "rep": "\\(T_5 \\approx 3.9577\\)（更精确约 \\(3.95774\\)）。",
+   "n": 1,
+   "idxs": [
+    1
+   ]
+  },
+  {
+   "rep": "T₅ ≈ 3.9577",
+   "n": 1,
+   "idxs": [
+    2
+   ]
+  },
+  {
+   "rep": "\\(T_5 \\approx 3.958\\)（约 \\(3.9577\\)）。",
+   "n": 1,
+   "idxs": [
+    3
+   ]
+  }
+ ],
+ "equiv_merges": [],
+ "chosen": "\\(L \\approx 3.9577\\)",
+ "earliest_idx": 0,
+ "gold": "3.958",
+ "tie_contains_correct": true
+}

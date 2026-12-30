@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "ceval:val:plant_protection:10",
+  "arm": "c2",
+  "slot": 0,
+  "round": 2,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "答案：C\n极性指植物器官、组织或细胞在形态结构、生化组成和生理功能上的不对称性，与题干定义完全吻合。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 187.0
+ },
+ {
+  "qid": "ceval:val:plant_protection:10",
+  "arm": "c2",
+  "slot": 1,
+  "round": 2,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "答案：C\n极性指植物器官、组织或细胞在形态结构、生化组成和生理功能上表现出的不对称性，故选C。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 185.0
+ },
+ {
+  "qid": "ceval:val:plant_protection:10",
+  "arm": "c2",
+  "slot": 2,
+  "round": 2,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "答案：C\n极性指植物器官、组织或细胞在形态结构、生化组成和生理功能上的不对称性，是植物发育的重要特性。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 187.0
+ },
+ {
+  "qid": "ceval:val:plant_protection:10",
+  "arm": "c2",
+  "slot": 3,
+  "round": 2,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "答案：C\n极性指植物器官、组织或细胞在形态结构、生化组成和生理功能上的不对称性，符合题意。",
+  "extracted": "C",
+  "extract": "answer_line",
+  "wtok": 181.0
+ },
+ {
+  "qid": "ceval:val:plant_protection:10",
+  "arm": "c2",
+  "slot": 0,
+  "round": 1,
+  "persona": "claude",
+  "temp": 0.6,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:plant_protection:10",
+  "arm": "c2",
+  "slot": 1,
+  "round": 1,
+  "persona": "chatgpt",
+  "temp": 0.7,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:plant_protection:10",
+  "arm": "c2",
+  "slot": 2,
+  "round": 1,
+  "persona": "gemini",
+  "temp": 0.8,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ },
+ {
+  "qid": "ceval:val:plant_protection:10",
+  "arm": "c2",
+  "slot": 3,
+  "round": 1,
+  "persona": "qwen",
+  "temp": 0.9,
+  "raw": "C",
+  "extracted": "C",
+  "extract": "generic",
+  "wtok": 0.0
+ }
+]

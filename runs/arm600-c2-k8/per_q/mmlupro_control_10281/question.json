@@ -1,0 +1,21 @@
+{
+ "qid": "mmlupro:control:10281",
+ "source": "mmlupro",
+ "answer_type": "choice",
+ "question": "Find the momentum density (momentum per unit volume) in a beam of sunlight.",
+ "choices": [
+  "8.5 × 10^-12 kg-m/sec/m^3",
+  "6.0 × 10^-16 photons/m^3",
+  "1400 watts/m^2",
+  "1.6 × 10^-14 kg-m/sec/m^3",
+  "2000 joules/m^2",
+  "1.2 × 10^13 photons/m^3",
+  "1.33 × 10^-27 kg-m/sec",
+  "9.8 × 10^-14 kg-m/sec/m^3",
+  "3.2 × 10^-15 kg-m/sec/m^3",
+  "2.2 × 10^-13 kg-m/sec"
+ ],
+ "gold": "D",
+ "surface_domain": "physics",
+ "rendered_prompt": "Find the momentum density (momentum per unit volume) in a beam of sunlight.\n\n选项：\nA. 8.5 × 10^-12 kg-m/sec/m^3\nB. 6.0 × 10^-16 photons/m^3\nC. 1400 watts/m^2\nD. 1.6 × 10^-14 kg-m/sec/m^3\nE. 2000 joules/m^2\nF. 1.2 × 10^13 photons/m^3\nG. 1.33 × 10^-27 kg-m/sec\nH. 9.8 × 10^-14 kg-m/sec/m^3\nI. 3.2 × 10^-15 kg-m/sec/m^3\nJ. 2.2 × 10^-13 kg-m/sec\n\n只回答选项字母，不要输出选项内容。"
+}

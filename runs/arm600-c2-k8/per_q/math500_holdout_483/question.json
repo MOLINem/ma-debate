@@ -1,0 +1,10 @@
+{
+ "qid": "math500:holdout:483",
+ "source": "math500",
+ "answer_type": "symbolic",
+ "question": "The area of triangle $ABC$ is equal to $a^2 - (b - c)^2,$ where $a,$ $b,$ and $c$ are the sides of triangle $ABC,$ as usual.  Compute $\\tan A.$",
+ "choices": null,
+ "gold": "\\frac{8}{15}",
+ "surface_domain": "precalculus",
+ "rendered_prompt": "The area of triangle $ABC$ is equal to $a^2 - (b - c)^2,$ where $a,$ $b,$ and $c$ are the sides of triangle $ABC,$ as usual.  Compute $\\tan A.$"
+}
