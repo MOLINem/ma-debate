@@ -41,7 +41,7 @@ QUOTA = {
 }
 
 
-def norm(s):
+def _norm_q(s):
     return re.sub(r"\s+", " ", str(s or "")).strip().lower()
 
 
@@ -83,10 +83,10 @@ def main():
     a = ap.parse_args()
 
     new = jl(NEW)
-    old_norm = {norm(r.get("question")) for r in jl(OLD)}
+    old_norm = {_norm_q(r.get("question")) for r in jl(OLD)}
     # 过滤
     pool = [r for r in new if r.get("answer_type") != "choice_multi"]
-    pool2 = [r for r in pool if norm(r.get("question")) not in old_norm]
+    pool2 = [r for r in pool if _norm_q(r.get("question")) not in old_norm]
     print(f"new_pool {len(new)} | drop choice_multi {len(new)-len(pool)} | drop overlap old {len(pool)-len(pool2)} | usable {len(pool2)}")
     by = defaultdict(list)
     for r in pool2:

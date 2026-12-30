@@ -225,7 +225,7 @@ def parse_aime():
     return out
 
 
-def norm(s):
+def _norm_q(s):
     return re.sub(r"\s+", " ", str(s or "")).strip().lower()
 
 
@@ -247,11 +247,11 @@ def main():
         print(f"{name:14s} {len(rows):6d}")
         all_rows.extend(rows)
 
-    # 去重：norm(question) + '|' + norm(sorted(choices))
+    # 去重：_norm_q(question) + '|' + _norm_q(sorted(choices))
     seen = {}
     uniq = []
     for r in all_rows:
-        h = hashlib.sha1((norm(r["question"]) + "|" + norm("||".join(sorted(r["choices"])))).encode("utf-8")).hexdigest()
+        h = hashlib.sha1((_norm_q(r["question"]) + "|" + _norm_q("||".join(sorted(r["choices"])))).encode("utf-8")).hexdigest()
         if h in seen:
             continue
         seen[h] = r["qid"]; uniq.append(r)
