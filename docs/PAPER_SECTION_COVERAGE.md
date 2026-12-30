@@ -1,3 +1,5 @@
+> ⚠️ **历史归档（v2–v10 旧框架、230 题那套）**——结论已被 600 题 TOST 主线取代；现行结论以仓库根 `README.md` 与 `docs/CHANGELOG.md` C-131 为准。
+
 # 覆盖的负价值：多成员投票的收益在哪里终止
 
 > 论文候选节 · 数据 `exp/msweep.py`、`runs/msweep.json`、`runs/icc-probe`

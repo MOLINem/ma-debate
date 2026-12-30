@@ -1,3 +1,5 @@
+> ⚠️ **历史归档（v2–v10 旧框架、230 题那套）**——结论已被 600 题 TOST 主线取代；现行结论以仓库根 `README.md` 与 `docs/CHANGELOG.md` C-131 为准。
+
 # 相关性如何击穿序贯检验：一个必须报告的负结果
 
 > 论文候选节 · 数据 `exp/sprt_corr3.py`、`runs/icc-probe/icc.json`、`docs/CHANGELOG.md` C-034
