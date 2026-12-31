@@ -1,0 +1,33 @@
+NOTICE — Third-party data and attribution
+===========================================
+
+This repository (code, scripts, docs, run records) is released under the MIT
+License (see LICENSE).  The evaluation questions, choices and gold answers kept
+in `data/` and `runs/` are copied from public benchmark datasets; their
+copyright and licence terms remain with the original authors and datasets.
+
+Datasets used (see data/SOURCES.md for the full table with links and usage):
+
+  - C-Eval            Huang et al. 2023   (ceval/ceval-exam)
+  - MMLU-Pro          Wang et al. 2024    (TIGER-Lab/MMLU-Pro)
+  - MATH-500          HuggingFaceH4/MATH-500 (subset of MATH, Hendrycks et al. 2021)
+  - TheoremQA         Chen et al. 2023    (TIGER-Lab/TheoremQA)
+  - CMMLU             Li et al. 2023      (haonan-li/cmmlu)
+  - BIG-Bench Hard    Suzgun et al. 2022  (lukaemon/bbh)
+  - AGIEval           Zhong et al. 2023   (BAAI/AGIEval)
+  - OlympiadBench     He et al. 2024      (Hothan/OlympiadBench)
+  - LogiQA            Liu et al. 2020
+  - GSM8K             Cobbe et al. 2021   (openai/gsm8k)
+  - GPQA              Rein et al. 2023    (Idavidrein/gpqa)
+  - AIME              American Invitational Mathematics Examination (AoPS archive)
+
+If you use results from this repository, please cite the original dataset papers
+listed in data/SOURCES.md together with CITATION.cff.  When redistributing any
+question text, follow the licence of the corresponding original dataset.
+
+Notes:
+  - This repository only keeps the fields needed for evaluation (question text,
+    choices, gold answer) and run records; it does not relicense them.
+  - Model outputs (run records under runs/) are produced by calling the models
+    named in the repository (deepseek-flash; a local Qwen 4B; a heterogeneous
+    cloud AI service); they are kept for audit and reproducibility.

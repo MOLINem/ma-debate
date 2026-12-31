@@ -10,7 +10,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
-FILES = ["tests/test_offline.py", "tests/test_prereg_offline.py", "tests/test_robustness_offline.py"]
+FILES = ["tests/test_offline.py", "tests/test_prereg_offline.py", "tests/test_robustness_offline.py", "tests/test_newpool_offline.py"]
 
 total = fails = 0
 for f in FILES:

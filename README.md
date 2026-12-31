@@ -82,14 +82,14 @@ tests/       离线测试：run_all_offline.py（90 个 test_*，无需 API/GPU�
 
 ```bash
 pip install -r requirements.txt
-python tests/run_all_offline.py      # 90 个离线测试
+python tests/run_all_offline.py      # 95 个离线测试
 python scripts/preflight.py           # CI 预检（BOM/CRLF/悬空路径）
 ```
 
 **看结果**（不调模型）
 
 ```bash
-python scripts/analyze_all.py         # bootstrap + robustness + 汇总
+python scripts/analyze_all.py --c1 runs/arm600-c1-k8 --c2 runs/arm600-c2-k8   # 主判定/稳健性/汇总
 python exp/analyze/gate_eval.py       # 门控阈值表（跑过的话产物在 runs/analysis/）
 python exp/analyze/rejudge_newpool.py # 4b 新池结果：text 放宽重判 + 全量/可判 acc
 ```

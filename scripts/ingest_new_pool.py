@@ -50,6 +50,14 @@ def is_num(g):
            bool(re.fullmatch(r"[-+]?\d+\s*/\s*[-+]?\d+", s))
 
 
+def rotate_options(opts, rot):
+    """把正确项（首位）左旋 rot 位，返回 (新选项, 正确字母)。"""
+    n = len(opts)
+    rot = rot % n
+    new = list(opts[rot:]) + list(opts[:rot])
+    return new, LETTERS[(n - rot) % n]
+
+
 def mk(source, qid, question, choices, gold, answer_type, meta=None):
     return {"qid": f"new:{source}:{qid}", "source": source, "question": question,
             "choices": choices or [], "gold": str(gold), "answer_type": answer_type,
@@ -81,8 +89,8 @@ def parse_gpqa():
                 continue
             # 固定顺序：正确答案放 A 的话有位置偏；用 hash 定一个轮换
             rot = int(hashlib.sha1(q.encode("utf-8")).hexdigest(), 16) % 4
-            opts = opts[rot:] + opts[:rot]
-            out.append(mk("gpqa", i, q, opts, LETTERS[0] if rot == 0 else LETTERS[(4 - rot) % 4],
+            opts, gold_letter = rotate_options(opts, rot)
+            out.append(mk("gpqa", i, q, opts, gold_letter,
                           "choice", {"domain": r.get("High-level domain")}))
     return out
 
