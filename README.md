@@ -4,11 +4,11 @@
 [![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![python](https://img.shields.io/badge/python-3.10%2B-blue.svg)](requirements.txt)
 
-同源、等预算的**多智能体辩论（MAD）**评测套件：600 题配对 + 预注册 TOST 判定 + 门控信号全表 + 4b 错误三分 + 跨厂商链迁移。
+同源、同题预算口径的**多智能体辩论（MAD）**评测套件：600 题配对 + 预注册 TOST 判定 + 门控信号全表 + 4b 错误三分 + 跨厂商链迁移。
 
-> **一句话结论**：同源、等预算、一次互看（M=4, R=2）相对 8 次自洽采样，
+> **一句话结论**：同源、同题预算、一次互看（M=4, R=2）相对 8 次自洽采样，
 > Δ = −0.17pt，95% CI [−2.67, +2.33]，**TOST 判定等效**（δ=3pt）：
-> 辩论改变了 32.5% 的答案，却只改变了 9.5% 的正确性；全量辩论 +76.4% token 换 0 收益。
+> 辩论改变了 32.5% 的答案，却只改变了 9.5% 的正确性；全量辩论（C2）每题 wtok 反而**少 23.6%**（3847 vs 5035），换 0 收益。
 
 ## 结果速查
 
@@ -22,7 +22,7 @@
 | 平均 wtok/题 | 5035 | 3847 |
 
 Δ = −0.17pt，bootstrap 95% CI [−2.67, +2.33]，McNemar p=1 → **等效**（CI 全落 ±3pt 内）。
-等预算判据 `|cost 差| × 7.2 ≤ ¥0.05`：600/600 通过。不一致对 57（29/28）。
+等预算判据 `|cost 差| × 7.2 ≤ ¥0.05`：595/600 有记账成本字段（最大差 ¥0.0106）、缺 5 条按 0 计入 → 600/600 **判据通过**。**注意该判据阈值（¥0.05）相对单题记账成本（约 ¥0.001）很松，不等于两臂实际用量相等**：实际 wtok 均 **5035（C1）vs 3847（C2）**，C2 少 23.6%。不一致对 57（29/28）。
 
 **B. 边界（值不值得辩）**
 
@@ -113,7 +113,7 @@ python exp/analyze/train_type_mlp.py                  # 类型 MLP（17 条 topk
 
 ## 口径要点（详见 `docs/PREREG.md`）
 
-- `wtok = in_tokens + 2 × out_tokens`；等预算判据按题配对，`|cost(C1)−cost(C2)| × 7.2 ≤ ¥0.05`
+- `wtok = in_tokens + 2 × out_tokens`；等预算判据按题配对，`|cost(C1)−cost(C2)| × 7.2 ≤ ¥0.05`（**判据通过 ≠ 实际 wtok 相等**：实测 C1 3,021,138 / C2 2,308,393 → C2 少 23.6%）
 - **主判定**：δ = 3pt 两侧对称；CI 全在 +δ 上 → C2 胜；全在 −δ 下 → C1 胜；全在 ±δ 内 → **TOST 等效**
 - 不可判（None）按 ITT 记 0；平票按出现顺序归并取最早者
 - 思考条件：`answer_mode` / `max_tokens` / `thinking` 三个旋钮一致才可比（§18）
@@ -125,6 +125,7 @@ python exp/analyze/train_type_mlp.py                  # 类型 MLP（17 条 topk
 - 门控 +2.17pt 是 in-sample OOF（无独立复验）；rep400 未跑
 - 异质辩论只有旧框架小样本（E3 n=120、φ 跨厂商 n=23）；等强异质辩论未做
 - 4b 的 ② 只做了数值题（choice 未做 pass@k）；step-hint 的中间值抽取质量参差
+- 「等预算」口径：判据通过但阈值过松（单题成本 ~¥0.001），两臂实际 wtok 不等（C2 少 23.6%）；旧 `gate_eval.py` 的 token 公式是加法（all-C2 算成 +76.4%），应为替换口径（−23.6%）——见 `docs/CALIBRATION_2026-12-31.md`
 
 ## 数据来源与引用
 
@@ -134,4 +135,4 @@ python exp/analyze/train_type_mlp.py                  # 类型 MLP（17 条 topk
 
 ## 许可 / 引用
 
-MIT（见 `LICENSE`）。引用格式见 `CITATION.cff`。
+MIT（见 `LICENSE`）。第三方数据集版权与引用见 [`NOTICE`](NOTICE) 与 [`data/SOURCES.md`](data/SOURCES.md)；引用格式见 `CITATION.cff`。
