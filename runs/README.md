@@ -97,3 +97,8 @@
 - 4b/云探针：`scripts/probe4b_*.py`、`scripts/probe_cloud_*.py`
 - 链长/跨厂商：`scripts/make_chainonly_queues.py`、`scripts/ingest_tianxi_chain.py`
 - 测试：`tests/run_all_offline.py`（90 个 test_*，当前 failed=0）
+## 10. 版权与引用（做题记录）
+
+- 本目录下的运行记录（`runs/`）里的**题目文本、选项与 gold 来自各公开数据集**，版权与许可归原数据集所有：出处、论文引用与用量见 [`data/SOURCES.md`](../data/SOURCES.md)。
+- 本仓库只保留评测所需的题面/选项/答案字段与运行记录，**不改变原数据集的许可**；再分发或引用这些题面时，请遵守原数据集许可条款并引用原论文（并与 `CITATION.cff` 一并引用）。
+- 外部大件（`data/raw/`、`models/`、`data/hiddenpathqa/`、`data/ext/`、`data/bank_index.json`）不入库，按 `data/SOURCES.md` 自行下载。
