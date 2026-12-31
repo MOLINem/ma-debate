@@ -17,7 +17,7 @@
    "mcnemar_p": 1.0,
    "b": 29,
    "c": 28,
-   "token_overhead_pct": 76.4
+   "token_overhead_pct": -23.6
   },
   {
    "tau": 0.2,
@@ -32,7 +32,7 @@
    "mcnemar_p": 1.0,
    "b": 29,
    "c": 28,
-   "token_overhead_pct": 76.1
+   "token_overhead_pct": -23.7
   },
   {
    "tau": 0.3,
@@ -47,7 +47,7 @@
    "mcnemar_p": 1.0,
    "b": 29,
    "c": 28,
-   "token_overhead_pct": 75.4
+   "token_overhead_pct": -24.0
   },
   {
    "tau": 0.4,
@@ -62,7 +62,7 @@
    "mcnemar_p": 0.8919,
    "b": 28,
    "c": 26,
-   "token_overhead_pct": 72.2
+   "token_overhead_pct": -25.4
   },
   {
    "tau": 0.5,
@@ -77,7 +77,7 @@
    "mcnemar_p": 1.0,
    "b": 26,
    "c": 25,
-   "token_overhead_pct": 69.6
+   "token_overhead_pct": -26.1
   },
   {
    "tau": 0.6,
@@ -92,7 +92,7 @@
    "mcnemar_p": 1.0,
    "b": 26,
    "c": 25,
-   "token_overhead_pct": 67.6
+   "token_overhead_pct": -26.8
   },
   {
    "tau": 0.7,
@@ -107,7 +107,7 @@
    "mcnemar_p": 0.4514,
    "b": 25,
    "c": 19,
-   "token_overhead_pct": 58.9
+   "token_overhead_pct": -27.6
   },
   {
    "tau": 0.8,
@@ -122,7 +122,7 @@
    "mcnemar_p": 0.2863,
    "b": 14,
    "c": 8,
-   "token_overhead_pct": 36.6
+   "token_overhead_pct": -19.5
   },
   {
    "tau": 0.9,
@@ -137,7 +137,7 @@
    "mcnemar_p": 0.5,
    "b": 2,
    "c": 0,
-   "token_overhead_pct": 6.7
+   "token_overhead_pct": -3.5
   }
  ],
  "oracle_c1wrong": {

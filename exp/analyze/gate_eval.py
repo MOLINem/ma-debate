@@ -82,7 +82,7 @@ def main():
             "delta_pt": round(float(acc - base) * 100, 2),
             "ci95_pt": [round(float(lo) * 100, 2), round(float(hi) * 100, 2)],
             "mcnemar_p": round(float(mcnemar(b, c)), 4), "b": b, "c": c,
-            "token_overhead_pct": round(float((w1.sum() + w2[trig].sum()) / w1.sum() - 1) * 100, 1)})
+            "token_overhead_pct": round(float(((w1[~trig].sum() + w2[trig].sum()) / w1.sum() - 1) * 100), 1)})
     # 基线：oracle（C1 错 → 用 C2；完美门控的上限）
     used = np.where(ok1 == 0, ok2, ok1)
     out["oracle_c1wrong"] = {"acc": round(float(used.mean()), 4),
